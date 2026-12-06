@@ -1292,3 +1292,64 @@ body[data-module="law"] .hero-ring .ring:before{background:#332a19}
   .search-wrap{flex:1 1 auto;width:auto;min-width:0}
   .search-wrap input{min-width:0}
 }
+
+/* ============================================================
+   自测背诵
+   ============================================================ */
+.st-hero{display:flex;gap:22px;align-items:center;padding:20px 24px;margin-bottom:16px}
+.st-hero-num{font-size:38px;font-weight:900;color:var(--brand-2);line-height:1}
+.st-hero-num small{font-size:16px;color:var(--muted);font-weight:600}
+.st-hero-body{flex:1;min-width:0}
+.st-hero-body b{display:block;margin-bottom:6px}
+.st-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 18px}
+.st-tab{display:inline-flex;align-items:center;gap:7px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--panel);font-size:14px;cursor:pointer;color:var(--ink-2)}
+.st-tab em{font-style:normal;font-size:11.5px;color:var(--muted);background:var(--bg-deep);border-radius:999px;padding:1px 7px}
+.st-tab.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.st-tab.on em{background:rgba(255,255,255,.22);color:#fff}
+.st-chapter{margin-bottom:22px}
+.st-chapter h3{font-size:16px;margin:0 0 10px;color:var(--ink-2)}
+.st-decks{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.st-deck{display:block;border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--panel);color:var(--ink);text-decoration:none;transition:.16s}
+.st-deck:hover{border-color:var(--brand);transform:translateY(-1px);box-shadow:var(--shadow-sm)}
+.st-deck-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:8px}
+.st-deck-top b{font-size:14.5px}
+.st-deck-top span{font-size:12px;color:var(--muted);white-space:nowrap}
+.st-deck-meta{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted);margin-top:6px}
+.st-pending{padding:22px}
+.st-top{display:flex;align-items:center;gap:12px;margin-bottom:10px;flex-wrap:wrap}
+.st-title{flex:1;min-width:0;display:flex;flex-direction:column}
+.st-title b{font-size:17px}
+.st-tools{display:flex;gap:6px;flex-wrap:wrap}
+.st-tools .btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-2)}
+.st-bar{height:6px;margin:0 0 18px}
+.st-card{border:1px solid var(--line);border-radius:20px;padding:22px 24px;background:var(--panel);box-shadow:var(--shadow-sm)}
+.st-card-top{display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted);margin-bottom:14px}
+.st-q{font-size:19px;line-height:1.75;font-weight:700;margin-bottom:16px}
+.st-a{position:relative;border-radius:14px;padding:16px 18px;background:var(--brand-wash);border:1px dashed var(--line-strong);min-height:86px;cursor:pointer;overflow:hidden}
+.st-a-label{font-size:11px;letter-spacing:.14em;color:var(--muted);margin-bottom:4px}
+.st-a-text{font-size:15.5px;line-height:1.8;color:var(--ink-2);filter:blur(7px);user-select:none;transition:filter .18s}
+.st-a.show .st-a-text{filter:none;user-select:auto}
+.st-a-mask{position:absolute;inset:0;display:grid;place-items:center;background:rgba(245,243,251,.55);backdrop-filter:blur(1px);color:var(--brand-2);font-size:13.5px;font-weight:700}
+.st-a.show .st-a-mask{display:none}
+.st-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.st-actions .btn{flex:0 0 auto}
+.st-hint{margin-top:12px}
+.st-done{text-align:center;padding:34px 24px}
+.st-done-num{font-size:34px;font-weight:900;color:var(--brand)}
+.st-list{display:flex;flex-direction:column;gap:8px}
+.st-li{border:1px solid var(--line);border-radius:12px;background:var(--panel);overflow:hidden}
+.st-li.ok{border-color:#bfe3ce;background:#f7fdf9}
+.st-li summary{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;cursor:pointer;font-size:14.5px;line-height:1.65}
+.st-li-n{flex:0 0 28px;color:var(--muted);font-size:12px;padding-top:2px}
+.st-li-q{flex:1}
+.st-li-ok{color:#1b7a45;font-weight:900}
+.st-li-a{padding:0 14px 14px 52px;color:var(--ink-2);font-size:14px;line-height:1.8}
+@media (max-width:560px){
+  .st-hero{flex-direction:row;gap:14px;padding:16px}
+  .st-hero-num{font-size:30px}
+  .st-card{padding:18px 16px}
+  .st-q{font-size:17px}
+  .st-decks{grid-template-columns:1fr}
+  .st-actions .btn{flex:1 1 45%}
+  .st-li-a{padding-left:14px}
+}

@@ -341,6 +341,9 @@
       view = renderSearchPage(route.params); nav = "dashboard"; crumb = "搜索";
     } else if (parts[0] === "module") {
       view = renderModuleHome(parts[1]); nav = "dashboard"; crumb = (MODMAP[parts[1]] ? MODMAP[parts[1]].name : "模块");
+    } else if (parts[0] === "selftest") {
+      view = (window.JYSelftest ? window.JYSelftest.render() : '<div class="empty"><h3>自测模块未加载</h3></div>');
+      nav = "selftest"; crumb = "自测背诵";
     } else if (parts[0] === "import") {
       view = (window.JYImport ? window.JYImport.render : function () { return '<div class="empty"><h3>导入模块未加载</h3></div>'; })();
       nav = "imports"; crumb = "上传批改";
@@ -359,6 +362,7 @@
       window.scrollTo(0, 0);
     }
     if (isSearch) hideSearch(); else updateSearchDropdown();
+    if (parts[0] === "selftest" && window.JYSelftest) { try { window.JYSelftest.mount(); } catch (e) { console.error(e); } }
     if (parts[0] === "import" && window.JYImport) { try { window.JYImport.mount(); } catch (e) { console.error(e); } }
   }
 
@@ -368,6 +372,7 @@
     var navHtml = [
       { id: "dashboard", href: "#/", label: "今日复习", icon: "home" },
       { id: "sections", href: "#/sections", label: "分章错题", icon: "book" },
+      { id: "selftest", href: "#/selftest", label: "自测背诵", icon: "target" },
       { id: "imports", href: "#/import", label: "上传批改", icon: "upload" },
       { id: "papers", href: "#/papers", label: "刷卷子", icon: "paper" },
       { id: "topics", href: "#/topics", label: "知识专题", icon: "layers" },
