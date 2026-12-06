@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2b2350">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="错题诊所">
+<title>错题诊所 · 教育学 / 教育心理学 / 教育法学</title>
+<meta name="description" content="教师招聘错题复习站：教育学、教育心理学、教育法学，支持上传试卷批改、知识点拓展、间隔重复复习。">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-module="psy">
+<div id="app"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<noscript><div style="padding:40px;font-family:sans-serif">这个复习站需要启用 JavaScript 才能使用。</div></noscript>
+<script src="data/site-data.js"></script>
+<script src="assets/ai.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/import.js"></script>
+<script>
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('sw.js').catch(function () {});
+    });
+  }
+</script>
+</body>
+</html>

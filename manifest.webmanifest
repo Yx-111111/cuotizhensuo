@@ -1,0 +1,21 @@
+{
+  "name": "错题诊所 · 教师招聘错题复习站",
+  "short_name": "错题诊所",
+  "description": "教育学 / 教育心理学 / 教育法学错题复习，支持上传试卷批改与知识点拓展。",
+  "lang": "zh-CN",
+  "start_url": "./index.html#/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f3fb",
+  "theme_color": "#2b2350",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "今日复习", "url": "./index.html#/review" },
+    { "name": "上传批改", "url": "./index.html#/import" }
+  ]
+}

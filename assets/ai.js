@@ -1,0 +1,166 @@
+/* ============================================================
+   AI 适配层 · assets/ai.js
+   两种模式：
+   - server：本地服务在（/api/health 可达），Key 存电脑，请求走服务端
+   - local ：纯静态（GitHub Pages / 手机上），直接调用模型接口，Key 存本机浏览器
+   ============================================================ */
+(function () {
+  "use strict";
+
+  var LS_KEY = "jyx_ai_v1";
+  var state = { mode: "unknown", serverAI: false, checkedAt: 0 };
+  var serverTimer = null;
+
+  function readCfg() {
+    try { return JSON.parse(localStorage.getItem(LS_KEY) || "{}") || {}; }
+    catch (e) { return {}; }
+  }
+  function writeCfg(c) {
+    try { localStorage.setItem(LS_KEY, JSON.stringify(c)); return true; } catch (e) { return false; }
+  }
+
+  function timeoutFetch(url, opts, ms) {
+    var ac = new AbortController();
+    var t = setTimeout(function () { ac.abort(); }, ms);
+    var o = Object.assign({}, opts || {}, { signal: ac.signal });
+    return fetch(url, o).finally(function () { clearTimeout(t); });
+  }
+
+  function health(force) {
+    if (!force && state.mode !== "unknown" && Date.now() - state.checkedAt < 20000) {
+      return Promise.resolve(snapshot());
+    }
+    return timeoutFetch("/api/health", { method: "GET" }, 2500)
+      .then(function (r) { if (!r.ok) throw new Error("bad"); return r.json(); })
+      .then(function (j) {
+        state.mode = "server";
+        state.serverAI = !!j.ai;
+        state.serverModel = j.model || "";
+        state.checkedAt = Date.now();
+        return snapshot();
+      })
+      .catch(function () {
+        state.mode = "local";
+        state.serverAI = false;
+        state.checkedAt = Date.now();
+        return snapshot();
+      });
+  }
+
+  function snapshot() {
+    var c = readCfg();
+    var ai = state.mode === "server"
+      ? { ready: state.serverAI, model: state.serverModel || "" }
+      : { ready: !!(c.baseURL && c.model && c.apiKey), model: c.model || "" };
+    return {
+      mode: state.mode,
+      ai: ai.ready,
+      model: ai.model,
+      config: state.mode === "server" ? null : { baseURL: c.baseURL || "", model: c.model || "", hasKey: !!c.apiKey }
+    };
+  }
+
+  function saveConfig(cfg) {
+    if (state.mode === "server") {
+      return fetch("/api/config", {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ai: cfg })
+      }).then(function (r) { return r.json(); }).then(function (j) {
+        if (!j.ok) throw new Error(j.error || "保存失败");
+        state.serverAI = !!j.ai;
+        state.checkedAt = 0;
+        return snapshot();
+      });
+    }
+    var c = readCfg();
+    if (typeof cfg.baseURL === "string") c.baseURL = cfg.baseURL.trim();
+    if (typeof cfg.model === "string") c.model = cfg.model.trim();
+    if (typeof cfg.apiKey === "string" && cfg.apiKey.trim()) c.apiKey = cfg.apiKey.trim();
+    if (cfg.clearKey) c.apiKey = "";
+    writeCfg(c);
+    state.checkedAt = 0;
+    return Promise.resolve(snapshot());
+  }
+
+  /* ---------- 直连模型 ---------- */
+  var GRADE_SYSTEM = '你是教师招聘考试（教育公共基础）的阅卷老师，任务是逐页阅读试卷照片，识别印刷题目与手写作答，并给出批改。\n\n只输出一个 JSON 对象，不要任何解释文字、不要 markdown 代码块。格式：\n{"items":[{"no":1,"type":"单选|多选|判断","stem":"题干","options":["A.…","B.…"],"mine":"学生的作答","answer":"正确答案","correct":true,"analysis":"为什么对/错，100字内","tip":"一句话口诀或抓手","kp":"知识点名称","confidence":"high|low"}]}\n\n规则：\n1. 判断题的 mine/answer 写“对”或“错”；多选答案字母升序拼接，如 ABD。\n2. 学生作答看不清就写 "?"，confidence 标 low；不要猜。\n3. 只识别卷面上真实存在的题目，不要补题、不要改题。\n4. answer 要按教材通行表述给出标准答案；若题目本身有争议，correct 按标准答案判，analysis 里注明“存疑”。\n5. 没有手写作答的题，mine 写 ""。\n6. 题目跨页时合并为一条。';
+
+  var EXPAND_SYSTEM = '你是教师招聘考试辅导老师。针对给定知识点，输出用于错题复习站的知识卡片。\n\n只输出一个 JSON 对象，不要 markdown 代码块：\n{"title":"知识点标题","subtitle":"一句话副标题","oneLine":"一句话核心记忆","core":[{"h":"小标题","p":"2-3句讲解"}],"compare":{"title":"易混对比","headers":["","",""],"rows":[["","",""]]},"mnemonic":"口诀","mnemonicExplain":"口诀解释","traps":["陷阱1","陷阱2"],"exam":"考场上怎么用，2-3句"}\n\n要求：core 3-6 条；compare 可为 null；traps 3-5 条；全部中文；紧扣教师招聘教材表述，不要泛泛而谈。';
+
+  function extractJSON(text) {
+    var s = String(text || "").trim().replace(/^```(?:json)?/i, "").replace(/```$/, "").trim();
+    var i = s.indexOf("{"), j = s.lastIndexOf("}");
+    if (i >= 0 && j > i) s = s.slice(i, j + 1);
+    return JSON.parse(s);
+  }
+
+  function callDirect(messages, maxTokens) {
+    var c = readCfg();
+    if (!(c.baseURL && c.model && c.apiKey)) {
+      return Promise.reject(new Error("还没有配置 AI：点“AI 设置”填接口、模型和 Key"));
+    }
+    var url = c.baseURL.replace(/\/+$/, "") + "/chat/completions";
+    return timeoutFetch(url, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Authorization: "Bearer " + c.apiKey },
+      body: JSON.stringify({
+        model: c.model, messages: messages, temperature: 0.2,
+        max_tokens: maxTokens || 8000,
+        response_format: { type: "json_object" }
+      })
+    }, 180000).then(function (r) {
+      return r.text().then(function (t) {
+        if (!r.ok) {
+          var msg = t.slice(0, 300);
+          try { msg = JSON.parse(t).error.message || msg; } catch (e) { }
+          if (r.status === 0 || /CORS|Failed to fetch/i.test(msg)) msg = "浏览器被跨域拦截，或接口地址不对";
+          throw new Error("模型接口报错 " + r.status + "：" + msg);
+        }
+        var j = JSON.parse(t);
+        var content = j.choices && j.choices[0] && j.choices[0].message && j.choices[0].message.content;
+        if (!content) throw new Error("模型没有返回内容");
+        return content;
+      });
+    });
+  }
+
+  function grade(images, extra) {
+    if (state.mode === "server") {
+      return fetch("/api/ai/grade", {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ images: images, extra: extra || "" })
+      }).then(function (r) { return r.json().then(function (j) { if (!r.ok || !j.ok) throw new Error(j.error || "批改失败"); return j; }); });
+    }
+    var content = [{ type: "text", text: "请批改下面 " + images.length + " 页试卷。" + (extra || "") + "\n只输出 JSON。" }];
+    images.forEach(function (img, i) {
+      content.push({ type: "text", text: "第 " + (i + 1) + " 页：" });
+      content.push({ type: "image_url", image_url: { url: img } });
+    });
+    return callDirect([
+      { role: "system", content: GRADE_SYSTEM },
+      { role: "user", content: content }
+    ], 12000).then(function (txt) { return { ok: true, data: extractJSON(txt) }; });
+  }
+
+  function expand(kp, context) {
+    if (state.mode === "server") {
+      return fetch("/api/ai/expand", {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ kp: kp, context: context || "" })
+      }).then(function (r) { return r.json().then(function (j) { if (!r.ok || !j.ok) throw new Error(j.error || "生成失败"); return j; }); });
+    }
+    return callDirect([
+      { role: "system", content: EXPAND_SYSTEM },
+      { role: "user", content: "知识点：" + kp + "\n" + (context ? "相关题目：" + context : "") + "\n输出 JSON。" }
+    ], 2600).then(function (txt) { return { ok: true, data: extractJSON(txt) }; });
+  }
+
+  window.JYAI = {
+    health: health,
+    snapshot: snapshot,
+    saveConfig: saveConfig,
+    grade: grade,
+    expand: expand,
+    get mode() { return state.mode; }
+  };
+})();
