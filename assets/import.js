@@ -210,10 +210,11 @@
   }
 
   function pdfAssets() {
-    var pdfUrl = new URL("assets/vendor/pdf/pdf.min.js", location.href).href;
+    var v = "?v=3.11.174";
+    var pdfUrl = new URL("assets/vendor/pdf/pdf.min.js" + v, location.href).href;
     return {
       pdfUrl: pdfUrl,
-      workerUrl: new URL("assets/vendor/pdf/pdf.worker.min.js", location.href).href,
+      workerUrl: new URL("assets/vendor/pdf/pdf.worker.min.js" + v, location.href).href,
       cMapUrl: new URL("assets/vendor/pdf/cmaps/", location.href).href,
       fontUrl: new URL("assets/vendor/pdf/standard_fonts/", location.href).href
     };
