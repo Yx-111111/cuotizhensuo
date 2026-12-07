@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T08:22:03.141Z",
+ "generatedAt": "2026-12-07T11:02:15.322Z",
  "pauses": {
   "qaQuestion": 4,
   "qaAnswer": 2
@@ -10,14 +10,14 @@
    "name": "晓晓",
    "tag": "女声 · 温和",
    "zh": "zh-CN-XiaoxiaoNeural",
-   "decks": 67
+   "decks": 69
   },
   {
    "id": "yunxi",
    "name": "云希",
    "tag": "男声 · 清晰",
    "zh": "zh-CN-YunxiNeural",
-   "decks": 67
+   "decks": 69
   },
   {
    "id": "xiaoyi",
@@ -1062,6 +1062,40 @@
     "yunxi": {
      "explain": "psy-ch5-explain-yunxi.mp3",
      "qa": "psy-ch5-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "psy-ch6",
+   "subject": "psy",
+   "title": "全章自测",
+   "chapterTitle": "第六章 学习心理",
+   "items": 24,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "psy-ch6-explain-xiaoxiao.mp3",
+     "qa": "psy-ch6-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "psy-ch6-explain-yunxi.mp3",
+     "qa": "psy-ch6-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "psy-ch7",
+   "subject": "psy",
+   "title": "全章自测",
+   "chapterTitle": "第七章 个别差异与教育",
+   "items": 21,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "psy-ch7-explain-xiaoxiao.mp3",
+     "qa": "psy-ch7-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "psy-ch7-explain-yunxi.mp3",
+     "qa": "psy-ch7-qa-yunxi.mp3"
     }
    }
   },
