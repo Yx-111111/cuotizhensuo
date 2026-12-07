@@ -31,6 +31,14 @@
   function esc(s) { return window.JY.esc(s); }
   function toast(m) { window.JY.toast(m); }
 
+  function friendlyErr(e) {
+    var m = e && e.message ? e.message : String(e);
+    if (/403|Access to model denied|eligible for using the model|Unpurchased/i.test(m)) {
+      return "模型没开通（403）：Key 是有效的，但这个账号还没开通 qwen3-vl-plus。请到阿里云百炼控制台的「模型广场」搜索 qwen3-vl-plus，点「开通/立即使用」，并确认已完成实名认证、领了免费额度。开通后再回来点“测试 AI 连接”。原始报错：" + m;
+    }
+    return m;
+  }
+
   /* ---------------- helpers ---------------- */
   function api(path, opts) {
     var f = (typeof fetch === "function") ? fetch : null;
@@ -397,7 +405,7 @@
       S.items = [];
       S.busy = ""; S.step = 2; S.error = "";
       if (!S.ai || !S.ai.ai) {
-        S.error = "图片卷需要 AI：请先在“AI 设置”里配置支持图片的模型（如 qwen-vl-max）。";
+        S.error = "图片卷需要 AI：请先在“AI 设置”里配置支持图片的模型（推荐 qwen3-vl-plus）。";
         paint();
         return false;
       }
@@ -412,7 +420,7 @@
 
   function aiGradePages() {
     if (!S.ai || !S.ai.ai) {
-      S.error = "还没有配置 AI。点右上角“AI 设置”，填接口地址、模型（要支持图片，如 qwen-vl-max）和 API Key。";
+      S.error = "还没有配置 AI。点右上角“AI 设置”，填接口地址、模型（要支持图片，推荐 qwen3-vl-plus）和 API Key。";
       paint();
       return Promise.resolve(false);
     }
@@ -479,17 +487,17 @@
           gradeList();
           S.step = 3; S.reportTab = "overview"; S.qFilter = "all";
           S.error = firstErr
-            ? ("部分页面没批改成功：" + firstErr + "。已识别 " + S.items.length + " 题，可以补拍漏掉的页或手动校对。")
+            ? ("部分页面没批改成功：" + friendlyErr(new Error(firstErr)) + "。已识别 " + S.items.length + " 题，可以补拍漏掉的页或手动校对。")
             : "";
           toast("AI 识别完成：" + S.items.length + " 题，已生成学情报告");
         } else {
-          S.error = "AI 批改失败：" + (firstErr || "没有返回可用题目") + "。请检查模型是否支持图片输入、Key 是否有额度。";
+          S.error = "AI 批改失败：" + friendlyErr(new Error(firstErr || "没有返回可用题目")) + "。请检查模型是否支持图片输入、Key 是否有额度。";
         }
         paint();
         return S.items.length > 0;
       });
     }).catch(function (e) {
-      S.busy = ""; S.error = "AI 批改失败：" + (e && e.message ? e.message : e); paint();
+      S.busy = ""; S.error = "AI 批改失败：" + friendlyErr(e); paint();
       return false;
     });
   }
@@ -759,11 +767,13 @@
       (ai.keyInvalid ? '<div class="imp-error">当前保存的 API Key 是占位符（sk-xxxxxxxx…），不是真的 Key，所以图片一直解析不了。请到百炼/服务商控制台重新复制一把完整 Key，粘贴到下面并保存。</div>' : '') +
       '<table class="imp-table"><tbody>' +
       '<tr><th style="width:110px">接口地址</th><td><input class="imp-in wide" id="aiBase" placeholder="https://api.deepseek.com/v1" value="' + esc(ai.baseURL || "") + '"></td></tr>' +
-      '<tr><th>模型</th><td><input class="imp-in wide" id="aiModel" placeholder="deepseek-chat / qwen-vl-max" value="' + esc(ai.model || "") + '"></td></tr>' +
+      '<tr><th>模型</th><td><input class="imp-in wide" id="aiModel" placeholder="qwen3-vl-plus（读图） / deepseek-chat（只判文字）" value="' + esc(ai.model || "") + '"></td></tr>' +
+      '<tr><th>模型开通</th><td><p class="muted small" style="margin:0">模型需要在服务商控制台先开通。阿里云百炼：模型广场 → 搜索 qwen3-vl-plus → 开通/立即使用。<a href="https://bailian.console.aliyun.com/cn-beijing/model/market" target="_blank" rel="noopener">打开模型广场 ↗</a></p></td></tr>' +
       '<tr><th>API Key</th><td><input class="imp-in wide" id="aiKey" type="password" placeholder="' + (ai.hasKey ? "已保存，留空则不修改" : "sk-…") + '"></td></tr>' +
       '<tr><th>本地服务</th><td><input class="imp-in wide" id="aiServer" placeholder="http://127.0.0.1:8787（可选，双击打开页面时填）" value="' + esc((window.JYAI && window.JYAI.base) ? window.JYAI.base() : "") + '"><div class="muted small">双击 index.html 打开时，浏览器对图片/AI 有限制；填上本地服务地址（先双击“错题站-启动.cmd”）最稳。留空则自动尝试 127.0.0.1:8787。</div></td></tr>' +
       '</tbody></table>' +
       (S.aiTest ? '<div class="imp-' + (S.aiTest.ok ? "svc ok" : "error") + '">' + esc(S.aiTest.text) + '</div>' : "") +
+      (S.aiTest && S.aiTest.model403 ? '<div class="imp-actions"><a class="btn btn-sm" href="https://bailian.console.aliyun.com/cn-beijing/model/market" target="_blank" rel="noopener">打开百炼模型广场，开通 qwen3-vl-plus</a></div>' : "") +
       '<div class="imp-actions"><button class="btn btn-primary" data-act="saveAI">保存</button><button class="btn" data-act="testAI">测试 AI 连接</button><button class="btn" data-act="selftest">自检本地解析</button><span class="muted small">' + (modeNote.indexOf("服务") >= 0 ? "Key 存在电脑 server/config.json。" : "Key 只存在这台设备，不会上传。") + '</span></div>' +
       '</div></div>';
   }
@@ -855,7 +865,7 @@
     window.JYAI.test().then(function (r) {
       S.aiTest = { ok: true, text: "AI 连接正常（" + (r.mode === "server" ? "本地服务" : "浏览器直连") + (r.model ? " · " + r.model : "") + "）：" + (r.text || "OK") };
     }).catch(function (e) {
-      S.aiTest = { ok: false, text: "AI 连接失败：" + (e && e.message ? e.message : e) };
+      S.aiTest = { ok: false, text: "AI 连接失败：" + friendlyErr(e), model403: /403|Access to model denied|eligible for using the model|Unpurchased/i.test(String(e && e.message || e)) };
     }).then(function () { paint(); });
   }
 
