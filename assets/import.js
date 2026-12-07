@@ -99,16 +99,20 @@
     var C = window.JY_CURRICULUM;
     if (!C || !C.aliases) return null;
     var q = cnorm(kp);
+    var best = null, bestLen = 0;
     for (var i = 0; i < C.aliases.length; i++) {
       var a = C.aliases[i];
       if (a.module !== moduleId) continue;
       for (var j = 0; j < (a.keys || []).length; j++) {
         var k = cnorm(a.keys[j]);
         if (k && (q === k || q.indexOf(k) >= 0)) {
-          var hit = findSection(moduleId, a.sec);
-          if (hit) return { sec: hit.section.id, chapter: hit.chapter, score: 999, topicTitle: a.topic || kp };
+          if (k.length > bestLen) { best = a; bestLen = k.length; }
         }
       }
+    }
+    if (best) {
+      var hit = findSection(moduleId, best.sec);
+      if (hit) return { sec: hit.section.id, chapter: hit.chapter, score: 999, topicTitle: best.topic || kp };
     }
     return null;
   }
