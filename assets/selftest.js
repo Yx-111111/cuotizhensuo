@@ -81,7 +81,7 @@
       '<div class="card st-hero">' +
       '<div class="st-hero-num">' + totals.done + '<small>/' + totals.total + '</small></div>' +
       '<div class="st-hero-body"><b>已记住的题</b><div class="progress-track"><span style="width:' + pct + '%"></span></div>' +
-      '<span class="muted small">数据来源：教育学「记忆优化版」通关自测表；心理学由知识专题生成；法学来自各章逻辑图自测表。</span></div>' +
+      '<span class="muted small">数据来源：教育学各章各节 PDF 末尾自测表、心理学各章 PDF 末尾自测表、法学各章逻辑图自测表。</span></div>' +
       '</div>' +
       '<div class="st-tabs">' + tabs + '</div>' +
       body;

@@ -414,7 +414,7 @@
     window.JYAI.chat(msgs, 1200).then(function (content) {
       T.messages.push({ role: "assistant", content: String(content || "").trim() });
       var step = detectStep(content);
-      if (step) T.step = Math.max(T.step, step);
+      if (step) T.step = step;
       T.loading = false;
       T.error = "";
       if (T.hist[T.key]) { T.hist[T.key].step = T.step; }

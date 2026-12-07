@@ -1579,3 +1579,11 @@ body.tutor-open{overflow:hidden}
 .au-script li span{display:inline}
 .au-script li em{display:block;font-style:normal;color:var(--ink);line-height:1.55}
 .au-script li i{display:block;font-style:normal;color:var(--muted);line-height:1.55;margin-top:1px}
+
+.au-chapter{margin:0 0 16px}
+.au-chapter>h3{
+  display:flex;align-items:center;gap:8px;margin:2px 0 8px;font-size:13px;
+  color:var(--ink-2);font-family:var(--serif);letter-spacing:.01em;
+}
+.au-chapter>h3:before{content:"";width:4px;height:14px;border-radius:2px;background:linear-gradient(180deg,#2dd4bf,#0f766e)}
+.au-chapter>h3 em{margin-left:auto;font-style:normal;font-size:10.5px;color:var(--muted);background:var(--bg-deep);border-radius:999px;padding:1px 7px}

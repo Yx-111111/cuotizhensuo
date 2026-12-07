@@ -328,7 +328,7 @@
       return head + '<div class="card au-empty"><b>这个科目的音频还在生成中</b><p class="muted">带背音频按组生成，做完一组就多一组。回来看时刷新即可。</p></div>';
     }
 
-    var list = '<div class="au-decks">' + decks.map(function (d) {
+    function deckCard(d) {
       var vcount = Object.keys(d.filesByVoice || {}).length;
       var modes = [];
       Object.keys(d.filesByVoice || {}).forEach(function (v) {
@@ -340,7 +340,17 @@
         '<div class="au-deck-tags">' + (modes.indexOf("explain") >= 0 ? '<i>讲解</i>' : '') + (modes.indexOf("qa") >= 0 ? '<i>问答</i>' : '') +
         (vcount ? '<i class="au-vtag">' + vcount + ' 声线</i>' : '') +
         '<em>' + d.items + ' 条</em></div></button>';
-    }).join("") + '</div>';
+    }
+    var groups = [];
+    decks.forEach(function (d) {
+      var g = groups.filter(function (x) { return x.title === d.chapterTitle; })[0];
+      if (!g) { g = { title: d.chapterTitle, decks: [] }; groups.push(g); }
+      g.decks.push(d);
+    });
+    var list = groups.map(function (g) {
+      return '<section class="au-chapter"><h3>' + esc(g.title) + '<em>' + g.decks.length + ' 组</em></h3>' +
+        '<div class="au-decks">' + g.decks.map(deckCard).join("") + '</div></section>';
+    }).join("");
 
     var player = cur ? playerHtml(cur) : '<div class="card au-empty"><b>选一组开始</b><p class="muted">上面每张卡片对应一章或一节的带背题库。选好后可以切换讲解版 / 问句版。</p></div>';
 
@@ -389,7 +399,7 @@
         return '<option value="' + v.id + '"' + (S.voice === v.id ? " selected" : "") + (ok ? "" : " data-missing=\"1\"") + '>' +
           esc(v.name) + ' · ' + esc(v.tag || "") + (ok ? "" : "（本组未生成）") + '</option>';
       }).join("") + '</select><span class="muted small">每种声线独立音轨，切换后从当前组重新播放。</span></div>' +
-      '<div class="au-opt"><label>音量</label><input id="auVol" type="range" min="0" max="1" step="0.05" value="' + S.volume + '"><span id="auVolTxt" class="small muted">' + Math.round(S.volume * 100) + '%</span></div>' +
+      '<div class="au-opt"><label>音量</label><input id="auVol" type="range" min="0" max="1" step="0.05" value="' + S.volume + '"><span id="auVolTxt" class="small muted">' + Math.round(S.volume * 100) + '%</span><span class="muted tiny">iPhone 若滑块不生效，用手机侧边音量键</span></div>' +
       '<div class="au-opt"><label>背景音乐</label>' +
       '<button class="au-switch ' + (S.bgm ? "on" : "") + '" id="auBgm" data-act="bgm" aria-label="背景音乐开关"><i></i><span>' + (S.bgm ? "开" : "关") + '</span></button>' +
       '<input id="auBgmVol" type="range" min="0" max="0.5" step="0.01" value="' + S.bgmGain + '"' + (S.bgm ? "" : " disabled") + '>' +
