@@ -107,6 +107,7 @@
     paper: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/><path d="M8 13h8"/><path d="M8 17h5"/></svg>',
     target: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>',
     clock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+    volume: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>',
     print: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6Z"/></svg>',
     download: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 21h16"/></svg>',
     upload: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3"/><path d="m7 8 5-5 5 5"/><path d="M4 21h16"/></svg>',
@@ -344,6 +345,9 @@
     } else if (parts[0] === "selftest") {
       view = (window.JYSelftest ? window.JYSelftest.render() : '<div class="empty"><h3>自测模块未加载</h3></div>');
       nav = "selftest"; crumb = "自测背诵";
+    } else if (parts[0] === "audio") {
+      view = (window.JYAudio ? window.JYAudio.render() : '<div class="empty"><h3>音频模块未加载</h3></div>');
+      nav = "audio"; crumb = "带背音频";
     } else if (parts[0] === "import") {
       view = (window.JYImport ? window.JYImport.render : function () { return '<div class="empty"><h3>导入模块未加载</h3></div>'; })();
       nav = "imports"; crumb = "上传批改";
@@ -363,6 +367,7 @@
     }
     if (isSearch) hideSearch(); else updateSearchDropdown();
     if (parts[0] === "selftest" && window.JYSelftest) { try { window.JYSelftest.mount(); } catch (e) { console.error(e); } }
+    if (parts[0] === "audio" && window.JYAudio) { try { window.JYAudio.mount(); } catch (e) { console.error(e); } }
     if (parts[0] === "import" && window.JYImport) { try { window.JYImport.mount(); } catch (e) { console.error(e); } }
   }
 
@@ -373,6 +378,7 @@
       { id: "dashboard", href: "#/", label: "今日复习", icon: "home" },
       { id: "sections", href: "#/sections", label: "分章错题", icon: "book" },
       { id: "selftest", href: "#/selftest", label: "自测背诵", icon: "target" },
+      { id: "audio", href: "#/audio", label: "带背音频", icon: "volume" },
       { id: "imports", href: "#/import", label: "上传批改", icon: "upload" },
       { id: "papers", href: "#/papers", label: "刷卷子", icon: "paper" },
       { id: "topics", href: "#/topics", label: "知识专题", icon: "layers" },
@@ -867,6 +873,7 @@
           (topicLinks ? '<div class="topic-links">' + topicLinks + '</div>' : '') +
           '<div class="note-row no-print"><textarea data-note="' + q.id + '" placeholder="写一句自己的错因 / 提醒（自动保存在本机）">' + esc(p.note || "") + '</textarea></div>' +
           '<div class="q-actions no-print">' +
+            '<button class="btn btn-sm btn-tutor" data-action="ai-tutor" data-qid="' + q.id + '">✦ 问 AI</button>' +
             '<button class="btn btn-sm" data-action="due-today" data-qid="' + q.id + '">加入今日复习</button>' +
             '<button class="btn btn-sm" data-action="set-level" data-qid="' + q.id + '" data-level="2">标记薄弱</button>' +
             '<button class="btn btn-sm" data-action="set-level" data-qid="' + q.id + '" data-level="5">标记已掌握</button>' +
@@ -996,6 +1003,7 @@
       '<h1>' + esc(t.title) + '</h1>' +
       '<p>' + esc(t.subtitle) + '</p>' +
       '<div class="tags">' + t.tags.map(function (x) { return '<span class="tag">' + esc(x) + '</span>'; }).join("") + '<span class="tag">关联 ' + m.total + ' 道错题</span><span class="tag">掌握度 ' + m.pct + '%</span></div>' +
+      '<div class="tutor-invite no-print" style="margin-top:14px"><b>让助教带你把这张卡片真正学透</b><span>不直接复述讲解，用四步提问逼你自己讲出来。</span><button class="btn btn-sm btn-tutor" data-action="ai-tutor-topic" data-id="' + t.id + '">✦ 问 AI 助教</button></div>' +
     '</div>' +
     '<div class="topic-body">' +
       '<div class="topic-main">' +
@@ -1025,6 +1033,7 @@
     var same = QUESTIONS.filter(function (x) { return x.kp === q.kp && x.id !== q.id; });
     return '<div class="page-head"><div><div class="eyebrow" style="color:var(--brand-2)">' + esc(SECMAP[q.sec].no) + ' · ' + esc(SECMAP[q.sec].short) + '</div><h1>Q' + pad(q.no) + ' · ' + esc(q.kp) + '</h1><p>' + esc(q.source) + ' · ' + esc(q.type) + ' · 重要度 ' + q.importance + '/3</p></div><div class="head-actions"><a class="btn" href="#/section/' + q.sec + '">' + ICON.back + '回本节</a></div></div>' +
       '<div class="q-list">' + renderQCard(q, { open: true }) + '</div>' +
+      '<div class="tutor-invite no-print"><b>这个知识点没学透？</b><span>AI 助教只提问、不直接给答案，带你走完概念拆解 → 底层逻辑 → 费曼举例 → 自我反驳。</span><button class="btn btn-sm btn-tutor" data-action="ai-tutor" data-qid="' + q.id + '">✦ 问 AI 助教</button></div>' +
       (topics.length ? '<div class="section-block"><div class="section-block-head"><h2><span class="dot"></span>相关知识点</h2></div><div class="topic-grid">' + topics.map(renderTopicCard).join("") + '</div></div>' : '') +
       (same.length ? '<div class="section-block"><div class="section-block-head"><h2><span class="dot"></span>同知识点错题</h2><span class="muted small">' + same.length + ' 道</span></div><div class="q-list">' + same.map(function (x) { return renderQCard(x); }).join("") + '</div></div>' : '');
   }
@@ -1211,6 +1220,7 @@
     return '<div class="review-wrap">' +
       '<div class="review-top">' +
         '<button class="btn btn-sm" data-action="exit-review">' + ICON.back + '<span>退出</span></button>' +
+        '<button class="btn btn-sm btn-tutor" data-action="ai-tutor" data-qid="' + q.id + '">✦<span>问 AI</span></button>' +
         '<div class="review-progress"><div class="meta"><span>第 ' + (s.index + 1) + ' / ' + total + ' 题</span><span>' + esc(s.scopeLabel) + '</span></div><div class="track"><i style="width:' + pct + '%"></i></div></div>' +
       '</div>' +
       '<div class="review-card">' +
@@ -1243,6 +1253,7 @@
         (q.tip ? '<div class="block tip"><h4>易错提醒 / 拓展</h4><p>' + nl2br(q.tip) + '</p></div>' : '') +
         (q.special ? '<div class="block special"><h4>作答规范</h4><p>' + nl2br(q.special) + '</p></div>' : '') +
         (topicLinks ? '<div class="topic-links">' + topicLinks + '</div>' : '') +
+        '<div class="tutor-invite no-print"><b>还是没想通？</b><span>让 AI 助教用四步提问带你自己拆开，不直接给答案。</span><button class="btn btn-sm btn-tutor" data-action="ai-tutor" data-qid="' + q.id + '">✦ 问 AI 助教</button></div>' +
         '<div class="rate-row">' +
           '<button class="rate-btn again" data-action="rate" data-rating="again"><b>不会</b><span>明天再来</span></button>' +
           '<button class="rate-btn hard" data-action="rate" data-rating="hard"><b>模糊</b><span>2 天后</span></button>' +
@@ -1311,6 +1322,7 @@
     store.activity[todayStr()] = (store.activity[todayStr()] || 0) + 1;
     s.ratings.push(rating);
     save();
+    if (window.JYTutor) window.JYTutor.close();
     if (s.index + 1 >= s.queue.length) {
       finishSession();
     } else {
@@ -1324,6 +1336,7 @@
   function skipQuestion() {
     var s = ui.session;
     if (!s) return;
+    if (window.JYTutor) window.JYTutor.close();
     if (s.index + 1 >= s.queue.length) finishSession();
     else {
       s.index++;
@@ -1998,6 +2011,8 @@
         '</ol></div>' +
         '<div class="card"><h2>复习节奏</h2><p class="small">建议每天 10–20 题，优先“今日到期”。间隔重复的节奏是：不会→明天；模糊→2 天后；会→按等级 4/7/15 天；很熟→跳两级。</p><p class="small">不要一次刷完所有错题。错题复习的目标是“下次遇到能讲出理由”，不是“今天看完”。</p><div class="callout green"><b>小建议：</b>每次复习先遮住答案，用嘴把考点讲一遍；讲不顺的题，直接点“模糊”。</div></div>' +
         '<div class="card"><h2>刷卷子怎么用</h2><p class="small">“刷卷子”有两条路：一是智能组卷，按掌握度、重要度和章节正确率加权抽题，薄弱点优先；二是直接开卷，选薄弱攻坚、速测、判断题专练或全科模拟。</p><p class="small">答题时答案自动暂存在本机，刷新不丢；交卷后按题型和知识点出分析，答错题自动回到今日复习。试卷结果页还会按薄弱点给出粉笔、中公、华图、菁优网等题库的定向搜索入口。</p><div class="callout"><b>注意：</b>站外题库需要登录或付费时，按各平台规则使用；本站只保存你自己的作答记录，不搬运题库内容。</div></div>' +
+        '<div class="card"><h2>AI 助教怎么用</h2><p class="small">刷错题时点右上角或解析下方的 <b>✦ 问 AI 助教</b>。助教不会直接报答案，而是按“概念拆解 → 底层逻辑 → 费曼举例 → 自我辩论”四步，一次只问你 1–2 个问题。</p><p class="small">不知道怎么说时，点“我卡住了”；想跳步，点上面的“拆解概念 / 底层逻辑 / 举个例子 / 反驳我”。知识专题页也能从“问 AI 助教”进入。</p><div class="callout"><b>AI 怎么配：</b>在助教面板里点“AI 设置”填 OpenAI 兼容接口、模型和 Key；本地服务模式存电脑 <b>server/config.json</b>，纯静态模式只存本机浏览器。DeepSeek、通义、智谱、OpenAI 都可以。</div></div>' +
+        '<div class="card"><h2>带背音频怎么用</h2><p class="small">左侧“带背音频”按科目选章节，分 <b>讲解版</b>（一条条讲）和 <b>问句版</b>（先问、停 4 秒、再给参考答案）。可以切换晓晓 / 云希 / 晓伊等声线，调音量、倍速，开轻钢琴背景音乐，设 15–60 分钟定时关闭。</p><p class="small">音频按章节预生成，手机打开即播；本组文稿在播放器下方可展开对照。新加章节后运行 <b>tools/gen-audio.py</b> 和 <b>tools/build-audio-manifest.mjs</b> 即可补音频。</p></div>' +
         '<div class="card"><h2>数据存在哪里</h2><p class="small">复习进度、笔记、收藏、自评记录都保存在本机浏览器的 <b>localStorage</b>，不上传任何服务器。换电脑、换浏览器或清理缓存前，先到“学习数据”页导出 JSON 备份。</p><div class="data-actions"><button class="btn btn-soft" data-action="export">' + ICON.download + '导出进度</button><button class="btn" data-action="import">' + ICON.upload + '导入进度</button></div><input type="file" id="importFile" accept=".json,application/json" class="hidden"></div>' +
         '<div class="card"><h2>后续怎么加新错题</h2><p class="small">后续你刷完新的卷子，把卷子/答案发我，我批改后会把新错题、解析、延伸知识点追加到 <b>data/site-data.js</b>。题目的 id 保持唯一，已有进度不会丢。</p><p class="small">新增章节时，在 <b>chapters</b> 里加一节，再在 <b>questions</b> 和 <b>topics</b> 里追加对应内容即可。具体格式见站点根目录的 <b>README.md</b>。</p><div class="code-block">{\n  "id": "q-1-4-03",\n  "sec": "1-4",\n  "no": 3,\n  "type": "单选",\n  "kp": "知识点名称",\n  "stem": "题干",\n  "options": ["A. …", "B. …"],\n  "mine": "你的答案",\n  "answer": "正确答案",\n  "analysis": "解析",\n  "tip": "易错提醒",\n  "topicIds": ["t-xxx"]\n}</div></div>' +
         '<div class="card"><h2>上传批改 / 手机使用</h2><p class="small">电脑上双击 <b>错题站-启动.cmd</b> 启动服务，再双击 <b>手机访问-开启（管理员）.cmd</b> 做一次端口转发；手机连同一 WiFi，扫码打开就能用，浏览器菜单里“添加到主屏幕”当作 App。</p><p class="small">上传批改在左侧“上传批改”：PDF 走文字解析，拍照卷走 AI 识别；批完一键入库，错题进间隔重复，知识点生成专题卡片（可点“AI 生成讲解”）。</p><div class="callout"><b>AI 怎么配：</b>上传批改页右上角“AI 设置”，填 OpenAI 兼容接口、支持图片的模型和 Key。Key 只存在电脑的 server/config.json。</div><p class="small muted">改完电脑上的文件，手机下拉刷新就是最新版；断网时用最后一次缓存的版本。</p></div>' +
@@ -2167,6 +2182,12 @@
       case "ai-expand":
         expandTopic(el.getAttribute("data-id"));
         break;
+      case "ai-tutor":
+        if (window.JYTutor) window.JYTutor.open(el.getAttribute("data-qid"));
+        break;
+      case "ai-tutor-topic":
+        if (window.JYTutor) window.JYTutor.openTopic(el.getAttribute("data-id"));
+        break;
       case "scope":
         ui.reviewSetup.scope = el.getAttribute("data-scope");
         render();
@@ -2207,6 +2228,7 @@
         skipQuestion();
         break;
       case "exit-review":
+        if (window.JYTutor) window.JYTutor.close();
         if (!ui.session || ui.session.done || confirm("退出本次复习？已评分的进度会保留。")) {
           ui.session = null;
           go("#/review");
@@ -2507,6 +2529,8 @@
     get QUESTIONS() { return QUESTIONS; },
     get SECTIONS() { return SECTIONS; },
     get TOPICS() { return TOPICS; },
+    question: function (id) { return PMAP[id]; },
+    topic: function (id) { return TOPICMAP[id]; },
     activeModule: activeModule,
     esc: esc,
     toast: toast,

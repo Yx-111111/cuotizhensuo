@@ -124,6 +124,36 @@
     });
   }
 
+  /* 普通对话：不强制 JSON，用于复习时的 AI 助教 */
+  function callDirectChat(messages, maxTokens) {
+    var c = readCfg();
+    if (!(c.baseURL && c.model && c.apiKey)) {
+      return Promise.reject(new Error("还没有配置 AI：请在助教面板里填接口、模型和 Key"));
+    }
+    var url = c.baseURL.replace(/\/+$/, "") + "/chat/completions";
+    return timeoutFetch(url, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Authorization: "Bearer " + c.apiKey },
+      body: JSON.stringify({
+        model: c.model, messages: messages, temperature: 0.6,
+        max_tokens: maxTokens || 1200
+      })
+    }, 120000).then(function (r) {
+      return r.text().then(function (t) {
+        if (!r.ok) {
+          var msg = t.slice(0, 300);
+          try { msg = JSON.parse(t).error.message || msg; } catch (e) { }
+          if (r.status === 0 || /CORS|Failed to fetch/i.test(msg)) msg = "浏览器被跨域拦截，或接口地址不对";
+          throw new Error("模型接口报错 " + r.status + "：" + msg);
+        }
+        var j = JSON.parse(t);
+        var content = j.choices && j.choices[0] && j.choices[0].message && j.choices[0].message.content;
+        if (!content) throw new Error("模型没有返回内容");
+        return content;
+      });
+    });
+  }
+
   function grade(images, extra) {
     if (state.mode === "server") {
       return fetch("/api/ai/grade", {
@@ -155,12 +185,29 @@
     ], 2600).then(function (txt) { return { ok: true, data: extractJSON(txt) }; });
   }
 
+  function chat(messages, maxTokens) {
+    if (state.mode === "server") {
+      return fetch("/api/ai/chat", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ messages: messages, maxTokens: maxTokens || 1200 })
+      }).then(function (r) {
+        return r.json().then(function (j) {
+          if (!r.ok || !j.ok) throw new Error(j.error || "助教暂时没有回应");
+          return j.content;
+        });
+      });
+    }
+    return callDirectChat(messages, maxTokens);
+  }
+
   window.JYAI = {
     health: health,
     snapshot: snapshot,
     saveConfig: saveConfig,
     grade: grade,
     expand: expand,
+    chat: chat,
     get mode() { return state.mode; }
   };
 })();
