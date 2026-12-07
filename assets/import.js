@@ -34,7 +34,7 @@
   function friendlyErr(e) {
     var m = e && e.message ? e.message : String(e);
     if (/403|Access to model denied|eligible for using the model|Unpurchased/i.test(m)) {
-      return "模型没开通（403）：Key 是有效的，但这个账号还没开通 qwen3-vl-plus。请到阿里云百炼控制台的「模型广场」搜索 qwen3-vl-plus，点「开通/立即使用」，并确认已完成实名认证、领了免费额度。开通后再回来点“测试 AI 连接”。原始报错：" + m;
+      return "模型接口拒绝（403）：当前 Key 没有开通这个模型，或额度不足。推荐直接用本地 AI 版（http://127.0.0.1:8787/），它会走电脑上已接好的 deepseek-v4.1-flash；如果仍报错，先确认本地服务在运行。原始报错：" + m;
     }
     return m;
   }
@@ -547,7 +547,7 @@
 
   function aiGradePages() {
     if (!S.ai || !S.ai.ai) {
-      S.error = "还没有配置 AI。点右上角“AI 设置”，填接口地址、模型（要支持图片，推荐 qwen3-vl-plus）和 API Key。";
+      S.error = "还没有配置 AI。推荐打开本地 AI 版（http://127.0.0.1:8787/），它会自动使用电脑上已接好的 deepseek-v4.1-flash；也可以在这里点“AI 设置”填外部接口。";
       paint();
       return Promise.resolve(false);
     }
@@ -1210,6 +1210,7 @@
         if (!/终身/.test((q.kp || "") + (q.stem || ""))) return;
         moveTopics(q, s43.id, "1-1");
         q.sec = "1-1";
+        if (/终身/.test(q.kp || "") || /终身/.test(q.stem || "")) q.kp = "终身教育";
         var t = ensureTopic("1-1", q.kp && /终身/.test(q.kp) ? q.kp : "终身教育");
         t.qids = t.qids || [];
         if (t.qids.indexOf(q.id) < 0) t.qids.push(q.id);
