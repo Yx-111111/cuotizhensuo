@@ -35,5 +35,22 @@
     });
   }
 </script>
+<script>
+  (function () {
+    if (!/\.github\.io$/i.test(location.hostname)) return;
+    try { if (localStorage.getItem('jyx_ai_tip_off') === '1') return; } catch (e) {}
+    var box = document.createElement('div');
+    box.style.cssText = 'position:fixed;left:12px;bottom:12px;z-index:9999;max-width:330px;background:#fff;border:1px solid #d9d2ef;border-radius:14px;padding:11px 13px;box-shadow:0 10px 30px rgba(40,30,70,.16);font:13px/1.55 system-ui,-apple-system,"Microsoft YaHei",sans-serif;color:#3b3355';
+    box.innerHTML = '<b style="font-size:13px">AI 功能请用本地版</b>' +
+      '<div style="color:#6b6382;margin:3px 0 7px">上传批改、AI 助教需要电脑上的本地 AI 服务（已随电脑自动启动）。</div>' +
+      '<a href="http://127.0.0.1:8787/" style="display:inline-block;background:#14806a;color:#fff;text-decoration:none;padding:6px 12px;border-radius:8px;font-weight:600">打开本地版 →</a>' +
+      '<button type="button" aria-label="关闭" style="float:right;border:0;background:transparent;color:#999;font-size:18px;line-height:1;cursor:pointer;padding:0 2px">×</button>';
+    box.querySelector('button').onclick = function () {
+      try { localStorage.setItem('jyx_ai_tip_off', '1'); } catch (e) {}
+      box.remove();
+    };
+    document.body.appendChild(box);
+  })();
+</script>
 </body>
 </html>
