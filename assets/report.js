@@ -337,6 +337,9 @@
   function render(ctx, opts) {
     opts = opts || {};
     var st = compute(ctx);
+    if (!st.total) {
+      return shell('<div class="rpt-note">没有可分析的题目。请返回“校对题目”，确认已识别出题目并填写答案后再生成报告。</div>');
+    }
     var tab = opts.tab || "overview";
     var tabs = [["overview", "学习总览"], ["questions", "逐题解析"], ["weak", "薄弱点分析"], ["selftest", "自测表"], ["paper", "过关卷 A"]];
     var tabHtml = '<div class="rpt-toolbar">' + tabs.map(function (t) {

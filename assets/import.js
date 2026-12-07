@@ -715,7 +715,7 @@
     var report = window.JYReport
       ? window.JYReport.render(ctx, { tab: S.reportTab, filter: S.qFilter })
       : '<div class="imp-error">报告组件没有加载，请刷新页面。</div>';
-    return '<div class="imp-report">' + report + '</div>' +
+    return '<div class="imp-report" style="padding-bottom:64px">' + report + '</div>' +
       '<div class="imp-actions" style="margin-top:16px;position:sticky;bottom:12px;background:rgba(255,254,251,.96);padding:10px 0;border-top:1px solid var(--line)">' +
       '<button class="btn btn-primary" data-act="toSave">确认无误，入库</button>' +
       '<button class="btn" data-act="backEdit">返回校对/改答案</button>' +
