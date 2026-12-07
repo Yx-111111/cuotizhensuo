@@ -5,7 +5,7 @@ const CACHE = 'jyx-v4';
 const SHELL = [
   './', './index.html', './bank.html',
   './assets/style.css', './assets/bank.js', './assets/ai.js', './assets/tutor.js', './assets/app.js', './assets/selftest.js', './assets/audio.js', './assets/import.js', './assets/report.js',
-  './data/site-data.js', './data/selftest.js', './audio/manifest.json',
+  './data/site-data.js', './data/selftest.js', './data/bank.js', './audio/manifest.json',
   './assets/icon-192.png', './assets/icon-512.png',
   './manifest.webmanifest',
   './assets/vendor/pdf/pdf.min.js',
