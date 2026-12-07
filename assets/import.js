@@ -1223,7 +1223,37 @@
       }
     }
 
-    // 3) 清掉已经空掉的旧导入章
+    // 3) 合并同一节里重复的“导入”专题（同一份卷传两次时会生成两个“终身教育”）
+    try {
+      var exStore = JY.extras();
+      var exTopics = exStore.topics;
+      var keepers = {};
+      D.topics.slice().forEach(function (t) {
+        if (!/^t-(imp|repair)-/.test(t.id)) return;
+        var key = t.sec + "|" + cnorm(t.title);
+        var keep = keepers[key];
+        if (!keep) {
+          var curated = D.topics.filter(function (x) {
+            return x.sec === t.sec && !/^t-(imp|repair)-/.test(x.id) && cnorm(x.title) === cnorm(t.title);
+          })[0];
+          keepers[key] = curated || t;
+          return;
+        }
+        if (keep === t) return;
+        keep.qids = keep.qids || [];
+        (t.qids || []).forEach(function (qid) { if (keep.qids.indexOf(qid) < 0) keep.qids.push(qid); });
+        D.questions.forEach(function (q) {
+          if (!q.topicIds) return;
+          q.topicIds = q.topicIds.map(function (id) { return id === t.id ? keep.id : id; });
+        });
+        D.topics = D.topics.filter(function (x) { return x.id !== t.id; });
+        exTopics = exTopics.filter(function (x) { return x.id !== t.id; });
+        changed = true;
+      });
+      exStore.topics = exTopics;
+    } catch (e) { }
+
+    // 4) 清掉已经空掉的旧导入章
     D.chapters = D.chapters.filter(function (c) {
       if (!/^impch-/.test(c.id)) return true;
       var has = (c.sections || []).some(function (s) {
