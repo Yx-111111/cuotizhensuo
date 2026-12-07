@@ -8,7 +8,7 @@
   "use strict";
 
   var LS_KEY = "jyx_ai_v1";
-  var state = { mode: "unknown", serverAI: false, checkedAt: 0 };
+  var state = { mode: "unknown", serverAI: false, serverKeyInvalid: false, checkedAt: 0, base: "" };
   var serverTimer = null;
 
   function readCfg() {
@@ -18,6 +18,10 @@
   function writeCfg(c) {
     try { localStorage.setItem(LS_KEY, JSON.stringify(c)); return true; } catch (e) { return false; }
   }
+  function keyLooksFake(k) {
+    k = String(k || "").trim();
+    return !k || /[\u4e00-\u9fa5]/.test(k) || /x{6,}/i.test(k) || /^(sk-)?(你的|填入|替换|粘贴)/.test(k);
+  }
 
   function timeoutFetch(url, opts, ms) {
     var ac = new AbortController();
@@ -26,21 +30,56 @@
     return fetch(url, o).finally(function () { clearTimeout(t); });
   }
 
+  function apiBase() {
+    var c = readCfg();
+    return String(c.serverURL || "").replace(/\/+$/, "");
+  }
+  function apiURL(path) {
+    return (state.mode === "server" && state.base ? state.base : "") + path;
+  }
+  function healthOnce(prefix) {
+    return timeoutFetch(prefix + "/api/health", { method: "GET" }, 2200)
+      .then(function (r) { if (!r.ok) throw new Error("bad"); return r.json(); })
+      .then(function (j) { return { prefix: prefix, data: j }; });
+  }
   function health(force) {
     if (!force && state.mode !== "unknown" && Date.now() - state.checkedAt < 20000) {
       return Promise.resolve(snapshot());
     }
-    return timeoutFetch("/api/health", { method: "GET" }, 2500)
-      .then(function (r) { if (!r.ok) throw new Error("bad"); return r.json(); })
-      .then(function (j) {
+    var candidates = [];
+    if (apiBase()) candidates.push(apiBase());
+    candidates.push("");
+    if (location.protocol === "file:" || location.protocol === "http:" || location.protocol === "https:") {
+      if (candidates.indexOf("http://127.0.0.1:8787") < 0) candidates.push("http://127.0.0.1:8787");
+      if (candidates.indexOf("http://localhost:8787") < 0) candidates.push("http://localhost:8787");
+    }
+    var chain = Promise.reject(new Error("no server"));
+    candidates.forEach(function (prefix) {
+      chain = chain.catch(function () { return healthOnce(prefix); });
+    });
+    return chain.then(function (hit) {
+        var j = hit.data;
+        var c = readCfg();
+        var localReady = !!(c.baseURL && c.model && c.apiKey && !keyLooksFake(c.apiKey));
+        // 本地服务没配 AI、但浏览器里已经配过：继续用浏览器直连，别让用户重填
+        if (!j.ai && localReady) {
+          state.mode = "local";
+          state.base = "";
+          state.serverAI = false;
+          state.checkedAt = Date.now();
+          return snapshot();
+        }
         state.mode = "server";
+        state.base = hit.prefix;
         state.serverAI = !!j.ai;
+        state.serverKeyInvalid = !!j.keyInvalid;
         state.serverModel = j.model || "";
         state.checkedAt = Date.now();
         return snapshot();
       })
       .catch(function () {
         state.mode = "local";
+        state.base = "";
         state.serverAI = false;
         state.checkedAt = Date.now();
         return snapshot();
@@ -50,19 +89,20 @@
   function snapshot() {
     var c = readCfg();
     var ai = state.mode === "server"
-      ? { ready: state.serverAI, model: state.serverModel || "" }
-      : { ready: !!(c.baseURL && c.model && c.apiKey), model: c.model || "" };
+      ? { ready: state.serverAI, model: state.serverModel || "", keyInvalid: state.serverKeyInvalid }
+      : { ready: !!(c.baseURL && c.model && c.apiKey && !keyLooksFake(c.apiKey)), model: c.model || "", keyInvalid: !!(c.apiKey && keyLooksFake(c.apiKey)) };
     return {
       mode: state.mode,
       ai: ai.ready,
       model: ai.model,
-      config: state.mode === "server" ? null : { baseURL: c.baseURL || "", model: c.model || "", hasKey: !!c.apiKey }
+      keyInvalid: !!ai.keyInvalid,
+      config: state.mode === "server" ? null : { baseURL: c.baseURL || "", model: c.model || "", hasKey: !!c.apiKey, keyInvalid: !!ai.keyInvalid }
     };
   }
 
   function saveConfig(cfg) {
     if (state.mode === "server") {
-      return fetch("/api/config", {
+      return fetch(apiURL("/api/config"), {
         method: "POST", headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ ai: cfg })
       }).then(function (r) { return r.json(); }).then(function (j) {
@@ -75,7 +115,12 @@
     var c = readCfg();
     if (typeof cfg.baseURL === "string") c.baseURL = cfg.baseURL.trim();
     if (typeof cfg.model === "string") c.model = cfg.model.trim();
-    if (typeof cfg.apiKey === "string" && cfg.apiKey.trim()) c.apiKey = cfg.apiKey.trim();
+    if (typeof cfg.apiKey === "string" && cfg.apiKey.trim()) {
+      if (keyLooksFake(cfg.apiKey)) {
+        return Promise.reject(new Error("这把 API Key 是占位符（sk-xxxxxxxx 或带中文说明），不是真的 Key。请到服务商控制台复制完整 Key 再保存。"));
+      }
+      c.apiKey = cfg.apiKey.trim();
+    }
     if (cfg.clearKey) c.apiKey = "";
     writeCfg(c);
     state.checkedAt = 0;
@@ -94,27 +139,21 @@
     return JSON.parse(s);
   }
 
-  function callDirect(messages, maxTokens) {
-    var c = readCfg();
-    if (!(c.baseURL && c.model && c.apiKey)) {
-      return Promise.reject(new Error("还没有配置 AI：点“AI 设置”填接口、模型和 Key"));
-    }
+  function postChat(c, body, maxTokens) {
     var url = c.baseURL.replace(/\/+$/, "") + "/chat/completions";
     return timeoutFetch(url, {
       method: "POST",
       headers: { "Content-Type": "application/json", Authorization: "Bearer " + c.apiKey },
-      body: JSON.stringify({
-        model: c.model, messages: messages, temperature: 0.2,
-        max_tokens: maxTokens || 8000,
-        response_format: { type: "json_object" }
-      })
+      body: JSON.stringify(body)
     }, 180000).then(function (r) {
       return r.text().then(function (t) {
         if (!r.ok) {
           var msg = t.slice(0, 300);
           try { msg = JSON.parse(t).error.message || msg; } catch (e) { }
           if (r.status === 0 || /CORS|Failed to fetch/i.test(msg)) msg = "浏览器被跨域拦截，或接口地址不对";
-          throw new Error("模型接口报错 " + r.status + "：" + msg);
+          var err = new Error("模型接口报错 " + r.status + "：" + msg);
+          err.status = r.status; err.body = t;
+          throw err;
         }
         var j = JSON.parse(t);
         var content = j.choices && j.choices[0] && j.choices[0].message && j.choices[0].message.content;
@@ -124,11 +163,38 @@
     });
   }
 
+  function callDirect(messages, maxTokens) {
+    var c = readCfg();
+    if (!(c.baseURL && c.model && c.apiKey)) {
+      return Promise.reject(new Error("还没有配置 AI：点“AI 设置”填接口、模型和 Key"));
+    }
+    if (keyLooksFake(c.apiKey)) {
+      return Promise.reject(new Error("API Key 是占位符（sk-xxxxxxxx…），请换成服务商控制台里的真 Key"));
+    }
+    var body = {
+      model: c.model, messages: messages, temperature: 0.2,
+      max_tokens: maxTokens || 8000,
+      response_format: { type: "json_object" }
+    };
+    return postChat(c, body).catch(function (e) {
+      var text = String((e && e.body) || e && e.message || "");
+      if ((e.status === 400 || e.status === 422) && /response_format|json_object|max_tokens|max_completion_tokens/i.test(text)) {
+        delete body.response_format;
+        body.max_tokens = Math.min(body.max_tokens || 8000, 4000);
+        return postChat(c, body);
+      }
+      throw e;
+    });
+  }
+
   /* 普通对话：不强制 JSON，用于复习时的 AI 助教 */
   function callDirectChat(messages, maxTokens) {
     var c = readCfg();
     if (!(c.baseURL && c.model && c.apiKey)) {
       return Promise.reject(new Error("还没有配置 AI：请在助教面板里填接口、模型和 Key"));
+    }
+    if (keyLooksFake(c.apiKey)) {
+      return Promise.reject(new Error("API Key 是占位符（sk-xxxxxxxx…），请换成服务商控制台里的真 Key"));
     }
     var url = c.baseURL.replace(/\/+$/, "") + "/chat/completions";
     return timeoutFetch(url, {
@@ -156,7 +222,7 @@
 
   function grade(images, extra) {
     if (state.mode === "server") {
-      return fetch("/api/ai/grade", {
+      return fetch(apiURL("/api/ai/grade"), {
         method: "POST", headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ images: images, extra: extra || "" })
       }).then(function (r) { return r.json().then(function (j) { if (!r.ok || !j.ok) throw new Error(j.error || "批改失败"); return j; }); });
@@ -174,7 +240,7 @@
 
   function expand(kp, context) {
     if (state.mode === "server") {
-      return fetch("/api/ai/expand", {
+      return fetch(apiURL("/api/ai/expand"), {
         method: "POST", headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ kp: kp, context: context || "" })
       }).then(function (r) { return r.json().then(function (j) { if (!r.ok || !j.ok) throw new Error(j.error || "生成失败"); return j; }); });
@@ -187,7 +253,7 @@
 
   function chat(messages, maxTokens) {
     if (state.mode === "server") {
-      return fetch("/api/ai/chat", {
+      return fetch(apiURL("/api/ai/chat"), {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ messages: messages, maxTokens: maxTokens || 1200 })
@@ -201,6 +267,23 @@
     return callDirectChat(messages, maxTokens);
   }
 
+  /* 连接测试：真的发一次最小请求，把服务商的原始报错带回来 */
+  function test() {
+    if (state.mode === "server") {
+      return fetch(apiURL("/api/ai/test"), {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({})
+      }).then(function (r) {
+        return r.json().catch(function () { return {}; }).then(function (j) {
+          if (!r.ok || !j.ok) throw new Error(j.error || ("HTTP " + r.status));
+          return { ok: true, mode: "server", model: state.serverModel || "", text: j.text || "OK" };
+        });
+      });
+    }
+    return callDirectChat([{ role: "user", content: "这是一次连接测试，请只回复：OK" }], 16)
+      .then(function (t) { return { ok: true, mode: "local", text: String(t).slice(0, 40) }; });
+  }
+
   window.JYAI = {
     health: health,
     snapshot: snapshot,
@@ -208,6 +291,8 @@
     grade: grade,
     expand: expand,
     chat: chat,
+    test: test,
+    base: apiBase,
     get mode() { return state.mode; }
   };
 })();

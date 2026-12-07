@@ -17,8 +17,16 @@
     moduleId: "psy",
     saveAs: "",
     ai: null,
-    serverOK: false
+    serverOK: false,
+    reportTab: "overview",
+    qFilter: "all",
+    reportKey: "",
+    doc: null,
+    aiTest: "",
+    lastErr: "",
+    settingsOpen: false
   };
+  var pdfWorkerLoading = null;
 
   function esc(s) { return window.JY.esc(s); }
   function toast(m) { window.JY.toast(m); }
@@ -156,7 +164,7 @@
     return window.JYAI.health(true).then(function (snap) {
       S.mode = snap.mode;
       S.serverOK = snap.mode === "server";
-      S.ai = { ai: snap.ai, model: snap.model, mode: snap.mode };
+      S.ai = { ai: snap.ai, model: snap.model, mode: snap.mode, keyInvalid: !!snap.keyInvalid };
       return snap;
     }).catch(function () { S.serverOK = false; S.ai = null; return null; });
   }
@@ -176,7 +184,7 @@
   function parsePDF(file) {
     S.busy = "正在解析 PDF（" + file.name + "）…";
     paint();
-    if (S.mode === "local") return localParse(file, false);
+    if (S.mode === "local") return localParse(file, !!S.autoAI);
     return fileToBase64(file).then(function (b64) {
       return api("/api/parse", {
         method: "POST",
@@ -197,27 +205,90 @@
   }
 
   /* ---------- 纯前端解析（无服务端，GitHub Pages / 手机直接用） ---------- */
-  function localParse(file, imagesOnly) {
-    var needImg = imagesOnly || !!(S.ai && S.ai.ai);
-    return file.arrayBuffer().then(function (buf) { return localParseBuffer(buf, needImg); });
+  function localParse(file, needImages) {
+    return file.arrayBuffer().then(function (buf) { return localParseBuffer(buf, !!needImages); });
+  }
+
+  function pdfAssets() {
+    var pdfUrl = new URL("assets/vendor/pdf/pdf.min.js", location.href).href;
+    return {
+      pdfUrl: pdfUrl,
+      workerUrl: new URL("assets/vendor/pdf/pdf.worker.min.js", location.href).href,
+      cMapUrl: new URL("assets/vendor/pdf/cmaps/", location.href).href,
+      fontUrl: new URL("assets/vendor/pdf/standard_fonts/", location.href).href
+    };
+  }
+
+  function loadPdfLib() {
+    // pdf.js 3.x 的 UMD 版本：file:// 双击打开也能用；旧版 ESM 在 file:// 下会被浏览器拦截
+    if (window.pdfjsLib) return Promise.resolve(window.pdfjsLib);
+    var a = pdfAssets();
+    return import(a.pdfUrl);
+  }
+
+  function ensurePdfWorker() {
+    // 把 worker 脚本作为普通 script 载入主线程：file:// 下浏览器禁止 new Worker，
+    // pdf.js 检测到 window.pdfjsWorker 后会直接在主线程运行，不再创建 Worker。
+    if (window.pdfjsWorker) return Promise.resolve();
+    if (pdfWorkerLoading) return pdfWorkerLoading;
+    var a = pdfAssets();
+    pdfWorkerLoading = new Promise(function (resolve, reject) {
+      var s = document.createElement("script");
+      s.src = a.workerUrl;
+      s.onload = function () { resolve(); };
+      s.onerror = function () { reject(new Error("PDF worker 脚本加载失败")); };
+      (document.head || document.documentElement).appendChild(s);
+    });
+    return pdfWorkerLoading;
+  }
+
+  function renderPdfPageImages(doc, pages) {
+    var chain = Promise.resolve();
+    pages.forEach(function (p, idx) {
+      chain = chain.then(function () {
+        if (p.img) return null;
+        S.busy = "正在生成页面图 " + (idx + 1) + "/" + pages.length + "…";
+        paint();
+        return doc.getPage(p.n).then(function (page) {
+          var base = page.getViewport({ scale: 1 });
+          var scale = Math.min(1.9, 1500 / base.width);
+          var vp = page.getViewport({ scale: scale });
+          var canvas = document.createElement("canvas");
+          canvas.width = Math.ceil(vp.width); canvas.height = Math.ceil(vp.height);
+          var ctx = canvas.getContext("2d");
+          if (!ctx) throw new Error("浏览器不支持 Canvas");
+          ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, canvas.width, canvas.height);
+          return page.render({ canvasContext: ctx, viewport: vp, canvas: canvas }).promise.then(function () {
+            p.w = canvas.width; p.h = canvas.height;
+            p.img = canvas.toDataURL("image/jpeg", 0.82);
+          });
+        }).catch(function (e) {
+          p.img = "";
+          S.lastErr = e && e.message ? e.message : String(e);
+        });
+      });
+    });
+    return chain;
   }
 
   function localParseBuffer(buf, needImages) {
-    var pdfUrl = new URL("assets/vendor/pdf/pdf.min.js", location.href).href;
-    var workerUrl = new URL("assets/vendor/pdf/pdf.worker.min.js", location.href).href;
-    var cMapUrl = new URL("assets/vendor/pdf/cmaps/", location.href).href;
-    var fontUrl = new URL("assets/vendor/pdf/standard_fonts/", location.href).href;
+    var a = pdfAssets();
 
     S.busy = "正在解析 PDF…"; paint();
-    return import(pdfUrl).then(function (pdfjs) {
-      pdfjs.GlobalWorkerOptions.workerSrc = workerUrl;
+    return loadPdfLib().then(function (pdfjs) {
+      return ensurePdfWorker().then(function () { return pdfjs; });
+    }).then(function (pdfjs) {
+      if (!pdfjs || !pdfjs.getDocument) throw new Error("PDF 解析组件没有加载成功");
+      try { pdfjs.GlobalWorkerOptions.workerSrc = a.workerUrl; } catch (e) { }
       return pdfjs.getDocument({
         data: new Uint8Array(buf),
-        cMapUrl: cMapUrl, cMapPacked: true,
-        standardFontDataUrl: fontUrl,
-        isEvalSupported: false
+        cMapUrl: a.cMapUrl, cMapPacked: true,
+        standardFontDataUrl: a.fontUrl,
+        isEvalSupported: false,
+        useWorkerFetch: false
       }).promise;
     }).then(function (doc) {
+      S.doc = doc;
       var total = doc.numPages, limit = Math.min(total, 40);
       var pages = [];
       var chain = Promise.resolve();
@@ -236,23 +307,8 @@
                   line += it.str; lastY = y;
                 });
                 if (line.trim()) lines.push(line.trim());
-                var base = page.getViewport({ scale: 1 });
-                var scale = Math.min(1.95, 1500 / base.width);
-                var vp = page.getViewport({ scale: scale });
-                var entry = { n: n, text: lines.join("\n"), w: 0, h: 0, img: "" };
-                if (!needImages) { pages.push(entry); return null; }
-                try {
-                  var canvas = document.createElement("canvas");
-                  canvas.width = Math.ceil(vp.width); canvas.height = Math.ceil(vp.height);
-                  var ctx = canvas.getContext("2d");
-                  if (!ctx) throw new Error("no 2d");
-                  ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, canvas.width, canvas.height);
-                  return page.render({ canvasContext: ctx, viewport: vp, canvas: canvas }).promise.then(function () {
-                    entry.w = canvas.width; entry.h = canvas.height;
-                    entry.img = canvas.toDataURL("image/jpeg", 0.8);
-                    pages.push(entry);
-                  }).catch(function () { pages.push(entry); });
-                } catch (e2) { pages.push(entry); return null; }
+                pages.push({ n: n, text: lines.join("\n"), w: 0, h: 0, img: "" });
+                return null;
               });
             });
           });
@@ -263,57 +319,177 @@
         S.items = splitQuestions(pages.map(function (p) { return p.text; }).join("\n"));
         var key = detectKey(pages);
         S.items.forEach(function (it) { if (key[it.no]) it.answer = key[it.no]; });
-        S.busy = ""; S.step = 2; S.graded = false; S.error = "";
-        if (!S.items.length) S.error = "没有识别出文字（可能是扫描版 PDF）。可以点“AI 识别手写/整卷”，或改用“粘贴题目文字”。";
-        paint();
-        return true;
+        var needImg = needImages || !S.items.length;
+        return Promise.resolve(needImg ? renderPdfPageImages(doc, pages) : null).then(function () {
+          S.busy = ""; S.step = 2; S.graded = false; S.error = "";
+          if (!S.items.length) {
+            S.error = S.ai && S.ai.ai
+              ? "这份 PDF 没有文字层（扫描版），已生成页面图，点“AI 识别手写/整卷”让模型读卷。"
+              : "没有识别出文字（扫描版 PDF）。请先在“AI 设置”配置支持图片的模型，再点“AI 识别手写/整卷”。";
+          }
+          paint();
+          return true;
+        });
       });
     }).catch(function (e) {
-      S.busy = ""; S.error = "浏览器解析失败：" + (e && e.message ? e.message : e) + "；可以改用“粘贴题目文字”。";
+      S.busy = "";
+      var msg = e && e.message ? e.message : String(e);
+      S.error = "浏览器解析失败：" + msg + "；可以改用“粘贴题目文字”。";
       paint();
       return false;
     });
   }
 
-  function parseImage(file) {
-    S.busy = "正在读取图片…";
+  function readImageFile(file) {
+    return new Promise(function (resolve, reject) {
+      if (/\.heic$/i.test(file.name) || /heic/i.test(file.type || "")) {
+        reject(new Error("iPhone 的 HEIC 格式浏览器解不开，请在相册里导出为 JPG，或直接截图后再上传"));
+        return;
+      }
+      var url = URL.createObjectURL(file);
+      var img = new Image();
+      img.onload = function () {
+        try {
+          var max = 1700;
+          var scale = Math.min(1, max / Math.max(img.naturalWidth || img.width, img.naturalHeight || img.height));
+          var w = Math.max(1, Math.round((img.naturalWidth || img.width) * scale));
+          var h = Math.max(1, Math.round((img.naturalHeight || img.height) * scale));
+          var canvas = document.createElement("canvas");
+          canvas.width = w; canvas.height = h;
+          var ctx = canvas.getContext("2d");
+          if (!ctx) throw new Error("浏览器不支持 Canvas");
+          ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, w, h);
+          ctx.drawImage(img, 0, 0, w, h);
+          var out = canvas.toDataURL("image/jpeg", 0.82);
+          URL.revokeObjectURL(url);
+          resolve({ text: "", img: out, w: w, h: h });
+        } catch (e) {
+          URL.revokeObjectURL(url);
+          reject(e);
+        }
+      };
+      img.onerror = function () {
+        URL.revokeObjectURL(url);
+        reject(new Error("这张图片浏览器读不了（" + file.name + "），请转成 JPG/PNG 再试"));
+      };
+      img.src = url;
+    });
+  }
+
+  function parseImages(files) {
+    S.busy = "正在读取 " + files.length + " 张图片…";
     paint();
-    return fileToBase64(file).then(function (b64) {
-      S.pages = [{ n: 1, text: "", img: "data:" + (file.type || "image/jpeg") + ";base64," + b64 }];
+    var out = [];
+    var chain = Promise.resolve();
+    files.forEach(function (f, i) {
+      chain = chain.then(function () {
+        S.busy = "正在读取第 " + (i + 1) + "/" + files.length + " 张图片…";
+        paint();
+        return readImageFile(f).then(function (p) {
+          p.n = i + 1; p.name = f.name;
+          out.push(p);
+        });
+      });
+    });
+    return chain.then(function () {
+      S.pages = out;
       S.items = [];
-      S.busy = ""; S.step = 2; S.error = "图片卷需要点“AI 识别手写/整卷”，由 AI 读题并批改。";
+      S.busy = ""; S.step = 2; S.error = "";
+      if (!S.ai || !S.ai.ai) {
+        S.error = "图片卷需要 AI：请先在“AI 设置”里配置支持图片的模型（如 qwen-vl-max）。";
+        paint();
+        return false;
+      }
       paint();
+      return aiGradePages();
+    }).catch(function (e) {
+      S.busy = ""; S.error = "图片读取失败：" + (e && e.message ? e.message : e);
+      paint();
+      return false;
     });
   }
 
   function aiGradePages() {
-    if (!S.ai || !S.pages.length) { toast("先上传试卷"); return; }
-    var pages = S.pages.map(function (p) { return p.img; }).filter(Boolean);
-    if (!pages.length) { toast("这份 PDF 没有页面图"); return; }
-    var groups = [], size = 3;
-    for (var i = 0; i < pages.length; i += size) groups.push(pages.slice(i, i + size));
-    var done = 0, acc = [];
-    S.busy = "AI 正在批改：0/" + groups.length + " 组";
-    paint();
-    var chain = Promise.resolve();
-    groups.forEach(function (g, gi) {
-      chain = chain.then(function () {
-        S.busy = "AI 正在批改第 " + (gi + 1) + "/" + groups.length + " 组…";
+    if (!S.ai || !S.ai.ai) {
+      S.error = "还没有配置 AI。点右上角“AI 设置”，填接口地址、模型（要支持图片，如 qwen-vl-max）和 API Key。";
+      paint();
+      return Promise.resolve(false);
+    }
+    if (!S.pages.length) { toast("先上传试卷"); return Promise.resolve(false); }
+    if (!window.JYAI) { S.error = "AI 组件没有加载，请刷新页面"; paint(); return Promise.resolve(false); }
+
+    var prep = Promise.resolve();
+    if (S.pages.some(function (p) { return !p.img; })) {
+      if (!S.doc) {
+        S.error = "这份文件没有页面图，AI 无法读卷。请重新上传图片，或上传带文字层的 PDF。";
         paint();
-        return window.JYAI.grade(g, "这是同一份试卷的第 " + (gi * size + 1) + "-" + (gi * size + g.length) + " 页。").then(function (out) {
-          var items = (out.data && out.data.items) || [];
-          acc = acc.concat(items);
-          done++;
+        return Promise.resolve(false);
+      }
+      prep = renderPdfPageImages(S.doc, S.pages);
+    }
+
+    return prep.then(function () {
+      var pages = S.pages.filter(function (p) { return p.img; });
+      if (!pages.length) {
+        S.busy = ""; S.error = "页面图生成失败，没法交给 AI。可以改用“粘贴题目文字”。";
+        paint(); return false;
+      }
+      var groups = [], size = 2;
+      for (var i = 0; i < pages.length; i += size) groups.push(pages.slice(i, i + size));
+      var done = 0, firstErr = "";
+      S.busy = "AI 正在识别并批改：0/" + groups.length + " 组（每组 " + size + " 页）";
+      paint();
+
+      var chain = Promise.resolve();
+      groups.forEach(function (g, gi) {
+        chain = chain.then(function () {
+          if (firstErr) return null;
+          var start = gi * size + 1;
+          var extra = "这是同一份试卷第 " + start + "-" + (start + g.length - 1) + " 页。只输出这一段的题目，题号用卷面原题号。";
+          S.busy = "AI 正在识别第 " + (gi + 1) + "/" + groups.length + " 组（" + start + "-" + (start + g.length - 1) + " 页）…";
+          paint();
+          var imgs = g.map(function (p) { return p.img; });
+          function once(list) {
+            return window.JYAI.grade(list, extra).then(function (out) {
+              var items = (out.data && out.data.items) || [];
+              if (!items.length) throw new Error("模型没有返回题目，可能图片太糊或模型不支持图片输入");
+              mergeAI(items);
+              done++;
+            });
+          }
+          return once(imgs).catch(function (e) {
+            // 两页一起失败时，拆成单页再试一次，避免整卷报废
+            if (imgs.length > 1) {
+              var seq = Promise.resolve();
+              imgs.forEach(function (im) { seq = seq.then(function () { return once([im]); }); });
+              return seq.catch(function () { throw e; });
+            }
+            throw e;
+          }).catch(function (e) {
+            firstErr = e && e.message ? e.message : String(e);
+          });
         });
       });
-    });
-    chain.then(function () {
-      mergeAI(acc);
-      S.busy = ""; S.aiUsed = true; S.step = 2; S.error = "";
-      if (!S.items.length) S.error = "AI 没有返回可用的题目，请检查模型是否支持图片输入。";
-      paint();
+
+      return chain.then(function () {
+        S.busy = "";
+        if (S.items.length) {
+          S.aiUsed = true;
+          gradeList();
+          S.step = 3; S.reportTab = "overview"; S.qFilter = "all";
+          S.error = firstErr
+            ? ("部分页面没批改成功：" + firstErr + "。已识别 " + S.items.length + " 题，可以补拍漏掉的页或手动校对。")
+            : "";
+          toast("AI 识别完成：" + S.items.length + " 题，已生成学情报告");
+        } else {
+          S.error = "AI 批改失败：" + (firstErr || "没有返回可用题目") + "。请检查模型是否支持图片输入、Key 是否有额度。";
+        }
+        paint();
+        return S.items.length > 0;
+      });
     }).catch(function (e) {
-      S.busy = ""; S.error = "AI 批改失败：" + e.message; paint();
+      S.busy = ""; S.error = "AI 批改失败：" + (e && e.message ? e.message : e); paint();
+      return false;
     });
   }
 
@@ -434,7 +610,7 @@
   }
 
   function body() {
-    var steps = ["选择试卷", "校对题目", "批改结果", "入库"];
+    var steps = ["选择试卷", "校对题目", "学情报告", "入库"];
     var head = '<div class="page-head"><div><h1>上传批改</h1><p>PDF 直接解析文字；拍照卷交给 AI 识别。批完可以一键入库，错题和知识点会自动接进复习站。</p></div>' +
       '<div class="head-actions"><button class="btn" data-act="settings">AI 设置</button></div></div>' +
       '<div class="imp-steps">' + steps.map(function (s, i) {
@@ -447,7 +623,7 @@
       '<span class="dot"></span>' +
       (S.serverOK
         ? ("本地服务已连接 · AI " + (ready ? ("已配置（" + esc(S.ai.model) + "）") : "未配置（只能文字批改）"))
-        : ("纯前端模式 · PDF 在手机/浏览器里解析 · AI " + (ready ? ("已配置（" + esc(S.ai.model) + "）") : "未配置（点“AI 设置”填一次）"))) +
+        : ("纯前端模式 · PDF 在手机/浏览器里解析 · AI " + (ready ? ("已配置（" + esc(S.ai.model) + "）") : (S.ai && S.ai.keyInvalid ? "Key 无效（当前存的是占位符）" : "未配置（点“AI 设置”填一次）")))) +
       '</div>';
 
     var err = S.error ? '<div class="imp-error">' + esc(S.error) + '<button class="link-btn" data-act="close-err">知道了</button></div>' : "";
@@ -465,10 +641,10 @@
   function step1() {
     var mods = window.JY.DATA.modules.filter(function (m) { return m.enabled; });
     return '<div class="card imp-drop" id="impDrop">' +
-      '<input type="file" id="impFile" accept=".pdf,image/*" hidden>' +
+      '<input type="file" id="impFile" accept=".pdf,image/*" multiple hidden>' +
       '<div class="imp-drop-icon">⇪</div>' +
       '<b>把试卷拖进来，或点击选择</b>' +
-      '<p class="muted small">支持 PDF（有文字层）与 JPG/PNG 拍照卷；单份建议 ≤ 40 页。</p>' +
+      '<p class="muted small">支持 PDF（文字版/扫描版）与 JPG/PNG 拍照卷，可一次选多张；单份建议 ≤ 40 页。</p>' +
       '<button class="btn btn-primary" data-act="pick">选择文件</button>' +
       '<div class="imp-note">' +
       '<label><input type="checkbox" id="impAI"' + (S.ai && S.ai.ai ? " checked" : "") + '> 用 AI 识别手写并批改（需要先配置 AI）</label>' +
@@ -521,41 +697,29 @@
       '</div></div>';
   }
 
+  function currentReportCtx() {
+    var mod = null;
+    window.JY.DATA.modules.forEach(function (m) { if (m.id === S.moduleId) mod = m; });
+    return {
+      title: (S.saveAs || S.fileName || "导入试卷").replace(/\.pdf$/i, "").replace(/ 等 \d+ 张$/, ""),
+      moduleName: mod ? mod.name : "",
+      source: S.fileName + (S.aiUsed ? " · AI 批改" : " · 本地批改"),
+      date: new Date().toISOString().slice(0, 10),
+      items: S.items,
+      key: S.reportKey || (S.fileName + "@batch")
+    };
+  }
+
   function step3() {
-    var st = stats();
-    var bad = S.items.filter(function (it) { return it.ok === false; });
-    var kpCount = {};
-    bad.forEach(function (it) { var k = it.kp || "未标注知识点"; kpCount[k] = (kpCount[k] || 0) + 1; });
-    var weak = Object.keys(kpCount).sort(function (a, b) { return kpCount[b] - kpCount[a]; }).slice(0, 6);
-    var typeRows = st.byType.map(function (t) {
-      return '<tr><td>' + esc(t.name) + '</td><td class="c">' + t.total + '</td><td class="c">' + t.correct + '</td><td class="c">' + t.wrong + '</td><td class="c">' + (t.total ? Math.round(t.correct / t.total * 1000) / 10 : 0) + '%</td></tr>';
-    }).join("");
-    var cards = bad.map(function (it) {
-      return '<div class="imp-q">' +
-        '<div class="qtag"><span>Q' + it.no + '</span><span class="badge">' + esc(it.type) + '</span>' +
-        (it.kp ? '<span class="badge">' + esc(it.kp) + '</span>' : '') +
-        (it.blank ? '<span class="badge mid">未作答</span>' : '<span class="badge no">错误</span>') + '</div>' +
-        '<div class="stem">' + esc(it.stem) + '</div>' +
-        (it.options.length ? '<div class="opts">' + it.options.map(function (o) { return '<span>' + esc(o.k + ". " + o.v) + '</span>'; }).join("") + '</div>' : '') +
-        '<div class="ansline">答案：<b>' + esc(it.answer || "—") + '</b>　你的作答：<i>' + esc(it.blank ? "未作答" : (it.mine || "—")) + '</i></div>' +
-        (it.analysis ? '<div class="ana">' + esc(it.analysis) + '</div>' : '') +
-        (it.tip ? '<div class="tip">' + esc(it.tip) + '</div>' : '') +
-        '</div>';
-    }).join("");
-    return '<div class="imp-result">' +
-      '<div class="card imp-score">' +
-      '<div class="ring" style="--p:' + Math.round(st.rate) + '"><span>' + st.rate + '%</span></div>' +
-      '<div><h2>' + st.correct + ' / ' + (st.total - st.noKey) + ' 题正确</h2>' +
-      '<p class="muted">共 ' + st.total + ' 题，答错 ' + st.wrong + ' 题' + (st.blank ? '（含未作答 ' + st.blank + '）' : '') + (st.noKey ? '，' + st.noKey + ' 题没有答案未计入' : '') + '。</p>' +
-      '<div class="imp-actions"><button class="btn btn-primary" data-act="toSave">下一步：入库</button><button class="btn" data-act="backEdit">返回改答案</button></div></div>' +
-      '</div>' +
-      '<div class="imp-cols">' +
-      '<div class="card"><h3>题型分布</h3><table class="imp-table small"><thead><tr><th>题型</th><th class="c">题量</th><th class="c">对</th><th class="c">错</th><th class="c">正确率</th></tr></thead><tbody>' + typeRows + '</tbody></table></div>' +
-      '<div class="card"><h3>薄弱知识点</h3>' + (weak.length ? '<div class="weak-list">' + weak.map(function (k, i) {
-        return '<div class="weak-item"><span class="weak-rank">' + (i + 1) + '</span><span class="weak-body"><b>' + esc(k) + '</b><span>' + kpCount[k] + ' 题错</span></span></div>';
-      }).join("") + '</div>' : '<p class="muted small">没有错题，或者还没填答案。</p>') + '</div>' +
-      '</div>' +
-      '<h2 class="imp-h2">错题与解析（' + bad.length + '）</h2>' + (cards || '<p class="muted">全对，没什么可入库的。</p>') +
+    var ctx = currentReportCtx();
+    var report = window.JYReport
+      ? window.JYReport.render(ctx, { tab: S.reportTab, filter: S.qFilter })
+      : '<div class="imp-error">报告组件没有加载，请刷新页面。</div>';
+    return '<div class="imp-report">' + report + '</div>' +
+      '<div class="imp-actions" style="margin-top:16px;position:sticky;bottom:12px;background:rgba(255,254,251,.96);padding:10px 0;border-top:1px solid var(--line)">' +
+      '<button class="btn btn-primary" data-act="toSave">确认无误，入库</button>' +
+      '<button class="btn" data-act="backEdit">返回校对/改答案</button>' +
+      '<span class="muted small">入库只写错题；答对的题不会重复收进错题本。</span>' +
       '</div>';
   }
 
@@ -586,17 +750,20 @@
     var modeNote = (snap && snap.mode === "server")
       ? "当前：本地服务模式，Key 存在电脑 server/config.json。"
       : "当前：纯前端模式，Key 只存在这台设备的浏览器里，换设备要重新填。";
-    return '<div class="imp-settings" id="impSettings" hidden>' +
+    return '<div class="imp-settings" id="impSettings"' + (S.settingsOpen ? "" : " hidden") + '>' +
       '<div class="card">' +
       '<div class="imp-toolbar"><h3 style="margin:0">AI 设置</h3><button class="link-btn" data-act="closeSettings">关闭</button></div>' +
       '<p class="muted small">兼容 OpenAI 接口的服务都行：DeepSeek、通义千问（DashScope 兼容模式）、智谱 GLM-4V、Kimi、OpenAI。要识别手写，模型必须支持图片。</p>' +
       '<p class="muted small"><b>' + modeNote + '</b> 手机浏览器直接连模型时，若提示跨域失败，换服务商或改回电脑本地服务模式。</p>' +
+      (ai.keyInvalid ? '<div class="imp-error">当前保存的 API Key 是占位符（sk-xxxxxxxx…），不是真的 Key，所以图片一直解析不了。请到百炼/服务商控制台重新复制一把完整 Key，粘贴到下面并保存。</div>' : '') +
       '<table class="imp-table"><tbody>' +
       '<tr><th style="width:110px">接口地址</th><td><input class="imp-in wide" id="aiBase" placeholder="https://api.deepseek.com/v1" value="' + esc(ai.baseURL || "") + '"></td></tr>' +
       '<tr><th>模型</th><td><input class="imp-in wide" id="aiModel" placeholder="deepseek-chat / qwen-vl-max" value="' + esc(ai.model || "") + '"></td></tr>' +
       '<tr><th>API Key</th><td><input class="imp-in wide" id="aiKey" type="password" placeholder="' + (ai.hasKey ? "已保存，留空则不修改" : "sk-…") + '"></td></tr>' +
+      '<tr><th>本地服务</th><td><input class="imp-in wide" id="aiServer" placeholder="http://127.0.0.1:8787（可选，双击打开页面时填）" value="' + esc((window.JYAI && window.JYAI.base) ? window.JYAI.base() : "") + '"><div class="muted small">双击 index.html 打开时，浏览器对图片/AI 有限制；填上本地服务地址（先双击“错题站-启动.cmd”）最稳。留空则自动尝试 127.0.0.1:8787。</div></td></tr>' +
       '</tbody></table>' +
-      '<div class="imp-actions"><button class="btn btn-primary" data-act="saveAI">保存</button><button class="btn" data-act="selftest">自检本地解析</button><span class="muted small">' + (modeNote.indexOf("服务") >= 0 ? "Key 存在电脑 server/config.json。" : "Key 只存在这台设备，不会上传。") + '</span></div>' +
+      (S.aiTest ? '<div class="imp-' + (S.aiTest.ok ? "svc ok" : "error") + '">' + esc(S.aiTest.text) + '</div>' : "") +
+      '<div class="imp-actions"><button class="btn btn-primary" data-act="saveAI">保存</button><button class="btn" data-act="testAI">测试 AI 连接</button><button class="btn" data-act="selftest">自检本地解析</button><span class="muted small">' + (modeNote.indexOf("服务") >= 0 ? "Key 存在电脑 server/config.json。" : "Key 只存在这台设备，不会上传。") + '</span></div>' +
       '</div></div>';
   }
 
@@ -618,10 +785,10 @@
       drop.addEventListener("dragleave", function () { drop.classList.remove("over"); });
       drop.addEventListener("drop", function (e) {
         e.preventDefault(); drop.classList.remove("over");
-        if (e.dataTransfer.files && e.dataTransfer.files[0]) handleFile(e.dataTransfer.files[0]);
+        if (e.dataTransfer.files && e.dataTransfer.files.length) handleFiles(e.dataTransfer.files);
       });
       input.addEventListener("change", function () {
-        if (input.files && input.files[0]) handleFile(input.files[0]);
+        if (input.files && input.files.length) handleFiles(input.files);
       });
     }
     var mod = document.getElementById("impModule");
@@ -636,25 +803,35 @@
         if (el.dataset.f === "answer") { it.ok = null; }
       });
     });
+    root.querySelectorAll("select[data-rate]").forEach(function (el) {
+      el.addEventListener("change", function () {
+        if (window.JYReport) window.JYReport.setRate(S.reportKey || "", el.dataset.kp, el.value);
+      });
+    });
   }
 
-  function handleFile(file) {
-    S.error = ""; S.fileName = file.name; S.pages = []; S.items = []; S.graded = false; S.aiUsed = false;
+  function handleFiles(fileList) {
+    var files = Array.prototype.slice.call(fileList || []);
+    if (!files.length) return;
+    var file = files[0];
+    S.error = ""; S.lastErr = "";
+    S.fileName = files.length > 1 ? (file.name + " 等 " + files.length + " 张") : file.name;
+    S.pages = []; S.items = []; S.graded = false; S.aiUsed = false; S.doc = null;
+    S.reportTab = "overview"; S.qFilter = "all";
+    S.reportKey = (S.fileName || "试卷") + "@" + Date.now();
     var mod = document.getElementById("impModule");
     if (mod) S.moduleId = mod.value;
     var aiChk = document.getElementById("impAI");
     S.autoAI = aiChk ? aiChk.checked : false;
     if (isPDF(file.name, file.type)) {
       parsePDF(file).then(function () {
-        if (S.autoAI && S.ai && S.ai.ai && S.pages.length) aiGradePages();
+        if (S.autoAI && S.ai && S.ai.ai && S.pages.length) return aiGradePages();
+        return null;
       });
-    } else if (isImg(file.name, file.type)) {
-      parseImage(file).then(function () {
-        if (S.ai && S.ai.ai) aiGradePages();
-        else { S.error = "图片卷需要 AI：请先在“AI 设置”里配置支持图片的模型。"; paint(); }
-      });
+    } else if (files.every(function (f) { return isImg(f.name, f.type); })) {
+      parseImages(files);
     } else {
-      S.error = "只支持 PDF 或图片（JPG/PNG）。"; paint();
+      S.error = "只支持 PDF 或图片（JPG/PNG）；一次上传请选同一种类型。"; paint();
     }
   }
 
@@ -662,16 +839,32 @@
     var base = document.getElementById("aiBase").value.trim();
     var model = document.getElementById("aiModel").value.trim();
     var key = document.getElementById("aiKey").value.trim();
+    var serverEl = document.getElementById("aiServer");
+    var serverURL = serverEl ? serverEl.value.trim() : "";
     if (!base || !model) { toast("接口地址和模型都要填"); return; }
-    window.JYAI.saveConfig({ baseURL: base, model: model, apiKey: key }).then(function (r) {
+    window.JYAI.saveConfig({ baseURL: base, model: model, apiKey: key, serverURL: serverURL }).then(function (r) {
       toast(r.ai ? "已保存，AI 可用" : "已保存（Key 未填则不变）");
       return checkServer();
     }).then(function () { paint(); }).catch(function (e) { toast("保存失败：" + e.message); });
   }
 
+  function testAI() {
+    S.aiTest = { ok: false, text: "正在测试 AI 连接…" };
+    paint();
+    window.JYAI.test().then(function (r) {
+      S.aiTest = { ok: true, text: "AI 连接正常（" + (r.mode === "server" ? "本地服务" : "浏览器直连") + (r.model ? " · " + r.model : "") + "）：" + (r.text || "OK") };
+    }).catch(function (e) {
+      S.aiTest = { ok: false, text: "AI 连接失败：" + (e && e.message ? e.message : e) };
+    }).then(function () { paint(); });
+  }
+
   function doGrade() {
+    if (!S.items.some(function (it) { return it.answer; })) {
+      toast("还没有答案：请粘贴答案、自动找卷末答案，或先用 AI 识别批改");
+      return;
+    }
     gradeList();
-    S.step = 3; S.error = ""; paint();
+    S.step = 3; S.reportTab = "overview"; S.qFilter = "all"; S.error = ""; paint();
   }
 
   function doSave() {
@@ -705,6 +898,7 @@
     if (!S.items.length) { toast("没识别出题号，检查一下格式（1. 2. …）"); return; }
     S.step = 2; S.error = "";
     S.fileName = S.fileName || "粘贴的试卷";
+    S.reportKey = S.fileName + "@paste-" + Date.now();
     paint();
   }
 
@@ -715,8 +909,19 @@
       var bin = atob(B64), u8 = new Uint8Array(bin.length);
       for (var i = 0; i < bin.length; i++) u8[i] = bin.charCodeAt(i);
       toast("自检中…");
-      localParseBuffer(u8.buffer, false).then(function (ok) {
-        toast(ok ? "自检通过：这台设备可以解析 PDF" : "自检失败：请改用“粘贴题目文字”");
+      var a = pdfAssets();
+      loadPdfLib().then(function (pdfjs) {
+        return ensurePdfWorker().then(function () { return pdfjs; });
+      }).then(function (pdfjs) {
+        try { pdfjs.GlobalWorkerOptions.workerSrc = a.workerUrl; } catch (e) { }
+        return pdfjs.getDocument({ data: u8, isEvalSupported: false }).promise;
+      }).then(function (doc) {
+        return doc.getPage(1).then(function (page) { return page.getTextContent(); }).then(function (tc) {
+          var text = tc.items.map(function (x) { return x.str || ""; }).join(" ");
+          toast(/Hello/.test(text) ? "自检通过：这台设备可以解析 PDF" : "自检通过（组件可用），但这台设备取字异常");
+        });
+      }).catch(function (e) {
+        toast("自检失败：" + (e && e.message ? e.message : e) + "；可改用“粘贴题目文字”");
       });
     } catch (e) { toast("自检失败：" + e.message); }
   }
@@ -738,9 +943,10 @@
       var act = el.dataset.act;
       if (act === "recheck") checkServer().then(function () { S.error = ""; paint(); });
       else if (act === "pick") { var f = document.getElementById("impFile"); if (f) f.click(); }
-      else if (act === "settings") { var p = document.getElementById("impSettings"); if (p) p.hidden = false; }
-      else if (act === "closeSettings") { var p2 = document.getElementById("impSettings"); if (p2) p2.hidden = true; }
+      else if (act === "settings") { S.settingsOpen = true; paint(); }
+      else if (act === "closeSettings") { S.settingsOpen = false; S.aiTest = null; paint(); }
       else if (act === "saveAI") saveAI();
+      else if (act === "testAI") testAI();
       else if (act === "grade") doGrade();
       else if (act === "back") { S.step = 1; S.items = []; S.pages = []; paint(); }
       else if (act === "backEdit") { S.step = 2; paint(); }
@@ -762,6 +968,12 @@
       else if (act === "closeText") { var tb2 = document.getElementById("textBox"); if (tb2) tb2.hidden = true; }
       else if (act === "applyText") applyPastedText();
       else if (act === "selftest") runSelfTest();
+      else if (act === "rtab") { S.reportTab = el.dataset.tab || "overview"; paint(); }
+      else if (act === "qfilter") { S.qFilter = el.dataset.f || "all"; paint(); }
+      else if (act === "rt-download") { window.JYReport.download(currentReportCtx()); toast("已下载完整报告 HTML，可打开后打印成 PDF"); }
+      else if (act === "rt-print") { if (!window.JYReport.print(currentReportCtx())) toast("浏览器拦截了弹窗，请允许弹窗后重试"); }
+      else if (act === "rt-paper") { if (!window.JYReport.printPaper(currentReportCtx())) toast("浏览器拦截了弹窗，请允许弹窗后重试"); }
+      else if (act === "rt-csv") { window.JYReport.csv(currentReportCtx()); toast("已导出自测表 CSV"); }
       else if (act === "help-online") window.JY.go("#/help");
     });
   }
