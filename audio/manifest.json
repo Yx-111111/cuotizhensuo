@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T03:17:18.508Z",
+ "generatedAt": "2026-12-07T08:22:03.141Z",
  "pauses": {
   "qaQuestion": 4,
   "qaAnswer": 2
@@ -10,14 +10,14 @@
    "name": "晓晓",
    "tag": "女声 · 温和",
    "zh": "zh-CN-XiaoxiaoNeural",
-   "decks": 25
+   "decks": 67
   },
   {
    "id": "yunxi",
    "name": "云希",
    "tag": "男声 · 清晰",
    "zh": "zh-CN-YunxiNeural",
-   "decks": 25
+   "decks": 67
   },
   {
    "id": "xiaoyi",
@@ -92,6 +92,57 @@
    }
   },
   {
+   "id": "edu-c1-s3a",
+   "subject": "edu",
+   "title": "第三节 教育学的产生与发展（上）",
+   "chapterTitle": "第一章 教育与教育学",
+   "items": 51,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c1-s3a-explain-xiaoxiao.mp3",
+     "qa": "edu-c1-s3a-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c1-s3a-explain-yunxi.mp3",
+     "qa": "edu-c1-s3a-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-c1-s3b",
+   "subject": "edu",
+   "title": "第三节 教育学的产生与发展（中）",
+   "chapterTitle": "第一章 教育与教育学",
+   "items": 55,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c1-s3b-explain-xiaoxiao.mp3",
+     "qa": "edu-c1-s3b-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c1-s3b-explain-yunxi.mp3",
+     "qa": "edu-c1-s3b-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-c1-s3c",
+   "subject": "edu",
+   "title": "第三节 教育学的产生与发展（下）",
+   "chapterTitle": "第一章 教育与教育学",
+   "items": 40,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c1-s3c-explain-xiaoxiao.mp3",
+     "qa": "edu-c1-s3c-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c1-s3c-explain-yunxi.mp3",
+     "qa": "edu-c1-s3c-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
    "id": "edu-1",
    "subject": "edu",
    "title": "全章自测",
@@ -109,6 +160,74 @@
     "xiaoyi": {
      "explain": "edu-1-explain-xiaoyi.mp3",
      "qa": "edu-1-qa-xiaoyi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-c2-s1",
+   "subject": "edu",
+   "title": "第一节 教育的功能概述",
+   "chapterTitle": "第二章 教育的功能",
+   "items": 32,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c2-s1-explain-xiaoxiao.mp3",
+     "qa": "edu-c2-s1-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c2-s1-explain-yunxi.mp3",
+     "qa": "edu-c2-s1-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-c2-s2a",
+   "subject": "edu",
+   "title": "第二节 教育与人的发展（上）",
+   "chapterTitle": "第二章 教育的功能",
+   "items": 36,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c2-s2a-explain-xiaoxiao.mp3",
+     "qa": "edu-c2-s2a-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c2-s2a-explain-yunxi.mp3",
+     "qa": "edu-c2-s2a-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-c2-s2c",
+   "subject": "edu",
+   "title": "第二节 教育与人的发展（下）",
+   "chapterTitle": "第二章 教育的功能",
+   "items": 40,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c2-s2c-explain-xiaoxiao.mp3",
+     "qa": "edu-c2-s2c-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c2-s2c-explain-yunxi.mp3",
+     "qa": "edu-c2-s2c-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-c2-s3",
+   "subject": "edu",
+   "title": "第三节 教育与社会的发展",
+   "chapterTitle": "第二章 教育的功能",
+   "items": 40,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c2-s3-explain-xiaoxiao.mp3",
+     "qa": "edu-c2-s3-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c2-s3-explain-yunxi.mp3",
+     "qa": "edu-c2-s3-qa-yunxi.mp3"
     }
    }
   },
@@ -134,6 +253,57 @@
    }
   },
   {
+   "id": "edu-c3-s1",
+   "subject": "edu",
+   "title": "第一节 教育目的概述",
+   "chapterTitle": "第三章 教育目的",
+   "items": 36,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c3-s1-explain-xiaoxiao.mp3",
+     "qa": "edu-c3-s1-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c3-s1-explain-yunxi.mp3",
+     "qa": "edu-c3-s1-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-c3-s2",
+   "subject": "edu",
+   "title": "第二节 教育目的的确立",
+   "chapterTitle": "第三章 教育目的",
+   "items": 36,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c3-s2-explain-xiaoxiao.mp3",
+     "qa": "edu-c3-s2-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c3-s2-explain-yunxi.mp3",
+     "qa": "edu-c3-s2-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-c3-s3",
+   "subject": "edu",
+   "title": "第三节 我国的教育目的",
+   "chapterTitle": "第三章 教育目的",
+   "items": 36,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c3-s3-explain-xiaoxiao.mp3",
+     "qa": "edu-c3-s3-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c3-s3-explain-yunxi.mp3",
+     "qa": "edu-c3-s3-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
    "id": "edu-3",
    "subject": "edu",
    "title": "全章自测",
@@ -151,6 +321,40 @@
     "xiaoyi": {
      "explain": "edu-3-explain-xiaoyi.mp3",
      "qa": "edu-3-qa-xiaoyi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-c4-s1",
+   "subject": "edu",
+   "title": "第一节 教育制度概述",
+   "chapterTitle": "第四章 教育制度",
+   "items": 36,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c4-s1-explain-xiaoxiao.mp3",
+     "qa": "edu-c4-s1-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c4-s1-explain-yunxi.mp3",
+     "qa": "edu-c4-s1-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-c4-s2",
+   "subject": "edu",
+   "title": "第二节 我国学制的发展历程",
+   "chapterTitle": "第四章 教育制度",
+   "items": 36,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c4-s2-explain-xiaoxiao.mp3",
+     "qa": "edu-c4-s2-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c4-s2-explain-yunxi.mp3",
+     "qa": "edu-c4-s2-qa-yunxi.mp3"
     }
    }
   },
@@ -176,6 +380,57 @@
    }
   },
   {
+   "id": "edu-c5-s1",
+   "subject": "edu",
+   "title": "第一节 教师",
+   "chapterTitle": "第五章 教师与学生",
+   "items": 40,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c5-s1-explain-xiaoxiao.mp3",
+     "qa": "edu-c5-s1-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c5-s1-explain-yunxi.mp3",
+     "qa": "edu-c5-s1-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-c5-s2",
+   "subject": "edu",
+   "title": "第二节 学生",
+   "chapterTitle": "第五章 教师与学生",
+   "items": 28,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c5-s2-explain-xiaoxiao.mp3",
+     "qa": "edu-c5-s2-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c5-s2-explain-yunxi.mp3",
+     "qa": "edu-c5-s2-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-c5-s3",
+   "subject": "edu",
+   "title": "第三节 师生关系",
+   "chapterTitle": "第五章 教师与学生",
+   "items": 32,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c5-s3-explain-xiaoxiao.mp3",
+     "qa": "edu-c5-s3-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c5-s3-explain-yunxi.mp3",
+     "qa": "edu-c5-s3-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
    "id": "edu-5",
    "subject": "edu",
    "title": "全章自测",
@@ -193,6 +448,91 @@
     "xiaoyi": {
      "explain": "edu-5-explain-xiaoyi.mp3",
      "qa": "edu-5-qa-xiaoyi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-c6-s1",
+   "subject": "edu",
+   "title": "第一节 课程概述",
+   "chapterTitle": "第六章 课程",
+   "items": 40,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c6-s1-explain-xiaoxiao.mp3",
+     "qa": "edu-c6-s1-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c6-s1-explain-yunxi.mp3",
+     "qa": "edu-c6-s1-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-c6-s2",
+   "subject": "edu",
+   "title": "第二节 课程设计",
+   "chapterTitle": "第六章 课程",
+   "items": 36,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c6-s2-explain-xiaoxiao.mp3",
+     "qa": "edu-c6-s2-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c6-s2-explain-yunxi.mp3",
+     "qa": "edu-c6-s2-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-c6-s3",
+   "subject": "edu",
+   "title": "第三节 课程实施与评价",
+   "chapterTitle": "第六章 课程",
+   "items": 24,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c6-s3-explain-xiaoxiao.mp3",
+     "qa": "edu-c6-s3-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c6-s3-explain-yunxi.mp3",
+     "qa": "edu-c6-s3-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-c6-s4",
+   "subject": "edu",
+   "title": "第四节 课程资源",
+   "chapterTitle": "第六章 课程",
+   "items": 24,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c6-s4-explain-xiaoxiao.mp3",
+     "qa": "edu-c6-s4-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c6-s4-explain-yunxi.mp3",
+     "qa": "edu-c6-s4-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-c6-s5",
+   "subject": "edu",
+   "title": "第五节 我国第八次基础教育课程改革",
+   "chapterTitle": "第六章 课程",
+   "items": 36,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c6-s5-explain-xiaoxiao.mp3",
+     "qa": "edu-c6-s5-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c6-s5-explain-yunxi.mp3",
+     "qa": "edu-c6-s5-qa-yunxi.mp3"
     }
    }
   },
@@ -218,6 +558,125 @@
    }
   },
   {
+   "id": "edu-c7-s1",
+   "subject": "edu",
+   "title": "第一节 教学概述",
+   "chapterTitle": "第七章 教学",
+   "items": 30,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c7-s1-explain-xiaoxiao.mp3",
+     "qa": "edu-c7-s1-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c7-s1-explain-yunxi.mp3",
+     "qa": "edu-c7-s1-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-c7-s2",
+   "subject": "edu",
+   "title": "第二节 教学过程",
+   "chapterTitle": "第七章 教学",
+   "items": 36,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c7-s2-explain-xiaoxiao.mp3",
+     "qa": "edu-c7-s2-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c7-s2-explain-yunxi.mp3",
+     "qa": "edu-c7-s2-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-c7-s3",
+   "subject": "edu",
+   "title": "第三节 教学原则与教学方法",
+   "chapterTitle": "第七章 教学",
+   "items": 19,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c7-s3-explain-xiaoxiao.mp3",
+     "qa": "edu-c7-s3-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c7-s3-explain-yunxi.mp3",
+     "qa": "edu-c7-s3-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-c7-s4",
+   "subject": "edu",
+   "title": "第四节 教学工作的基本环节",
+   "chapterTitle": "第七章 教学",
+   "items": 24,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c7-s4-explain-xiaoxiao.mp3",
+     "qa": "edu-c7-s4-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c7-s4-explain-yunxi.mp3",
+     "qa": "edu-c7-s4-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-c7-s5",
+   "subject": "edu",
+   "title": "第五节 教学组织形式",
+   "chapterTitle": "第七章 教学",
+   "items": 22,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c7-s5-explain-xiaoxiao.mp3",
+     "qa": "edu-c7-s5-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c7-s5-explain-yunxi.mp3",
+     "qa": "edu-c7-s5-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-c7-s6",
+   "subject": "edu",
+   "title": "第六节 课堂教学策略",
+   "chapterTitle": "第七章 教学",
+   "items": 24,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c7-s6-explain-xiaoxiao.mp3",
+     "qa": "edu-c7-s6-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c7-s6-explain-yunxi.mp3",
+     "qa": "edu-c7-s6-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-c7-s7",
+   "subject": "edu",
+   "title": "第七节 课堂教学评价",
+   "chapterTitle": "第七章 教学",
+   "items": 26,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c7-s7-explain-xiaoxiao.mp3",
+     "qa": "edu-c7-s7-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c7-s7-explain-yunxi.mp3",
+     "qa": "edu-c7-s7-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
    "id": "edu-7",
    "subject": "edu",
    "title": "全章自测",
@@ -235,6 +694,74 @@
     "xiaoyi": {
      "explain": "edu-7-explain-xiaoyi.mp3",
      "qa": "edu-7-qa-xiaoyi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-c8-s1",
+   "subject": "edu",
+   "title": "第一节 德育概述",
+   "chapterTitle": "第八章 德育",
+   "items": 36,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c8-s1-explain-xiaoxiao.mp3",
+     "qa": "edu-c8-s1-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c8-s1-explain-yunxi.mp3",
+     "qa": "edu-c8-s1-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-c8-s2",
+   "subject": "edu",
+   "title": "第二节 德育原则",
+   "chapterTitle": "第八章 德育",
+   "items": 36,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c8-s2-explain-xiaoxiao.mp3",
+     "qa": "edu-c8-s2-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c8-s2-explain-yunxi.mp3",
+     "qa": "edu-c8-s2-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-c8-s3",
+   "subject": "edu",
+   "title": "第三节 德育方法与途径",
+   "chapterTitle": "第八章 德育",
+   "items": 36,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c8-s3-explain-xiaoxiao.mp3",
+     "qa": "edu-c8-s3-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c8-s3-explain-yunxi.mp3",
+     "qa": "edu-c8-s3-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-c8-s4",
+   "subject": "edu",
+   "title": "第四节 德育模式",
+   "chapterTitle": "第八章 德育",
+   "items": 18,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c8-s4-explain-xiaoxiao.mp3",
+     "qa": "edu-c8-s4-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c8-s4-explain-yunxi.mp3",
+     "qa": "edu-c8-s4-qa-yunxi.mp3"
     }
    }
   },
@@ -260,6 +787,23 @@
    }
   },
   {
+   "id": "edu-c9-all",
+   "subject": "edu",
+   "title": "全章自测",
+   "chapterTitle": "第九章 班级管理与班主任工作",
+   "items": 54,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-c9-all-explain-xiaoxiao.mp3",
+     "qa": "edu-c9-all-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-c9-all-explain-yunxi.mp3",
+     "qa": "edu-c9-all-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
    "id": "edu-12",
    "subject": "edu",
    "title": "全章自测",
@@ -277,6 +821,74 @@
     "xiaoyi": {
      "explain": "edu-12-explain-xiaoyi.mp3",
      "qa": "edu-12-qa-xiaoyi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-p2-c1",
+   "subject": "edu",
+   "title": "第一章 概述",
+   "chapterTitle": "第二部分 教师职业道德",
+   "items": 18,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-p2-c1-explain-xiaoxiao.mp3",
+     "qa": "edu-p2-c1-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-p2-c1-explain-yunxi.mp3",
+     "qa": "edu-p2-c1-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-p2-c2",
+   "subject": "edu",
+   "title": "第二章 范畴",
+   "chapterTitle": "第二部分 教师职业道德",
+   "items": 36,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-p2-c2-explain-xiaoxiao.mp3",
+     "qa": "edu-p2-c2-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-p2-c2-explain-yunxi.mp3",
+     "qa": "edu-p2-c2-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-p2-c3",
+   "subject": "edu",
+   "title": "第三章 规范",
+   "chapterTitle": "第二部分 教师职业道德",
+   "items": 36,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-p2-c3-explain-xiaoxiao.mp3",
+     "qa": "edu-p2-c3-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-p2-c3-explain-yunxi.mp3",
+     "qa": "edu-p2-c3-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "edu-p2-c4",
+   "subject": "edu",
+   "title": "第四章 养成",
+   "chapterTitle": "第二部分 教师职业道德",
+   "items": 18,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "edu-p2-c4-explain-xiaoxiao.mp3",
+     "qa": "edu-p2-c4-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "edu-p2-c4-explain-yunxi.mp3",
+     "qa": "edu-p2-c4-qa-yunxi.mp3"
     }
    }
   },
@@ -382,6 +994,108 @@
     "xiaoyi": {
      "explain": "psy-5-explain-xiaoyi.mp3",
      "qa": "psy-5-qa-xiaoyi.mp3"
+    }
+   }
+  },
+  {
+   "id": "psy-ch2",
+   "subject": "psy",
+   "title": "全章自测",
+   "chapterTitle": "第二章 教育心理学概述",
+   "items": 11,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "psy-ch2-explain-xiaoxiao.mp3",
+     "qa": "psy-ch2-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "psy-ch2-explain-yunxi.mp3",
+     "qa": "psy-ch2-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "psy-ch3",
+   "subject": "psy",
+   "title": "全章自测",
+   "chapterTitle": "第三章 心理发展与教育",
+   "items": 27,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "psy-ch3-explain-xiaoxiao.mp3",
+     "qa": "psy-ch3-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "psy-ch3-explain-yunxi.mp3",
+     "qa": "psy-ch3-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "psy-ch4",
+   "subject": "psy",
+   "title": "全章自测",
+   "chapterTitle": "第四章 学习与学习理论",
+   "items": 33,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "psy-ch4-explain-xiaoxiao.mp3",
+     "qa": "psy-ch4-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "psy-ch4-explain-yunxi.mp3",
+     "qa": "psy-ch4-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "psy-ch5",
+   "subject": "psy",
+   "title": "全章自测",
+   "chapterTitle": "第五章 不同类型的学习",
+   "items": 33,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "psy-ch5-explain-xiaoxiao.mp3",
+     "qa": "psy-ch5-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "psy-ch5-explain-yunxi.mp3",
+     "qa": "psy-ch5-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "psy-ch8",
+   "subject": "psy",
+   "title": "全章自测",
+   "chapterTitle": "第八章 学生心理健康教育",
+   "items": 20,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "psy-ch8-explain-xiaoxiao.mp3",
+     "qa": "psy-ch8-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "psy-ch8-explain-yunxi.mp3",
+     "qa": "psy-ch8-qa-yunxi.mp3"
+    }
+   }
+  },
+  {
+   "id": "psy-ch9",
+   "subject": "psy",
+   "title": "全章自测",
+   "chapterTitle": "第九章 教学心理",
+   "items": 20,
+   "filesByVoice": {
+    "xiaoxiao": {
+     "explain": "psy-ch9-explain-xiaoxiao.mp3",
+     "qa": "psy-ch9-qa-xiaoxiao.mp3"
+    },
+    "yunxi": {
+     "explain": "psy-ch9-explain-yunxi.mp3",
+     "qa": "psy-ch9-qa-yunxi.mp3"
     }
    }
   },
