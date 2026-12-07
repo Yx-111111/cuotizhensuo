@@ -38,6 +38,7 @@
 <script>
   (function () {
     if (!/\.github\.io$/i.test(location.hostname)) return;
+    if (window.innerWidth < 900) return; // 手机上不显示：127.0.0.1 指向手机自己
     try { if (localStorage.getItem('jyx_ai_tip_off') === '1') return; } catch (e) {}
     var box = document.createElement('div');
     box.style.cssText = 'position:fixed;left:12px;bottom:12px;z-index:9999;max-width:330px;background:#fff;border:1px solid #d9d2ef;border-radius:14px;padding:11px 13px;box-shadow:0 10px 30px rgba(40,30,70,.16);font:13px/1.55 system-ui,-apple-system,"Microsoft YaHei",sans-serif;color:#3b3355';
