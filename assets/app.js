@@ -699,7 +699,7 @@
     }).join("");
     var clusters = [];
     ch.sections.forEach(function (sec) {
-      sec.diagnosis.clusters.forEach(function (c) {
+      ((sec.diagnosis && sec.diagnosis.clusters) || []).forEach(function (c) {
         clusters.push({ title: c.title, note: c.note, qids: c.qids, sec: sec });
       });
     });
@@ -887,22 +887,22 @@
 
   /* ---------------- diagnosis ---------------- */
   function renderDiagnosis(s) {
-    var d = s.diagnosis;
-    var typeRows = d.types.map(function (t) {
+    var d = s.diagnosis || { summary: "", types: [], modules: [], clusters: [], strategy: [] };
+    var typeRows = (d.types || []).map(function (t) {
       var cls = t.rate < 60 ? "bad" : t.rate < 80 ? "warn" : "";
       return '<tr><td><b>' + esc(t.name) + '</b></td><td>' + t.total + '</td><td>' + t.correct + '</td><td>' + t.wrong + '</td><td><div class="mini-bar ' + cls + '"><i style="width:' + t.rate + '%"></i></div></td><td>' + t.rate + '%</td></tr>';
     }).join("");
-    var moduleRows = d.modules.map(function (m) {
+    var moduleRows = (d.modules || []).map(function (m) {
       var cls = m.rate < 60 ? "bad" : m.rate < 80 ? "warn" : "";
       return '<tr><td><b>' + esc(m.name) + '</b></td><td>' + m.total + '</td><td>' + m.wrong + '</td><td><div class="mini-bar ' + cls + '"><i style="width:' + m.rate + '%"></i></div></td><td>' + m.rate + '%</td></tr>';
     }).join("");
-    var clusters = d.clusters.map(function (c) {
+    var clusters = (d.clusters || []).map(function (c) {
       return '<div class="cluster"><b>' + esc(c.title) + '</b><p>' + esc(c.note) + '</p><div class="q-links">' + c.qids.map(function (id) {
         var q = QMAP[id];
         return q ? '<a href="#/question/' + id + '">Q' + pad(q.no) + '</a>' : "";
       }).join("") + '</div></div>';
     }).join("");
-    var strategy = d.strategy.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join("");
+    var strategy = (d.strategy || []).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join("");
 
     return '<div class="callout">' + esc(d.summary) + '</div>' +
       '<div class="diag-grid">' +
@@ -2542,38 +2542,62 @@
     saveExtras: saveExtras,
     reload: function () { buildIndexes(ui.module); render(); },
     addImport: function (payload) {
-      var now = Date.now();
-      var chId = "impch-" + payload.moduleId;
-      var ch = DATA.chapters.filter(function (c) { return c.id === chId; })[0];
-      if (!ch) {
-        ch = { id: chId, module: payload.moduleId, no: 99, title: "导入的试卷", short: "导入试卷", intro: "通过“上传批改”导入的试卷与错题。", sections: [] };
-        DATA.chapters.push(ch);
-        if (!EXTRAS.chapters.some(function (c) { return c.id === ch.id; })) EXTRAS.chapters.push(ch);
-      }
-      var secId = payload.secId;
-      var sec = ch.sections.filter(function (x) { return x.id === secId; })[0];
-      if (!sec) {
-        sec = {
-          id: secId, no: "新增", chapter: ch.title, title: payload.sectionTitle, short: payload.sectionTitle,
-          source: payload.source || "上传批改", stats: payload.stats,
-          diagnosis: payload.diagnosis
-        };
-        ch.sections.push(sec);
-        if (!EXTRAS.chapters.some(function (c) { return c.id === chId; })) EXTRAS.chapters.push(ch);
-      } else {
-        sec.stats = payload.stats; sec.diagnosis = payload.diagnosis;
-      }
-      payload.questions.forEach(function (q) {
-        if (DATA.questions.some(function (x) { return x.id === q.id; })) return;
-        DATA.questions.push(q); EXTRAS.questions.push(q);
+      var parts = (payload.sections && payload.sections.length)
+        ? payload.sections
+        : [{ secId: payload.secId, sectionTitle: payload.sectionTitle, questions: payload.questions || [], topics: payload.topics || [], stats: payload.stats, diagnosis: payload.diagnosis }];
+      var first = null;
+
+      parts.forEach(function (part) {
+        var sec = null, ch = null;
+        DATA.chapters.some(function (c) {
+          if ((c.module || "edu") !== payload.moduleId) return false;
+          var hit = (c.sections || []).filter(function (x) { return x.id === part.secId; })[0];
+          if (hit) { sec = hit; ch = c; return true; }
+          return false;
+        });
+
+        /* 正常情况：落进已有章节；只有确实找不到时才兜底建一个导入节。 */
+        if (!sec) {
+          var chId = "impch-" + payload.moduleId;
+          ch = DATA.chapters.filter(function (c) { return c.id === chId; })[0];
+          if (!ch) {
+            ch = { id: chId, module: payload.moduleId, no: 99, title: "导入的试卷", short: "导入试卷", intro: "通过“上传批改”导入、暂未匹配到教材章节的题目。", sections: [] };
+            DATA.chapters.push(ch);
+            if (!EXTRAS.chapters.some(function (c) { return c.id === ch.id; })) EXTRAS.chapters.push(ch);
+          }
+          sec = {
+            id: part.secId, no: "待归类", chapter: ch.title, title: part.sectionTitle || "待归类",
+            short: part.sectionTitle || "待归类", source: payload.source || "上传批改",
+            stats: part.stats || { answered: 0, correct: 0, wrong: 0, format: 0, rate: 0 },
+            diagnosis: part.diagnosis || null
+          };
+          ch.sections.push(sec);
+        } else {
+          sec.imported = (sec.imported || 0) + part.questions.length;
+          sec.stats = sec.stats || { answered: 0, correct: 0, wrong: 0, format: 0, rate: 0 };
+          sec.stats.answered += part.questions.length;
+          sec.stats.wrong += part.questions.length;
+          sec.stats.format = (sec.stats.format || 0) + ((part.stats && part.stats.format) || 0);
+          sec.stats.rate = sec.stats.answered
+            ? Math.round((sec.stats.answered - sec.stats.wrong) / sec.stats.answered * 1000) / 10
+            : 0;
+          if (!sec.diagnosis && part.diagnosis) sec.diagnosis = part.diagnosis;
+        }
+
+        part.questions.forEach(function (q) {
+          if (DATA.questions.some(function (x) { return x.id === q.id; })) return;
+          DATA.questions.push(q); EXTRAS.questions.push(q);
+        });
+        part.topics.forEach(function (t) {
+          if (DATA.topics.some(function (x) { return x.id === t.id; })) return;
+          DATA.topics.push(t); EXTRAS.topics.push(t);
+        });
+        if (!first) first = sec.id;
       });
-      payload.topics.forEach(function (t) {
-        if (DATA.topics.some(function (x) { return x.id === t.id; })) return;
-        DATA.topics.push(t); EXTRAS.topics.push(t);
-      });
+
       saveExtras();
       buildIndexes(ui.module);
-      return secId;
+      return first;
     },
     rebuildIndexes: function () { buildIndexes(ui.module); }
   };

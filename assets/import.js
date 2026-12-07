@@ -39,6 +39,129 @@
     return m;
   }
 
+  /* ---------------- 知识点 → 教材章节 归类 ----------------
+     目标：导入的错题必须落进已有「章 → 节」里，不能每次新建一节。
+     先按别名精确命中（如“终身教育”→第一章第一节 教育概述），
+     再用节标题、关键词、已有专题标题做相似度匹配。 */
+  var CN_NUM = { 一: 1, 二: 2, 三: 3, 四: 4, 五: 5, 六: 6, 七: 7, 八: 8, 九: 9, 十: 10 };
+  function cnorm(s) {
+    return String(s || "").toLowerCase()
+      .replace(/[\s\u3000]/g, "")
+      .replace(/[，。、；：？！,.;:?!"'“”‘’（）()\[\]{}<>《》\-—_/\\|]/g, "");
+  }
+  function grams(s) {
+    s = cnorm(s);
+    var o = {};
+    for (var i = 0; i < s.length - 1; i++) o[s.slice(i, i + 2)] = 1;
+    return o;
+  }
+  function overlap(a, b) {
+    var A = grams(a), B = grams(b), n = 0, t = 0;
+    for (var k in A) { t++; if (B[k]) n++; }
+    return t ? n / t : 0;
+  }
+  function scoreText(q, text) {
+    q = cnorm(q); text = cnorm(text);
+    if (!q || !text) return 0;
+    if (text === q) return 1000;
+    if (text.indexOf(q) >= 0) return 600 + Math.min(200, q.length * 3);
+    if (q.indexOf(text) >= 0 && text.length >= 2) return 420 + Math.min(120, text.length * 3);
+    return Math.round(overlap(q, text) * 260);
+  }
+  function chapterOf(secId) {
+    var D = window.JY && window.JY.DATA;
+    if (!D) return null;
+    for (var i = 0; i < D.chapters.length; i++) {
+      var ch = D.chapters[i];
+      for (var j = 0; j < (ch.sections || []).length; j++) {
+        if (ch.sections[j].id === secId) return { chapter: ch, section: ch.sections[j] };
+      }
+    }
+    return null;
+  }
+  function topicsOf(secId) {
+    var D = window.JY && window.JY.DATA;
+    return D ? D.topics.filter(function (t) { return t.sec === secId; }) : [];
+  }
+  function findSection(moduleId, secId) {
+    var D = window.JY && window.JY.DATA;
+    if (!D) return null;
+    for (var i = 0; i < D.chapters.length; i++) {
+      var ch = D.chapters[i];
+      if ((ch.module || "edu") !== moduleId) continue;
+      for (var j = 0; j < (ch.sections || []).length; j++) {
+        if (ch.sections[j].id === secId) return { chapter: ch, section: ch.sections[j] };
+      }
+    }
+    return null;
+  }
+  function aliasPlace(moduleId, kp) {
+    var C = window.JY_CURRICULUM;
+    if (!C || !C.aliases) return null;
+    var q = cnorm(kp);
+    for (var i = 0; i < C.aliases.length; i++) {
+      var a = C.aliases[i];
+      if (a.module !== moduleId) continue;
+      for (var j = 0; j < (a.keys || []).length; j++) {
+        var k = cnorm(a.keys[j]);
+        if (k && (q === k || q.indexOf(k) >= 0)) {
+          var hit = findSection(moduleId, a.sec);
+          if (hit) return { sec: hit.section.id, chapter: hit.chapter, score: 999, topicTitle: a.topic || kp };
+        }
+      }
+    }
+    return null;
+  }
+  function classify(moduleId, kp, stem) {
+    var D = window.JY && window.JY.DATA;
+    if (!D) return null;
+    var alias = aliasPlace(moduleId, kp);
+    if (alias) return alias;
+
+    var q = (kp || "").trim() || String(stem || "").slice(0, 24);
+    if (!q) return null;
+    var best = null;
+    D.chapters.forEach(function (ch) {
+      if ((ch.module || "edu") !== moduleId) return;
+      (ch.sections || []).forEach(function (sec) {
+        var topics = topicsOf(sec.id);
+        var parts = [ch.title, sec.title, sec.short || "", (sec.keywords || []).join(" ")];
+        topics.forEach(function (t) {
+          parts.push(t.title || "");
+          parts.push((t.tags || []).join(" "));
+          parts.push(t.oneLine || "");
+        });
+        var sc = scoreText(q, parts.join(" "));
+        topics.forEach(function (t) {
+          var n = cnorm(t.title);
+          if (n && n === cnorm(q)) sc = Math.max(sc, 1400);
+          else if (n && (n.indexOf(cnorm(q)) >= 0 || cnorm(q).indexOf(n) >= 0)) sc = Math.max(sc, 800);
+        });
+        sc += scoreText(q, ch.title) * 0.25;
+        if (!best || sc > best.score) best = { sec: sec.id, chapter: ch, score: sc };
+      });
+    });
+    if (best && best.score >= 12) return best;
+
+    // 兜底：不新建节，放到该模块第一章第一节（或第一节“概述”）
+    var first = null;
+    D.chapters.forEach(function (ch) {
+      if (first || (ch.module || "edu") !== moduleId) return;
+      if ((ch.sections || []).length) first = { sec: ch.sections[0].id, chapter: ch, score: 0 };
+    });
+    return first;
+  }
+  function findTopic(secId, kp) {
+    var q = cnorm(kp);
+    var list = topicsOf(secId);
+    for (var i = 0; i < list.length; i++) if (cnorm(list[i].title) === q) return list[i];
+    for (var j = 0; j < list.length; j++) {
+      var n = cnorm(list[j].title);
+      if (n && q && (n.indexOf(q) >= 0 || q.indexOf(n) >= 0) && Math.min(n.length, q.length) >= 3) return list[j];
+    }
+    return null;
+  }
+
   /* ---------------- helpers ---------------- */
   function api(path, opts) {
     var f = (typeof fetch === "function") ? fetch : null;
@@ -541,14 +664,29 @@
     var good = S.items.filter(function (it) { return it.ok === true; });
     var st = stats();
     var ts = Date.now();
-    var secId = "imp-" + ts;
-    var kpMap = {};
-    var questions = bad.map(function (it) {
-      var kp = it.kp || ("第 " + it.no + " 题考点");
-      kpMap[kp] = kpMap[kp] || [];
-      var qid = "q-" + secId + "-" + it.no;
-      kpMap[kp].push(qid);
-      return {
+    var groups = {}, order = [], topicSeq = 0;
+    function groupFor(secId) {
+      if (!groups[secId]) {
+        var hit = chapterOf(secId) || {};
+        groups[secId] = {
+          secId: secId,
+          sectionTitle: (hit.section && hit.section.title) || S.saveAs || S.fileName,
+          chapterTitle: (hit.chapter && hit.chapter.title) || "",
+          questions: [], topics: [], topicMap: {}
+        };
+        order.push(secId);
+      }
+      return groups[secId];
+    }
+
+    bad.forEach(function (it) {
+      var kp = (it.kp || "").trim() || ("第 " + it.no + " 题考点");
+      var place = classify(S.moduleId, kp, it.stem) || { sec: null };
+      var secId = place.sec;
+      if (!secId) return;
+      var g = groupFor(secId);
+      var qid = "q-imp-" + ts + "-" + it.no;
+      var q = {
         id: qid, sec: secId, no: it.no, type: it.type,
         status: it.blank ? "format" : "wrong",
         kp: kp,
@@ -564,47 +702,73 @@
         topicIds: [],
         source: S.fileName + " · Q" + it.no
       };
+
+      var topic = findTopic(secId, kp);
+      if (topic) {
+        topic.qids = topic.qids || [];
+        if (topic.qids.indexOf(qid) < 0) topic.qids.push(qid);
+      } else {
+        var key = cnorm(kp);
+        topic = g.topicMap[key];
+        if (!topic) {
+          topic = {
+            id: "t-imp-" + ts + "-" + (++topicSeq), sec: secId,
+            title: kp, subtitle: "来自导入试卷",
+            tags: ["导入"],
+            oneLine: "（待补充）这个知识点来自你导入的试卷，点“AI 拓展”可自动生成讲解。",
+            core: [],
+            compare: null,
+            mnemonic: "",
+            mnemonicExplain: "",
+            traps: [],
+            exam: "",
+            qids: [],
+            sectionTitle: g.sectionTitle
+          };
+          g.topicMap[key] = topic;
+          g.topics.push(topic);
+        }
+        topic.qids.push(qid);
+      }
+      q.topicIds = [topic.id];
+      q.classifyScore = place.score || 0;
+      g.questions.push(q);
     });
-    var topics = Object.keys(kpMap).map(function (kp, i) {
+
+    var sections = order.map(function (secId) {
+      var g = groups[secId];
+      var kpMap = {};
+      g.questions.forEach(function (q) {
+        kpMap[q.kp] = kpMap[q.kp] || [];
+        kpMap[q.kp].push(q.id);
+      });
       return {
-        id: "t-" + secId + "-" + i, sec: secId,
-        title: kp, subtitle: "来自导入试卷",
-        tags: ["导入"],
-        oneLine: "（待补充）这个知识点来自你导入的试卷，点“AI 拓展”可自动生成讲解。",
-        core: [],
-        compare: null,
-        mnemonic: "",
-        mnemonicExplain: "",
-        traps: [],
-        exam: "",
-        qids: kpMap[kp],
-        sectionTitle: S.saveAs || S.fileName
+        secId: secId,
+        sectionTitle: g.sectionTitle,
+        chapterTitle: g.chapterTitle,
+        stats: { answered: g.questions.length, correct: 0, wrong: g.questions.length, format: g.questions.filter(function (q) { return q.status === "format"; }).length, rate: 0 },
+        diagnosis: {
+          summary: "本次导入的 " + g.questions.length + " 道错题，已归入「" + g.sectionTitle + "」。",
+          types: [],
+          clusters: Object.keys(kpMap).map(function (kp) {
+            return { title: kp, qids: kpMap[kp], note: "同一知识点错 " + kpMap[kp].length + " 题。" };
+          }),
+          strategy: ["先重做本页错题，确认每题的错因能说出口。", "回到对应小节，把知识点讲解重新过一遍。", "三天后再做一次变式。"]
+        },
+        questions: g.questions,
+        topics: g.topics
       };
     });
-    questions.forEach(function (q) {
-      topics.forEach(function (t) { if (t.title === q.kp) q.topicIds = [t.id]; });
-    });
-    var diagnosis = {
-      summary: "本次导入 " + S.items.length + " 题，答对 " + st.correct + "，答错 " + st.wrong + "，正确率 " + st.rate + "%。",
-      types: st.byType.map(function (t) {
-        return { name: t.name, total: t.total, correct: t.correct, wrong: t.wrong, rate: t.total ? Math.round(t.correct / t.total * 1000) / 10 : 0 };
-      }),
-      clusters: Object.keys(kpMap).map(function (kp) {
-        return { title: kp, qids: kpMap[kp], note: "同一知识点错 " + kpMap[kp].length + " 题。" };
-      }),
-      strategy: [
-        "先重做本页错题，确认每题的错因能说出口。",
-        "把本页知识点加入专题，三天后再做一次变式。",
-        "同类题连续两次全对，才算掌握。"
-      ]
-    };
+    var questions = [], topics = [];
+    sections.forEach(function (p) { questions = questions.concat(p.questions); topics = topics.concat(p.topics); });
     return {
       moduleId: S.moduleId,
-      secId: secId,
+      sections: sections,
+      secId: sections[0] ? sections[0].secId : null,
       sectionTitle: S.saveAs || (S.fileName.replace(/\.pdf$/i, "") || "导入试卷"),
       source: S.fileName + (S.aiUsed ? " · AI 批改" : " · 本地批改"),
       stats: { answered: S.items.length, correct: st.correct, wrong: bad.length, format: bad.filter(function (b) { return b.blank; }).length, rate: st.rate },
-      diagnosis: diagnosis,
+      diagnosis: null,
       questions: questions,
       topics: topics,
       _good: good.length
@@ -887,7 +1051,7 @@
     var payload = buildRecords();
     if (!payload.questions.length) { toast("没有错题，不需要入库"); return; }
     var secId = window.JY.addImport(payload);
-    toast("已写入复习站：" + payload.questions.length + " 道错题");
+    toast("已写入复习站：" + payload.questions.length + " 道错题，归入 " + payload.sections.length + " 个教材小节");
     window.JY.go("#/section/" + secId);
   }
 
@@ -989,7 +1153,95 @@
     });
   }
 
-  window.JYImport = { render: render, mount: mount, state: S, _paint: paint, debugParseBuffer: localParseBuffer };
+  window.JYImport = { render: render, mount: mount, state: S, _paint: paint, debugParseBuffer: localParseBuffer, classify: classify, _buildRecords: buildRecords, _debug: { norm: norm, findSection: findSection, aliasPlace: aliasPlace, scoreText: scoreText } };
+
+  /* 把旧版“导入的试卷/新增节”里的题，迁回教材章节；并把历史遗留的
+     “终身教育”从第四章第三节并回第一章第一节“教育概述”。 */
+  function repairLegacyImports() {
+    var JY = window.JY;
+    if (!JY || !JY.DATA) return false;
+    var D = JY.DATA, changed = false;
+
+    function moveTopics(q, fromSec, toSec) {
+      (q.topicIds || []).forEach(function (tid) {
+        var t = D.topics.filter(function (x) { return x.id === tid; })[0];
+        if (t && t.sec === fromSec) { t.sec = toSec; changed = true; }
+      });
+    }
+    function ensureTopic(secId, title) {
+      var q = cnorm(title);
+      var hit = D.topics.filter(function (t) { return t.sec === secId && cnorm(t.title) === q; })[0];
+      if (hit) return hit;
+      var t = {
+        id: "t-repair-" + Date.now() + "-" + Math.floor(Math.random() * 1000), sec: secId,
+        title: title, subtitle: "来自导入试卷", tags: ["导入"],
+        oneLine: "（待补充）这个知识点来自你导入的试卷，点“AI 拓展”可自动生成讲解。",
+        core: [], compare: null, mnemonic: "", mnemonicExplain: "", traps: [], exam: "", qids: []
+      };
+      D.topics.push(t);
+      try { JY.extras().topics.push(t); } catch (e) { }
+      return t;
+    }
+
+    // 1) 旧导入章：按知识点重新落位
+    D.chapters.filter(function (c) { return /^impch-/.test(c.id); }).forEach(function (ch) {
+      (ch.sections || []).forEach(function (sec) {
+        D.questions.filter(function (q) { return q.sec === sec.id; }).forEach(function (q) {
+          var p = classify(ch.module || "edu", q.kp, q.stem);
+          if (p && p.sec && p.sec !== q.sec && !/^imp-/.test(p.sec)) {
+            moveTopics(q, sec.id, p.sec);
+            q.sec = p.sec;
+            changed = true;
+          }
+        });
+      });
+    });
+
+    // 2) 第四章第三节“终身教育”并回第一章第一节“教育概述”
+    var ch4 = D.chapters.filter(function (c) { return c.id === "ch4"; })[0];
+    var s43 = ch4 && (ch4.sections || []).filter(function (s) { return s.id === "4-3" || /终身教育/.test(s.title); })[0];
+    if (s43) {
+      var moved = 0;
+      D.questions.filter(function (q) { return q.sec === s43.id; }).forEach(function (q) {
+        if (!/终身/.test((q.kp || "") + (q.stem || ""))) return;
+        moveTopics(q, s43.id, "1-1");
+        q.sec = "1-1";
+        var t = ensureTopic("1-1", q.kp && /终身/.test(q.kp) ? q.kp : "终身教育");
+        t.qids = t.qids || [];
+        if (t.qids.indexOf(q.id) < 0) t.qids.push(q.id);
+        q.topicIds = [t.id];
+        moved++; changed = true;
+      });
+      if (moved && !D.questions.some(function (q) { return q.sec === s43.id; })) {
+        ch4.sections = ch4.sections.filter(function (s) { return s.id !== s43.id; });
+        changed = true;
+      }
+    }
+
+    // 3) 清掉已经空掉的旧导入章
+    D.chapters = D.chapters.filter(function (c) {
+      if (!/^impch-/.test(c.id)) return true;
+      var has = (c.sections || []).some(function (s) {
+        return D.questions.some(function (q) { return q.sec === s.id; });
+      });
+      if (!has) changed = true;
+      return has;
+    });
+    if (changed) {
+      try {
+        var ex = JY.extras();
+        ex.chapters = ex.chapters.filter(function (c) { return D.chapters.indexOf(c) >= 0; });
+        JY.saveExtras();
+      } catch (e) { }
+    }
+    return changed;
+  }
+
+  try {
+    if (repairLegacyImports()) {
+      try { window.JY.reload(); } catch (e) { }
+    }
+  } catch (e) { }
 
   // 首屏就是 #/import 时，app.js 可能先于本文件渲染，这里补一次
   try {
