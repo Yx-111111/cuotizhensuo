@@ -1,12 +1,13 @@
 /* 错题诊所 · Service Worker
    统一的"网络优先"策略：每次打开都先取最新文件，成功就更新缓存；
    断网时才回退到缓存。这样电脑上改了文件，手机刷新即更新。 */
-const CACHE = 'jyx-v5';
+const CACHE = 'jyx-v10';
 const SHELL = [
   './', './index.html', './bank.html',
   './assets/style.css', './assets/bank.js', './assets/ai.js', './assets/tutor.js', './assets/app.js', './assets/selftest.js', './assets/audio.js', './assets/import.js', './assets/report.js',
   './data/site-data.js', './data/selftest.js', './data/bank.js', './data/curriculum.js', './audio/manifest.json',
   './assets/icon-192.png', './assets/icon-512.png',
+  './plan.html', './makeup.html', './papers.html', './data/makeup.js',
   './manifest.webmanifest',
   './assets/vendor/pdf/pdf.min.js',
   './assets/vendor/pdf/pdf.worker.min.js'
