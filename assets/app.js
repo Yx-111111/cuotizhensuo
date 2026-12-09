@@ -2550,7 +2550,6 @@
       parts.forEach(function (part) {
         var sec = null, ch = null;
         DATA.chapters.some(function (c) {
-          if ((c.module || "edu") !== payload.moduleId) return false;
           var hit = (c.sections || []).filter(function (x) { return x.id === part.secId; })[0];
           if (hit) { sec = hit; ch = c; return true; }
           return false;
@@ -2558,10 +2557,11 @@
 
         /* 正常情况：落进已有章节；只有确实找不到时才兜底建一个导入节。 */
         if (!sec) {
-          var chId = "impch-" + payload.moduleId;
+          var modId = part.module || payload.moduleId;
+          var chId = "impch-" + modId;
           ch = DATA.chapters.filter(function (c) { return c.id === chId; })[0];
           if (!ch) {
-            ch = { id: chId, module: payload.moduleId, no: 99, title: "导入的试卷", short: "导入试卷", intro: "通过“上传批改”导入、暂未匹配到教材章节的题目。", sections: [] };
+            ch = { id: chId, module: modId, no: 99, title: "导入的试卷", short: "导入试卷", intro: "通过“上传批改”导入、暂未匹配到教材章节的题目。", sections: [] };
             DATA.chapters.push(ch);
             if (!EXTRAS.chapters.some(function (c) { return c.id === ch.id; })) EXTRAS.chapters.push(ch);
           }

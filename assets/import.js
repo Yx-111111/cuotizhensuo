@@ -102,17 +102,18 @@
     var best = null, bestLen = 0;
     for (var i = 0; i < C.aliases.length; i++) {
       var a = C.aliases[i];
-      if (a.module !== moduleId) continue;
       for (var j = 0; j < (a.keys || []).length; j++) {
         var k = cnorm(a.keys[j]);
         if (k && (q === k || q.indexOf(k) >= 0)) {
-          if (k.length > bestLen) { best = a; bestLen = k.length; }
+          // 同模块加分，跨模块只有在更长（更具体）匹配时才胜出
+          var eff = k.length * 10 + (a.module === moduleId ? 30 : 0);
+          if (eff > bestLen) { best = a; bestLen = eff; }
         }
       }
     }
     if (best) {
-      var hit = findSection(moduleId, best.sec);
-      if (hit) return { sec: hit.section.id, chapter: hit.chapter, score: 999, topicTitle: best.topic || kp };
+      var hit = findSection(best.module, best.sec);
+      if (hit) return { sec: hit.section.id, chapter: hit.chapter, module: best.module, score: 999, topicTitle: best.topic || kp };
     }
     return null;
   }
@@ -124,9 +125,9 @@
 
     var q = (kp || "").trim() || String(stem || "").slice(0, 24);
     if (!q) return null;
-    var best = null;
+    var bestIn = null, bestAny = null;
     D.chapters.forEach(function (ch) {
-      if ((ch.module || "edu") !== moduleId) return;
+      var sameModule = (ch.module || "edu") === moduleId;
       (ch.sections || []).forEach(function (sec) {
         var topics = topicsOf(sec.id);
         var parts = [ch.title, sec.title, sec.short || "", (sec.keywords || []).join(" ")];
@@ -142,16 +143,20 @@
           else if (n && (n.indexOf(cnorm(q)) >= 0 || cnorm(q).indexOf(n) >= 0)) sc = Math.max(sc, 800);
         });
         sc += scoreText(q, ch.title) * 0.25;
-        if (!best || sc > best.score) best = { sec: sec.id, chapter: ch, score: sc };
+        var cand = { sec: sec.id, chapter: ch, module: ch.module || "edu", score: sc };
+        if (!bestAny || sc > bestAny.score) bestAny = cand;
+        if (sameModule && (!bestIn || sc > bestIn.score)) bestIn = cand;
       });
     });
-    if (best && best.score >= 12) return best;
+    if (bestIn && bestIn.score >= 12) return bestIn;
+    // 跨模块：只有明显更强（得分远高于本模块、且绝对分够高）才改科，避免误伤
+    if (bestAny && bestAny.score >= 40 && (!bestIn || bestAny.score >= bestIn.score * 2)) return bestAny;
 
     // 兜底：不新建节，放到该模块第一章第一节（或第一节“概述”）
     var first = null;
     D.chapters.forEach(function (ch) {
       if (first || (ch.module || "edu") !== moduleId) return;
-      if ((ch.sections || []).length) first = { sec: ch.sections[0].id, chapter: ch, score: 0 };
+      if ((ch.sections || []).length) first = { sec: ch.sections[0].id, chapter: ch, module: ch.module || "edu", score: 0 };
     });
     return first;
   }
@@ -179,6 +184,7 @@
   }
 
   function splitQuestions(text) {
+    text = normalizeInline(text);
     var lines = String(text || "").split(/\n+/).map(function (l) { return l.trim(); }).filter(Boolean);
     var items = [], cur = null;
     var re = /^(\d{1,2})\s*[.．、]\s*(.*)$/;
@@ -224,12 +230,41 @@
       if (/多选/.test(raw.slice(0, 20))) type = "多选";
       stem = stem.replace(/[（(]\s*[)）]\s*$/, "").trim();
       return { no: idx + 1, printed: it.printed, type: type, stem: stem, options: opts, mine: "", answer: "", analysis: "", tip: "", kp: "", ok: null };
-    }).filter(function (it) { return it.stem && it.stem.length > 4; })
+    }).filter(function (it) {
+      return it.stem && it.stem.length > 4 && !/^(参考答案|答案与解析|答案解析|答案|解析)\s*[:：]?/.test(it.stem);
+    })
       .map(function (it, i) { it.no = i + 1; return it; });
+  }
+
+  /* PDF 文字层经常把整页题压成一行：1.xxxA.xxB.xxC.xxD.xx2.xxx…
+     这里先按“题号 / 选项字母”断行，再交给上面的逐行解析。 */
+  function normalizeInline(text) {
+    text = String(text || "").replace(/\r/g, "");
+    if (!text) return "";
+
+    // 卷末的参考答案/答案解析不是题目，先切掉
+    var cut = text.search(/(?:^|[\s。；;])(参考答案|答案解析|答案与解析|答案速查)/);
+    if (cut > 0) {
+      var tail = text.slice(cut);
+      if (/(\d{1,2})\s*[.．、]\s*(答案|[A-E]|对|错)/.test(tail)) text = text.slice(0, cut);
+    }
+
+    // 题号前断行：前面不是数字，后面是中文/括号/【】
+    text = text.replace(/(^|[^\d])(\d{1,2})\s*[.．、]\s*(?=[\u4e00-\u9fa5【（(])(?!答案|解析)/g, function (_, pre, no) {
+      return pre + "\n" + no + ". ";
+    });
+    // 选项字母前断行
+    text = text.replace(/([A-D])\s*[.．]\s*/g, "\n$1. ");
+    return text;
   }
 
   function parseKeyText(text) {
     var out = {};
+    // 形态零：1.答案：C  2.答案：A（很多答案解析 PDF 是这种）
+    var reA = /(\d{1,2})\s*[.．、]\s*答案\s*[：:]?\s*([A-E]|对|错|正确|错误|√|×)/g, ma;
+    while ((ma = reA.exec(String(text || "")))) {
+      out[ma[1]] = ma[2].replace("正确", "对").replace("错误", "错").replace("√", "对").replace("×", "错");
+    }
     String(text || "").split(/\n+/).forEach(function (line) {
       line = line.trim();
       if (!line) return;
@@ -251,11 +286,55 @@
     return out;
   }
 
+  /* 答案 PDF 往往是“多天合并”：1-10、1-10… 重复编号。
+     这里按出现顺序返回列表，再用“编号重新从 1 开始”分块，和题本逐块对齐。 */
+  function parseKeyList(pages) {
+    var list = [];
+    pages.forEach(function (p, idx) {
+      var t = String(p.text || "");
+      // 去掉页首页码：第 2 页开头的“2 5.答案” → “5.答案”
+      var pn = idx + 1;
+      t = t.replace(new RegExp("^" + pn + "(?=\\d{1,2}\\s*[.．]\\s*答案)"), "");
+      var re = /(\d{1,2})\s*[.．、]\s*答案\s*[：:]?\s*([A-E]|对|错|正确|错误|√|×)/g, m;
+      while ((m = re.exec(t))) {
+        list.push({ no: parseInt(m[1], 10), ans: m[2].replace("正确", "对").replace("错误", "错").replace("√", "对").replace("×", "错") });
+      }
+    });
+    return list;
+  }
+  function restartBlocks(list, key) {
+    var blocks = [], cur = [], last = 0;
+    list.forEach(function (x) {
+      var no = key ? x[key] : x.no;
+      if (cur.length && no <= last) { blocks.push(cur); cur = []; }
+      cur.push(x); last = no;
+    });
+    if (cur.length) blocks.push(cur);
+    return blocks;
+  }
+  function applyKeyList(items, list) {
+    if (!list || !list.length) return;
+    var qb = restartBlocks(items.map(function (q) { return { no: q.printed || q.no, q: q }; }), "no");
+    var ab = restartBlocks(list, "no");
+    qb.forEach(function (block, bi) {
+      var answers = ab[bi] || [];
+      var byNo = {};
+      answers.forEach(function (a) { byNo[a.no] = a.ans; });
+      block.forEach(function (x, i) {
+        var ans = byNo[x.no] || (answers[i] && answers[i].ans);
+        if (ans && !x.q.answer) x.q.answer = ans;
+      });
+    });
+  }
+
   function detectKey(pages) {
     var all = pages.map(function (p) { return p.text || ""; }).join("\n");
-    var i = all.search(/(参考答案|答案与解析|答案速查|参考答案与解析)/);
+    var i = all.search(/(参考答案|答案解析|答案与解析|答案速查|参考答案与解析)/);
     var tail = i >= 0 ? all.slice(i) : all.slice(-1500);
-    return parseKeyText(tail);
+    var key = parseKeyText(tail);
+    // 答案 PDF 常见开头“2 5.答案：B”（页码 2 + 第 5 题），补一次去掉页首数字的解析
+    if (!Object.keys(key).length) key = parseKeyText(all);
+    return key;
   }
 
   function norm(v, type) {
@@ -329,8 +408,11 @@
     }).then(function (out) {
       S.pages = out.pages || [];
       S.items = splitQuestions((out.pages || []).map(function (p) { return p.text; }).join("\n"));
-      var key = detectKey(S.pages);
-      S.items.forEach(function (it) { if (key[it.no]) it.answer = key[it.no]; });
+      applyKeyList(S.items, parseKeyList(S.pages));
+      if (!S.items.some(function (it) { return it.answer; })) {
+        var key = detectKey(S.pages);
+        S.items.forEach(function (it) { if (key[it.no]) it.answer = key[it.no]; });
+      }
       S.busy = ""; S.step = 2; S.graded = false;
       if (!S.items.length) S.error = "没有从 PDF 里识别出题目。扫描版（图片型）PDF 请用“AI 识别手写/整卷”模式。";
       paint();
@@ -342,6 +424,45 @@
   /* ---------- 纯前端解析（无服务端，GitHub Pages / 手机直接用） ---------- */
   function localParse(file, needImages) {
     return file.arrayBuffer().then(function (buf) { return localParseBuffer(buf, !!needImages); });
+  }
+
+  function parsePDFWithAnswer(qFile, aFile) {
+    S.busy = "正在解析题本和答案解析两个 PDF…";
+    paint();
+    return readPDFPages(qFile).then(function (qPages) {
+      S.pages = qPages || [];
+      S.items = splitQuestions(S.pages.map(function (p) { return p.text; }).join("\n"));
+      return readPDFPages(aFile).then(function (aPages) {
+        var list = parseKeyList(aPages || []);
+        applyKeyList(S.items, list);
+        if (!S.items.some(function (it) { return it.answer; })) {
+          var key = detectKey(aPages || []);
+          S.items.forEach(function (it) { if (key[it.no]) it.answer = key[it.no]; });
+        }
+        S.busy = ""; S.step = 2; S.graded = false;
+        if (!S.items.length) S.error = "题本 PDF 里没有识别出题目；扫描版请用“AI 识别”。";
+        paint();
+        if (S.autoAI && S.ai && S.ai.ai && S.items.length) return aiEnrichItems();
+        return null;
+      });
+    }).catch(function (e) {
+      S.busy = ""; S.error = "解析失败：" + e.message; paint();
+    });
+  }
+
+  /* 只读 PDF 页面，不覆盖当前试卷（用于“题本 + 答案解析”两个文件） */
+  function readPDFPages(file) {
+    if (S.mode === "local") {
+      return file.arrayBuffer().then(function (buf) { return localParseBuffer(buf, false); })
+        .then(function (out) { return out.pages || []; });
+    }
+    return fileToBase64(file).then(function (b64) {
+      return api("/api/parse", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name: file.name, dataB64: b64 })
+      });
+    }).then(function (out) { return out.pages || []; });
   }
 
   function pdfAssets() {
@@ -387,7 +508,7 @@
         paint();
         return doc.getPage(p.n).then(function (page) {
           var base = page.getViewport({ scale: 1 });
-          var scale = Math.min(1.9, 1500 / base.width);
+          var scale = Math.min(2.4, 2200 / base.width);
           var vp = page.getViewport({ scale: scale });
           var canvas = document.createElement("canvas");
           canvas.width = Math.ceil(vp.width); canvas.height = Math.ceil(vp.height);
@@ -486,7 +607,7 @@
       var img = new Image();
       img.onload = function () {
         try {
-          var max = 1700;
+          var max = 2200;
           var scale = Math.min(1, max / Math.max(img.naturalWidth || img.width, img.naturalHeight || img.height));
           var w = Math.max(1, Math.round((img.naturalWidth || img.width) * scale));
           var h = Math.max(1, Math.round((img.naturalHeight || img.height) * scale));
@@ -570,7 +691,7 @@
         S.busy = ""; S.error = "页面图生成失败，没法交给 AI。可以改用“粘贴题目文字”。";
         paint(); return false;
       }
-      var groups = [], size = 2;
+      var groups = [], size = 1; // 每页单独送，避免模型漏题
       for (var i = 0; i < pages.length; i += size) groups.push(pages.slice(i, i + size));
       var done = 0, firstErr = "";
       S.busy = "AI 正在识别并批改：0/" + groups.length + " 组（每组 " + size + " 页）";
@@ -631,6 +752,16 @@
 
   function mergeAI(list) {
     if (!list.length) return;
+    list = list.filter(function (q) {
+      var s = String(q.stem || "").trim();
+      if (!s && !(q.options && q.options.length)) return false;
+      if (/^(参考答案|答案与解析|答案解析|答案|解析)\s*[:：]?/.test(s)) return false;
+      return true;
+    }).map(function (q) {
+      q.stem = String(q.stem || "").replace(/^(参考答案|答案与解析|答案解析|答案|解析)\s*[:：]?\s*/, "").trim();
+      return q;
+    });
+    if (!list.length) return;
     var byNo = {};
     S.items.forEach(function (it) { byNo[it.no] = it; });
     var maxNo = S.items.reduce(function (a, b) { return Math.max(a, b.no || 0); }, 0);
@@ -662,6 +793,43 @@
     gradeList();
   }
 
+  function aiEnrichItems() {
+    if (!S.ai || !S.ai.ai) {
+      toast("AI 还没配置；先打开本地 AI 版或填 AI 设置");
+      return Promise.resolve(false);
+    }
+    if (!S.items.length) return Promise.resolve(false);
+    S.busy = "AI 正在补知识点、解析和抓手（" + S.items.length + " 题）…";
+    S.error = ""; paint();
+    var payload = S.items.map(function (it) {
+      return {
+        no: it.no, type: it.type, stem: it.stem,
+        options: (it.options || []).map(function (o) { return o.k + "." + o.v; }),
+        mine: it.mine || "", answer: it.answer || ""
+      };
+    });
+    return window.JYAI.enrich(payload).then(function (out) {
+      var list = (out.data && out.data.items) || [];
+      var map = {};
+      list.forEach(function (x) { if (x && x.no) map[Number(x.no)] = x; });
+      var n = 0;
+      S.items.forEach(function (it) {
+        var x = map[it.no];
+        if (!x) return;
+        if (x.kp) { it.kp = String(x.kp).trim(); n++; }
+        if (x.analysis) it.analysis = String(x.analysis).trim();
+        if (x.tip) it.tip = String(x.tip).trim();
+      });
+      S.aiUsed = true; S.busy = "";
+      paint();
+      toast("AI 已补 " + n + " 题的知识点和解析");
+      return true;
+    }).catch(function (e) {
+      S.busy = ""; S.error = "AI 补解析失败：" + friendlyErr(e); paint();
+      return false;
+    });
+  }
+
   /* ---------------- 入库 ---------------- */
   function buildRecords() {
     var bad = S.items.filter(function (it) { return it.ok === false; });
@@ -669,11 +837,12 @@
     var st = stats();
     var ts = Date.now();
     var groups = {}, order = [], topicSeq = 0;
-    function groupFor(secId) {
+    function groupFor(secId, mod) {
       if (!groups[secId]) {
         var hit = chapterOf(secId) || {};
         groups[secId] = {
           secId: secId,
+          module: mod || S.moduleId,
           sectionTitle: (hit.section && hit.section.title) || S.saveAs || S.fileName,
           chapterTitle: (hit.chapter && hit.chapter.title) || "",
           questions: [], topics: [], topicMap: {}
@@ -688,7 +857,7 @@
       var place = classify(S.moduleId, kp, it.stem) || { sec: null };
       var secId = place.sec;
       if (!secId) return;
-      var g = groupFor(secId);
+      var g = groupFor(secId, place.module);
       var qid = "q-imp-" + ts + "-" + it.no;
       var q = {
         id: qid, sec: secId, no: it.no, type: it.type,
@@ -748,6 +917,7 @@
       });
       return {
         secId: secId,
+        module: g.module,
         sectionTitle: g.sectionTitle,
         chapterTitle: g.chapterTitle,
         stats: { answered: g.questions.length, correct: 0, wrong: g.questions.length, format: g.questions.filter(function (q) { return q.status === "format"; }).length, rate: 0 },
@@ -861,6 +1031,7 @@
       '<div class="imp-tool-l"><b>' + S.items.length + '</b> 题已识别' + (S.pages.length ? ' · ' + S.pages.length + ' 页' : '') + '</div>' +
       '<div class="imp-tool-r">' +
       (S.ai && S.ai.ai ? '<button class="btn btn-primary btn-sm" data-act="aigrade">AI 识别手写/整卷</button>' : '') +
+      (S.ai && S.ai.ai ? '<button class="btn btn-sm" data-act="aienrich">AI 补知识点/解析</button>' : '') +
       '<button class="btn btn-sm" data-act="autoKey">自动找卷末答案</button>' +
       '<button class="btn btn-sm" data-act="pasteKey">批量粘贴答案</button>' +
       '</div></div>' +
@@ -917,7 +1088,7 @@
       '<tr><th>正确率</th><td>' + st.rate + '%</td></tr>' +
       '</tbody></table>' +
       '<div class="imp-actions"><button class="btn btn-primary" data-act="save">写入复习站</button><button class="btn" data-act="backResult">返回结果</button></div>' +
-      '<p class="muted small">写入后可在“分章错题 → 导入的试卷”里看到；错题进入间隔重复，知识点会生成专题卡片（可用 AI 拓展）。</p>' +
+      '<p class="muted small">写入时按知识点自动归入对应教材章节（例如“终身教育”进第一章第一节·教育概述），不再新建“导入的试卷”；错题进入间隔重复，新知识点会生成专题卡片（可用 AI 拓展）。</p>' +
       '</div>';
   }
 
@@ -992,6 +1163,26 @@
   function handleFiles(fileList) {
     var files = Array.prototype.slice.call(fileList || []);
     if (!files.length) return;
+    var answerFiles = files.filter(function (f) { return /答案|解析/.test(f.name) && isPDF(f.name, f.type); });
+    var questionFiles = files.filter(function (f) { return answerFiles.indexOf(f) < 0; });
+    if (answerFiles.length && !questionFiles.length) {
+      S.error = "你只选了答案解析。请把题本和答案解析一起选上（可多选两个 PDF）。";
+      paint();
+      return;
+    }
+    if (answerFiles.length && questionFiles.length && questionFiles.every(function (f) { return isPDF(f.name, f.type); })) {
+      S.error = ""; S.lastErr = "";
+      S.fileName = questionFiles[0].name + " + " + answerFiles[0].name;
+      S.pages = []; S.items = []; S.graded = false; S.aiUsed = false; S.doc = null;
+      S.reportTab = "overview"; S.qFilter = "all";
+      S.reportKey = (S.fileName || "试卷") + "@" + Date.now();
+      var m0 = document.getElementById("impModule");
+      if (m0) S.moduleId = m0.value;
+      var c0 = document.getElementById("impAI");
+      S.autoAI = c0 ? c0.checked : false;
+      parsePDFWithAnswer(questionFiles[0], answerFiles[0]);
+      return;
+    }
     var file = files[0];
     S.error = ""; S.lastErr = "";
     S.fileName = files.length > 1 ? (file.name + " 等 " + files.length + " 张") : file.name;
@@ -1004,7 +1195,11 @@
     S.autoAI = aiChk ? aiChk.checked : false;
     if (isPDF(file.name, file.type)) {
       parsePDF(file).then(function () {
-        if (S.autoAI && S.ai && S.ai.ai && S.pages.length) return aiGradePages();
+        if (S.autoAI && S.ai && S.ai.ai && S.pages.length) {
+          var textPages = S.pages.filter(function (p) { return (p.text || "").length > 40; }).length;
+          if (textPages >= Math.max(1, Math.floor(S.pages.length / 2))) return aiEnrichItems();
+          return aiGradePages();
+        }
         return null;
       });
     } else if (files.every(function (f) { return isImg(f.name, f.type); })) {
@@ -1133,6 +1328,7 @@
       else if (act === "backResult") { S.step = 3; paint(); }
       else if (act === "save") doSave();
       else if (act === "aigrade") aiGradePages();
+      else if (act === "aienrich") aiEnrichItems();
       else if (act === "autoKey") {
         var key = detectKey(S.pages);
         var n = 0; S.items.forEach(function (it) { if (key[it.no]) { it.answer = key[it.no]; n++; } });
@@ -1157,7 +1353,7 @@
     });
   }
 
-  window.JYImport = { render: render, mount: mount, state: S, _paint: paint, debugParseBuffer: localParseBuffer, classify: classify, _buildRecords: buildRecords, _debug: { norm: norm, findSection: findSection, aliasPlace: aliasPlace, scoreText: scoreText } };
+  window.JYImport = { render: render, mount: mount, state: S, _paint: paint, debugParseBuffer: localParseBuffer, classify: classify, _buildRecords: buildRecords, _splitQuestions: splitQuestions, _parseKeyText: parseKeyText, _debug: { norm: norm, findSection: findSection, aliasPlace: aliasPlace, scoreText: scoreText } };
 
   /* 把旧版“导入的试卷/新增节”里的题，迁回教材章节；并把历史遗留的
      “终身教育”从第四章第三节并回第一章第一节“教育概述”。 */

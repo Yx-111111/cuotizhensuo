@@ -251,6 +251,21 @@
     ], 2600).then(function (txt) { return { ok: true, data: extractJSON(txt) }; });
   }
 
+  function enrich(items) {
+    var clean = (items || []).slice(0, 80);
+    if (state.mode === "server") {
+      return fetch(apiURL("/api/ai/enrich"), {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ items: clean })
+      }).then(function (r) { return r.json().then(function (j) { if (!r.ok || !j.ok) throw new Error(j.error || "补解析失败"); return j; }); });
+    }
+    var sys = "你是教师招聘考试教研员。给题目补知识点/解析/口诀，只输出 JSON：{\"items\":[{\"no\":1,\"kp\":\"教材知识点原词\",\"analysis\":\"80字内\",\"tip\":\"一句话\"}]}。kp 不要写章节名。";
+    return callDirect([
+      { role: "system", content: sys },
+      { role: "user", content: "题目列表：\n" + JSON.stringify({ items: clean }) + "\n只输出 JSON。" }
+    ], 12000).then(function (txt) { return { ok: true, data: extractJSON(txt) }; });
+  }
+
   function chat(messages, maxTokens) {
     if (state.mode === "server") {
       return fetch(apiURL("/api/ai/chat"), {
@@ -290,6 +305,7 @@
     saveConfig: saveConfig,
     grade: grade,
     expand: expand,
+    enrich: enrich,
     chat: chat,
     test: test,
     base: apiBase,
