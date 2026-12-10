@@ -21,7 +21,22 @@
       ["chapters", "questions", "topics"].forEach(function (k) {
         if (Array.isArray(raw[k])) EXTRAS[k] = raw[k];
       });
+      /* 清掉历史乱码/空壳数据：之前导入失败写进去的乱码知识点会让章节显示成“空白”。 */
+      var garbled = function (s) {
+        s = String(s || "");
+        return /\uFFFD|뿯|�/.test(s) || /"id"\s*:|\{.*\}|tags|qids/.test(s);
+      };
+      var before = EXTRAS.topics.length + EXTRAS.chapters.length + EXTRAS.questions.length;
+      EXTRAS.topics = EXTRAS.topics.filter(function (t) { return t && t.sec && !garbled(t.title); });
+      EXTRAS.questions = EXTRAS.questions.filter(function (q) { return q && q.id && q.sec && !garbled(q.stem); });
+      EXTRAS.chapters = EXTRAS.chapters.filter(function (c) {
+        return c && c.id && Array.isArray(c.sections) && c.sections.some(function (s) {
+          return EXTRAS.questions.some(function (q) { return q.sec === s.id; });
+        });
+      });
+      var after = EXTRAS.topics.length + EXTRAS.chapters.length + EXTRAS.questions.length;
       mergeExtrasToData();
+      if (after !== before) saveExtras();
     } catch (e) { }
   }
   function mergeExtrasToData() {
@@ -46,7 +61,26 @@
 
   function buildIndexes(modId) {
     var mod = MODMAP[modId] || MODULES[0];
-    CHAPTERS = DATA.chapters.filter(function (ch) { return (ch.module || "edu") === mod.id; });
+    /* 教材目录里目前没有题目的章（例如心理学第六章、法学第六章）先不显示，
+       等上传批改把题归进去后会自动出现；同名章（如“第六章 课程”重复两份）只保留有内容的那份。 */
+    var pool = DATA.chapters.filter(function (ch) { return (ch.module || "edu") === mod.id; });
+    var qCount = {}, tCount = {};
+    DATA.questions.forEach(function (q) { qCount[q.sec] = (qCount[q.sec] || 0) + 1; });
+    DATA.topics.forEach(function (t) { tCount[t.sec] = (tCount[t.sec] || 0) + 1; });
+    function weight(ch) {
+      var n = 0;
+      (ch.sections || []).forEach(function (s) { n += (qCount[s.id] || 0) + (tCount[s.id] || 0); });
+      return n;
+    }
+    var byKey = {};
+    pool.forEach(function (ch) {
+      var key = String(ch.title || "").replace(/\s+/g, "") + "|" + (ch.module || "edu");
+      var cur = byKey[key];
+      if (!cur || weight(ch) > weight(cur)) byKey[key] = ch;
+    });
+    var keep = {};
+    Object.keys(byKey).forEach(function (k) { keep[byKey[k].id] = true; });
+    CHAPTERS = pool.filter(function (ch) { return keep[ch.id] && weight(ch) > 0; });
     CHMAP = {};
     SECTIONS = [];
     SECMAP = {};

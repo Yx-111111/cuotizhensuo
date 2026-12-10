@@ -966,6 +966,14 @@
       }).join("") + '</div>';
 
     var ready = !!(S.ai && S.ai.ai);
+    var fileHint = "";
+    if (location.protocol === "file:") {
+      fileHint = '<div class="imp-error" style="background:#fff8e6;border:1px solid #f0d9a8;color:#6b4e00">' +
+        '你现在是<b>双击打开网页文件</b>（file://），浏览器安全策略禁止网页访问本机 AI 服务，所以这里的 AI 识别/批改会连不上。' +
+        '请改用本地 AI 版打开：<a class="link-btn" href="http://127.0.0.1:8787/" target="_blank">http://127.0.0.1:8787/</a>' +
+        '（桌面上的「错题诊所（AI版）」快捷方式就是它；打不开就先双击“错题站-启动.cmd”）。' +
+        '</div>';
+    }
     var status = '<div class="imp-svc ' + (ready ? "ok" : "warn") + '">' +
       '<span class="dot"></span>' +
       (S.serverOK
@@ -982,7 +990,7 @@
     else if (S.step === 3) stage = step3();
     else stage = step4();
 
-    return head + status + err + busy + stage + settingsPanel();
+    return head + fileHint + status + err + busy + stage + settingsPanel();
   }
 
   function step1() {
