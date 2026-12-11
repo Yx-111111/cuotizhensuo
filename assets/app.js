@@ -413,6 +413,7 @@
       { id: "sections", href: "#/sections", label: "分章错题", icon: "book" },
       { id: "selftest", href: "#/selftest", label: "自测背诵", icon: "target" },
       { id: "bank", href: "bank.html", label: "全题库", icon: "target" },
+      { id: "mindmap", href: "mindmap.html", label: "思维导图", icon: "layers" },
       { id: "audio", href: "#/audio", label: "带背音频", icon: "volume" },
       { id: "imports", href: "#/import", label: "上传批改", icon: "upload" },
       { id: "papers", href: "#/papers", label: "刷卷子", icon: "paper" },

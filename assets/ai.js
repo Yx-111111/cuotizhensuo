@@ -74,6 +74,7 @@
         state.serverAI = !!j.ai;
         state.serverKeyInvalid = !!j.keyInvalid;
         state.serverModel = j.model || "";
+        state.serverChatModel = j.chatModel || j.model || "";
         state.checkedAt = Date.now();
         return snapshot();
       })
@@ -89,14 +90,16 @@
   function snapshot() {
     var c = readCfg();
     var ai = state.mode === "server"
-      ? { ready: state.serverAI, model: state.serverModel || "", keyInvalid: state.serverKeyInvalid }
+      ? { ready: state.serverAI, model: state.serverModel || "", chatModel: state.serverChatModel || state.serverModel || "", keyInvalid: state.serverKeyInvalid }
       : { ready: !!(c.baseURL && c.model && c.apiKey && !keyLooksFake(c.apiKey)), model: c.model || "", keyInvalid: !!(c.apiKey && keyLooksFake(c.apiKey)) };
     return {
       mode: state.mode,
       ai: ai.ready,
       model: ai.model,
       keyInvalid: !!ai.keyInvalid,
-      config: state.mode === "server" ? null : { baseURL: c.baseURL || "", model: c.model || "", hasKey: !!c.apiKey, keyInvalid: !!ai.keyInvalid }
+      config: state.mode === "server"
+        ? { baseURL: state.base || "", model: state.serverModel || "", chatModel: state.serverChatModel || "", hasKey: !!state.serverAI, keyInvalid: !!state.serverKeyInvalid }
+        : { baseURL: c.baseURL || "", model: c.model || "", chatModel: c.chatModel || "", hasKey: !!c.apiKey, keyInvalid: !!ai.keyInvalid }
     };
   }
 
@@ -115,6 +118,8 @@
     var c = readCfg();
     if (typeof cfg.baseURL === "string") c.baseURL = cfg.baseURL.trim();
     if (typeof cfg.model === "string") c.model = cfg.model.trim();
+    if (typeof cfg.chatModel === "string") c.chatModel = cfg.chatModel.trim();
+    if (typeof cfg.chatReasoningEffort === "string") c.chatReasoningEffort = cfg.chatReasoningEffort.trim();
     if (typeof cfg.apiKey === "string" && cfg.apiKey.trim()) {
       if (keyLooksFake(cfg.apiKey)) {
         return Promise.reject(new Error("这把 API Key 是占位符（sk-xxxxxxxx 或带中文说明），不是真的 Key。请到服务商控制台复制完整 Key 再保存。"));
@@ -197,13 +202,16 @@
       return Promise.reject(new Error("API Key 是占位符（sk-xxxxxxxx…），请换成服务商控制台里的真 Key"));
     }
     var url = c.baseURL.replace(/\/+$/, "") + "/chat/completions";
+    var model = c.chatModel || c.model;
+    var chatBody = {
+      model: model, messages: messages, temperature: 0.6,
+      max_tokens: maxTokens || 1200
+    };
+    if (c.chatReasoningEffort) chatBody.reasoning_effort = c.chatReasoningEffort;
     return timeoutFetch(url, {
       method: "POST",
       headers: { "Content-Type": "application/json", Authorization: "Bearer " + c.apiKey },
-      body: JSON.stringify({
-        model: c.model, messages: messages, temperature: 0.6,
-        max_tokens: maxTokens || 1200
-      })
+      body: JSON.stringify(chatBody)
     }, 120000).then(function (r) {
       return r.text().then(function (t) {
         if (!r.ok) {

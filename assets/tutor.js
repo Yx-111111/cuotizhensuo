@@ -308,7 +308,8 @@
       '<div class="tsetup-head"><b>先配置 AI 接口</b><span>' + (isReady() ? "已连接" : "未连接") + '</span></div>' +
       '<p>' + esc(warn) + '</p>' +
       '<label>接口地址<input id="tutBase" placeholder="https://api.openai.com/v1" value="' + esc(cfg.baseURL || "") + '"></label>' +
-      '<label>模型<input id="tutModel" placeholder="gpt-4o-mini / deepseek-chat" value="' + esc(cfg.model || "") + '"></label>' +
+      '<label>模型（阅卷/生成）<input id="tutModel" placeholder="deepseek-v4.1-flash（支持读图）" value="' + esc(cfg.model || "") + '"></label>' +
+      '<label>助教快答模型（可留空）<input id="tutChatModel" placeholder="gpt-6-luna（快问快答，留空=用上面的模型）" value="' + esc(cfg.chatModel || "") + '"></label>' +
       '<label>API Key<input id="tutKey" type="password" placeholder="' + (cfg.hasKey ? "已保存，留空不修改" : "sk-…") + '"></label>' +
       '<div class="tsetup-actions"><button class="btn btn-primary btn-sm" data-tut="save-cfg">保存并测试</button><a class="btn btn-sm" href="#/import" data-tut="close">去上传批改页</a></div>' +
       '</div>';
@@ -317,9 +318,14 @@
   function saveConfig() {
     var base = document.getElementById("tutBase");
     var model = document.getElementById("tutModel");
+    var chatModel = document.getElementById("tutChatModel");
     var key = document.getElementById("tutKey");
     if (!base || !model) return;
     var cfg = { baseURL: base.value.trim(), model: model.value.trim() };
+    if (chatModel) {
+      cfg.chatModel = chatModel.value.trim();
+      cfg.chatReasoningEffort = cfg.chatModel ? "low" : "";
+    }
     if (key && key.value.trim()) cfg.apiKey = key.value.trim();
     if (!cfg.baseURL || !cfg.model) { toast("接口地址和模型都要填"); return; }
     toast("正在保存并测试…");
