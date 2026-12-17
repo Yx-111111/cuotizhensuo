@@ -1,19 +1,19 @@
 window.JYX_DATA = {
  "meta": {
   "title": "教育心理学 · 错题复习站",
-  "subtitle": "第一章 心理学概述",
+  "subtitle": "第一至五章 · 599 题全量精析",
   "exam": "教师招聘 · 教育公共基础",
-  "updated": "2026-12-11",
-  "version": "2.4",
+  "updated": "2026-12-17",
+  "version": "2.5",
   "author": "小冲 ⚡",
-  "totalWrong": 205,
+  "totalWrong": 345,
   "totalFormat": 0,
-  "totalTopics": 64,
-  "answered": 1210,
-  "correct": 1005,
-  "rate": 83.1,
+  "totalTopics": 119,
+  "answered": 1809,
+  "correct": 1464,
+  "rate": 80.9,
   "defaultModule": "psy",
-  "note": "2026-12-11 第六章课程重批：300题全量逐题精析（解析+做题技巧），53道错题、8个知识专题、知识点掌握度矩阵与错因分析已入库。",
+  "note": "2026-12-17 第二至五章重批：P2-P5 共 599 题全量逐题批改（详细解析+完整知识点+做题技巧），新增 140 道错题、55 个知识专题，薄弱点统计与针对性组卷已同步到各文件夹。",
   "modules": [
    {
     "id": "edu",
@@ -69,10 +69,10 @@ window.JYX_DATA = {
    "short": "心理学",
    "theme": "violet",
    "enabled": true,
-   "desc": "第一章 心理学概述（189 题）",
-   "chapters": 1,
-   "answered": 189,
-   "rate": 86.8,
+   "desc": "第一至五章（第一章189题 + P2-P5 599题）",
+   "chapters": 5,
+   "answered": 788,
+   "rate": 79.3,
    "correct": 164
   },
   {
@@ -1889,6 +1889,5177 @@ window.JYX_DATA = {
       ],
       "modules": [],
       "clusters": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "psy2",
+   "no": 2,
+   "module": "psy",
+   "title": "第二章 教育心理学概述",
+   "short": "教育心理学概述",
+   "intro": "教育心理学从诞生到独立：桑代克1903年《教育心理学》、学科性质、五要素三过程与四类作用。本章20题，重点在人物时间与“学习过程是核心”等高频判断。",
+   "sections": [
+    {
+     "id": "p2-1",
+     "no": "第一节",
+     "chapter": "第二章",
+     "title": "教育心理学概述",
+     "short": "教育心理学概述",
+     "source": "第二章 · 20 题",
+     "stats": {
+      "answered": 20,
+      "correct": 14,
+      "wrong": 6,
+      "format": 0,
+      "rate": 70
+     },
+     "diagnosis": {
+      "summary": "20 题对 14 题，正确率 70%。错题 6 道，主要集中在“桑代克奠基”、“学科特点”、“独特研究课题”；错因以多选2题、概念混淆2题为主。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 7,
+        "correct": 5,
+        "wrong": 2,
+        "rate": 71.4
+       },
+       {
+        "name": "多选",
+        "total": 4,
+        "correct": 1,
+        "wrong": 3,
+        "rate": 25
+       },
+       {
+        "name": "判断",
+        "total": 9,
+        "correct": 8,
+        "wrong": 1,
+        "rate": 88.9
+       }
+      ],
+      "modules": [
+       {
+        "name": "独立诞生标志",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "桑代克奠基",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "卡普捷列夫",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学科性质",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学科特点",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "教育心理学定义",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "交叉学科辨析",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "独特研究课题",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "学习教学五要素",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学科综合辨析",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学媒体",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学生主体因素",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习教学要素",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学校教育要素",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习理论之争",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学环境地位",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "教学环境作用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "评价反思过程",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "教育心理学功能",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教育心理学作用",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       }
+      ],
+      "clusters": [
+       {
+        "title": "桑代克奠基",
+        "qids": [
+         "p2-1-02"
+        ],
+        "note": "桑代克从生物存在角度建体系，1903年专著是奠基之作。"
+       },
+       {
+        "title": "学科特点",
+        "qids": [
+         "p2-1-05"
+        ],
+        "note": "教育心理学既是心理学分支，又是交叉学科，理论应用并重。"
+       },
+       {
+        "title": "独特研究课题",
+        "qids": [
+         "p2-1-08"
+        ],
+        "note": "独特课题记“如何学、如何教、学教相互作用”。"
+       },
+       {
+        "title": "教学环境地位",
+        "qids": [
+         "p2-1-16"
+        ],
+        "note": "教学环境关涉课堂管理与学习、教学设计，勿混教学过程。"
+       },
+       {
+        "title": "评价反思过程",
+        "qids": [
+         "p2-1-18"
+        ],
+        "note": "评价反思分教学前、中、后三段，勿把学生学习评价混入。"
+       },
+       {
+        "title": "教育心理学作用",
+        "qids": [
+         "p2-1-20"
+        ],
+        "note": "“追根溯源、找到症结”对应准确了解问题，不是泛泛指导。"
+       }
+      ],
+      "strategy": [
+       "先看 02 的专题精讲，把易混概念做成对比表，再回 01 逐题核对。",
+       "判断题先圈限定词（年龄、阶段、唯一、都、只有），再判断。",
+       "多选题逐项定性：每个选项都要能说出“对/错”的理由，不能凭感觉凑。"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "psy3",
+   "no": 3,
+   "module": "psy",
+   "title": "第三章 心理发展与教育",
+   "short": "心理发展与教育",
+   "intro": "心理发展四条特征、皮亚杰认知发展四阶段、维果斯基最近发展区、埃里克森社会化发展阶段及青少年自我意识。本章163题，是教育心理学的高频重灾区。",
+   "sections": [
+    {
+     "id": "p3-1",
+     "no": "第一节",
+     "chapter": "第三章",
+     "title": "心理发展概述",
+     "short": "心理发展概述",
+     "source": "第三章 · 27 题",
+     "stats": {
+      "answered": 27,
+      "correct": 23,
+      "wrong": 4,
+      "format": 0,
+      "rate": 85.2
+     },
+     "diagnosis": {
+      "summary": "27 题对 23 题，正确率 85.2%。错题 4 道，主要集中在“个别差异性”、“心理发展顺序性”、“心理发展不平衡性”；错因以概念混淆3题、审题漏限定词1题为主。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 14,
+        "correct": 11,
+        "wrong": 3,
+        "rate": 78.6
+       },
+       {
+        "name": "多选",
+        "total": 4,
+        "correct": 3,
+        "wrong": 1,
+        "rate": 75
+       },
+       {
+        "name": "判断",
+        "total": 9,
+        "correct": 9,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "modules": [
+       {
+        "name": "个别差异性",
+        "total": 4,
+        "correct": 2,
+        "wrong": 2,
+        "rate": 50
+       },
+       {
+        "name": "心理发展顺序性",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "心理发展不平衡性",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "心理发展定义",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "心理发展内涵",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "心理发展阶段性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "定向性与顺序性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "动作发展规律",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "身体动作发展顺序",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "身心发展阶段性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习准备状态",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习准备",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习准备性原则",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "关键期概念",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "关键期研究证据",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "道德行为转折期",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "各能力关键期",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "关键期特点",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "关键期可补偿性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "关键期非绝对性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "关键期敏感性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "关键期最佳期",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "个别差异性",
+        "qids": [
+         "p3-1-11",
+         "p3-1-15"
+        ],
+        "note": "年龄分班看阶段性，能力分组看差异性；题干重心在“分组”。"
+       },
+       {
+        "title": "心理发展顺序性",
+        "qids": [
+         "p3-1-06"
+        ],
+        "note": "顺序看“由…到…”方向；自律在他律后，独白晚于对话，勿倒置。"
+       },
+       {
+        "title": "心理发展不平衡性",
+        "qids": [
+         "p3-1-13"
+        ],
+        "note": "速度、时间、高度各不相同＝不平衡性；连续又有阶段才选连续性阶段性。"
+       }
+      ],
+      "strategy": [
+       "先看 02 的专题精讲，把易混概念做成对比表，再回 01 逐题核对。",
+       "判断题先圈限定词（年龄、阶段、唯一、都、只有），再判断。",
+       "多选题逐项定性：每个选项都要能说出“对/错”的理由，不能凭感觉凑。"
+      ]
+     }
+    },
+    {
+     "id": "p3-2",
+     "no": "第二节",
+     "chapter": "第三章",
+     "title": "皮亚杰认知发展阶段理论",
+     "short": "皮亚杰理论",
+     "source": "第三章 · 49 题",
+     "stats": {
+      "answered": 49,
+      "correct": 40,
+      "wrong": 9,
+      "format": 0,
+      "rate": 81.6
+     },
+     "diagnosis": {
+      "summary": "49 题对 40 题，正确率 81.6%。错题 9 道，主要集中在“同化过程判断”、“知识建构同化”、“图式与同化”；错因以概念混淆6题、漏选2题为主。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 29,
+        "correct": 23,
+        "wrong": 6,
+        "rate": 79.3
+       },
+       {
+        "name": "多选",
+        "total": 5,
+        "correct": 2,
+        "wrong": 3,
+        "rate": 40
+       },
+       {
+        "name": "判断",
+        "total": 15,
+        "correct": 15,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "modules": [
+       {
+        "name": "同化与顺应",
+        "total": 3,
+        "correct": 3,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "形式运算特征",
+        "total": 3,
+        "correct": 3,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "感知运动阶段",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "前运算自我中心",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "最初图式形成",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "认知顺应机制",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "同化过程判断",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "同化机制",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "知识建构同化",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "皮亚杰图式概念",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "图式与同化",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "认知发展平衡",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "认知发展阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "感知运动末期",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "三山实验",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "集体独白",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "泛灵论",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "游戏类型",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "象征性游戏",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "守恒思维",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "守恒与可逆性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "经典实验对应",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "守恒与阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "守恒发展顺序",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "皮亚杰阶段判断",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "前运算阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "具体运算思维",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "具体运算特征",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "形式运算应用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "传递推理阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "前运算表象思维",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "去自我中心",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "前运算特征",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "形式运算稳定性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "形式运算领域性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "认知发展动力",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "物理经验",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "皮亚杰教学启示",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "皮亚杰理论观点",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "皮亚杰认知发展",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "阶段教学策略",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "形式运算阶段判断",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "形式运算教学",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "同化过程判断",
+        "qids": [
+         "p3-2-05"
+        ],
+        "note": "旧图式直接套用＝同化；旧概念需扩充或改变＝顺应，D、E均属后者。"
+       },
+       {
+        "title": "知识建构同化",
+        "qids": [
+         "p3-2-07"
+        ],
+        "note": "用已有知识推出未给信息、生成理解＝同化；必须改旧图式才选顺应。"
+       },
+       {
+        "title": "图式与同化",
+        "qids": [
+         "p3-2-10"
+        ],
+        "note": "图式是结构，同化是过程；只认牌子体现已有图式。"
+       },
+       {
+        "title": "感知运动末期",
+        "qids": [
+         "p3-2-14"
+        ],
+        "note": "20月龄感知运动末期：延迟模仿、动作分化、客体永久。"
+       },
+       {
+        "title": "前运算自我中心",
+        "qids": [
+         "p3-2-17"
+        ],
+        "note": "以己推人是前运算自我中心；能换位是具体运算。"
+       },
+       {
+        "title": "象征性游戏",
+        "qids": [
+         "p3-2-21"
+        ],
+        "note": "角色扮演、以人代人是前运算象征性游戏。"
+       }
+      ],
+      "strategy": [
+       "先看 02 的专题精讲，把易混概念做成对比表，再回 01 逐题核对。",
+       "判断题先圈限定词（年龄、阶段、唯一、都、只有），再判断。",
+       "多选题逐项定性：每个选项都要能说出“对/错”的理由，不能凭感觉凑。"
+      ]
+     }
+    },
+    {
+     "id": "p3-3",
+     "no": "第二节",
+     "chapter": "第三章",
+     "title": "维果斯基认知发展理论",
+     "short": "维果斯基理论",
+     "source": "第三章 · 23 题",
+     "stats": {
+      "answered": 23,
+      "correct": 22,
+      "wrong": 1,
+      "format": 0,
+      "rate": 95.7
+     },
+     "diagnosis": {
+      "summary": "23 题对 22 题，正确率 95.7%。错题 1 道，主要集中在“心理机能发展标志”；错因以漏选1题为主。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 11,
+        "correct": 11,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "多选",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "判断",
+        "total": 10,
+        "correct": 10,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "modules": [
+       {
+        "name": "最近发展区教学",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "维果茨基机能分类",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "高级心理机能工具",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "高级机能发展标志",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "社会文化理论",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "心理机能发展标志",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "维果茨基内化学说",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "维果茨基教育作用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "自我中心言语",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "维果茨基理论体系",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "最近发展区",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "最近发展区实例",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "维果斯基最近发展区",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "维果斯基教学观",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "最近发展区作用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学与发展关系",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "支架式教学",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "合作学习理论",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "支架式教学应用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "互动式支架",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "改变教材支架",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "支架类型区分",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "心理机能发展标志",
+        "qids": [
+         "p3-3-05"
+        ],
+        "note": "牢记五项标志：随意、概括、结构、社会制约、个性化，D不可漏。"
+       }
+      ],
+      "strategy": [
+       "先看 02 的专题精讲，把易混概念做成对比表，再回 01 逐题核对。",
+       "判断题先圈限定词（年龄、阶段、唯一、都、只有），再判断。",
+       "多选题逐项定性：每个选项都要能说出“对/错”的理由，不能凭感觉凑。"
+      ]
+     }
+    },
+    {
+     "id": "p3-4",
+     "no": "第三节",
+     "chapter": "第三章",
+     "title": "社会化发展与教育",
+     "short": "社会化发展",
+     "source": "第三章 · 52 题",
+     "stats": {
+      "answered": 52,
+      "correct": 46,
+      "wrong": 6,
+      "format": 0,
+      "rate": 88.5
+     },
+     "diagnosis": {
+      "summary": "52 题对 46 题，正确率 88.5%。错题 6 道，主要集中在“青少年同一性冲突”、“合理化辨析”、“口误与文饰”；错因以概念混淆6题为主。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 40,
+        "correct": 36,
+        "wrong": 4,
+        "rate": 90
+       },
+       {
+        "name": "多选",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "判断",
+        "total": 11,
+        "correct": 9,
+        "wrong": 2,
+        "rate": 81.8
+       }
+      ],
+      "modules": [
+       {
+        "name": "晕轮效应",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "埃里克森人格发展",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "信任对不信任",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "自主对羞怯",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "儿童早期任务",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "主动对内疚",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "勤奋对自卑",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "人格发展品质",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "埃里克森勤奋感",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "勤奋感对自卑感",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "自我同一性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "同一性对角色混乱",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "建立自我同一性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "繁殖感的内涵",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "亲密感对孤独感",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "自我整合对绝望",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "同一性延迟",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "同一性形成促进",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "青少年同一性冲突",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "自我意识结构",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "自我调控",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "自我体验",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "生理自我原始",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "心理自我",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "生理自我",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "自我意识飞跃期",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "社会自我成熟",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "主观化时期",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "压抑与退行",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "压抑机制辨析",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "否认与补偿",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "补偿机制",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "合理化辨析",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "文饰作用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "文饰作用辨析",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "移置作用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "口误与文饰",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "躯体化防御",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "刻板印象",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "刻板效应",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "首因效应",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "过度理由效应",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德西效应",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "投射效应",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "罗森塔尔效应",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "维持性期望效应",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "社会助长",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "社会抑制",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "社会惰化",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "从众",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "服从行为",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "青少年同一性冲突",
+        "qids": [
+         "p3-4-18"
+        ],
+        "note": "青春期先看同一性探索；社团与职业体验优于一般目标训练。"
+       },
+       {
+        "title": "合理化辨析",
+        "qids": [
+         "p3-4-32"
+        ],
+        "note": "阿Q精神属合理化；事后诸葛亮属后见之明偏差。"
+       },
+       {
+        "title": "口误与文饰",
+        "qids": [
+         "p3-4-36"
+        ],
+        "note": "口误是潜意识流露；文饰是找合理借口，不可混同。"
+       },
+       {
+        "title": "躯体化防御",
+        "qids": [
+         "p3-4-37"
+        ],
+        "note": "查无生理原因、与压力同步的躯体症状，提示躯体化。"
+       },
+       {
+        "title": "维持性期望效应",
+        "qids": [
+         "p3-4-47"
+        ],
+        "note": "维持性期望是旧期望不随新信息调整。"
+       },
+       {
+        "title": "社会助长",
+        "qids": [
+         "p3-4-48"
+        ],
+        "note": "他人在场提高效率是社会助长，降低效率是社会抑制。"
+       }
+      ],
+      "strategy": [
+       "先看 02 的专题精讲，把易混概念做成对比表，再回 01 逐题核对。",
+       "判断题先圈限定词（年龄、阶段、唯一、都、只有），再判断。",
+       "多选题逐项定性：每个选项都要能说出“对/错”的理由，不能凭感觉凑。"
+      ]
+     }
+    },
+    {
+     "id": "p3-5",
+     "no": "第四节",
+     "chapter": "第三章",
+     "title": "幼儿、儿童与青少年的心理发展",
+     "short": "幼儿与青少年",
+     "source": "第三章 · 12 题",
+     "stats": {
+      "answered": 12,
+      "correct": 6,
+      "wrong": 6,
+      "format": 0,
+      "rate": 50
+     },
+     "diagnosis": {
+      "summary": "12 题对 6 题，正确率 50%。错题 6 道，主要集中在“主导活动”、“游戏本质”、“识记目的性”；错因以概念混淆2题、多选2题为主。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 4,
+        "correct": 3,
+        "wrong": 1,
+        "rate": 75
+       },
+       {
+        "name": "多选",
+        "total": 4,
+        "correct": 2,
+        "wrong": 2,
+        "rate": 50
+       },
+       {
+        "name": "判断",
+        "total": 4,
+        "correct": 1,
+        "wrong": 3,
+        "rate": 25
+       }
+      ],
+      "modules": [
+       {
+        "name": "电报句",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "幼儿记忆特点",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "主导活动",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "游戏本质",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "小学生心理特征",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "小学生记忆发展",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "识记目的性",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "小学生注意特点",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "小学生自我意识",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "自我意识发展规律",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "中学生心理特征",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "青少年自我中心",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       }
+      ],
+      "clusters": [
+       {
+        "title": "主导活动",
+        "qids": [
+         "p3-5-03"
+        ],
+        "note": "幼儿期游戏主导，小学阶段学习主导。"
+       },
+       {
+        "title": "游戏本质",
+        "qids": [
+         "p3-5-04"
+        ],
+        "note": "游戏自发自愿愉悦，不依赖成人指令，但可有引导。"
+       },
+       {
+        "title": "识记目的性",
+        "qids": [
+         "p3-5-07"
+        ],
+        "note": "明确任务并检查，针对低段儿童识记目的性差。"
+       },
+       {
+        "title": "小学生自我意识",
+        "qids": [
+         "p3-5-09"
+        ],
+        "note": "自我评价从他律到自律，不是相反；B为反向错误。"
+       },
+       {
+        "title": "自我意识发展规律",
+        "qids": [
+         "p3-5-10"
+        ],
+        "note": "自我发展顺序：自我中心—他律—自律。"
+       },
+       {
+        "title": "青少年自我中心",
+        "qids": [
+         "p3-5-12"
+        ],
+        "note": "假想观众不等于人人评价，解题要紧扣案例。"
+       }
+      ],
+      "strategy": [
+       "先看 02 的专题精讲，把易混概念做成对比表，再回 01 逐题核对。",
+       "判断题先圈限定词（年龄、阶段、唯一、都、只有），再判断。",
+       "多选题逐项定性：每个选项都要能说出“对/错”的理由，不能凭感觉凑。"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "psy4",
+   "no": 4,
+   "module": "psy",
+   "title": "第四章 学习与学习理论",
+   "short": "学习与学习理论",
+   "intro": "学习的定义与分类，行为主义（桑代克、巴甫洛夫、斯金纳、班杜拉）、认知主义（布鲁纳、奥苏贝尔、加涅）、掌握学习、建构主义、人本主义。本章251题，理论人物与实验对应是主要失分点。",
+   "sections": [
+    {
+     "id": "p4-1",
+     "no": "第一节",
+     "chapter": "第四章",
+     "title": "学习概述",
+     "short": "学习概述",
+     "source": "第四章 · 60 题",
+     "stats": {
+      "answered": 60,
+      "correct": 41,
+      "wrong": 19,
+      "format": 0,
+      "rate": 68.3
+     },
+     "diagnosis": {
+      "summary": "60 题对 41 题，正确率 68.3%。错题 19 道，主要集中在“学习定义”、“学习现象判断”、“学习结果表现”；错因以概念混淆12题、漏选3题为主。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 37,
+        "correct": 29,
+        "wrong": 8,
+        "rate": 78.4
+       },
+       {
+        "name": "多选",
+        "total": 7,
+        "correct": 2,
+        "wrong": 5,
+        "rate": 28.6
+       },
+       {
+        "name": "判断",
+        "total": 16,
+        "correct": 10,
+        "wrong": 6,
+        "rate": 62.5
+       }
+      ],
+      "modules": [
+       {
+        "name": "学习定义",
+        "total": 3,
+        "correct": 1,
+        "wrong": 2,
+        "rate": 33.3
+       },
+       {
+        "name": "规则学习",
+        "total": 3,
+        "correct": 2,
+        "wrong": 1,
+        "rate": 66.7
+       },
+       {
+        "name": "学习结果表现",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "学习判定条件",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "学习现象判断",
+        "total": 2,
+        "correct": 0,
+        "wrong": 2,
+        "rate": 0
+       },
+       {
+        "name": "态度学习",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "辨别学习",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习分类维度",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "学习主体范围",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习效果表现",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习行为判断",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "非学习现象",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "人类学习特点",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "人类与动物学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习本质差异",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "本能与后天学习",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "学习本质相似",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学生学习特点",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "学生学习途径",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习间接性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习连续性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "多重目的性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "态度与动作技能",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "言语信息学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "符号记忆学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "认知策略学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "动作技能学习",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "智慧与动作技能",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "智慧技能学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "加涅学习结果",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "规则学习条件",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "智慧技能分类",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "定义性概念",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "高级规则",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "高级规则应用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习层次顺序",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "信号学习",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "刺激反应学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "概念学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "问题解决学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "内隐学习特征",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "内隐学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "接受学习与发现学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "有意义接受学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "奥苏贝尔学习分类",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "机械学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "有意义与发现学习",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "有指导的发现学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "我国学习分类",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "品德与行为规范学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "学习定义",
+        "qids": [
+         "p4-1-02",
+         "p4-1-06"
+        ],
+        "note": "学习不等于行为变化，还包括潜能和倾向。"
+       },
+       {
+        "title": "学习现象判断",
+        "qids": [
+         "p4-1-10",
+         "p4-1-11"
+        ],
+        "note": "看经验引起持久变化，不是看重复动作。"
+       },
+       {
+        "title": "学习结果表现",
+        "qids": [
+         "p4-1-05"
+        ],
+        "note": "学习结果不等于外显行为，潜能也可体现。"
+       },
+       {
+        "title": "学习判定条件",
+        "qids": [
+         "p4-1-09"
+        ],
+        "note": "重复表现不等于新学习，熟练非新变化。"
+       },
+       {
+        "title": "学习行为判断",
+        "qids": [
+         "p4-1-12"
+        ],
+        "note": "模仿、条件反射、行为改变属学习；重复习惯非新学习。"
+       },
+       {
+        "title": "本能与后天学习",
+        "qids": [
+         "p4-1-17"
+        ],
+        "note": "高等动物：本能少、可塑性大、后天学习作用更大。"
+       }
+      ],
+      "strategy": [
+       "先看 02 的专题精讲，把易混概念做成对比表，再回 01 逐题核对。",
+       "判断题先圈限定词（年龄、阶段、唯一、都、只有），再判断。",
+       "多选题逐项定性：每个选项都要能说出“对/错”的理由，不能凭感觉凑。"
+      ]
+     }
+    },
+    {
+     "id": "p4-2",
+     "no": "第二节",
+     "chapter": "第四章",
+     "title": "行为主义学习理论",
+     "short": "行为主义",
+     "source": "第四章 · 76 题",
+     "stats": {
+      "answered": 76,
+      "correct": 56,
+      "wrong": 20,
+      "format": 0,
+      "rate": 73.7
+     },
+     "diagnosis": {
+      "summary": "76 题对 56 题，正确率 73.7%。错题 20 道，主要集中在“观察学习四过程”、“桑代克准备律”、“桑代克练习律”；错因以概念混淆16题、多选1题为主。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 52,
+        "correct": 38,
+        "wrong": 14,
+        "rate": 73.1
+       },
+       {
+        "name": "多选",
+        "total": 6,
+        "correct": 4,
+        "wrong": 2,
+        "rate": 66.7
+       },
+       {
+        "name": "判断",
+        "total": 18,
+        "correct": 14,
+        "wrong": 4,
+        "rate": 77.8
+       }
+      ],
+      "modules": [
+       {
+        "name": "观察学习四过程",
+        "total": 5,
+        "correct": 3,
+        "wrong": 2,
+        "rate": 60
+       },
+       {
+        "name": "观察学习效应",
+        "total": 4,
+        "correct": 3,
+        "wrong": 1,
+        "rate": 75
+       },
+       {
+        "name": "桑代克准备律",
+        "total": 3,
+        "correct": 2,
+        "wrong": 1,
+        "rate": 66.7
+       },
+       {
+        "name": "强化类型辨识",
+        "total": 3,
+        "correct": 2,
+        "wrong": 1,
+        "rate": 66.7
+       },
+       {
+        "name": "桑代克效果律",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "刺激分化",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "桑代克试误说",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "桑代克联结公式",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "行为主义学习理论",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "准备律实验条件",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "桑代克练习律",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "学习反馈",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "痕迹衰退说",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "准备律内涵",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "效果律与练习律",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "无条件刺激",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "条件刺激辨别",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "第二信号系统",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "条件反射判断",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "第一信号系统",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "刺激泛化",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "经典条件作用",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "条件作用消退",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "高级条件作用",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "条件反射建立",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "经典与操作性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "操作性条件作用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "操作性条件反射",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "负强化与惩罚",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "负惩罚判断",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "负强化辨析",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "强化个体差异",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "行为消退",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "惩罚的判定",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "正强化作用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "消退与强化",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "负强化判断",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "斯金纳学生观",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "强化与奖励",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "逃避与回避",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "逃避条件作用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "普雷马克原理",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "强化安排",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "强化与惩罚运用",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "强化与消退",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "变时强化程式",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "连续强化",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "变比强化效果",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "程序教学基础",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "斯金纳强化理论",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "程序教学条件",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "程序教学原则",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "三元交互作用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "三元交互决定论",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "参与性学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "观察学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "观察学习实质",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "榜样示范作用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "社会学习理论",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "直接观察学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "抽象观察学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "创造性观察学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "替代强化判断",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "观察学习四过程",
+        "qids": [
+         "p4-2-70",
+         "p4-2-71"
+        ],
+        "note": "看到但未必做，卡在动机；是否注意到示范才是注意。"
+       },
+       {
+        "title": "桑代克准备律",
+        "qids": [
+         "p4-2-06"
+        ],
+        "note": "计划落空、准备受阻而烦恼，是准备律；行为后满意或烦恼才看效果律。"
+       },
+       {
+        "title": "桑代克练习律",
+        "qids": [
+         "p4-2-07"
+        ],
+        "note": "反复应用使联结强是练习律；结果满意使联结强是效果律，抓住“应用/满意”。"
+       },
+       {
+        "title": "效果律与练习律",
+        "qids": [
+         "p4-2-14"
+        ],
+        "note": "效果律演化为强化理论，练习律强调练习与不用，二者不可颠倒。"
+       },
+       {
+        "title": "第一信号系统",
+        "qids": [
+         "p4-2-19"
+        ],
+        "note": "动物听铃声可属第一信号；语词属第二信号，见风流泪非条件反射。"
+       },
+       {
+        "title": "经典条件作用",
+        "qids": [
+         "p4-2-21"
+        ],
+        "note": "行为主义看后天刺激—反应联结；生理唤醒不是绕道行为的根本原因。"
+       }
+      ],
+      "strategy": [
+       "先看 02 的专题精讲，把易混概念做成对比表，再回 01 逐题核对。",
+       "判断题先圈限定词（年龄、阶段、唯一、都、只有），再判断。",
+       "多选题逐项定性：每个选项都要能说出“对/错”的理由，不能凭感觉凑。"
+      ]
+     }
+    },
+    {
+     "id": "p4-3",
+     "no": "第二节",
+     "chapter": "第四章",
+     "title": "认知主义学习理论",
+     "short": "认知主义",
+     "source": "第四章 · 72 题",
+     "stats": {
+      "answered": 72,
+      "correct": 53,
+      "wrong": 19,
+      "format": 0,
+      "rate": 73.6
+     },
+     "diagnosis": {
+      "summary": "72 题对 53 题，正确率 73.6%。错题 19 道，主要集中在“学科基本结构”、“序列原则”、“符号表征”；错因以概念混淆12题、多选3题为主。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 43,
+        "correct": 32,
+        "wrong": 11,
+        "rate": 74.4
+       },
+       {
+        "name": "多选",
+        "total": 10,
+        "correct": 4,
+        "wrong": 6,
+        "rate": 40
+       },
+       {
+        "name": "判断",
+        "total": 19,
+        "correct": 17,
+        "wrong": 2,
+        "rate": 89.5
+       }
+      ],
+      "modules": [
+       {
+        "name": "理论关系判断",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "顿悟学习实验",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "完形顿悟说",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "托尔曼潜伏学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "托尔曼认知地图",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "认知结构教育核心",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "布鲁纳发现学习观",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "认知结构形成改变",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "认知结构相近概念",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "布鲁纳学习三过程",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "知识转化过程",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "超越给定信息",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "布鲁纳教学目标",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学科基本结构",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "好奇内驱力",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "序列原则",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "强化原则",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "符号表征",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "动作性表征",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "发现学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "认知教学理论主张",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "发现学习作用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "发现法特点",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "发现法特征",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "结构主义课程论",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "发现学习评价",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "布鲁纳教学理论",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "学习理论辨析",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "有意义学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "意义学习条件",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "有意义学习条件",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "概念学习判定",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "表征学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "符号学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "知识学习分类",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "概念学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "命题学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "命题学习分类",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "有意义接受学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "布鲁纳学习过程",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "认知同化机制",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "有意义学习机制",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "下位与并列学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "上位与下位学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "下位学习判断",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "上位学习识别",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "下位学习应用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "认知同化类型",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "相关类属学习",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "派生类属学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "下位学习性质",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "上下位学习特点",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "认知同化理论",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "先行组织者",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "组织者实质",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "先行组织者应用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "组织者分类",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "组织者判断",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "先行组织者分类",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "解释性组织者",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "有意义学习原则",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "逐渐分化原则",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "综合贯通原则",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "布鲁纳与奥苏贝尔",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "加涅信息加工模式",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "学习的信息加工观",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "加涅动机阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "加涅概括阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "加涅习得阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "加涅保持阶段",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "认知派学习理论",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       }
+      ],
+      "clusters": [
+       {
+        "title": "学科基本结构",
+        "qids": [
+         "p4-3-15"
+        ],
+        "note": "学科结构四要素：概念、原理、态度、方法；注意不是程序。"
+       },
+       {
+        "title": "序列原则",
+        "qids": [
+         "p4-3-17"
+        ],
+        "note": "改教学顺序选“序列”；呈现学科结构选“结构”，审清动作对象。"
+       },
+       {
+        "title": "符号表征",
+        "qids": [
+         "p4-3-19"
+        ],
+        "note": "动作—图像—符号按年龄发展；高年级优先符号表征。"
+       },
+       {
+        "title": "发现法特征",
+        "qids": [
+         "p4-3-25"
+        ],
+        "note": "跃进、捷径、边做边想对应直觉思维；内在动机看兴趣驱动。"
+       },
+       {
+        "title": "布鲁纳教学理论",
+        "qids": [
+         "p4-3-28"
+        ],
+        "note": "布鲁纳重学科结构、直觉思维、探究；教师主导和情意非核心。"
+       },
+       {
+        "title": "学习理论辨析",
+        "qids": [
+         "p4-3-29"
+        ],
+        "note": "维果斯基重社会互动，但“必须成人指导”绝对化；桑代克S-R正确。"
+       }
+      ],
+      "strategy": [
+       "先看 02 的专题精讲，把易混概念做成对比表，再回 01 逐题核对。",
+       "判断题先圈限定词（年龄、阶段、唯一、都、只有），再判断。",
+       "多选题逐项定性：每个选项都要能说出“对/错”的理由，不能凭感觉凑。"
+      ]
+     }
+    },
+    {
+     "id": "p4-4",
+     "no": "第二节",
+     "chapter": "第四章",
+     "title": "掌握学习理论",
+     "short": "掌握学习",
+     "source": "第四章 · 5 题",
+     "stats": {
+      "answered": 5,
+      "correct": 3,
+      "wrong": 2,
+      "format": 0,
+      "rate": 60
+     },
+     "diagnosis": {
+      "summary": "5 题对 3 题，正确率 60%。错题 2 道，主要集中在“掌握学习优势”、“掌握学习论断”；错因以概念混淆2题为主。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 4,
+        "correct": 2,
+        "wrong": 2,
+        "rate": 50
+       },
+       {
+        "name": "判断",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "modules": [
+       {
+        "name": "掌握学习模式",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "掌握学习优势",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "掌握学习学生观",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "掌握学习论断",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "掌握学习时间变量",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "掌握学习优势",
+        "qids": [
+         "p4-4-02"
+        ],
+        "note": "掌握学习重在足够时间加及时反馈矫正，不等于自由跳学或自定进度。"
+       },
+       {
+        "title": "掌握学习论断",
+        "qids": [
+         "p4-4-04"
+        ],
+        "note": "掌握学习追求绝大多数达标；勿把正确率80%～90%误当达标学生比例。"
+       }
+      ],
+      "strategy": [
+       "先看 02 的专题精讲，把易混概念做成对比表，再回 01 逐题核对。",
+       "判断题先圈限定词（年龄、阶段、唯一、都、只有），再判断。",
+       "多选题逐项定性：每个选项都要能说出“对/错”的理由，不能凭感觉凑。"
+      ]
+     }
+    },
+    {
+     "id": "p4-5",
+     "no": "第二节",
+     "chapter": "第四章",
+     "title": "建构主义学习理论",
+     "short": "建构主义",
+     "source": "第四章 · 23 题",
+     "stats": {
+      "answered": 23,
+      "correct": 19,
+      "wrong": 4,
+      "format": 0,
+      "rate": 82.6
+     },
+     "diagnosis": {
+      "summary": "23 题对 19 题，正确率 82.6%。错题 4 道，主要集中在“建构主义思想渊源”、“苏格拉底助产术”、“随机通达教学”；错因以概念混淆2题、漏选1题为主。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 12,
+        "correct": 10,
+        "wrong": 2,
+        "rate": 83.3
+       },
+       {
+        "name": "多选",
+        "total": 6,
+        "correct": 5,
+        "wrong": 1,
+        "rate": 83.3
+       },
+       {
+        "name": "判断",
+        "total": 5,
+        "correct": 4,
+        "wrong": 1,
+        "rate": 80
+       }
+      ],
+      "modules": [
+       {
+        "name": "建构主义知识观",
+        "total": 4,
+        "correct": 4,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "建构主义教学观",
+        "total": 3,
+        "correct": 3,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "建构主义学生观",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "建构主义学习观",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "建构主义思想渊源",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "建构主义合作学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "建构主义情境教学",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "建构主义学习环境",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "建构主义基本观点",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "苏格拉底助产术",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "建构与认知主义区别",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "随机通达教学",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "支架式教学要素",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "抛锚式教学",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "认知学徒式学习",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "建构主义教学技术",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "建构主义思想渊源",
+        "qids": [
+         "p4-5-02"
+        ],
+        "note": "记牢杜威经验、皮亚杰发生、维果文化历史三条渊源。"
+       },
+       {
+        "title": "苏格拉底助产术",
+        "qids": [
+         "p4-5-17"
+        ],
+        "note": "助产术引导自主生成，不是教师直接灌输。"
+       },
+       {
+        "title": "随机通达教学",
+        "qids": [
+         "p4-5-19"
+        ],
+        "note": "随机通达对应认知灵活性理论，不是情境教学理论。"
+       },
+       {
+        "title": "认知学徒式学习",
+        "qids": [
+         "p4-5-22"
+        ],
+        "note": "真实现场活动与认知工具学习对应认知学徒式学习。"
+       }
+      ],
+      "strategy": [
+       "先看 02 的专题精讲，把易混概念做成对比表，再回 01 逐题核对。",
+       "判断题先圈限定词（年龄、阶段、唯一、都、只有），再判断。",
+       "多选题逐项定性：每个选项都要能说出“对/错”的理由，不能凭感觉凑。"
+      ]
+     }
+    },
+    {
+     "id": "p4-6",
+     "no": "第二节",
+     "chapter": "第四章",
+     "title": "人本主义学习理论",
+     "short": "人本主义",
+     "source": "第四章 · 15 题",
+     "stats": {
+      "answered": 15,
+      "correct": 12,
+      "wrong": 3,
+      "format": 0,
+      "rate": 80
+     },
+     "diagnosis": {
+      "summary": "15 题对 12 题，正确率 80%。错题 3 道，主要集中在“罗杰斯有意义学习要素”、“非指导性教学气氛条件”、“移情作用”；错因以漏选2题、概念混淆1题为主。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 7,
+        "correct": 6,
+        "wrong": 1,
+        "rate": 85.7
+       },
+       {
+        "name": "多选",
+        "total": 3,
+        "correct": 1,
+        "wrong": 2,
+        "rate": 33.3
+       },
+       {
+        "name": "判断",
+        "total": 5,
+        "correct": 5,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "modules": [
+       {
+        "name": "人本主义学习理论",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学理论观点",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "马斯洛学习观",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "罗杰斯有意义学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "罗杰斯有意义学习要素",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "罗杰斯与奥苏贝尔",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "两种有意义学习区别",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "非指导性教学教师角色",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "罗杰斯教师角色",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "罗杰斯教学应用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "非指导性教学气氛条件",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "人本主义教学理论",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "移情作用",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "价值观教育",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "罗杰斯有意义学习要素",
+        "qids": [
+         "p4-6-04"
+        ],
+        "note": "有意义学习要素记个人参与、自发、渗透、自我评价。"
+       },
+       {
+        "title": "非指导性教学气氛条件",
+        "qids": [
+         "p4-6-12"
+        ],
+        "note": "促进气氛三条件：真诚一致、无条件积极关注、同理心。"
+       },
+       {
+        "title": "移情作用",
+        "qids": [
+         "p4-6-14"
+        ],
+        "note": "将心比心=换位体验他人情绪；期望效应强调外部期望改变行为。"
+       }
+      ],
+      "strategy": [
+       "先看 02 的专题精讲，把易混概念做成对比表，再回 01 逐题核对。",
+       "判断题先圈限定词（年龄、阶段、唯一、都、只有），再判断。",
+       "多选题逐项定性：每个选项都要能说出“对/错”的理由，不能凭感觉凑。"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "psy5",
+   "no": 5,
+   "module": "psy",
+   "title": "第五章 不同类型的学习",
+   "short": "不同类型的学习",
+   "intro": "知识的学习、技能的形成、问题解决与创造性、态度与品德的形成。本章165题，重点区分陈述性/程序性知识、动作/心智技能阶段、问题解决因素与皮亚杰/科尔伯格道德阶段。",
+   "sections": [
+    {
+     "id": "p5-1",
+     "no": "第一节",
+     "chapter": "第五章",
+     "title": "知识的学习",
+     "short": "知识的学习",
+     "source": "第五章 · 34 题",
+     "stats": {
+      "answered": 34,
+      "correct": 24,
+      "wrong": 10,
+      "format": 0,
+      "rate": 70.6
+     },
+     "diagnosis": {
+      "summary": "34 题对 24 题，正确率 70.6%。错题 10 道，主要集中在“知识传递分类”、“程序性知识”、“知识类型辨别”；错因以概念混淆5题、漏选2题为主。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 21,
+        "correct": 14,
+        "wrong": 7,
+        "rate": 66.7
+       },
+       {
+        "name": "多选",
+        "total": 4,
+        "correct": 1,
+        "wrong": 3,
+        "rate": 25
+       },
+       {
+        "name": "判断",
+        "total": 9,
+        "correct": 9,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "modules": [
+       {
+        "name": "隐性知识",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "程序性知识",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "正例与反例",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "知识传递分类",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "知识来源分类",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "间接经验知识",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "陈述性知识",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "知识类型辨别",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "知识分类关系",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "两类知识区别",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "两类知识教学",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "知识间联系",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "程序性知识基础",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "程序性知识关系",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "策略性知识",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "程序性知识分类",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "陈述性知识表征",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "图式及其表征",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "知识表征形式",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "模象直观",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "感性概括",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "感性概括特点",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "变式教学",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "变式的作用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "变式与概括",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "概念教学策略",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "技能形成过程",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "技能形成阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "陈述性知识学习过程",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "知识掌握阶段",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "知识整合过程",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "知识传递分类",
+        "qids": [
+         "p5-1-02"
+        ],
+        "note": "“传递难易”看编码化/意会；“来源”才分直接/间接经验。"
+       },
+       {
+        "title": "程序性知识",
+        "qids": [
+         "p5-1-07"
+        ],
+        "note": "规则、技巧、运算技能属程序性；原理、符号事实属陈述性。"
+       },
+       {
+        "title": "知识类型辨别",
+        "qids": [
+         "p5-1-08"
+        ],
+        "note": "板书讲步骤：公开可说=显性，解决怎么做=程序性。"
+       },
+       {
+        "title": "程序性知识基础",
+        "qids": [
+         "p5-1-13"
+        ],
+        "note": "先记口诀后学计算，体现陈述性知识为程序性学习奠基。"
+       },
+       {
+        "title": "程序性知识关系",
+        "qids": [
+         "p5-1-14"
+        ],
+        "note": "陈述与程序无绝对高低级；“是基础”不等于“后者更高级”。"
+       },
+       {
+        "title": "策略性知识",
+        "qids": [
+         "p5-1-15"
+        ],
+        "note": "“如何学习、如何思考”是监控调节认知的策略性知识。"
+       }
+      ],
+      "strategy": [
+       "先看 02 的专题精讲，把易混概念做成对比表，再回 01 逐题核对。",
+       "判断题先圈限定词（年龄、阶段、唯一、都、只有），再判断。",
+       "多选题逐项定性：每个选项都要能说出“对/错”的理由，不能凭感觉凑。"
+      ]
+     }
+    },
+    {
+     "id": "p5-2",
+     "no": "第二节",
+     "chapter": "第五章",
+     "title": "技能的形成",
+     "short": "技能的形成",
+     "source": "第五章 · 43 题",
+     "stats": {
+      "answered": 43,
+      "correct": 37,
+      "wrong": 6,
+      "format": 0,
+      "rate": 86
+     },
+     "diagnosis": {
+      "summary": "43 题对 37 题，正确率 86%。错题 6 道，主要集中在“程序性知识概念”、“心智技能分类”、“动作技能阶段判别”；错因以概念混淆5题、漏选1题为主。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 28,
+        "correct": 24,
+        "wrong": 4,
+        "rate": 85.7
+       },
+       {
+        "name": "多选",
+        "total": 8,
+        "correct": 7,
+        "wrong": 1,
+        "rate": 87.5
+       },
+       {
+        "name": "判断",
+        "total": 7,
+        "correct": 6,
+        "wrong": 1,
+        "rate": 85.7
+       }
+      ],
+      "modules": [
+       {
+        "name": "技能学习前提",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "无声外部言语",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "技能与程序性知识",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "程序性知识概念",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "动作技能判别",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "操作技能特点",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "心智技能判别",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "心智技能简缩性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "心智技能分类",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "动作与心智区别",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "动作技能形成阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "动作技能阶段判别",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "动作技能认知阶段",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "菲茨波斯纳阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "联系形成阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "操作定向阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "操作模仿阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "操作模仿控制",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "操作整合阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "操作熟练阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "操作整合特点",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "练习的重要性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "技能形成条件",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "心理练习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "练习曲线纵坐标",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "练习曲线规律",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "高原现象",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "练习起伏现象",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "高原现象性质",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "练习组织要求",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "环境影响技能",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "活动定向阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "物质化活动阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "出声外部言语",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "心智技能形成阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "内部言语阶段",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "原型定向",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "原型操作",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "原型内化过程",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "心智技能培养",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "言语的作用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "程序性知识概念",
+        "qids": [
+         "p5-2-02"
+        ],
+        "note": "传统技能纳入程序性知识范畴，但技能不等于全部程序性知识。"
+       },
+       {
+        "title": "心智技能分类",
+        "qids": [
+         "p5-2-09"
+        ],
+        "note": "ABCD属心智，E吹拉弹唱是动作技能；争议题按答案记。"
+       },
+       {
+        "title": "动作技能阶段判别",
+        "qids": [
+         "p5-2-12"
+        ],
+        "note": "看谱想象是认知定向，非模仿；边弹边聊是自动化。"
+       },
+       {
+        "title": "动作技能认知阶段",
+        "qids": [
+         "p5-2-13"
+        ],
+        "note": "靠说明书和头脑画面定向是认知，非联系形成。"
+       },
+       {
+        "title": "无声外部言语",
+        "qids": [
+         "p5-2-36"
+        ],
+        "note": "无声外部言语仍有表象支柱，内部言语高度简缩自动化。"
+       },
+       {
+        "title": "内部言语阶段",
+        "qids": [
+         "p5-2-38"
+        ],
+        "note": "心算≠默算：默算仍有外部言语动作残留；心算已高度压缩、自动化。"
+       }
+      ],
+      "strategy": [
+       "先看 02 的专题精讲，把易混概念做成对比表，再回 01 逐题核对。",
+       "判断题先圈限定词（年龄、阶段、唯一、都、只有），再判断。",
+       "多选题逐项定性：每个选项都要能说出“对/错”的理由，不能凭感觉凑。"
+      ]
+     }
+    },
+    {
+     "id": "p5-3",
+     "no": "第三节",
+     "chapter": "第五章",
+     "title": "问题解决与创造性",
+     "short": "问题解决与创造性",
+     "source": "第五章 · 46 题",
+     "stats": {
+      "answered": 46,
+      "correct": 36,
+      "wrong": 10,
+      "format": 0,
+      "rate": 78.3
+     },
+     "diagnosis": {
+      "summary": "46 题对 36 题，正确率 78.3%。错题 10 道，主要集中在“问题解决因素”、“结构不良问题”、“问题解决策略”；错因以概念混淆5题、过度推理2题为主。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 23,
+        "correct": 19,
+        "wrong": 4,
+        "rate": 82.6
+       },
+       {
+        "name": "多选",
+        "total": 9,
+        "correct": 6,
+        "wrong": 3,
+        "rate": 66.7
+       },
+       {
+        "name": "判断",
+        "total": 14,
+        "correct": 11,
+        "wrong": 3,
+        "rate": 78.6
+       }
+      ],
+      "modules": [
+       {
+        "name": "思维定势",
+        "total": 4,
+        "correct": 3,
+        "wrong": 1,
+        "rate": 75
+       },
+       {
+        "name": "问题解决策略",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "手段目的分析",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "爬山法策略",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "酝酿效应",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "问题解决因素",
+        "total": 2,
+        "correct": 0,
+        "wrong": 2,
+        "rate": 0
+       },
+       {
+        "name": "问题的基本成分",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "结构不良问题",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "结构良好问题",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "问题组织程度",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "结构不良问题价值",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "问题解决特征",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "问题解决判定",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "非问题解决任务",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "理解表征问题",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "表征问题阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "理解问题阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "算法式策略",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "启发式策略",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "问题解决定势",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习定势",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "定势与迁移",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "功能固着",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "发散思维",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "专家记忆优势",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "专家问题表征",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "原型启发",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "知识储备与解决",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "问题解决能力培养",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "自我解释与解决",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "问题解决教学",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "问题解决概述",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "创造性思维核心",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "创造性流畅性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "独创性判断",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "创造性思维",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "智力与创造力",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "创造性与智力",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "问题解决因素",
+        "qids": [
+         "p5-3-34",
+         "p5-3-36"
+        ],
+        "note": "功能固着、原型、定势、酝酿、情绪动机均属影响因素。"
+       },
+       {
+        "title": "结构不良问题",
+        "qids": [
+         "p5-3-02"
+        ],
+        "note": "结构不良看起点、目标、路径是否清晰；不要把基本概念混入特征。"
+       },
+       {
+        "title": "问题解决策略",
+        "qids": [
+         "p5-3-16"
+        ],
+        "note": "可暂时扩大差异选手段—目的；爬山法通常步步逼近。"
+       },
+       {
+        "title": "思维定势",
+        "qids": [
+         "p5-3-21"
+        ],
+        "note": "功能固着是定势在物体功能上的特殊表现，勿绝对割裂。"
+       },
+       {
+        "title": "酝酿效应",
+        "qids": [
+         "p5-3-30"
+        ],
+        "note": "长期思考后放下再顿悟是酝酿，不是直接原型启发。"
+       },
+       {
+        "title": "专家问题表征",
+        "qids": [
+         "p5-3-32"
+        ],
+        "note": "常规专家快，新颖困难题专家也可能慢在表征。"
+       }
+      ],
+      "strategy": [
+       "先看 02 的专题精讲，把易混概念做成对比表，再回 01 逐题核对。",
+       "判断题先圈限定词（年龄、阶段、唯一、都、只有），再判断。",
+       "多选题逐项定性：每个选项都要能说出“对/错”的理由，不能凭感觉凑。"
+      ]
+     }
+    },
+    {
+     "id": "p5-4",
+     "no": "第四节",
+     "chapter": "第五章",
+     "title": "态度与品德的形成与发展",
+     "short": "态度与品德",
+     "source": "第五章 · 42 题",
+     "stats": {
+      "answered": 42,
+      "correct": 27,
+      "wrong": 15,
+      "format": 0,
+      "rate": 64.3
+     },
+     "diagnosis": {
+      "summary": "42 题对 27 题，正确率 64.3%。错题 15 道，主要集中在“态度心理成分”、“品德基本特征”、“品德核心成分”；错因以概念混淆10题、多选2题为主。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 30,
+        "correct": 21,
+        "wrong": 9,
+        "rate": 70
+       },
+       {
+        "name": "多选",
+        "total": 5,
+        "correct": 2,
+        "wrong": 3,
+        "rate": 40
+       },
+       {
+        "name": "判断",
+        "total": 7,
+        "correct": 4,
+        "wrong": 3,
+        "rate": 57.1
+       }
+      ],
+      "modules": [
+       {
+        "name": "道德情感分类",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "态度的性质",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "态度心理成分",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "态度核心成分",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "品德基本特征",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "品德核心成分",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "道德情感作用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "道德意志",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "品德评价标准",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "认知失调理论",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "认知失调应用",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "皮亚杰道德阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "皮亚杰阶段年龄",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "皮亚杰权威阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "皮亚杰他律阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "可逆性阶段",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "公正道德阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "责任判断发展",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "他律道德阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "前习俗水平判断",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "科尔伯格阶段判断",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "维护秩序定向",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "法规秩序定向",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "习俗水平判断",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "社会契约定向",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "后习俗水平判断",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "后习俗与普遍原则",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "科尔伯格德育启示",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "阶段匹配教育策略",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "亲社会推理取向",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "需要取向与移情",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "移情取向判断",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "品德形成依从阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "品德形成认同阶段",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "品德内化阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "品德外部因素",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "品德发展外部因素",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "态度定势",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "道德情感培养",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "道德行为培养",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "道德培养策略",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       }
+      ],
+      "clusters": [
+       {
+        "title": "态度心理成分",
+        "qids": [
+         "p5-4-02"
+        ],
+        "note": "“喜欢”未必是情感，须看理由：涉及价值判断、信念的是认知。"
+       },
+       {
+        "title": "品德基本特征",
+        "qids": [
+         "p5-4-04"
+        ],
+        "note": "品德≠道德：品德属个体心理品质，道德属社会规范现象；品德是后天形成。"
+       },
+       {
+        "title": "品德核心成分",
+        "qids": [
+         "p5-4-05"
+        ],
+        "note": "核心/基础是道德认识，外部标志/最终体现是道德行为，勿把二者颠倒。"
+       },
+       {
+        "title": "品德评价标准",
+        "qids": [
+         "p5-4-10"
+        ],
+        "note": "认识是基础，行为是衡量品德高低的根本尺度；不可唯认识论。"
+       },
+       {
+        "title": "认知失调应用",
+        "qids": [
+         "p5-4-12"
+        ],
+        "note": "失调法要制造利害冲突促改变，不是替错误行为找理由自我合理化。"
+       },
+       {
+        "title": "皮亚杰阶段年龄",
+        "qids": [
+         "p5-4-14"
+        ],
+        "note": "关键限定词“3～6岁”和“绝对”：此段以自我中心为主，权威他律多在6～8岁。"
+       }
+      ],
+      "strategy": [
+       "先看 02 的专题精讲，把易混概念做成对比表，再回 01 逐题核对。",
+       "判断题先圈限定词（年龄、阶段、唯一、都、只有），再判断。",
+       "多选题逐项定性：每个选项都要能说出“对/错”的理由，不能凭感觉凑。"
+      ]
      }
     }
    ]
@@ -6163,6 +11334,3975 @@ window.JYX_DATA = {
     "q-6-5-42"
    ],
    "sectionTitle": "我国第八次基础教育课程改革"
+  },
+  {
+   "id": "t-p2-1-1",
+   "sec": "p2-1",
+   "title": "桑代克奠基与学科性质辨析",
+   "subtitle": "辨清奠基人物、学科属性与独特研究课题",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "桑代克1903年《教育心理学》是奠基之作；教育心理学兼具心理学分支、交叉学科、应用性和理论应用并重等特点，独特课题是学、教及二者相互作用。",
+   "core": [
+    {
+     "h": "桑代克奠基的准确表述",
+     "p": "桑代克从“人是一个生物的存在”角度构建教育心理学体系，1903年出版《教育心理学》专著，被视为西方教育心理学独立的标志和奠基之作，因此题干说法正确。备考时要抓住“生物存在”“1903年”“奠基”三个关键词，不要把桑代克与最早命名教育心理学的卡普捷列夫混为一谈，也不要把其著作地位误判为错误。"
+    },
+    {
+     "h": "教育心理学的多重学科特点",
+     "p": "教育心理学既是心理学的一个分支，又是教育学与心理学的交叉学科；它既有自然科学取向，又具有人文社会科学交叉特点，并具有明显应用属性；既强调理论性，也强调应用性，二者并重。判断题或多选题中不能因为其应用性强就否定理论性，也不能漏掉“心理学分支”这一基本定位。"
+    },
+    {
+     "h": "独特研究课题的边界",
+     "p": "教育心理学有自身独特的研究课题，核心是如何学、如何教以及学与教之间的相互作用。它们分别对应学生学习心理、教师教学心理和教学互动过程。如何管、如何评价虽然与教育实践有关，却不能被随意扩大为教育心理学的独特研究课题；做题时要抓住“独特”二字，防止把一般教育管理或评价问题混入。"
+    }
+   ],
+   "compare": {
+    "title": "桑代克与卡普捷列夫奠基表述对比",
+    "headers": [
+     "人物",
+     "代表事件/著作",
+     "考试定位"
+    ],
+    "rows": [
+     [
+      "卡普捷列夫",
+      "1877年《教育心理学》",
+      "最早以“教育心理学”命名的著作，不等于桑代克奠基"
+     ],
+     [
+      "桑代克",
+      "1903年《教育心理学》",
+      "教育心理学独立与奠基之作，被称为教育心理学之父"
+     ],
+     [
+      "易混判断",
+      "“从生物存在角度建体系”",
+      "说的是桑代克，不是其他人物"
+     ]
+    ]
+   },
+   "mnemonic": "桑翁一九零三奠基，生物存在建体系；分支交叉应用全，学教互动是课题。",
+   "mnemonicExplain": "桑翁指桑代克，1903年专著为奠基；学科属性要记心理学分支、交叉学科、应用性和理论应用并重；独特课题记如何学、如何教及二者相互作用。",
+   "traps": [
+    "把桑代克1903年《教育心理学》的奠基地位误判为错误，混淆了桑代克与其他人物贡献。",
+    "多选学科特点时漏选“教育心理学是心理学分支”，忽视其基本学科归属。",
+    "把“如何评价”误当作教育心理学独特研究课题，忽视“如何学、如何教、学教相互作用”的边界。"
+   ],
+   "exam": "判断题抓人物、年份、著作和“奠基”定位；多选题用“属性全、课题准”逐项核对，特别警惕漏选心理学分支、多选一般管理评价内容。",
+   "qids": [
+    "p2-1-02",
+    "p2-1-05",
+    "p2-1-08"
+   ],
+   "sectionTitle": "教育心理学概述"
+  },
+  {
+   "id": "t-p2-1-2",
+   "sec": "p2-1",
+   "title": "教学环境与评价反思定位",
+   "subtitle": "区分教学环境、教学过程与评价反思的对象",
+   "tags": [
+    "易混",
+    "高频"
+   ],
+   "oneLine": "教学环境既是课堂管理主要范畴，又影响学习过程和教学设计；评价反思指教学前预测、教学中监视和教学后检验，不包括对学生的学习评价。",
+   "core": [
+    {
+     "h": "教学环境的双重研究地位",
+     "p": "教学环境既是课堂管理研究的主要范畴，也是学习过程研究和教学设计研究不容忽视的内容。它通过物理条件、社会心理氛围和课堂规范等影响学生学习与教师教学。题干出现“课堂管理主要范畴”和“学习过程、教学设计不可忽视”时，应指向教学环境，而不能因为出现“教学”二字就误选教学过程。"
+    },
+    {
+     "h": "评价反思的三阶段内容",
+     "p": "学与教过程中的评价与反思包括教学之前的预测和评判、教学过程中的监视和分析、教学之后的检验和反思，即贯穿教学前、教学中、教学后的连续过程。它强调教师对自身教学设计与实施过程的审视和调整，而不是把对学生学习结果的评价直接等同于教学评价反思，做题时要看评价对象是否是教师的教学过程。"
+    },
+    {
+     "h": "评价反思与学生学习评价的区别",
+     "p": "评价反思过程的对象是教师的教学活动，包括教学前预测、教学中监视、教学后检验；而“学生学习的评价与反思”“学生学习的检验和评判”属于对学生学习结果的评价，不能随意并入学与教过程中的评价反思。多选题中若把学生学习评价混入，会造成多选，应依据评价对象和发生阶段逐一排除。"
+    }
+   ],
+   "compare": {
+    "title": "教学环境、教学过程与评价反思辨析",
+    "headers": [
+     "概念",
+     "核心定位",
+     "易混提醒"
+    ],
+    "rows": [
+     [
+      "教学环境",
+      "课堂管理研究主要范畴，也是学习过程与教学设计不可忽视的内容",
+      "题干有“课堂管理”“不可忽视”时优先选它"
+     ],
+     [
+      "教学过程",
+      "学与教活动展开的过程",
+      "不能替代教学环境的研究地位"
+     ],
+     [
+      "评价反思",
+      "教学前预测、教学中监视、教学后检验",
+      "对象是教学，不是对学生学习的评价"
+     ]
+    ]
+   },
+   "mnemonic": "环境管课堂、助学习设计；评价反思前中后，对象是教学不是学评。",
+   "mnemonicExplain": "教学环境连接课堂管理与学习、教学设计；评价反思按教学前预测、教学中监视、教学后检验记忆，且评价对象是教师教学。",
+   "traps": [
+    "把“课堂管理研究的主要范畴”误判为教学过程，忽视教学环境与课堂管理、学习设计的关系。",
+    "评价反思多选题中把“学生学习的评价与反思”和“学生学习的检验和评判”混入，导致多选。",
+    "只记教学后的检验反思，遗漏教学前预测和教学中监视分析。"
+   ],
+   "exam": "单选抓题干关键词：“课堂管理主要范畴”“不可忽视”对应教学环境；多选抓评价对象和阶段，凡出现“学生学习评价”要警惕，除非题干明确问学生学习评价。",
+   "qids": [
+    "p2-1-16",
+    "p2-1-18"
+   ],
+   "sectionTitle": "教育心理学概述"
+  },
+  {
+   "id": "t-p2-1-3",
+   "sec": "p2-1",
+   "title": "教育心理学作用与诊断定位",
+   "subtitle": "用题干关键词区分准确了解问题与理论指导",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "“追根溯源、找到症结”体现教育心理学帮助教师准确了解问题；一般性理论支持才是提供科学理论指导，二者不能混用。",
+   "core": [
+    {
+     "h": "教育心理学四类常见作用",
+     "p": "教育心理学的作用常概括为：帮助教师准确地了解问题；为实际教学提供科学的理论指导；帮助教师预测并干预学生；帮助教师结合实际教学进行研究。四类作用分别对应问题诊断、理论支撑、预测干预和研究反思。做题时要根据题干中的行为动词和结果判断，而不是只看到“教育心理学”就选笼统的理论指导。"
+    },
+    {
+     "h": "准确了解问题的题干特征",
+     "p": "当教师运用教育心理学理论和研究方法，对学生的阅读困难、学习障碍或行为问题“追根溯源”“找到症结”“作出诊断”时，体现的是帮助教师准确地了解问题。该作用强调从现象走向原因，形成对具体问题的准确认识，因此题干中的诊断性、归因性词语是最强提示。"
+    },
+    {
+     "h": "与理论指导、预测干预的区分",
+     "p": "“提供科学理论指导”侧重用理论解释教学现象、指导一般教学实践，表述较笼统；“预测并干预”侧重预判学生行为并采取干预措施；“结合实际开展研究”侧重教师以教学问题为对象进行研究。若题干已经指出找到具体困难症结，就不能退回到泛泛的理论指导，也不能误判为预测干预。"
+    }
+   ],
+   "compare": {
+    "title": "教育心理学四类作用与题干关键词",
+    "headers": [
+     "作用",
+     "题干关键词",
+     "易混辨析"
+    ],
+    "rows": [
+     [
+      "准确了解问题",
+      "追根溯源、找到症结、诊断具体问题",
+      "针对具体问题形成准确认识，不是泛泛指导"
+     ],
+     [
+      "提供科学理论指导",
+      "用理论解释教学、指导实践",
+      "表述笼统，未突出诊断具体问题"
+     ],
+     [
+      "预测并干预学生",
+      "预判行为、设计干预",
+      "强调预测和干预，不是找原因"
+     ],
+     [
+      "结合实际研究",
+      "教学反思、行动研究、解决实际教学问题",
+      "强调研究过程，不是单纯诊断"
+     ]
+    ]
+   },
+   "mnemonic": "了解问题追症结，理论指导偏笼统；预测干预看行为，结合实际做研究。",
+   "mnemonicExplain": "四类作用分别抓“追根溯源—准确了解”“理论指导—一般支撑”“预测干预—行为改变”“结合实际—研究反思”。",
+   "traps": [
+    "题干“追根溯源、找到困难症结”却误选“提供科学理论指导”，忽视其诊断性。",
+    "把准确了解问题与预测干预混淆，未抓住“找原因、找症结”而非“预判和干预”。",
+    "只记作用名称，不根据题干行为动词和结果判断具体作用。"
+   ],
+   "exam": "单选题先圈出行为动词和结果：追根溯源、找到症结选准确了解问题；解释一般教学选理论指导；预判并改变行为选预测干预；开展研究选结合实际研究。",
+   "qids": [
+    "p2-1-20"
+   ],
+   "sectionTitle": "教育心理学概述"
+  },
+  {
+   "id": "t-p3-1-1",
+   "sec": "p3-1",
+   "title": "心理发展顺序性与不平衡性",
+   "subtitle": "抓住方向与速度，区分顺序性和不平衡性。",
+   "tags": [
+    "高频",
+    "易混",
+    "难点"
+   ],
+   "oneLine": "顺序性看不可逆的方向，不平衡性看速度、时间与高度的不同步。",
+   "core": [
+    {
+     "h": "顺序性的核心判断",
+     "p": "顺序性指个体心理发展由低级到高级、由简单到复杂、由机械到意义、由直接兴趣到间接兴趣，按一定顺序不可逆、不可跳跃。判断要抓“由……到……”的方向。错题p3-1-06中，思维由动作到形象到抽象、记忆由机械到意义、兴趣由直接到间接都正确；而道德应由他律到自律、言语应由对话语到独白语，选项若倒置即为错。"
+    },
+    {
+     "h": "不平衡性的核心判断",
+     "p": "不平衡性指同一发展过程在不同方面或不同时期速度、到达时间和最终高度不同，表现为同一方面不同速、不同方面不同步，存在关键期。题干出现速度、时间、高度呈现多样化模式，应选不平衡性，而不是连续性阶段性。若强调量变到质变、年龄阶段划分，才考虑连续性与阶段性。"
+    },
+    {
+     "h": "顺序性与不平衡性辨析",
+     "p": "顺序性回答“发展按什么方向走”，核心是由……到……、不可逆、不可跳跃；不平衡性回答“发展快慢是否同步”，核心是速度、时间、高度不同，有高峰期和关键期。二者可同时成立，但题干关键词不同。顺序性对应循序渐进，不平衡性对应抓关键期、适时而教。"
+    },
+    {
+     "h": "方向倒置类错因",
+     "p": "错题常见方向倒置：道德发展由他律到自律，言语由对话语到独白语，思维由直观动作到具体形象再到抽象逻辑。看到“自律到他律”“独白到对话”要立即判错。还要注意顺序性表述常以“由……到……”出现，漏选多因只盯一个例子，应逐项核对方向是否低级到高级、简单到复杂。"
+    }
+   ],
+   "compare": {
+    "title": "顺序性与不平衡性对比表",
+    "headers": [
+     "特征",
+     "核心含义",
+     "典型判断词"
+    ],
+    "rows": [
+     [
+      "顺序性",
+      "由低级到高级、由简单到复杂，方向不可逆、不可跳跃",
+      "由……到……；不可逆；循序渐进"
+     ],
+     [
+      "不平衡性",
+      "同一过程在不同方面或时期速度、时间、高度不同，存在关键期",
+      "速度不同；时间不同；高度不同；关键期；不同步"
+     ],
+     [
+      "易混提示",
+      "顺序性重方向，不平衡性重快慢；连续性与阶段性重量变质变和年龄阶段",
+      "方向倒置先排除；速度时间高度选不平衡"
+     ]
+    ]
+   },
+   "mnemonic": "顺序看方向，不平看快慢；方向不可倒，快慢不同步。",
+   "mnemonicExplain": "顺序性抓由……到……不可逆；不平衡性抓速度、时间、高度和关键期。",
+   "traps": [
+    "把对话语与独白语方向弄反，误选D；正确是对话语早于独白语。",
+    "把速度、时间、高度多样化误判为连续性阶段性，忽略不平衡性关键词。",
+    "漏选机械记忆到意义记忆、直接兴趣到间接兴趣等顺序性表述，未逐项核对方向。"
+   ],
+   "exam": "做题先圈关键词：出现由……到……且方向不可逆选顺序性；出现速度、时间、高度、关键期、不同步选不平衡性。逐项核对方向，发现自律到他律、独白到对话等倒置立即排除，避免漏选。",
+   "qids": [
+    "p3-1-06",
+    "p3-1-13"
+   ],
+   "sectionTitle": "心理发展概述"
+  },
+  {
+   "id": "t-p3-1-2",
+   "sec": "p3-1",
+   "title": "阶段性与个别差异性辨析",
+   "subtitle": "年龄看阶段，同班看差异，分组抓个别差异性。",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "阶段性看年龄阶段间差异，个别差异性看同龄个体间差异并因材施教。",
+   "core": [
+    {
+     "h": "阶段性的核心判断",
+     "p": "阶段性指不同年龄阶段在心理发展上表现出质的差异，每个阶段有共同年龄特征，前一阶段为后一阶段准备。教育要按年龄阶段安排内容，不能把不同年龄儿童混同要求。错题p3-1-11中“按年龄编班”确实体现阶段性，但题干还有“按学习能力分组”，重心转向同一年龄段内部的能力差异，所以不能只选阶段性。"
+    },
+    {
+     "h": "个别差异性的核心判断",
+     "p": "个别差异性指个体之间、群体之间存在发展水平、速度、优势领域和性格兴趣等不同，教育要因材施教。错题p3-1-15“从不用一刀切”发生在同一班级教育教学中，强调教师按每个学生特点区别施教，因此体现的是个别差异性；不能因为“不搞一刀切”里有“不同”就误选阶段性，阶段性主要针对不同年龄段。"
+    },
+    {
+     "h": "阶段性与差异性辨析",
+     "p": "阶段性与个别差异性：阶段性看“不同年龄阶段之间”的典型特征，如小学与初中要求不同；个别差异性看“同一年龄阶段内部”人与人不一样，如一个班中学习能力、兴趣、速度不同。年龄编班体现阶段，能力分组、分层教学、因材施教体现差异。题干若同时出现两者，要看设问重心和“分组、同班、各有特点”等词。"
+    },
+    {
+     "h": "比较对象判断清单",
+     "p": "年龄分班看阶段，能力分组看差异；同一班不用一刀切看差异；跨年龄不同要求看阶段。错题p3-1-11选B漏看分组，p3-1-15选A误把同班特点当阶段。判断时先问比较对象：跨年龄还是同龄个体。若题干强调同一班级、能力分组、各有特点，优先选个别差异性；若强调年龄特征、某阶段共同要求，选阶段性。"
+    }
+   ],
+   "compare": {
+    "title": "阶段性与个别差异性对比表",
+    "headers": [
+     "特征",
+     "比较对象",
+     "典型教育要求"
+    ],
+    "rows": [
+     [
+      "阶段性",
+      "不同年龄阶段之间",
+      "按年龄编班、分阶段安排内容，不能跨年龄一刀切"
+     ],
+     [
+      "个别差异性",
+      "同一年龄阶段内部个体之间",
+      "能力分组、分层教学、因材施教，同一班不搞一刀切"
+     ],
+     [
+      "易混判断",
+      "跨年龄看阶段，同班分组看差异",
+      "题干重心在能力分组或同班各有特点，选个别差异性"
+     ]
+    ]
+   },
+   "mnemonic": "年龄分班看阶段，同班分组看差异；跨龄一刀是阶段，同班一刀找差异。",
+   "mnemonicExplain": "比较对象不同：阶段看年龄之间，差异看同龄个体。",
+   "traps": [
+    "只看到按年龄编班体现阶段性，忽略学习能力分组指向个别差异性。",
+    "把同一班级学生各有特点、因材施教误判为阶段性，混淆比较对象。",
+    "把不搞一刀切一律归为阶段性；跨年龄不同要求才是阶段性，同班区别施教是差异性。"
+   ],
+   "exam": "先定比较对象：跨年龄、年龄编班、某阶段共同特征选阶段性；同一年龄、同一班级、能力分组、因材施教选个别差异性。题干同时出现时看重心词，分组和同班不搞一刀切优先差异性。",
+   "qids": [
+    "p3-1-11",
+    "p3-1-15"
+   ],
+   "sectionTitle": "心理发展概述"
+  },
+  {
+   "id": "t-p3-2-1",
+   "sec": "p3-2",
+   "title": "同化与顺应：图式应用还是改造",
+   "subtitle": "抓住“旧图式是否改变”这一分界线，区分图式、同化和顺应。",
+   "tags": [
+    "易混",
+    "高频"
+   ],
+   "oneLine": "图式是已有认知结构，同化是套用旧图式，顺应是改造或新建图式。",
+   "core": [
+    {
+     "h": "图式是结构，同化是过程",
+     "p": "图式是头脑中已有的认知结构或动作组织方式，具有相对稳定性；同化则是运用已有图式解释、吸收新对象的过程，是动态过程。小张只认牌子，是因为“品牌质量有保障”这一图式在支配购买行为，题干问行为所依据的心理结构，应选图式，不能因其使用了已有经验就误判为同化。"
+    },
+    {
+     "h": "同化：旧图式直接套用",
+     "p": "同化是把新对象、新信息纳入原有图式，原有图式只被充实而不发生质变。判断关键是旧方法、旧规则能否直接套用：用已学方法做作业、用礼貌用语交往、按加法法则计算，以及用背景知识对未给信息作推理预期，都属于同化；生成更丰富理解不等于改造旧图式。"
+    },
+    {
+     "h": "顺应：旧图式被迫改变",
+     "p": "顺应是当原有图式无法解释或处理新对象时，改变旧图式或建立新图式的过程。由自然数扩展到有理数，需要改造数概念；把“会飞就是鸟”改成更准确的鸟类标准，也改变了原有图式。多选判断时不能只看材料是否新，而要看旧概念是否被迫扩充、修正或重建。"
+    },
+    {
+     "h": "用平衡化串起两个过程",
+     "p": "同化与顺应共同构成适应，并通过平衡化推动认知发展。遇到新刺激时先尝试同化；同化失败产生认知冲突，就需顺应；新图式形成后达到新的暂时平衡。做题可用“是否改变旧图式”作分界线，避免把认知结果丰富、迁移应用或结构本身的支配作用都归为顺应或同化。"
+    }
+   ],
+   "compare": {
+    "title": "图式、同化与顺应对比表",
+    "headers": [
+     "概念",
+     "关键判据",
+     "错题对应示例"
+    ],
+    "rows": [
+     [
+      "图式",
+      "已有的认知结构或动作组织方式，回答“依据什么结构行动”",
+      "只认牌子，体现“品牌质量有保障”的图式"
+     ],
+     [
+      "同化",
+      "把新对象纳入旧图式，旧图式不改变，回答“怎样用旧经验处理新对象”",
+      "用已学方法做作业、礼貌用语、加法法则、借背景知识超越给定信息"
+     ],
+     [
+      "顺应",
+      "旧图式不能解释新对象，须扩充、改造或新建图式",
+      "由自然数到有理数需扩展数概念；改变“会飞就是鸟”的判断标准"
+     ],
+     [
+      "平衡化",
+      "同化与顺应相互作用，使认知达到新的暂时平衡",
+      "同化受阻产生冲突后进行顺应，是发展的动力机制"
+     ]
+    ]
+   },
+   "mnemonic": "结构叫图式，套旧是同化，改旧才顺应。",
+   "mnemonicExplain": "先看题中对象是“已有结构”还是“加工过程”；若是过程，再看旧图式是否发生改变：不变为同化，改变或新建为顺应。",
+   "traps": [
+    "把由自然数扩展到有理数、需要改造数概念的D项误判为同化。",
+    "把用背景知识推理并生成更丰富理解误当成顺应，忽略旧图式并未改变。",
+    "把小张只认牌子所体现的图式结构误判为同化过程。"
+   ],
+   "exam": "遇到活动归类题，逐项追问：原有图式变了吗？不变选同化，改变选顺应。遇到“心理机制”题，生成新理解不等于改变图式，仍可能是同化。遇到“行为体现什么”题，要先区分结构与过程，支配行为的稳定模式常是图式。",
+   "qids": [
+    "p3-2-05",
+    "p3-2-07",
+    "p3-2-10"
+   ],
+   "sectionTitle": "皮亚杰理论"
+  },
+  {
+   "id": "t-p3-2-2",
+   "sec": "p3-2",
+   "title": "感知运动末期到前运算的典型表现",
+   "subtitle": "既要抓20个月感知运动末期的标志，也要识别前运算阶段的符号与表象特征。",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "20个月可有延迟模仿与客体永久性；角色扮演和表象绘画属于前运算，不等于具体运算。",
+   "core": [
+    {
+     "h": "感知运动末期18—24个月",
+     "p": "感知运动阶段约0—2岁，儿童通过感觉和动作认识世界。到18—24个月末，客体永久性基本形成，出现延迟模仿和初步心理表象，感觉与动作进一步分化，并开始由感知动作向符号表征过渡。因此刚刚20个月的孩子可以出现延迟模仿、动作分化和客体永久性等表现。"
+    },
+    {
+     "h": "不要把前运算特征提前",
+     "p": "早期信号功能、以自我为中心和象征性游戏是前运算阶段的典型特点，不宜提前套到感知运动阶段。判断年龄边界时要看心理功能而非只数年龄：是否有稳定的心理表象、能否用符号代替事物，是感知运动末期向符号功能过渡的重要线索。"
+    },
+    {
+     "h": "前运算阶段的典型图景",
+     "p": "前运算阶段约2—7岁，儿童能用语言、表象和象征性游戏表征事物，但思维仍具体、中心化、不可逆，尚不能守恒，也常以己推人。丽丽拿自己最喜欢的巧克力安慰奶奶、丫丫以人代人扮演老师、小北按头脑中小狗表象作画，都是前运算阶段的典型表现。"
+    },
+    {
+     "h": "具体运算需看逻辑运算证据",
+     "p": "具体运算阶段约7—11岁，其进入的真正标志是守恒、可逆性、去中心化和分类序列化等逻辑运算出现，并能理解他人可能有不同经验。具体形象思维、模仿绘画或简单安慰行为本身不能证明具体运算；只有看到真正换位或守恒推理，才能作阶段判断。"
+    }
+   ],
+   "compare": {
+    "title": "感知运动末期、前运算与具体运算速查表",
+    "headers": [
+     "阶段与大致年龄",
+     "关键表现",
+     "判断提醒"
+    ],
+    "rows": [
+     [
+      "感知运动末期约18—24个月",
+      "客体永久、延迟模仿、初步表象、感觉与动作分化",
+      "20个月属该阶段，可出现延迟模仿和客体永久性"
+     ],
+     [
+      "前运算约2—7岁",
+      "符号与表象、象征性游戏、自我中心、中心化、不守恒",
+      "以己推人、以人代人、按表象绘画均常见"
+     ],
+     [
+      "具体运算约7—11岁",
+      "守恒、可逆、去中心化、分类与序列化",
+      "须有逻辑运算证据，不能只看具体形象或简单模仿"
+     ],
+     [
+      "形式运算约11岁以后",
+      "假设演绎、抽象逻辑、综合推理、独立决策",
+      "看到自主决定与假设检验再作判断"
+     ]
+    ]
+   },
+   "mnemonic": "二十月，客体在；延迟模仿表象来；角色扮演前运算，守恒可逆才具体。",
+   "mnemonicExplain": "前两句锁定感知运动末期的时间与标志；后两句提示角色扮演、表象绘画仍属前运算，具体运算必须看守恒、可逆等逻辑证据。",
+   "traps": [
+    "20个月题漏选延迟模仿，误以为延迟模仿到前运算阶段才出现。",
+    "把早期信号功能和自我中心性错误提前到感知运动阶段。",
+    "把角色扮演、按表象绘画直接判为具体运算，把具体形象思维等同于逻辑运算。"
+   ],
+   "exam": "先由年龄或行为锁定阶段，再找该阶段的标志性功能。20个月优先考虑感知运动末期；出现以己推人、以人代人、表象绘画优先考虑前运算；出现守恒、可逆、真正换位才选具体运算。不要因单个安慰、模仿或游戏行为越级判断。",
+   "qids": [
+    "p3-2-14",
+    "p3-2-17",
+    "p3-2-21",
+    "p3-2-36"
+   ],
+   "sectionTitle": "皮亚杰理论"
+  },
+  {
+   "id": "t-p3-2-3",
+   "sec": "p3-2",
+   "title": "前运算思维如何与具体运算区分",
+   "subtitle": "自我中心、象征游戏和表象绘画是前运算线索，守恒可逆才是具体运算证据。",
+   "tags": [
+    "易混",
+    "难点"
+   ],
+   "oneLine": "以己推人、以人代人、依表象作画仍属前运算；能守恒、可逆、去中心化才是具体运算。",
+   "core": [
+    {
+     "h": "自我中心不是自私",
+     "p": "前运算阶段的自我中心不是自私，而是不能区分自己的观点与他人的观点，倾向以自己的经验和感受推断别人。丽丽认为“我不高兴吃巧克力会好，奶奶吃了也会好”，正是以己推人的典型表现。不能因为行为是在安慰奶奶，就把它判为能换位思考的具体运算。"
+    },
+    {
+     "h": "象征性游戏反映符号功能",
+     "p": "象征性游戏是用一个物体或人代替另一个物体或人，并按表象而非严格规则行动。丫丫扮演老师、妈妈扮演小朋友，并以人代人执行洗手要求，属于前运算象征性游戏；它反映了符号功能，不等于真正内化规则或进入具体运算阶段的合作规则游戏。"
+    },
+    {
+     "h": "按表象绘画属于表象思维",
+     "p": "前运算儿童已能形成并运用心理表象，把小夏家小狗的样子保存在头脑中，再通过绘画表达出来，体现符号功能与表象思维。具体运算阶段虽也常用具体形象，但其根本标志是守恒、可逆和去中心化；仅凭按表象模仿作画，不能判为具体运算。"
+    },
+    {
+     "h": "抓逻辑运算的可靠判据",
+     "p": "区分前运算与具体运算应抓逻辑运算证据：前运算受中心化、不可逆和知觉表象支配，常不守恒；具体运算能同时考虑多个维度，理解守恒、可逆关系，并能采纳他人观点。教学和考试中应把“能换位、能守恒、能分类序列化”作为更可靠判据。"
+    }
+   ],
+   "compare": {
+    "title": "前运算与具体运算鉴别表",
+    "headers": [
+     "鉴别维度",
+     "前运算阶段",
+     "具体运算阶段"
+    ],
+    "rows": [
+     [
+      "观点采择",
+      "以己推人，难以真正采纳他人观点",
+      "去自我中心，能理解他人可能有不同经验"
+     ],
+     [
+      "象征活动",
+      "象征性游戏、以人代人、按表象绘画",
+      "合作性规则游戏，能理解和执行共同规则"
+     ],
+     [
+      "守恒与可逆",
+      "中心化、不可逆、尚不守恒",
+      "掌握守恒、可逆，能进行补偿性推理"
+     ],
+     [
+      "分类与序列",
+      "依知觉表象分类，序列化困难",
+      "能按本质属性分类并进行序列化"
+     ],
+     [
+      "判断禁区",
+      "简单安慰或模仿不能证明已去中心化",
+      "仅会具体形象模仿也不能证明已进入具体运算"
+     ]
+    ]
+   },
+   "mnemonic": "以己推人是前运，守恒可逆具体算；角色绘画凭表象，别把形象当运算。",
+   "mnemonicExplain": "前运算的标志落在自我中心和符号表象上；具体运算必须出现守恒、可逆、去中心化等逻辑运算。角色扮演和表象绘画只是前运算证据，不是具体运算证据。",
+   "traps": [
+    "把丽丽拿巧克力安慰奶奶的简单亲社会行为误判为具体运算，忽视其以己推人的自我中心。",
+    "把丫丫以人代人的角色扮演当成已经内化规则、能进行合作规则游戏。",
+    "把小北按头脑表象画小狗误判为具体运算，把具体形象思维等同于逻辑运算。"
+   ],
+   "exam": "看到“别人会怎么想、能不能换位、是否守恒、能否逆向思考、能否多维度补偿”等词，优先选具体运算；看到“以自己经验推断别人、以人代人、依表象模仿”优先选前运算。亲社会行为、绘画或角色游戏本身不能单独证明阶段，要回到思维机制。",
+   "qids": [
+    "p3-2-17",
+    "p3-2-21",
+    "p3-2-36"
+   ],
+   "sectionTitle": "皮亚杰理论"
+  },
+  {
+   "id": "t-p3-2-4",
+   "sec": "p3-2",
+   "title": "认知阶段特征与教学策略配对",
+   "subtitle": "先由题干锁定阶段，再选择顺应其思维优势、促进向下一阶段过渡的策略。",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "前运算重探索互动与角色体验，具体运算重分类守恒操作，形式运算重假设与自主决策。",
+   "core": [
+    {
+     "h": "四阶段与策略总图",
+     "p": "皮亚杰四阶段约为感知运动0—2岁、前运算2—7岁、具体运算7—11岁、形式运算11岁以后。教学策略必须匹配阶段思维：感知运动靠动作体验，前运算借表象、游戏和互动，具体运算用分类守恒等具体操作，形式运算鼓励假设、推理与自主决策。"
+    },
+    {
+     "h": "前运算儿童也能主动探索互动",
+     "p": "前运算儿童虽然自我中心、思维具体，却能在主动探索和同伴、成人互动中借助表象学习。因此“让前运算儿童主动探索并与他人互动”是适宜策略，不能因其逻辑未成熟就排除；角色轮换也可帮助其体验不同观点，逐步去自我中心。"
+    },
+    {
+     "h": "具体运算重操作，形式运算重抽象",
+     "p": "具体运算阶段适合安排分类、序列化、守恒实验等可操作任务，让学生通过具体材料归纳规则。形式运算阶段则应减少一味堆叠具体例子和命令强制，更多提出开放问题、要求假设检验，并允许学生自主决定，教师只对考虑不周处给建议。"
+    },
+    {
+     "h": "策略题的两步判断法",
+     "p": "策略题先由年龄或典型特征锁定阶段，再逐项判断：能发挥该阶段优势、促进向下一阶段过渡的选；超出或低于阶段特点的慎选。对形式运算儿童若长期只给大量具体例子，会限制其抽象与假设推理；对前运算儿童若要求纯抽象命令也难奏效。"
+    }
+   ],
+   "compare": {
+    "title": "四阶段与教学策略配对表",
+    "headers": [
+     "阶段",
+     "适配策略",
+     "常见误判或不宜做法"
+    ],
+    "rows": [
+     [
+      "感知运动阶段",
+      "多提供感官动作体验、稳定回应和寻物探索",
+      "纯抽象讲授，要求用成熟语言解释"
+     ],
+     [
+      "前运算阶段",
+      "角色扮演、表象材料、主动探索、同伴互动、角色轮换",
+      "误以为只能被动接受，错误排除探索和互动"
+     ],
+     [
+      "具体运算阶段",
+      "分类排序、守恒实验、借助具体材料归纳规则",
+      "只讲抽象公式，不提供动手操作和比较机会"
+     ],
+     [
+      "形式运算阶段",
+      "开放假设、独立决策、建议式指导、减少强制命令",
+      "仍大量堆叠具体例子或强制命令，限制抽象推理"
+     ]
+    ]
+   },
+   "mnemonic": "感知动作多体验，前运游戏促互动，具体分类守恒练，形式放权促假设。",
+   "mnemonicExplain": "四句分别对应四个阶段的核心教学策略；看到“主动探索与互动”不要从正确的策略项中误删，看到“自己决定、教师提改进建议”应优先联系形式运算。",
+   "traps": [
+    "策略多选题漏选B项，误认为前运算儿童不能通过主动探索和与他人互动学习。",
+    "未辨明C项对形式运算阶段仍提供大量具体例子会限制抽象推理，因而误选。",
+    "把强调学生自己决定、教师仅提改进建议的情境误判为前运算阶段。"
+   ],
+   "exam": "先定位阶段再判定策略：前运算可选游戏、表象、角色轮换、探索互动；具体运算可选分类、序列化、守恒实验；形式运算可选假设检验、独立决策、建议式指导。警惕两个反向错误：低估前运算儿童的主动探索能力，或高估命令强制对形式运算儿童的作用。",
+   "qids": [
+    "p3-2-47",
+    "p3-2-48"
+   ],
+   "sectionTitle": "皮亚杰理论"
+  },
+  {
+   "id": "t-p3-3-1",
+   "sec": "p3-3",
+   "title": "维果斯基心理机能发展五标志",
+   "subtitle": "五项标志缺一不可，社会文化历史制约性别漏选。",
+   "tags": [
+    "高频",
+    "易混",
+    "难点"
+   ],
+   "oneLine": "心理机能由低级向高级发展有五项标志：随意机能、抽象概括、高级心理结构、社会文化历史制约性和个性化，缺一不可。",
+   "core": [
+    {
+     "h": "五项标志总览",
+     "p": "维果茨基认为，心理机能由低级向高级发展有五项标志：随意机能发展、抽象概括机能提高、高级心理结构形成、社会文化历史制约性以及个性化。五项是并列标志，不是“四项加背景”。本题D项社会文化历史制约性正是本质标志之一，必须选入。"
+    },
+    {
+     "h": "前四项的内涵",
+     "p": "随意机能发展指心理活动从无意、被动走向有意、主动，能随意控制和调节；抽象概括机能提高指从具体形象、直观反映走向概念、判断和逻辑概括；高级心理结构形成指以语言符号为中介，把感知、记忆、思维等整合成高级心理系统，而非孤立心理过程。"
+    },
+    {
+     "h": "社会制约性与个性化",
+     "p": "社会文化历史制约性强调高级心理机能不是自然成熟的产物，而是在社会文化历史条件、交往和教育中形成，受社会文化历史制约；个性化指高级心理机能发展使个体形成独特个性。二者均是发展的标志，不能把社会制约性只当作外部背景而排除。"
+    },
+    {
+     "h": "易混点与做题提醒",
+     "p": "做题时先锁定五项标志：随意、概括、结构、制约、个性。若选项出现“受社会文化历史制约”“形成个性”等，应判断为标志而非条件。低级心理机能受生物成熟影响，高级心理机能则通过语言符号、交往、教育等社会文化中介发展；不要把高级心理机能归因于自然成熟。"
+    }
+   ],
+   "compare": {
+    "title": "低级心理机能与高级心理机能的对比",
+    "headers": [
+     "对比维度",
+     "低级心理机能",
+     "高级心理机能"
+    ],
+    "rows": [
+     [
+      "起源",
+      "生物进化、自然成熟",
+      "社会文化历史、交往与教育"
+     ],
+     [
+      "中介",
+      "直接刺激反应",
+      "语言符号等心理工具中介"
+     ],
+     [
+      "随意性",
+      "无意、被动、难以控制",
+      "有意、主动、可随意控制"
+     ],
+     [
+      "概括性",
+      "具体形象、直观",
+      "抽象概括、概念逻辑"
+     ],
+     [
+      "结构",
+      "心理过程相对孤立",
+      "形成高级心理结构或系统"
+     ],
+     [
+      "制约性",
+      "受生物成熟制约",
+      "受社会文化历史制约"
+     ],
+     [
+      "个性化",
+      "个性特征不突出",
+      "个性化、独特个性逐步形成"
+     ]
+    ]
+   },
+   "mnemonic": "随概构约个",
+   "mnemonicExplain": "“随”是随意机能，“概”是抽象概括，“构”是高级心理结构，“约”是社会文化历史制约性，“个”是个性化；五字对应五项标志，缺一不可。",
+   "traps": [
+    "漏选“社会文化历史制约性”，误把它当成外部背景条件而非高级心理机能发展的本质标志。",
+    "只记随意、概括、结构、个性化四项，漏掉社会文化历史制约性。",
+    "把生物成熟或自然发展当作高级心理机能形成的主因，混淆低级与高级心理机能的制约因素。",
+    "把“个性化”误认为与高级心理机能无关，或只理解为性格差异。"
+   ],
+   "exam": "多选题常考五项标志全选；先锁定“随意、概括、结构、制约、个性”五项，再判断选项是否属于标志而非条件或例子；遇到“社会文化历史制约性”不能因像背景而排除。简答题按五点展开并各加一句解释。",
+   "qids": [
+    "p3-3-05"
+   ],
+   "sectionTitle": "维果斯基理论"
+  },
+  {
+   "id": "t-p3-4-1",
+   "sec": "p3-4",
+   "title": "青少年同一性冲突与教师引导",
+   "subtitle": "抓住青春期的身份探索与承诺形成",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "青少年核心冲突是同一性对角色混乱，教师应促进角色与职业探索而非只做一般目标训练。",
+   "core": [
+    {
+     "h": "同一性对角色混乱是青春期核心冲突",
+     "p": "埃里克森认为青少年期（约12—18岁）的核心心理社会冲突是同一性对角色混乱。个体要回答“我是谁、我要成为什么样的人”，通过尝试不同角色、价值与职业方向形成自我认同；若探索受阻或被迫单一承诺，容易出现角色混乱、迷茫与盲目从众。教师应提供安全的探索空间而非只盯成绩。"
+    },
+    {
+     "h": "教师应支持探索并引导承诺",
+     "p": "促进同一性积极解决的关键是支持探索并引导承诺。教师可组织多样社团、志愿服务、职业体验、生涯访谈和项目式学习，让学生在多角色中检验兴趣与能力；同时给予尊重、反馈与适度自主，帮助其把尝试整合为较稳定的目标。C项正因贴近角色与职业探索，优于一般目标训练。"
+    },
+    {
+     "h": "区分勤奋感对自卑感与同一性危机",
+     "p": "勤奋感对自卑感主要对应学龄期，任务是通过学习与技能练习体验胜任；同一性对角色混乱对应青春期，任务是整合身份与方向。题干对象是青少年，若只设定目标并努力，更像训练勤奋感，未直指身份探索。因此不能把一般目标训练当作化解同一性危机的最优做法，要优先考虑角色、社团与职业体验。"
+    }
+   ],
+   "compare": {
+    "title": "埃里克森阶段与教育任务对比",
+    "headers": [
+     "发展阶段",
+     "核心冲突",
+     "教育任务"
+    ],
+    "rows": [
+     [
+      "学龄期（6—12岁）",
+      "勤奋感对自卑感",
+      "通过学业、技能与成功体验培养胜任感"
+     ],
+     [
+      "青春期（12—18岁）",
+      "同一性对角色混乱",
+      "提供社团、职业体验与角色探索，支持形成承诺"
+     ],
+     [
+      "成年早期",
+      "亲密对孤独",
+      "建立稳定亲密关系与责任"
+     ]
+    ]
+   },
+   "mnemonic": "学龄练勤奋，青春找自己；社团职业试角色，承诺整合不迷离。",
+   "mnemonicExplain": "学龄期重在通过任务获得勤奋与胜任，青春期重在探索“我是谁”并形成承诺；社团和职业体验服务于同一性探索。",
+   "traps": [
+    "把青少年同一性危机误当成学龄期勤奋感对自卑感。",
+    "看到“设定目标并努力”就误以为是最优解，忽视身份与角色探索。",
+    "只记阶段名称，不抓“探索、承诺、角色体验”等同一性关键词。"
+   ],
+   "exam": "先看年龄与阶段，再抓“身份、角色、探索、承诺”关键词；青春期题优先选多样角色与职业体验，而非一般目标训练；若考学龄期才优先考虑勤奋感与胜任体验。",
+   "qids": [
+    "p3-4-18"
+   ],
+   "sectionTitle": "社会化发展"
+  },
+  {
+   "id": "t-p3-4-2",
+   "sec": "p3-4",
+   "title": "心理防御机制辨析与口误躯体化",
+   "subtitle": "厘清合理化、文饰、口误与躯体化的核心边界",
+   "tags": [
+    "易混",
+    "高频",
+    "难点"
+   ],
+   "oneLine": "文饰是找合理借口，口误是潜意识流露，躯体化是压力转为身体症状。",
+   "core": [
+    {
+     "h": "合理化又称文饰，核心是找合理借口",
+     "p": "合理化又称文饰，是用看似合理、体面的理由为失败、过失或不当行为开脱，以减少焦虑并维护自尊。常见表现有酸葡萄（得不到就说不好）、甜柠檬（拥有的就说好）、推诿责任、阿Q精神胜利法等。判断时看是否有“找个说得过去的理由自我安慰”这一核心；它不同于客观归因，也不同于后见之明偏差。"
+    },
+    {
+     "h": "口误不是文饰的典型表现",
+     "p": "口误多属精神分析所说的失误行为，是潜意识愿望或冲突在言语中的偶然流露，并非文饰作用的典型表现。文饰强调事后用合理理由为行为或失败辩解，具有自我安慰与维护自尊的目的；口误则不是“找理由”，而是无意中说漏。因此题干把口误说成文饰典型表现应判错，注意二者不可混同。"
+    },
+    {
+     "h": "躯体化是把心理压力转化为身体症状",
+     "p": "躯体化是自我防御机制之一，指把心理冲突、情绪压力或难以表达的不安转化为身体症状，而医学检查找不到相应器质性原因，且症状常与压力情境同步。学生长期因成绩差受批评，一进校门就腹痛、医院检查无生理问题，题干用“可能”表述，符合躯体化提示。不能简单认定装病，要关注身心联系。"
+    }
+   ],
+   "compare": {
+    "title": "常见防御机制与易混概念对比",
+    "headers": [
+     "机制/概念",
+     "典型表现",
+     "关键辨析"
+    ],
+    "rows": [
+     [
+      "合理化（文饰）",
+      "酸葡萄、甜柠檬、推诿、阿Q精神胜利法",
+      "用看似合理理由为失败或行为开脱"
+     ],
+     [
+      "口误",
+      "无意说漏、言语失误",
+      "潜意识愿望或冲突偶然流露，不是找理由"
+     ],
+     [
+      "躯体化",
+      "查无生理原因且随压力出现的身体症状",
+      "心理压力转为身体症状，可能而非装病"
+     ],
+     [
+      "后见之明偏差",
+      "事后诸葛亮、早知如此",
+      "事后高估自己先前判断，不属合理化"
+     ]
+    ]
+   },
+   "mnemonic": "文饰找理由，口误漏念头；躯体化压力，事后诸葛亮非预谋。",
+   "mnemonicExplain": "合理化文饰的关键是事后找体面理由；口误是潜意识无意流露；躯体化是压力变身体症状；事后诸葛亮是后见之明偏差而非防御机制。",
+   "traps": [
+    "把阿Q精神胜利法误判为否认等其他机制，它属于合理化文饰表现。",
+    "把口误当作文饰的典型表现，混淆“无意流露”与“找理由辩解”。",
+    "看到腹痛但检查无异常就简单判为装病，忽视压力同步的躯体化可能。",
+    "把事后诸葛亮误归为合理化，忽视其属于后见之明偏差。"
+   ],
+   "exam": "判断题抓“典型/可能”：文饰找合理借口，口误找潜意识流露，躯体化找无器质原因且与压力同步；选择题遇“事后诸葛亮”优先考虑后见之明偏差，不归合理化。",
+   "qids": [
+    "p3-4-32",
+    "p3-4-36",
+    "p3-4-37"
+   ],
+   "sectionTitle": "社会化发展"
+  },
+  {
+   "id": "t-p3-4-3",
+   "sec": "p3-4",
+   "title": "维持性期望与社会助长辨析",
+   "subtitle": "从对象与变化方向区分教师期望和社会效应",
+   "tags": [
+    "易混",
+    "高频"
+   ],
+   "oneLine": "维持性期望看旧期望是否随新信息调整，社会助长看他人在场是否提高效率。",
+   "core": [
+    {
+     "h": "维持性期望效应是旧期望不随新信息调整",
+     "p": "维持性期望效应指教师一旦形成对某学生的原有期望，就倾向于维持不变，即使出现新信息也作符合旧期望的解释。题干中教师对成绩突然进步的学生仍怀疑、甚至猜测不正常手段，说明旧期望未被新成绩修正。它不同于社会刻板效应：后者是对某类群体的固定印象，前者聚焦具体学生原有期望的维持。"
+    },
+    {
+     "h": "社会助长是他人在场时效率提高",
+     "p": "社会助长又称社会促进，是个体与别人一起活动或有别人在场时，行为效率提高的现象；若他人在场使效率下降，则称社会抑制。社会惰化则指群体共同完成任务时个体努力减少、责任分散。题干明确“有别人在场效率提高”，应选社会助长，不能选从众；从众是群体压力下态度行为与多数一致。"
+    },
+    {
+     "h": "从众、刻板、助长、惰化按核心变化区分",
+     "p": "从众、社会刻板、社会助长、社会惰化常被混用。从众强调在群体压力下放弃己见而与多数一致；社会刻板是对某类群体形成固定而概括的印象；社会助长强调他人在场提高效率；社会惰化强调群体中个体努力下降。做题先找题干核心变化：是态度趋同、群体印象、效率升降，还是努力减少，再对应概念。"
+    }
+   ],
+   "compare": {
+    "title": "社会心理效应判断对比",
+    "headers": [
+     "效应/概念",
+     "核心含义",
+     "判断关键词"
+    ],
+    "rows": [
+     [
+      "维持性期望效应",
+      "教师原有期望不随新信息调整",
+      "具体学生、旧期望不变、怀疑新进步"
+     ],
+     [
+      "社会助长",
+      "他人在场或共同活动使效率提高",
+      "效率提高、促进"
+     ],
+     [
+      "社会抑制",
+      "他人在场使效率下降",
+      "效率降低、抑制"
+     ],
+     [
+      "社会惰化",
+      "群体中个体努力减少、责任分散",
+      "人多反而少出力"
+     ],
+     [
+      "从众",
+      "群体压力下与多数一致",
+      "多数、压力、态度行为趋同"
+     ],
+     [
+      "社会刻板",
+      "对某类群体固定概括印象",
+      "群体、固定印象、以类概人"
+     ]
+    ]
+   },
+   "mnemonic": "旧望不改维持性，他人在场助长升；多数趋同是从众，群体固定刻板成；人多少力社会惰化。",
+   "mnemonicExplain": "维持性期望强调旧期望不调整；社会助长强调他人在场效率升；从众强调与多数趋同；刻板强调对群体固定印象；社会惰化强调群体中个体少出力。",
+   "traps": [
+    "把针对具体学生的原有期望维持误选为社会刻板效应。",
+    "把“他人在场效率提高”误选为从众效应。",
+    "混淆社会助长、社会抑制与社会惰化，忽视效率升降和努力减少的区别。",
+    "不抓题干对象与变化方向，只凭“别人、群体”等词机械选答案。"
+   ],
+   "exam": "先圈对象（具体学生/某类群体）和变化（效率升/降、态度趋同、努力减少）；维持性期望看旧期望是否调整；社会助长看效率是否提高；从众看是否受多数压力而趋同。",
+   "qids": [
+    "p3-4-47",
+    "p3-4-48"
+   ],
+   "sectionTitle": "社会化发展"
+  },
+  {
+   "id": "t-p3-5-1",
+   "sec": "p3-5",
+   "title": "幼儿游戏与小学学习主导辨析",
+   "subtitle": "抓住阶段限定词，分清游戏本质、主导活动与低段识记任务。",
+   "tags": [
+    "高频",
+    "易混",
+    "难点"
+   ],
+   "oneLine": "幼儿期游戏是主导活动，小学阶段学习是主导活动；游戏不依赖成人指令，但可有引导。",
+   "core": [
+    {
+     "h": "主导活动随年龄阶段转换",
+     "p": "主导活动是某一年龄阶段占优势、并对心理发展起决定作用的活动。幼儿期（学前期）的主导活动是游戏，儿童通过游戏发展动作、语言、想象和社会性；进入小学后，主导活动转为学习，游戏仍存在并有益，但只居辅助地位。因此，看到“小学阶段，游戏是主导活动”应判错，关键限定词是阶段。"
+    },
+    {
+     "h": "游戏本质与成人引导的边界",
+     "p": "游戏本质上是儿童自发、自愿、伴随愉悦体验的活动，不依赖成人下达指令或强制安排；成人可以观察、支持和适度引导，但“可有引导”不等于“必须由成人引导”。题干“不需要成人引导”是在说游戏成立不以成人引导为必要条件，并非禁止成人参与。把二者混同就会误判为错，这是过度推理。"
+    },
+    {
+     "h": "低段儿童识记目的性较弱",
+     "p": "小学低段儿童识记的目的性、自觉性尚在发展，往往需要教师把“背什么、复述什么、何时检查”说得具体，并通过检查督促落实。孙老师明确课文背诵或复述任务并逐个检查，直接针对的是低段儿童识记目的性较差。机械记忆较多只是该年龄段的记忆方式特点，不能解释为何必须明确任务并检查，因此应抓教师做法的直接功能。"
+    }
+   ],
+   "compare": {
+    "title": "幼儿期、小学阶段与识记任务对比",
+    "headers": [
+     "比较维度",
+     "幼儿期/游戏",
+     "小学阶段/学习"
+    ],
+    "rows": [
+     [
+      "主导活动",
+      "游戏",
+      "学习"
+     ],
+     [
+      "游戏地位",
+      "主导活动",
+      "存在且有辅助作用，但不是主导活动"
+     ],
+     [
+      "成人引导",
+      "游戏成立不以其为必要条件，成人可适度引导",
+      "教师需明确任务、检查并督促落实"
+     ],
+     [
+      "低段学习特点",
+      "以自发、愉悦的玩中学为主",
+      "识记目的性较弱，需要具体任务和检查"
+     ]
+    ]
+   },
+   "mnemonic": "幼戏小习，自发愉悦；低段识记，任务要明。",
+   "mnemonicExplain": "幼儿期游戏主导、小学学习主导；游戏自发自愿并伴随愉悦，不靠成人指令成立。小学低段识记目的性弱，教师要明确任务并检查。",
+   "traps": [
+    "把小学阶段仍有游戏作用误认为游戏是主导活动，忽略“小学阶段”这一限定词。",
+    "把“游戏不需要成人引导”过度理解为“禁止成人参与”，忽略了成人可以适度引导但不是游戏成立的必要条件。",
+    "看到低段儿童机械记忆较多就误选记忆方式，没有抓住“明确任务并检查”针对的是识记目的性较差。"
+   ],
+   "exam": "判断题先圈年龄阶段词；单选题抓教师做法的直接功能，区分“年龄特点”与“做法依据”；遇到“不需要”要判断是“非必要条件”还是“绝对禁止”，防止过度推理。",
+   "qids": [
+    "p3-5-03",
+    "p3-5-04",
+    "p3-5-07"
+   ],
+   "sectionTitle": "幼儿与青少年"
+  },
+  {
+   "id": "t-p3-5-2",
+   "sec": "p3-5",
+   "title": "小学生自我意识发展规律",
+   "subtitle": "辨清自我评价由他律到自律的方向，抓住自我描述由具体到抽象的趋势。",
+   "tags": [
+    "高频",
+    "易混",
+    "难点"
+   ],
+   "oneLine": "自我意识按“自我中心—他律—自律”发展，自我评价由外部依赖转向内部标准，不能写反。",
+   "core": [
+    {
+     "h": "自我意识发展的基本顺序",
+     "p": "儿童自我意识与自我教育能力的发展具有阶段性顺序：起初以自我为中心，难以采纳外部规范；随后进入他律，依据成人、教师或规则等外部要求评价和约束自己；最终逐渐走向自律，能把外部规范内化为自己的标准并主动调节行为。顺序可概括为“自我中心—他律—自律”，不是从他律倒退到自律，也不是相反。"
+    },
+    {
+     "h": "自我评价由他律向自律",
+     "p": "小学生自我评价总体上由他律向自律发展，即由依赖成人、教师和同伴的外部评价，逐渐转向依据自己掌握的标准进行评价。B项说“由自律向他律发展”恰好把方向写反，是高频反向干扰项。看到发展类表述，要圈出“从……向……”两端的先后：先外部约束、后内部准则，才符合由外而内的成熟方向。"
+    },
+    {
+     "h": "自我描述具体化与一致性局限",
+     "p": "小学生自我描述逐步由具体外部特征走向抽象内部特征，能用“我比较认真”“我会想一想”等心理词汇，但总体仍偏具体；他们常提姓名、年龄、性别等身份信息，也逐步关注内心品质。其自我评价稳定性与一致性仍有限，尚难始终用统一标准前后一致地评价自己，因此要同时看到进步趋势和年龄局限。"
+    }
+   ],
+   "compare": {
+    "title": "自我评价：他律与自律对比",
+    "headers": [
+     "比较点",
+     "他律评价",
+     "自律评价"
+    ],
+    "rows": [
+     [
+      "主要依据",
+      "成人、教师、规则、同伴等外部标准",
+      "自己内化的标准和内心准则"
+     ],
+     [
+      "控制方式",
+      "靠外部要求、检查与奖惩约束",
+      "靠自我要求、自我监控与调节"
+     ],
+     [
+      "发展顺序",
+      "较早出现，是必经阶段",
+      "较晚出现，由他律逐步转化"
+     ],
+     [
+      "小学生趋势",
+      "占比逐渐下降但仍存在",
+      "占比逐渐提高但尚不成熟"
+     ]
+    ]
+   },
+   "mnemonic": "中心到自律，外内要记牢；评价具体到抽象，反向表述快排掉。",
+   "mnemonicExplain": "自我发展先自我中心，再靠外部他律，最后走向内部自律；评价依据由外到内，描述由具体到抽象。凡把发展顺序或评价方向写反的选项都要排除。",
+   "traps": [
+    "否定“自我中心—他律—自律”的规律，忽视儿童由外部规范逐步内化为自我要求的过程。",
+    "多选题没有盯住“自律向他律”这一反向前后关系，误把B项选入。",
+    "多选凭总体印象全选，未逐项检查方向词；也可能把小学生的心理词汇描述能力夸大为已能始终用统一标准评价自己。"
+   ],
+   "exam": "多选题逐项圈出“从……到……”的方向词；看到“他律—自律”要确认是否符合外部标准内化；看到“具体—抽象、外部—内部”要顺着发展趋势判断，反向项立即排除。",
+   "qids": [
+    "p3-5-09",
+    "p3-5-10"
+   ],
+   "sectionTitle": "幼儿与青少年"
+  },
+  {
+   "id": "t-p3-5-3",
+   "sec": "p3-5",
+   "title": "青少年自我中心与假想观众",
+   "subtitle": "用案例行为识别假想观众，多选题只取有材料证据的直接反映。",
+   "tags": [
+    "难点",
+    "易混",
+    "高频"
+   ],
+   "oneLine": "青少年“总觉得人人都在看我”多为假想观众，答题要由材料行为落地，不把一般论述都算进去。",
+   "core": [
+    {
+     "h": "假想观众：主观以为人人关注",
+     "p": "假想观众是青少年自我中心的一种表现：他们高度关注自己，并主观地以为周围人也在持续注意、评价自己的外貌、言行和失误。即使同伴并未真正聚焦，个体也会产生“人人都在看我”的紧张与懊恼。案例中小聪觉得同学评价其一举一动，正符合这一由自我关注向外投射的认知特点，不等于客观事实真的如此。"
+    },
+    {
+     "h": "高估自身重要性与个人神话",
+     "p": "青少年自我中心并不等于道德上的自私，而是认知上高估自己的重要性与独特性：一方面容易制造假想观众，另一方面可能形成个人神话，觉得自己独一无二、别人难以理解，甚至低估风险。案例里小聪特别关注外貌穿着、把一次答题失误看得很重并闷闷不乐，反映了高估自身在他人心中的分量和假想观众。"
+    },
+    {
+     "h": "案例型多选题的证据边界",
+     "p": "此类多选题要判断哪些选项是案例直接反映。题干的关注外貌穿着、觉得同学评价一举一动、因失误整天不快，分别支持自我关注、假想观众、高估自身重要性；A、E若只是一般性正确论述，未在材料中形成直接证据，就不能因“说法本身对”而选。C若称材料无关也违背题干，正确答案只取直接对应项。多选看材料，不选泛泛真理。"
+    }
+   ],
+   "compare": {
+    "title": "假想观众、个人神话与一般自我关注",
+    "headers": [
+     "现象",
+     "核心信念",
+     "典型表现"
+    ],
+    "rows": [
+     [
+      "假想观众",
+      "“大家一直在注意、评价我”",
+      "在意外貌言行，怕出丑，一次失误就紧张"
+     ],
+     [
+      "个人神话",
+      "“我与众不同、别人不懂，危险离我远”",
+      "夸大独特性，觉得不被理解，低估风险"
+     ],
+     [
+      "一般自我关注",
+      "关注自己，但未假定众人持续围观",
+      "泛泛重视自我形象，不能直接证明假想观众"
+     ]
+    ]
+   },
+   "mnemonic": "观众是假想，注意被放大；神话说独特，风险被低估；多选验材料，泛论不硬加。",
+   "mnemonicExplain": "假想观众是把他人注意主观放大，个人神话是夸大独特性和不可伤害性。案例多选题必须用题干行为逐项配对，只有一般性正确但材料未支持的说法不能选。",
+   "traps": [
+    "把“总觉得同学在评价”误读为“人人真的在评价”，混淆主观假想与客观事实。",
+    "漏选直接对应案例的假想观众项，却把A、E等一般性论述选入，只看说法正确不看材料证据。",
+    "对看似相关但实际与题干行为无直接对应的C类选项不加排除，导致多选范围扩大。"
+   ],
+   "exam": "案例多选采用“行为—证据—选项”法：每个选项必须在题干中找到直接行为依据；区分客观事实与“总觉得”的主观认知；一般性正确但未被材料体现的论述不选。",
+   "qids": [
+    "p3-5-12"
+   ],
+   "sectionTitle": "幼儿与青少年"
+  },
+  {
+   "id": "t-p4-1-1",
+   "sec": "p4-1",
+   "title": "学习定义中的持久变化与潜能",
+   "subtitle": "抓住经验来源、相对持久与行为潜能，别把学习窄化为外显行为。",
+   "tags": [
+    "高频",
+    "易混",
+    "难点"
+   ],
+   "oneLine": "学习是经验引起的相对持久变化，既包括行为变化，也包括行为潜能、能力和心理倾向变化。",
+   "core": [
+    {
+     "h": "学习的完整定义",
+     "p": "学习是个体在特定情境下由练习或反复经验引起的比较持久的变化。这里的“变化”既包括外显可观察的行为变化，也包括行为潜能、能力、心理倾向或认知结构的变化；既可能是进步，也可能是消极变化。判断时必须同时考察经验来源、相对持久性和内在变化，不能只看外部动作是否发生改变。"
+    },
+    {
+     "h": "行为潜能不能被省略",
+     "p": "学习结果不一定立刻表现为外显行为，可能先以知识、能力、态度或行为倾向的形式储存起来，在适当时机才表现出来。例如学生听懂规则后暂时没有操作，并不等于没有学习。题干若用“因此学习结果将会以行为变化形式表现出来”等绝对说法，就把潜在变化排除在外，表述错误。"
+    },
+    {
+     "h": "可观察不是学习的必要条件",
+     "p": "学习可由经验或练习解释，但不能限定为“可观察的行为变化”。一方面，内隐的认知和潜能变化难以直接观察；另一方面，可观察的行为变化也可能来自成熟、疲劳、药物、环境改造等，不一定都是学习。把学习定义得过窄或过宽，都会造成判断错误。"
+    },
+    {
+     "h": "相对持久与经验来源",
+     "p": "由经验引起是学习的关键来源条件，成熟、先天本能、生理损伤和药物作用不属于学习。变化还要相对持久，疲劳、适应、短时情绪波动等暂时变化不能算学习。学习也不必然都是积极或正确的结果，偶然经验形成的期待、害怕或不良习惯同样可能属于学习。"
+    }
+   ],
+   "compare": {
+    "title": "学习引起的变化与非学习变化对比",
+    "headers": [
+     "比较维度",
+     "学习引起的变化",
+     "非学习引起的变化"
+    ],
+    "rows": [
+     [
+      "主要来源",
+      "练习、经验、观察或强化",
+      "成熟、本能、药物、疲劳、生理损伤等"
+     ],
+     [
+      "持续时间",
+      "比较持久、可保持",
+      "通常短暂，或随刺激消失而消失"
+     ],
+     [
+      "表现范围",
+      "外显行为、行为潜能、能力或心理倾向",
+      "即时反应、生理状态或环境改变"
+     ],
+     [
+      "典型例子",
+      "学会骑车、见贤思齐、怕井绳",
+      "含梅生津、视力下降、房屋装修"
+     ]
+    ]
+   },
+   "mnemonic": "经验引起、相对持久、内外皆变。",
+   "mnemonicExplain": "三个关键词分别排除成熟本能、短暂变化和只看外显行为的错误。",
+   "traps": [
+    "把“学习”直接等同于“行为变化”，漏掉行为潜能、能力和心理倾向。",
+    "认为学习结果一定会立即以外显行为表现出来。",
+    "把可观察的行为变化当作学习的必要条件，导致定义过窄。",
+    "忽略学习也可以是消极变化或暂时未表现的内在变化。"
+   ],
+   "exam": "判断题先找三点：是否由经验练习引起、是否相对持久、是否把潜能和倾向排除；出现“仅限可观察”“一定会表现”等绝对词，通常错误。",
+   "qids": [
+    "p4-1-02",
+    "p4-1-05",
+    "p4-1-06"
+   ],
+   "sectionTitle": "学习概述"
+  },
+  {
+   "id": "t-p4-1-2",
+   "sec": "p4-1",
+   "title": "学习现象判定的经验标准与禁区",
+   "subtitle": "用“新经验—持久变化”筛选现象，重复熟练、先天反射和环境改变均不是学习。",
+   "tags": [
+    "高频",
+    "易混",
+    "难点"
+   ],
+   "oneLine": "判断是否属于学习，看是否出现由经验引起的相对持久的新变化，而不是看动作是否反复出现。",
+   "core": [
+    {
+     "h": "三步判定法",
+     "p": "面对具体现象，可依次问三个问题：第一，变化是否来自后天经验或练习；第二，变化是否比较持久；第三，是否出现了新的行为、能力、倾向或潜能，而非仅重复原有动作。三者同时满足才是学习。若只是每天重复已经熟练的动作，通常没有体现新变化，不能仅凭频率高就判为学习。"
+    },
+    {
+     "h": "重复表现不等于新学习",
+     "p": "每天做广播体操、每天跑步等行为，若已成为熟练技能或习惯性重复，并未体现由新经验引起的相对持久变化，不能直接判为学习。学习关注的是形成过程，如从不会到会、从生疏到熟练；当技能已经自动化后，单纯重复是表现而非新的学习结果。"
+    },
+    {
+     "h": "属于学习的典型现象",
+     "p": "见贤思齐属于观察学习；吃一堑长一智属于经验总结；近朱者赤体现环境经验影响；守株待兔是偶然经验引起期待和行为变化；猴子模仿剥橘子属于模仿学习；被蛇咬后怕井绳属于条件反射式泛化；受批评后不再迟到属于经验引起的持久行为改变。这些现象都体现了经验后的新变化。"
+    },
+    {
+     "h": "不属于学习的典型现象",
+     "p": "含梅生津是先天非条件反射；鸠占鹊巢是本能；视力下降属于生理变化；装修房屋只是环境改变；孩子每天叫爸爸若只是成熟和重复习惯，未体现新经验引起的变化；每日跑步若只是重复熟练动作，也不能直接视为学习。判定时不要被“每天”“行为明显”等表面现象迷惑。"
+    }
+   ],
+   "compare": {
+    "title": "常见学习现象与非学习现象对比",
+    "headers": [
+     "现象",
+     "判定结果",
+     "核心理由"
+    ],
+    "rows": [
+     [
+      "不怕见生人、见贤思齐",
+      "属于学习",
+      "经验引起心理倾向或行为相对持久改变"
+     ],
+     [
+      "吃一堑长一智、近朱者赤",
+      "属于学习",
+      "经验总结或环境经验影响形成新变化"
+     ],
+     [
+      "守株待兔、怕井绳",
+      "属于学习",
+      "偶然经验或条件反射形成期待、泛化反应"
+     ],
+     [
+      "含梅生津、鸠占鹊巢",
+      "不属于学习",
+      "先天反射或本能，不来自后天经验"
+     ],
+     [
+      "每天跑步、熟练做广播操",
+      "一般不直接判为学习",
+      "只是重复已形成的熟练行为，未体现新变化"
+     ],
+     [
+      "视力下降、装修房屋",
+      "不属于学习",
+      "生理变化或环境改变，不是学习者经验变化"
+     ]
+    ]
+   },
+   "mnemonic": "一看经验否，二看久不久，三看有无新变化；先天本能和纯重复都排除。",
+   "mnemonicExplain": "前两句对应来源与持久性，第三句专门排除把熟练重复当作新学习的误判。",
+   "traps": [
+    "看到每天做广播体操、每天跑步就判为学习，把重复表现当成新变化。",
+    "漏选守株待兔，误以为学习结果必须正确或有效。",
+    "把含梅生津误判为学习，忽略其先天反射性质。",
+    "把成熟或重复叫爸爸、鸠占鹊巢本能、视力下降等生理现象误判为学习。",
+    "看到模仿、条件反射外显动作就排除，忽视它们都属于经验学习。"
+   ],
+   "exam": "选择、多选和判断均可用三问法；遇到“每天、熟练”先警惕重复，遇到“见、怕、想、改”再结合经验来源和持久性判断。多选要逐个举例核验。",
+   "qids": [
+    "p4-1-09",
+    "p4-1-10",
+    "p4-1-11",
+    "p4-1-12"
+   ],
+   "sectionTitle": "学习概述"
+  },
+  {
+   "id": "t-p4-1-3",
+   "sec": "p4-1",
+   "title": "动物学习演进与学生学习分类",
+   "subtitle": "高等动物后天学习作用更大，学生学习重间接经验、有目的计划并含一定被动性。",
+   "tags": [
+    "高频",
+    "易混",
+    "送分"
+   ],
+   "oneLine": "动物越高等本能越少而学习作用越大；学生学习以间接经验为主线，分为知识、技能和行为规范学习。",
+   "core": [
+    {
+     "h": "动物学习与本能的关系",
+     "p": "与低等动物相比，高等动物出生时本能反应较少，神经系统可塑性更强，学习能力更高，后天习得行为在生活中发挥更大作用。动物进化显示出本能作用相对下降、学习作用相对上升的趋势。但高等动物仍保有本能，只是其行为后天成分更大，不能用“毫无本能”理解。"
+    },
+    {
+     "h": "学生学习的主要特点",
+     "p": "学生学习是人类学习的特殊形式。其学习以间接经验为主线，主要掌握人类积累的文化知识；具有目的性、计划性和组织性；在教师指导下进行，因而具有一定程度的被动性或受动性。直接经验只起辅助作用，不能取代间接经验的主线地位；承认被动性也不等于否定学生主体性。"
+    },
+    {
+     "h": "我国对学习的三类划分",
+     "p": "我国教育心理学通常把学生的学习分为知识学习、技能学习和行为规范学习三类。知识学习侧重认知经验的掌握，技能学习侧重动作或智力操作能力的形成，行为规范学习侧重态度、品德和社会规范的内化。三者共同构成学生学习结果，不能把“解决问题”简单当作与前二者并列的第四类。"
+    },
+    {
+     "h": "完整理解学生学习的受动性",
+     "p": "学生学习不是自由自发的日常生活学习，而是在教师有目的、有计划、有组织的指导下进行。学生已有发展水平和经验相对不足，学习内容又是系统化的间接知识，因此会表现出一定的受动性、依赖性和发展性。把受动性排除在学生学习特点之外，会误解题干中关于教师指导的限定。"
+    }
+   ],
+   "compare": {
+    "title": "动物学习与学生学习比较",
+    "headers": [
+     "比较维度",
+     "动物学习",
+     "学生学习"
+    ],
+    "rows": [
+     [
+      "本能与学习比重",
+      "越低等动物本能作用越大，高等动物后天学习作用更大",
+      "后天学习为主，但也受成熟和发展水平制约"
+     ],
+     [
+      "经验来源",
+      "直接经验、试误和观察为主",
+      "以掌握间接经验为主线，直接经验协助"
+     ],
+     [
+      "目的计划组织",
+      "目的性和系统组织程度较弱",
+      "有目的、有计划、有组织"
+     ],
+     [
+      "指导与主动性",
+      "主要依靠自身活动",
+      "教师指导下进行，含一定受动性并发挥主体性"
+     ],
+     [
+      "主要内容",
+      "适应生存的动作与经验",
+      "知识、技能和行为规范学习"
+     ]
+    ]
+   },
+   "mnemonic": "高等本能少、后学多；学生间接为主线，有目的计划组织，略带被动，知技规三类。",
+   "mnemonicExplain": "前句记动物进化趋势，后句串联学生特点及知识、技能、行为规范三类。",
+   "traps": [
+    "认为高等动物本能更多，把进化趋势记反。",
+    "把直接经验说成学生学习的主线，或完全否认直接经验的辅助作用。",
+    "漏选学生学习的被动性，把教师指导下的受动特点排除。",
+    "我国学习分类漏掉行为规范学习，或把解决问题当作并列第四类。"
+   ],
+   "exam": "动物进化题抓“本能下降、学习上升”；学生特点题注意“间接经验为主线”和“一定被动性”；我国分类直接记“知、技、规”三类。",
+   "qids": [
+    "p4-1-17",
+    "p4-1-19",
+    "p4-1-59"
+   ],
+   "sectionTitle": "学习概述"
+  },
+  {
+   "id": "t-p4-1-4",
+   "sec": "p4-1",
+   "title": "加涅学习结果分类的精准辨识",
+   "subtitle": "看学习落点是情感倾向、身体操作还是符号规则运用，别被是否有动作迷惑。",
+   "tags": [
+    "高频",
+    "易混",
+    "难点"
+   ],
+   "oneLine": "态度重倾向选择，动作技能重身体操作协调，智慧技能重运用符号规则解决环境问题。",
+   "core": [
+    {
+     "h": "加涅五类学习结果框架",
+     "p": "加涅按学习结果把学习分为言语信息、智慧技能、认知策略、态度和动作技能五类。言语信息是陈述性知识，回答“知道什么”；智慧技能是运用符号、概念和规则处理环境，回答“会做什么认知操作”；认知策略调控自身学习；态度是相对稳定的行为选择倾向；动作技能是协调连贯的身体操作。"
+    },
+    {
+     "h": "态度学习与动作技能的区别",
+     "p": "学会打排球本身包含动作技能，但题干强调学会后“爱上这项运动并经常课余练习”，落点是情感喜爱和持续选择倾向，应判为态度学习。动作技能只说明能否协调完成排球动作，不能涵盖喜爱、愿意坚持和主动练习等倾向，因此不能因材料出现运动项目就选动作技能。"
+    },
+    {
+     "h": "使用设备为何是动作技能",
+     "p": "学会使用电子白板上课，核心是通过练习形成规范、协调、连贯的身体操作序列，如按键、触控、切换等，属于动作技能。智力技能侧重运用概念符号进行判断、推理和问题解决，不能替代设备操作本身的协调熟练。看到仪器、工具、器材的规范操作，通常优先考虑动作技能。"
+    },
+    {
+     "h": "约定手势为何是智慧技能",
+     "p": "儿童用拍手表示高兴欢迎、用挥手表示再见，外部虽含动作，但学习的核心是赋予动作约定意义并用符号与人交流，属于智慧技能中的符号或规则运用。动作技能强调动作本身的幅度、速度和协调熟练；若只是在训练拍手挥手的动作质量，才偏向动作技能。判断要抓学习落点而非表面动作。"
+    }
+   ],
+   "compare": {
+    "title": "态度、动作技能与智慧技能对比",
+    "headers": [
+     "类型",
+     "核心含义",
+     "典型判据与例子"
+    ],
+    "rows": [
+     [
+      "态度学习",
+      "形成相对稳定的情感、价值和行为选择倾向",
+      "爱上运动并主动坚持、愿意遵守规范；落点在愿不愿"
+     ],
+     [
+      "动作技能",
+      "形成规范、协调、连贯的身体动作序列",
+      "使用电子白板、操作仪器、打球动作本身；落点在做得熟不熟"
+     ],
+     [
+      "智慧技能",
+      "运用符号、概念和规则与环境相互作用",
+      "用手势表达约定意义、套用规则进行认知操作；落点在懂不懂符号关系"
+     ],
+     [
+      "言语信息",
+      "记住和陈述事实性知识",
+      "说出概念定义、事件名称；落点在知道什么"
+     ]
+    ]
+   },
+   "mnemonic": "态度看愿不愿，动作看熟不熟，智慧看会不会用符号规则。",
+   "mnemonicExplain": "用三个问题分别对应情感倾向、身体操作和符号认知，可快速区分易混结果。",
+   "traps": [
+    "看到排球就选动作技能，忽略“爱上并主动练习”的态度落点。",
+    "把学会操作电子白板判为智力技能，忘记动作技能强调身体操作序列。",
+    "看到拍手挥手就判动作技能，忽略其约定符号意义与交流功能。",
+    "只根据题干是否出现身体动作判断，而未分析真正习得的结果。"
+   ],
+   "exam": "先找题干最后强调的变化：是情感选择、身体操作熟练、符号规则运用还是事实陈述。出现“爱上、愿意、坚持”优先态度；出现器材操作优先动作技能；出现约定手势、符号交流优先智慧技能。",
+   "qids": [
+    "p4-1-26",
+    "p4-1-30",
+    "p4-1-31"
+   ],
+   "sectionTitle": "学习概述"
+  },
+  {
+   "id": "t-p4-1-5",
+   "sec": "p4-1",
+   "title": "加涅学习层次与规则先决条件",
+   "subtitle": "信号先于反应，S-R靠反应后强化；规则学习须以定义性概念为先决，套公式不等于问题解决。",
+   "tags": [
+    "高频",
+    "易混",
+    "难点"
+   ],
+   "oneLine": "信号学习是先接受刺激再产生反应，规则学习直接依赖定义性概念，简单套用公式仍属规则学习。",
+   "core": [
+    {
+     "h": "信号学习与刺激—反应学习",
+     "p": "信号学习属于经典条件反射式学习：特定信号先出现，随后引发个体反应，如听到下课铃就收拾书包、见铃分泌唾液。刺激—反应学习即操作性条件作用，强调个体先作出反应，反应后受到强化，从而增加该反应再次发生的概率。二者关键区别在信号与反应、反应与强化的先后关系。"
+    },
+    {
+     "h": "规则学习的直接先决条件",
+     "p": "规则学习是掌握概念之间的关系并形成原理或公式，其直接先决条件是定义性概念。学习者必须先理解相关概念的本质定义，才能把握概念间的稳定关系。知觉辨别、具体概念等属于较低层级的智慧技能，是更基础的前提，但不能直接支撑规则学习，因此不能把辨别选作规则学习的直接先决条件。"
+    },
+    {
+     "h": "规则学习与问题解决的区别",
+     "p": "学习公式G=mg后，直接把质量代入计算重力，是按已学规则进行运算，属于规则学习。问题解决则要求在陌生或新情境中综合运用多条规则、概念和策略，经过选择、组合与推理达到目标。简单套用现成公式不等于问题解决；若需自行判断条件、转换公式或综合多条规则，才可能进入问题解决层次。"
+    },
+    {
+     "h": "加涅智慧技能层级线索",
+     "p": "加涅的学习层次由低到高包括信号学习、刺激—反应学习、连锁学习、言语联想、辨别学习、概念学习、规则学习和问题解决。高层级学习以低层级技能为基础，但题目问“直接先决条件”时要找紧邻的基础：规则之前是定义性概念；问信号与S-R则抓经典条件作用与操作性条件作用的机制差异。"
+    }
+   ],
+   "compare": {
+    "title": "信号、刺激—反应、规则与问题解决对比",
+    "headers": [
+     "类型",
+     "核心机制",
+     "典型例子与误判"
+    ],
+    "rows": [
+     [
+      "信号学习",
+      "先呈现特定信号，再引发反应，属经典条件反射",
+      "听铃声收拾书包；误选刺激—反应学习"
+     ],
+     [
+      "刺激—反应学习",
+      "先有反应，反应后给予强化，属操作性条件作用",
+      "答对获表扬后更爱回答；关键在反应后强化"
+     ],
+     [
+      "规则学习",
+      "理解概念关系并按规则或公式操作",
+      "学G=mg后直接代入计算；误判为问题解决"
+     ],
+     [
+      "问题解决",
+      "综合运用多条规则处理新情境",
+      "自行建模、组合公式或选择策略解决陌生任务"
+     ]
+    ]
+   },
+   "mnemonic": "信号在前，S-R强化在后；规则先有定义概念，套公式非问题解决。",
+   "mnemonicExplain": "前半句区分两种条件作用先后关系，后半句记规则学习先决条件及与问题解决的边界。",
+   "traps": [
+    "把“铃声—收拾书包”判成刺激—反应学习，忽略信号先行的经典条件作用特征。",
+    "把知觉辨别当作规则学习的直接先决条件，混淆低阶基础与直接前提。",
+    "看到计算题就选问题解决，忽略只是直接套用已学公式的规则学习。",
+    "把反应后获得强化才能增频的操作性学习与信号引发反应混为一谈。"
+   ],
+   "exam": "看到“听到某信号就……”优先信号学习；看到“行为后受强化而增加”才是S-R；问规则先决条件锁定定义性概念；判断规则还是问题解决，看是否只需直接套用一条现成规则。",
+   "qids": [
+    "p4-1-34",
+    "p4-1-42",
+    "p4-1-47"
+   ],
+   "sectionTitle": "学习概述"
+  },
+  {
+   "id": "t-p4-1-6",
+   "sec": "p4-1",
+   "title": "奥苏贝尔二维分类的交叉判定",
+   "subtitle": "接受与发现看知识呈现方式，机械与意义看新旧联系，两维独立并交叉组合。",
+   "tags": [
+    "高频",
+    "易混",
+    "难点"
+   ],
+   "oneLine": "接受或发现回答知识怎样获得，机械或有意义回答新旧知识是否建立实质非人为联系，二者可交叉。",
+   "core": [
+    {
+     "h": "两个彼此独立的分类维度",
+     "p": "奥苏贝尔从两个互不依赖、彼此独立的维度划分学习：一是接受学习与发现学习，看学习内容是由教师直接呈现，还是由学生自主尝试、探索获得；二是机械学习与有意义学习，看新旧知识之间能否建立实质性、非人为的联系。两维可交叉，不能简单认为接受必机械、发现必意义。"
+    },
+    {
+     "h": "四类交叉的典型理解",
+     "p": "机械接受如死记乘法口诀但未理解关系；有意义的接受如听系统讲解并将新知识与原有认知结构联系；机械发现如盲目试误只记住结果而未建立实质联系；有意义发现如围绕现实问题探索并理解概念关系。还有教师指导下的发现学习，学生不是完全独立发现，而是在启发、提示和问题情境中主动建构。"
+    },
+    {
+     "h": "听教师精心设计的教学",
+     "p": "“听教师教”不能一律等同机械接受。若教师精心创设问题情境、引导学生主动比较和联系旧知，学生既可能在教师引导下经历发现过程，又能形成有意义理解。因此该教学可以既属于有意义学习，又含有指导的发现学习。关键看学生是否主动建立新旧知识联系，以及结论是否完全由教师直接给出。"
+    },
+    {
+     "h": "运用公式解题的交叉判定",
+     "p": "运用公式解题时，若学生并非直接接受现成答案，而是在教师指导下尝试、操作并自行求通，过程偏有指导的发现；若只是记住公式符号、未理解量与量之间的实质关系而机械套用，则属于机械学习，合称有指导的发现式机械学习。不能把“发现”自动判为有意义，也不能把解题一概判为接受学习。"
+    }
+   ],
+   "compare": {
+    "title": "奥苏贝尔两维度交叉判定表",
+    "headers": [
+     "判定维度",
+     "一端特征",
+     "另一端特征"
+    ],
+    "rows": [
+     [
+      "内容呈现：接受—发现",
+      "接受学习：结论或知识主要由教师直接呈现",
+      "发现学习：学生尝试探索、自行求得结论；可有教师指导"
+     ],
+     [
+      "联系性质：机械—意义",
+      "机械学习：新旧知识缺少实质联系，靠字面记忆或盲目试误",
+      "有意义学习：新旧知识建立实质性、非人为联系"
+     ],
+     [
+      "机械接受",
+      "现成呈现且死记硬背",
+      "如未理解地背乘法口诀"
+     ],
+     [
+      "有意义接受",
+      "现成呈现但主动联系旧知",
+      "如听讲解后理解概念体系"
+     ],
+     [
+      "机械发现",
+      "自行尝试但未理解关系",
+      "如盲目试误只记住答案"
+     ],
+     [
+      "有意义发现",
+      "自行探索并建立实质联系",
+      "如围绕现实问题理解概念关系"
+     ]
+    ]
+   },
+   "mnemonic": "接受发现看谁给，机械意义看联系；两维交叉，听讲未必机械，发现未必意义。",
+   "mnemonicExplain": "前两句锁定分类标准，后两句提醒避免把教学形式与学习性质简单等同。",
+   "traps": [
+    "把接受学习等同于机械学习，认为只要听教师讲就没有意义或发现成分。",
+    "把发现学习等同于有意义学习，忽略盲目试误也可属于机械发现。",
+    "把乘法口诀一律判为有意义接受，忽略未理解关系时只是机械接受。",
+    "把论文写作说成机械发现，混淆复杂问题解决中的意义建构。",
+    "把公式解题直接判为有意义接受或问题解决，忽略指导程度和是否理解关系。"
+   ],
+   "exam": "先分别问两句：结论是教师直接给的还是学生尝试求得的；新旧知识有无实质联系。再把两个答案交叉组合。遇到“听讲、套公式”不要凭表面形式定性，要看主动建构和理解程度。",
+   "qids": [
+    "p4-1-54",
+    "p4-1-56",
+    "p4-1-58"
+   ],
+   "sectionTitle": "学习概述"
+  },
+  {
+   "id": "t-p4-2-1",
+   "sec": "p4-2",
+   "title": "桑代克试误说与三大学习律",
+   "subtitle": "抓住准备状态、重复应用与满意结果三条判据，分清三大学习律。",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "准备律看准备受阻，练习律看应用与失用，效果律看满意或烦恼的结果。",
+   "core": [
+    {
+     "h": "试误说与联结形成",
+     "p": "桑代克用猫开迷笼实验说明，学习不是突然顿悟，而是盲目尝试、逐步排除错误并形成情境与反应的联结。试误学习受准备律、练习律和效果律共同支配。判断三律须看联结形成前后不同条件：学习前有无准备、学习中是否重复应用、反应后结果是否令人满意。"
+    },
+    {
+     "h": "准备律：计划受阻也会烦恼",
+     "p": "准备律指有机体对某活动已有准备时，实施活动会产生满足，阻止实施则产生烦恼；尚无准备而被迫行动也会烦恼。小辰已计划放学踢球，因下雨无法进行而低落，属于准备受阻，不是反应后的强化效果。判断关键是“想做或准备做的活动被中断”。"
+    },
+    {
+     "h": "练习律：应用律与失用律",
+     "p": "练习律指S—R联结因重复、应用而增强，因长期不用而减弱，包括应用律与失用律。题干出现“强调联结的应用”“反复练习使反应牢固”“长期不用则退化”等线索时应选练习律。它强调练习和使用的频率，不等同于反应结果是否令人满意。"
+    },
+    {
+     "h": "效果律及其后继演化",
+     "p": "效果律指反应后伴随满意结果会加强联结，伴随烦恼结果会削弱联结。它后来逐步发展为强化理论；练习律强调联结因应用而增强、因不用而减弱，并非强化理论。桑代克试误与斯金纳操作都关注行为结果对反应的调节，同属操作性条件作用传统，不能因理论名称不同而误判。"
+    }
+   ],
+   "compare": {
+    "title": "桑代克三大学习律快速辨别",
+    "headers": [
+     "学习律",
+     "核心条件",
+     "题眼与典型现象"
+    ],
+    "rows": [
+     [
+      "准备律",
+      "学习前有无准备状态",
+      "想学却被阻止、被迫学习而烦恼"
+     ],
+     [
+      "练习律",
+      "联结是否重复应用",
+      "熟能生巧、常用牢固、失用退化"
+     ],
+     [
+      "效果律",
+      "反应后的满意或烦恼结果",
+      "做对受奖更愿做、受挫后反应减弱"
+     ]
+    ]
+   },
+   "mnemonic": "准备受阻会烦恼，练习靠用不用衰，效果满意联结牢。",
+   "mnemonicExplain": "先看活动前准备是否满足，再看联结是否反复应用，最后看反应后的结果性质。",
+   "traps": [
+    "把计划落空产生的低落误当效果律；效果律必须看反应之后的结果。",
+    "见到“联结的应用”仍选效果律；练习律才直接强调应用与失用。",
+    "把效果律与练习律的后继演化说反；发展为强化理论的是效果律。",
+    "误以为桑代克不属于操作性传统；试误学习同样受行为结果调节。"
+   ],
+   "exam": "单选题优先抓关键词：“准备受阻、想学不能”选准备律；“反复应用、失用退化”选练习律；“满意或烦恼的结果”选效果律。判断题注意两律后继演化不可颠倒。",
+   "qids": [
+    "p4-2-06",
+    "p4-2-07",
+    "p4-2-14",
+    "p4-2-29"
+   ],
+   "sectionTitle": "行为主义"
+  },
+  {
+   "id": "t-p4-2-2",
+   "sec": "p4-2",
+   "title": "巴甫洛夫经典条件作用规律",
+   "subtitle": "掌握中性刺激的配对顺序、信号系统、泛化分化与高级条件作用。",
+   "tags": [
+    "高频",
+    "易混",
+    "难点"
+   ],
+   "oneLine": "中性刺激先于或同时与无条件刺激配对而获得信号意义，再发生泛化、分化与高级条件作用。",
+   "core": [
+    {
+     "h": "条件反射建立与呈现顺序",
+     "p": "建立条件反射时，中性刺激应先于或同时与无条件刺激呈现，并重复配对，使中性刺激获得信号意义，能单独引发条件反应。若先呈现无条件刺激、后呈现中性刺激，不利于联结建立。审题时要特别留意“做法错误”及刺激先后，不能把正确顺序误判为错误。"
+    },
+    {
+     "h": "第一信号系统与第二信号系统",
+     "p": "第一信号系统由具体物理刺激引起，如铃声、灯光、具体物体形象，动物也可具有；第二信号系统由语词、文字、符号等引起，如“禽流感”“谈虎色变”。见风流泪、膝跳反射等属于无条件反射，不属于条件作用。判断时先看刺激是具体信号还是语词符号。"
+    },
+    {
+     "h": "获得、消退、泛化与分化",
+     "p": "获得是条件反应初步建立；泛化是对相似刺激作出相同反应；分化则是通过选择性强化，只对受强化的特定刺激反应，对未受强化或受惩罚的相似刺激不再反应。海狮正确推牌时得到投喂抚摸、错误时无反馈，正是“只强化正确反应”的分化，不应误判为获得。"
+    },
+    {
+     "h": "高级条件作用",
+     "p": "高级条件作用是用已经具有信号意义的条件刺激再与新的中性刺激配对，使新刺激也获得条件意义。测验失败先与批评结合产生焦虑，随后考场、宣布考试等新线索又与已有焦虑信号结合，形成新的条件反应。它不是相似刺激间的泛化，而是条件刺激的层级性再配对。"
+    },
+    {
+     "h": "恐惧习得与行为主义解释",
+     "p": "利利被藏在草垛里的黑狗咬伤后，草垛与疼痛、惊吓体验反复结合，形成后天习得的刺激—反应联结，因而怕草垛并绕开。行为主义强调环境中的刺激配对和恐惧条件作用，生理唤醒只是反应成分，不能据此把绕道行为只归因于生理唤醒本身。"
+    }
+   ],
+   "compare": {
+    "title": "泛化、分化与高级条件作用对比",
+    "headers": [
+     "项目",
+     "含义",
+     "判断线索"
+    ],
+    "rows": [
+     [
+      "刺激泛化",
+      "对与原条件刺激相似的刺激也作相同反应",
+      "相似铃声都引起反应"
+     ],
+     [
+      "刺激分化",
+      "只对受强化的特定刺激反应，区别相似刺激",
+      "只强化正确牌、错误牌不强化"
+     ],
+     [
+      "高级条件作用",
+      "以已有条件刺激再与新的中性刺激配对",
+      "旧线索再充当信号，建立新一层条件反应"
+     ]
+    ]
+   },
+   "mnemonic": "中性在前强化配对，具体一信号语词二信号；相似会泛化，只强正确是分化，旧信号再配对成高级。",
+   "mnemonicExplain": "先记建立顺序，再分信号系统，最后按相似、选择强化和层级配对区分三种规律。",
+   "traps": [
+    "把“禽流感”等语词当成第一信号；语词、文字符号属于第二信号系统。",
+    "把见风流泪当成条件反射；它属于无条件反射。",
+    "看到正确反应得到强化就选获得；只强化正确、区分错误是刺激分化。",
+    "把考前多层焦虑线索误判为泛化；新线索再与已有信号配对是高级条件作用。",
+    "未审清“错误做法”，把“中性刺激在前”的正确配对顺序当成错误。"
+   ],
+   "exam": "单选题先判断刺激性质：具体声音、灯光选第一信号，语词文字选第二信号，先天反射排除；再按“相似反应、选择性强化、旧信号再配对”分别对应泛化、分化和高级条件作用。建立条件反射题要注意刺激先后与设问正误。",
+   "qids": [
+    "p4-2-19",
+    "p4-2-21",
+    "p4-2-23",
+    "p4-2-25",
+    "p4-2-26"
+   ],
+   "sectionTitle": "行为主义"
+  },
+  {
+   "id": "t-p4-2-3",
+   "sec": "p4-2",
+   "title": "斯金纳操作性条件作用观",
+   "subtitle": "理解行为后果调节反应概率，并分清学生观与程序教学的理论基础。",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "操作性条件作用以行为结果调节反应概率，程序教学是其强化理论的教学化应用。",
+   "core": [
+    {
+     "h": "操作性条件作用的基本性质",
+     "p": "斯金纳认为有机体先作出操作行为，随后由行为结果决定该行为再次发生的概率。正强化、负强化增加行为，惩罚和消退减少行为。桑代克的试误学习与斯金纳箱实验都强调行为后果对反应的调节，从性质上可同归操作性或工具性条件作用传统，不能把桑代克排除在外。"
+    },
+    {
+     "h": "斯金纳的学生观与教师作用",
+     "p": "按本章题设，斯金纳理论把学习看作刺激—反应—结果联结的形成，强调教师安排外部强化与塑造程序，学生主要处于接受外部塑造和强化的地位，因而是相对被动的信息接受者。不要把建构主义关于学生主动建构知识的主张套到斯金纳身上，否则会误判判断题。"
+    },
+    {
+     "h": "程序教学及理论基础",
+     "p": "程序教学由斯金纳提出，理论基础是操作性条件反射和行为主义强化理论。它强调小步子、自定步调、主动反应、及时反馈和低错误率，通过连续强化逐步塑造复杂行为。认知结构学习理论是布鲁纳的主张，不能把程序教学的理论基础误记为认知结构理论。"
+    }
+   ],
+   "compare": {
+    "title": "行为主义三类教学范式对比",
+    "headers": [
+     "范式",
+     "学习实质",
+     "课堂关键词"
+    ],
+    "rows": [
+     [
+      "经典条件作用",
+      "中性刺激经配对获得信号意义",
+      "情绪联结、恐惧反应、分化"
+     ],
+     [
+      "操作性条件作用",
+      "行为后果调节反应概率",
+      "强化、惩罚、消退、塑造"
+     ],
+     [
+      "程序教学",
+      "以小步子和即时反馈连续强化反应",
+      "小步子、自定步调、及时强化"
+     ]
+    ]
+   },
+   "mnemonic": "斯氏重操作，反应看后果；桑代克试误也属操作；程序小步即时反馈，根基不是认知结构。",
+   "mnemonicExplain": "把握操作性条件作用的结果调节本质，再记程序教学的五项特征及斯金纳来源，避免与布鲁纳混淆。",
+   "traps": [
+    "误判桑代克与斯金纳不属于操作性传统；二者都强调行为结果调节反应。",
+    "把程序教学的理论基础误记为认知结构理论；布鲁纳才突出认知结构。",
+    "把斯金纳学生观套成建构主义的主动建构，忽略外部强化塑造和接受性。"
+   ],
+   "exam": "单选题见“小步子、及时反馈、自定步调”即联斯金纳程序教学；判断题看到“桑代克与斯金纳均属操作性条件反射”应判对；学生观题要站回行为主义的外部塑造立场。",
+   "qids": [
+    "p4-2-29",
+    "p4-2-39",
+    "p4-2-50"
+   ],
+   "sectionTitle": "行为主义"
+  },
+  {
+   "id": "t-p4-2-4",
+   "sec": "p4-2",
+   "title": "强化惩罚与逃避回避判定",
+   "subtitle": "先看行为频率增减，再看刺激给予或撤销，最后区分逃避与回避。",
+   "tags": [
+    "高频",
+    "易混",
+    "难点"
+   ],
+   "oneLine": "给喜好或撤厌恶使行为增加是强化，给厌恶或撤喜好使行为减少是惩罚；刺激已到再躲是逃避，预警先躲是回避。",
+   "core": [
+    {
+     "h": "强化与惩罚的四格判定",
+     "p": "判断不能只看刺激表面好坏，而要先看行为频率变化，再看刺激是给予还是撤销。给予喜好刺激使行为增加是正强化；撤销厌恶刺激使行为增加是负强化；给予厌恶刺激使行为减少是正惩罚；撤销喜好刺激使行为减少是负惩罚。无强化使行为减少则为消退，不能与惩罚混同。"
+    },
+    {
+     "h": "按功能识别惩罚",
+     "p": "教师当众表扬通常可能是正强化，但对小刚而言却造成耻辱，并导致其画画行为减少，因此从功能上看该表扬成了厌恶刺激，产生惩罚效果。判断强化或惩罚必须结合个体体验与后续行为频率，不能只看“表扬”字面，也不能因刺激名称积极就忽略实际功能。"
+    },
+    {
+     "h": "负强化的典型表现",
+     "p": "学生收好书本后教授停止授课，学生因此更早、更频繁地提前收书。这里停止授课是撤除了学生不喜欢的上课情境，属于撤除厌恶刺激，使收书行为增加，所以是负强化。它不是因为学生“获得”了某种奖励，也不是惩罚，关键看厌恶刺激被撤销与行为频率上升。"
+    },
+    {
+     "h": "逃避与回避的区分",
+     "p": "逃避条件作用是厌恶刺激已经出现后，个体作出反应以脱离或终止刺激；回避条件作用是在预警信号出现时提前反应，防止厌恶刺激真正到来。小东预先不敢上街避开生人、小西听到汽车喇叭声就提前躲避，都在厌恶刺激实际出现前行动，均属于回避而非逃避。"
+    },
+    {
+     "h": "强化惩罚的教育运用",
+     "p": "普雷马克原理用高频活动强化低频活动，属于正强化；负强化增加行为、负惩罚减少行为，方向要分清；消退是撤销或停止强化使行为减少；过度惩罚易导致对抗和厌恶泛化。惩罚应配合替代行为的强化，遵循行为矫正原则，不能认为越严厉越有效。"
+    }
+   ],
+   "compare": {
+    "title": "正负强化与正负惩罚四格表",
+    "headers": [
+     "行为结果",
+     "给予刺激",
+     "撤销刺激"
+    ],
+    "rows": [
+     [
+      "行为频率增加",
+      "正强化：给予喜好刺激",
+      "负强化：撤销厌恶刺激"
+     ],
+     [
+      "行为频率减少",
+      "正惩罚：给予厌恶刺激",
+      "负惩罚：撤销喜好刺激"
+     ],
+     [
+      "停止维持强化",
+      "消退：不再给予原先强化物",
+      "消退不是单纯撤销某个刺激的二分法"
+     ]
+    ]
+   },
+   "mnemonic": "给好的撤坏的增行为，给坏的撤好的减行为；已出现再脱身叫逃避，见预警先躲开叫回避。",
+   "mnemonicExplain": "先锁定行为究竟增加还是减少，再锁定刺激是加上还是拿掉；逃避与回避用厌恶刺激是否真正出现来区分。",
+   "traps": [
+    "只看表扬字面就判强化；若个体羞耻难受且行为减少，功能上是惩罚。",
+    "把停止授课看成外部奖励而漏判负强化；撤除厌恶使收书行为增加。",
+    "把预先不上街、闻喇叭先躲避判为逃避；两者都发生在厌恶刺激真正出现前，属回避。",
+    "认为惩罚越重越有效；过度惩罚易产生对抗和泛化，需配合替代行为强化。"
+   ],
+   "exam": "做强化题按两步走：第一步看行为增加还是减少，第二步看给予了什么或撤销了什么。做逃避回避题先找厌恶刺激是否已经出现；“预先、提前、预警”多为回避，“已经出现再离开”为逃避。多选题不要漏掉惩罚的负强化原则和替代行为训练。",
+   "qids": [
+    "p4-2-35",
+    "p4-2-38",
+    "p4-2-41",
+    "p4-2-45"
+   ],
+   "sectionTitle": "行为主义"
+  },
+  {
+   "id": "t-p4-2-5",
+   "sec": "p4-2",
+   "title": "班杜拉社会观察学习理论",
+   "subtitle": "抓住观察学习四过程、强化类型及引发效应与去抑制的区别。",
+   "tags": [
+    "高频",
+    "易混",
+    "难点"
+   ],
+   "oneLine": "观察学习经历注意、保持、动作再现和动机过程，是否表现主要受直接、替代与自我强化调节。",
+   "core": [
+    {
+     "h": "观察学习与身教示范",
+     "p": "班杜拉认为人不一定经过直接强化才能学习，可通过观察榜样的行为及其后果习得行为。“言传不如身教”强调成人示范和儿童观察模仿，最能由社会学习理论解释。联结学习理论主要强调刺激—反应联结，不能充分说明榜样的示范和替代强化作用。"
+    },
+    {
+     "h": "观察学习的四个过程",
+     "p": "观察学习包括注意、保持、动作再现和动机四个过程。注意是对榜样关键特征的知觉与抽取；保持是把示范信息编码储存；动作再现是把符号转化为动作并修正；动机过程又称强化与自我调节过程，包括直接强化、替代强化和自我强化，决定已习得行为是否真正表现，并贯穿观察学习。"
+    },
+    {
+     "h": "知道却不做的动机分析",
+     "p": "李明看到张红帮助老师擦黑板，说明注意过程已经发生；但李明日后不一定这样做，因为他没有看到老师表扬张红，缺少替代强化的预期。这里卡住的是动机过程，而不是有没有看见榜样。看到、记住与会做是一回事，是否愿意表现还取决于行为可能带来的结果。"
+    },
+    {
+     "h": "引发效应与去抑制",
+     "p": "引发效应是榜样行为唤出观察者已经习得、原先未表现的相似行为。学生本来知道答案却不愿回答，老师肯定一个回答了虽不完美的内向同学后，其他学生陆续回答，属于引发效应。去抑制是原先因害怕惩罚或消极后果受抑的行为，在榜样成功示范后恢复表现，二者侧重点不同。"
+    },
+    {
+     "h": "直接、替代与自我强化",
+     "p": "直接强化是行为者本人直接获得外部奖惩；替代强化是看到榜样的行为及其结果而受到强化；自我强化是个体依据自己设定的标准评价行为，达到标准后给予自己奖赏。小宇达到自定期望后看电影犒劳自己，标准与奖赏均由自己安排，属于自我强化，不是他人给予的直接强化。"
+    }
+   ],
+   "compare": {
+    "title": "班杜拉观察学习四过程对比",
+    "headers": [
+     "过程",
+     "主要任务",
+     "错题判断线索"
+    ],
+    "rows": [
+     [
+      "注意过程",
+      "观察并抽取榜样的关键特征",
+      "是否看到或关注了示范"
+     ],
+     [
+      "保持过程",
+      "以表象和言语编码储存示范信息",
+      "看过之后能否记住"
+     ],
+     [
+      "动作再现过程",
+      "把符号转化为行为并不断修正",
+      "已经会做但动作是否准确"
+     ],
+     [
+      "动机过程",
+      "由直接、替代和自我强化决定是否表现",
+      "已会且能再现却不表现，缺强化预期"
+     ]
+    ]
+   },
+   "mnemonic": "注意保持再现动机，动机就是强化调节；会而不做卡动机，原有受抑去抑制，榜样唤出是引发，自定标准自己奖。",
+   "mnemonicExplain": "先用“注、保、再、动”记四过程，再以行为是否表现、是否受抑、是自己奖励还是外部奖励来定位错题。",
+   "traps": [
+    "把“知道却不做”判为注意过程；注意解决是否看到，做不做主要卡在动机过程。",
+    "混淆引发效应与去抑制；因害怕受抑后恢复是去抑制，唤出原有未表现行为是引发。",
+    "把达标后自己安排看电影判为直接强化；标准与奖赏都由自己设定是自我强化。",
+    "把强化与自我调节过程记成保持过程；它对应的其实是动机过程。"
+   ],
+   "exam": "判断题先问“看见了吗、记住了吗、会做吗、愿意做吗”。愿意做对应动机过程，关键词是替代强化、直接强化、自我强化。效应题中，受到消极后果抑制后敢做选去抑制；榜样带动原本会做却未做的行为选引发效应。",
+   "qids": [
+    "p4-2-60",
+    "p4-2-67",
+    "p4-2-70",
+    "p4-2-71",
+    "p4-2-75"
+   ],
+   "sectionTitle": "行为主义"
+  },
+  {
+   "id": "t-p4-2-6",
+   "sec": "p4-2",
+   "title": "行为主义学习理论综合应用",
+   "subtitle": "用核心机制区分经典条件作用、操作性条件作用与社会学习理论。",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "情绪配对找经典条件作用，行为后果找操作性条件作用，榜样观察与替代强化找社会学习理论。",
+   "core": [
+    {
+     "h": "经典条件作用的课堂应用",
+     "p": "经典条件作用主要解释情绪、恐惧和偏好等联结的习得。测验失败若反复与批评、羞辱配对，就可能使考试情境本身成为焦虑信号；害怕某学科也可能源于负面情绪的条件化。教学中应减少学习情境与批评、羞辱的配对，增加成功和接纳体验，防止焦虑信号泛化。"
+    },
+    {
+     "h": "操作性条件作用的课堂应用",
+     "p": "操作性条件作用强调安排行为后果来塑造行为。教师要用正强化培养目标行为，用消退减少无强化支持的干扰行为，慎用惩罚并配合替代行为训练。表扬是否强化要看学生体验与行为是否增加；停止厌烦活动可能是负强化；提前躲避预警信号属于回避，不能只按刺激表面性质判断。"
+    },
+    {
+     "h": "社会学习理论的课堂应用",
+     "p": "社会学习理论要求教师重视榜样示范和替代强化。教师身教、同伴示范及对示范者的肯定，都能引发学生已习得但未表现的行为；但示范能否转化为行动还取决于注意、保持、动作再现和动机过程。达到目标后依据自定标准奖励自己属于自我强化，可促进自我调节。"
+    },
+    {
+     "h": "行为主义与建构主义的界限",
+     "p": "行为主义总体强调外部刺激、强化、惩罚和联结，斯金纳尤其重视环境安排与行为塑造，其学生观在本章题设中偏于接受外部塑造；建构主义则强调学习者主动建构意义。程序教学虽要求学习者主动作答，但其理论基础仍是操作性条件作用和强化理论，不等于认知结构学习理论。"
+    }
+   ],
+   "compare": {
+    "title": "三大理论在课堂中的判别",
+    "headers": [
+     "理论",
+     "核心机制",
+     "课堂应用与题眼"
+    ],
+    "rows": [
+     [
+      "经典条件作用",
+      "中性刺激与无条件刺激配对形成信号联结",
+      "情绪条件化、恐惧、考试焦虑、刺激分化"
+     ],
+     [
+      "操作性条件作用",
+      "行为结果调节反应概率",
+      "强化、惩罚、消退、逃避或回避、程序教学"
+     ],
+     [
+      "社会学习理论",
+      "观察榜样及其后果进行替代学习",
+      "身教示范、替代强化、观察学习四过程、自我强化"
+     ]
+    ]
+   },
+   "mnemonic": "情绪配对找经典，行为后果找操作，榜样观察找班杜拉；表扬看功能，停课看撤销，身教看替代。",
+   "mnemonicExplain": "先按学习发生的核心机制选理论，再用行为频率和刺激呈现方式判断强化惩罚，最后用观察学习过程定位表现问题。",
+   "traps": [
+    "把所有学习都归为刺激—反应联结，忽略班杜拉的观察模仿；“身教”题首排社会学习理论。",
+    "只按刺激表面性质判断强化或惩罚，不查看行为频率变化和学生实际体验。",
+    "把斯金纳的外部塑造学生观与建构主义的主动建构观混同。",
+    "把程序教学归到认知结构学习理论；其根基是行为主义强化。"
+   ],
+   "exam": "综合题先识别理论机制：刺激配对和情绪联结属经典条件作用；后果增减行为属操作性条件作用；榜样与替代强化属社会学习理论。再结合“行为是否增加、厌恶刺激是否已出现、是否看到示范及是否预期强化”逐项判断。",
+   "qids": [
+    "p4-2-21",
+    "p4-2-25",
+    "p4-2-29",
+    "p4-2-39",
+    "p4-2-45",
+    "p4-2-50",
+    "p4-2-60",
+    "p4-2-75"
+   ],
+   "sectionTitle": "行为主义"
+  },
+  {
+   "id": "t-p4-3-1",
+   "sec": "p4-3",
+   "title": "布鲁纳学科结构与教学原则",
+   "subtitle": "从学科结构四要素到序列原则与发现教学",
+   "tags": [
+    "高频",
+    "易混",
+    "难点"
+   ],
+   "oneLine": "布鲁纳以学科基本结构为核心，倡导发现学习并遵循动机、结构、序列、强化四原则。",
+   "core": [
+    {
+     "h": "学科基本结构的四要素",
+     "p": "布鲁纳所说的学科基本结构，不是零散知识点，而是学科的基本概念、基本原理、基本态度和基本方法。学习的目的在于通过发现学习把这些结构转化为学生头脑中的认知结构。判断题常把“基本程序”混入其中，它并不是并列要素；多选题要完整选出概念、原理、态度、方法四项。"
+    },
+    {
+     "h": "教学四原则与序列原则",
+     "p": "布鲁纳提出动机原则、结构原则、序列原则和强化原则。动机原则强调好奇、胜任、互惠等内在动机；结构原则强调用合适方式呈现学科结构；序列原则要求按学生认知发展水平由易到难组织内容，并可依据反馈及时调整顺序；强化原则强调及时反馈。题干若说教师因效果不佳而改教学顺序，应选序列原则而非结构原则。"
+    },
+    {
+     "h": "三种表征方式",
+     "p": "布鲁纳把知识表征分为动作表征、映象表征和符号表征。动作表征通过动作操作把握事物，约对应幼儿阶段；映象表征借助图像、表象，约对应学龄初期；符号表征借助语言、符号和概念，约对应学龄中后期。小学高年级学生已具备借助语言符号进行抽象理解的能力，最佳呈现形式应优先选符号表征，不能停留在图像水平。"
+    },
+    {
+     "h": "发现法特征与理论取向",
+     "p": "发现法主张学生在教师提供的情境中主动探索、自己尝试，而不是由教师直接告知结论。“不指示如何做、自己试着做、采用跃进或捷径边做边想”体现直觉思维，不是内在动机。布鲁纳教学理论重视学科内容的学术结构、直觉思维和学生主动探究；教师主导、情意发展并非其核心主张。"
+    }
+   ],
+   "compare": {
+    "title": "布鲁纳教学四原则辨析",
+    "headers": [
+     "原则",
+     "核心含义",
+     "题干识别词"
+    ],
+    "rows": [
+     [
+      "动机原则",
+      "激发内在学习动机",
+      "好奇、胜任、互惠、兴趣"
+     ],
+     [
+      "结构原则",
+      "以适当方式呈现学科基本结构",
+      "学科概念原理、知识框架"
+     ],
+     [
+      "序列原则",
+      "按认知发展安排并及时调整教学顺序",
+      "由易到难、修正顺序"
+     ],
+     [
+      "强化原则",
+      "通过反馈强化学习结果",
+      "及时反馈、矫正、结果知晓"
+     ]
+    ]
+   },
+   "mnemonic": "概念原理态度法，动机结构序强化；动作图像到符号，跃进捷径重直觉。",
+   "mnemonicExplain": "前句记学科结构四要素与教学四原则，后句记三种表征和发现法中的直觉思维。",
+   "traps": [
+    "学科基本结构漏选基本态度和基本方法，误把基本程序当成并列要素。",
+    "把教师调整教学顺序误判为结构原则，忽略了动作对象是“顺序”。",
+    "小学高年级误选图像表征；看到自己尝试就误选内在动机，忽视跃进与捷径指向直觉思维。"
+   ],
+   "exam": "见到布鲁纳先定位关键词：学科结构对应概念、原理、态度、方法；调整顺序对应序列原则；高年级对应符号表征；跃进捷径对应直觉思维。多选题按四要素逐项核对，防止漏选。",
+   "qids": [
+    "p4-3-15",
+    "p4-3-17",
+    "p4-3-19",
+    "p4-3-25",
+    "p4-3-28"
+   ],
+   "sectionTitle": "认知主义"
+  },
+  {
+   "id": "t-p4-3-2",
+   "sec": "p4-3",
+   "title": "布鲁纳学习过程与同化机制",
+   "subtitle": "获得、转化、评价与同化顺应的边界",
+   "tags": [
+    "高频",
+    "易混",
+    "难点"
+   ],
+   "oneLine": "学习不只是获得信息，更要在新旧联系中转化并超越给定信息；同化纳新不改图式，顺应才改组图式。",
+   "core": [
+    {
+     "h": "学习过程三环节",
+     "p": "布鲁纳把学生学习过程概括为获得、转化和评价。获得是获取新信息；转化是对获得的信息进行编码、改造和重组，使它在已有知识结构中产生新意义；评价是检验信息加工是否恰当、是否有效。题目中“超越给定信息”不是简单拿到信息，而是改造重组信息，因此对应转化，不能误选获得。"
+    },
+    {
+     "h": "同化的心理机制",
+     "p": "同化是指新信息与原有认知经验建立逻辑联系后，被纳入已有认知结构，并利用相关背景知识进行推理、预期，从而产生超越给定信息的新理解。题干看到新信息与旧经验建立联系、借背景知识推理预期时，应选同化；只有当旧图式不能解释新信息、必须改变原有结构时才是顺应。"
+    },
+    {
+     "h": "同化、顺应与平衡",
+     "p": "皮亚杰用同化、顺应和平衡解释认知建构。同化是量变，利用既有图式吸收新信息；顺应是质变，调整或改组旧图式以适应环境要求；平衡是个体在同化与顺应之间不断调节，达到新的认知稳定。做题要抓原有图式是否发生变化：不变而吸收为同化，改变图式才是顺应。"
+    },
+    {
+     "h": "生活现象导入不等于发现",
+     "p": "教师先呈现与新知相关的生活现象或先行引导材料，再讲解化学反应原理，目的是给新知识提供固定点，使学生把新知识纳入已有经验，属于奥苏贝尔认知同化取向。发现学习强调学生自主探究并亲自获得结论；教师先给材料再由教师讲解，不能仅因出现生活现象就判为发现学习。"
+    }
+   ],
+   "compare": {
+    "title": "同化、顺应与学习三过程对比",
+    "headers": [
+     "概念或环节",
+     "关键动作",
+     "典型识别"
+    ],
+    "rows": [
+     [
+      "同化",
+      "纳新入旧，原有图式基本不变",
+      "新旧建立逻辑联系，借旧知推理预期"
+     ],
+     [
+      "顺应",
+      "改组旧图式，以适应新信息",
+      "旧知不够用，必须改变原有理解"
+     ],
+     [
+      "获得",
+      "获取新信息",
+      "首次接触材料、感知与编码"
+     ],
+     [
+      "转化",
+      "改造重组信息并超越给定信息",
+      "举一反三、重组已有知识"
+     ],
+     [
+      "评价",
+      "检验信息加工是否恰当有效",
+      "检查、反馈、判断加工效果"
+     ]
+    ]
+   },
+   "mnemonic": "获转评三步走，同纳顺改平衡调；超越给定是转化，借旧推理属同化。",
+   "mnemonicExplain": "前句记布鲁纳三过程与皮亚杰三机制，后句区分“超越给定信息”和“借旧知推理”。",
+   "traps": [
+    "把“超越给定信息”误选为获得，未区分获取信息与改造重组信息。",
+    "把新旧知识建立联系、借背景知识推理误判为顺应，忽视原有图式并未改组。",
+    "把教师先呈现生活现象再讲解误选为发现学习，混淆教师引导与学生自主发现。"
+   ],
+   "exam": "遇到“超越给定信息”选转化；遇到建立逻辑联系、借旧知推理预期选同化；只有旧图式必须改变才选顺应。教师先提供引导材料再讲授，通常按认知同化取向判断。",
+   "qids": [
+    "p4-3-41",
+    "p4-3-42",
+    "p4-3-54"
+   ],
+   "sectionTitle": "认知主义"
+  },
+  {
+   "id": "t-p4-3-3",
+   "sec": "p4-3",
+   "title": "知识学习分类与命题判断",
+   "subtitle": "符号、概念、命题三类学习及命题性质",
+   "tags": [
+    "高频",
+    "易混",
+    "送分"
+   ],
+   "oneLine": "按存在形式和复杂程度分为符号、概念、命题学习；具体事实陈述是非概括性命题。",
+   "core": [
+    {
+     "h": "知识学习的三种类型",
+     "p": "根据知识本身的存在形式和复杂程度，知识学习分为符号学习、概念学习和命题学习。符号学习又称表征学习，既包括字词符号，也包括事实、事件、地形等具体信息的表征；概念学习是掌握一类事物的本质属性；命题学习是掌握概念之间的关系。历史事件、地理地形属于具体事实性知识，通常归符号学习，不是命题学习。"
+    },
+    {
+     "h": "符号学习与命题学习辨析",
+     "p": "判断符号学习与命题学习，关键看学习内容是孤立事实或符号本身，还是概念之间的意义联系。历史事件、地形名称、事实性信息可以构成符号或表征学习；只有当内容表述两个或多个概念之间的判断关系并需理解其意义时，才属于命题学习。不能一见完整句子就都判为命题学习。"
+    },
+    {
+     "h": "非概括性与概括性命题",
+     "p": "命题学习可分为非概括性命题和概括性命题。非概括性命题又称事实性命题，陈述某一具体对象、事件或个别事实，如“成都是一座历史悠久的城市”；概括性命题则反映一类事物普遍的本质联系或规律，如“城市发展受多种因素影响”。题干若是具体城市的单一事实陈述，应判非概括性命题，不能因句子完整而判概括性命题。"
+    }
+   ],
+   "compare": {
+    "title": "符号、概念与命题学习对比",
+    "headers": [
+     "学习类型",
+     "学习内容",
+     "典型例子或判别"
+    ],
+    "rows": [
+     [
+      "符号学习",
+      "符号本身或具体事实信息",
+      "字词、历史事件、地形等事实性知识"
+     ],
+     [
+      "概念学习",
+      "一类事物的本质属性",
+      "掌握三角形等概念的共同本质"
+     ],
+     [
+      "命题学习",
+      "概念之间的关系或判断",
+      "理解两个以上概念间的意义联系"
+     ],
+     [
+      "非概括性命题",
+      "个别对象或具体事实",
+      "“成都是一座历史悠久的城市”"
+     ],
+     [
+      "概括性命题",
+      "一类事物的普遍本质联系",
+      "反映普遍规律或类属关系的判断"
+     ]
+    ]
+   },
+   "mnemonic": "符号记事实，概念抓本质，命题连关系；具体事实非概括，普遍联系才概括。",
+   "mnemonicExplain": "用三个动词区分三类学习，再用具体与普遍区分非概括性命题和概括性命题。",
+   "traps": [
+    "把历史事件、地形等具体事实性知识误判为命题学习。",
+    "看到完整陈述句就判为命题学习，忽视概念间关系这一核心标准。",
+    "把具体城市的事实陈述判为概括性命题，忽略其没有反映一类事物的普遍本质联系。"
+   ],
+   "exam": "先问学习内容是符号或事实、一类事物的本质属性，还是概念间关系；再问命题陈述的是个别事实还是普遍规律。事实、事件、地形优先考虑符号学习，具体判断句通常是非概括性命题。",
+   "qids": [
+    "p4-3-36",
+    "p4-3-39"
+   ],
+   "sectionTitle": "认知主义"
+  },
+  {
+   "id": "t-p4-3-4",
+   "sec": "p4-3",
+   "title": "同化类型与奥苏贝尔组织者",
+   "subtitle": "派生、相关、上位学习及先行组织者辨析",
+   "tags": [
+    "高频",
+    "易混",
+    "难点"
+   ],
+   "oneLine": "派生类属只作例证，相关类属扩展原概念；陌生上位框架用解释性组织者，新旧辨析用比较性组织者。",
+   "core": [
+    {
+     "h": "下位学习中的派生与相关",
+     "p": "下位学习是把概括程度较低的新知识归入已有较高观念之下。派生类属中，新知识只是原有概念的例证，原概念的本质意义不变，如由“猫会爬树”推出“邻居家的猫会爬树”；相关类属中，新知识使原有概念得到扩展、深化或修饰，如把单词由课文释义扩展到其他情境意义。判断要看原概念是否被丰富。"
+    },
+    {
+     "h": "上位学习与上下位特征",
+     "p": "上位学习是由具体到总类，新学习的概念概括程度高于已有观念，因此需要归纳概括，如先认识具体蔬菜再学“蔬菜”概念。下位学习一般到特殊，常由教师或教材直接呈现新知识；上位学习对获得基本概念和规则很重要，但需概括，不能断言效率更高。两者均可由教师或教材呈现结论或反馈。圆、菱形归入已有上位概念属于下位而非上位。"
+    },
+    {
+     "h": "先行组织者两类型",
+     "p": "先行组织者是先于学习任务呈现、概括性高于新材料的引导材料。解释性组织者用于学生缺少适当上位观念时，为新知提供概括框架，如先给记述文六要素再学具体课文；比较性组织者用于学生已有相关观念时，帮助辨析新旧知识异同。材料陌生且需补上位框架选解释性，已有旧知且需辨别选比较性。"
+    },
+    {
+     "h": "布鲁纳与奥苏贝尔的联系和差异",
+     "p": "两者都强调新旧知识联系：布鲁纳以认知结构观主张通过发现学习掌握学科结构，奥苏贝尔以认知同化论主张有意义的接受学习并重视原有知识。差异可概括为发现与接受、能力培养与知识掌握的直接侧重不同。二者并非毫无共同点，共同点正是都关注学习者已有认知结构和新旧知识之间建立有意义联系。"
+    }
+   ],
+   "compare": {
+    "title": "派生类属、相关类属与上位学习对比",
+    "headers": [
+     "学习类型",
+     "原有观念的变化",
+     "识别例证"
+    ],
+    "rows": [
+     [
+      "派生类属",
+      "原概念本质不变，只增加例证",
+      "猫会爬树到邻居家的猫会爬树"
+     ],
+     [
+      "相关类属",
+      "原概念意义得到扩展、深化或修饰",
+      "单词由课文释义扩展到多情境用法"
+     ],
+     [
+      "上位学习",
+      "由具体经验归纳出更概括的新概念",
+      "具体蔬菜到“蔬菜”概念"
+     ],
+     [
+      "下位学习",
+      "新知识归入已有较高概括观念之下",
+      "先学轴对称图形再学圆或菱形"
+     ]
+    ]
+   },
+   "mnemonic": "派生不改义，相关扩旧义；具体到总类才是上位；陌生补框架，旧知做比较。",
+   "mnemonicExplain": "前两句区分派生类属、相关类属和上位学习，后两句区分解释性组织者与比较性组织者。",
+   "traps": [
+    "把菱形、圆等已有概念的特例误判为上位学习，看到新知识就忽略概括程度比较。",
+    "把相关类属误判为派生类属，忽视原有概念意义被扩展和深化。",
+    "认为上位学习效率一定更高或下位学习就是发现学习，均无依据。",
+    "学生缺少适当旧知时误选比较性组织者，忽视六要素是补充上位框架的解释性组织者。"
+   ],
+   "exam": "先比较新旧知识的概括程度：新旧同级特例属下位，由具体归纳总类属上位；再看原概念是否改变：不加义为派生，扩展义为相关。组织者看任务：补陌生上位框架选解释性，辨析已有旧知选比较性。",
+   "qids": [
+    "p4-3-49",
+    "p4-3-50",
+    "p4-3-53",
+    "p4-3-61",
+    "p4-3-65"
+   ],
+   "sectionTitle": "认知主义"
+  },
+  {
+   "id": "t-p4-3-5",
+   "sec": "p4-3",
+   "title": "加涅信息加工学习模式",
+   "subtitle": "加工结构、调控系统与学习阶段对应",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "期望与执行控制贯穿学习全程，感觉登记、短时和长时记忆承担信息加工与贮存。",
+   "core": [
+    {
+     "h": "模式中的两大调控系统",
+     "p": "加涅依据信息加工理论把学习过程看成信息从感觉登记进入短时记忆、再经编码进入长时记忆并在需要时提取的过程。期望事项决定学习动机和方向，执行控制决定注意选择、编码与加工策略，二者作用于整个学习过程；感觉登记、短时记忆、长时记忆则是信息加工和贮存结构，不能把整程调控归为记忆结构。"
+    },
+    {
+     "h": "学习阶段与教学事件对应",
+     "p": "加涅把学习内部过程分为动机、领会、习得、保持、回忆、概括、作业和反馈等阶段，并与教学事件相匹配。注意和知觉选择指向信息输入，习得阶段重在编码进入记忆，保持阶段重在防止遗忘和巩固，回忆与概括阶段重在提取与迁移，作业和反馈阶段重在表现与强化。判断阶段要抓教学活动的主要目的。"
+    },
+    {
+     "h": "贴标签记单词属于保持",
+     "p": "把与生活相关的单词写在纸条上贴到家具等对应物品上，学生看到物品就接触和复习单词。这一做法不是首次理解或编码新单词，而是借助环境线索增加复现机会、延长记忆保存，因此属于加涅模式中的保持阶段教学安排；获得阶段强调首次编码，选择属于注意阶段，概括强调迁移。"
+    }
+   ],
+   "compare": {
+    "title": "加涅模式调控系统与加工结构对比",
+    "headers": [
+     "成分",
+     "主要功能",
+     "常见误区"
+    ],
+    "rows": [
+     [
+      "期望事项",
+      "激发学习动机、形成学习期待和方向",
+      "误当作具体记忆结构"
+     ],
+     [
+      "执行控制",
+      "选择注意、编码、提取策略并贯穿全程",
+      "忽略其对整个学习过程的调控"
+     ],
+     [
+      "感觉登记、短时与长时记忆",
+      "信息登记、暂存、编码贮存与提取",
+      "误认为可替代期望和执行控制"
+     ],
+     [
+      "保持阶段",
+      "巩固编码结果、防止遗忘",
+      "与首次编码的获得阶段混淆"
+     ]
+    ]
+   },
+   "mnemonic": "期望定方向，执行控策略；感觉短时长时管加工贮存；贴物常复现，属于保持非获得。",
+   "mnemonicExplain": "前两句记两大全程调控与三类加工贮存结构，后句记保持阶段题型的识别。",
+   "traps": [
+    "把整个学习过程受其作用的调控系统误答为短时记忆等加工结构。",
+    "把贴标签、借助环境反复接触误判为获得阶段或注意选择阶段。",
+    "只看见记忆结构而忽略期望事项与执行控制对学习全程的作用。"
+   ],
+   "exam": "遇到“整个学习过程在什么作用下进行”优先选期望事项和执行控制；遇到贴标签、环境复现、防遗忘等安排优先判保持阶段。区分首次编码的获得与巩固保持。",
+   "qids": [
+    "p4-3-66",
+    "p4-3-71"
+   ],
+   "sectionTitle": "认知主义"
+  },
+  {
+   "id": "t-p4-3-6",
+   "sec": "p4-3",
+   "title": "认知派学习理论易混辨析",
+   "subtitle": "代表人物、核心主张与绝对化表述排查",
+   "tags": [
+    "易混",
+    "难点"
+   ],
+   "oneLine": "认知派强调意识、认知结构与主动建构；顿悟有中介，维果斯基重互动但并非必须成人指导。",
+   "core": [
+    {
+     "h": "认知派代表人物与主张",
+     "p": "认知派学习理论反对把学习只看作刺激—反应联结，强调学习者对情境的理解和认知结构变化。苛勒的顿悟说强调通过完形组织把握关系，不能否认意识或完形中介；布鲁纳主张获得、转化、评价三过程和发现学习；奥苏贝尔主张有意义的接受学习；二者都强调新旧知识联系。认知派共同点是主动形成认知结构，而非机械重复。"
+    },
+    {
+     "h": "桑代克、托尔曼与维果斯基判断",
+     "p": "桑代克是联结主义，主张学习形成刺激—反应联结；托尔曼提出刺激—有机体—反应，强调期望和认知地图；奥苏贝尔重视原有知识。维果斯基强调社会互动、文化工具和最近发展区，但这不等于儿童一切学习都必须由成人直接指导，这种“必须”表述把条件绝对化，应判错。做判断时要警惕“必须”“都”等词。"
+    },
+    {
+     "h": "接受学习与发现学习不是价值对立",
+     "p": "奥苏贝尔提倡有意义的接受学习，强调新知识能与原有认知结构建立非人为、实质性联系；布鲁纳提倡发现学习，强调学生主动获得学科结构。发现学习并不必然排斥系统知识，接受学习也不必然是机械学习。判断时不能把接受学习等同于死记硬背，也不能把布鲁纳理论理解为只要能力而完全不要知识。"
+    },
+    {
+     "h": "认知派与行为派辨析",
+     "p": "行为主义以可观察的刺激—反应联结解释学习，如桑代克的尝试错误说；认知派关注意义、表征、信息加工和认知结构，如苛勒顿悟、托尔曼认知地图、布鲁纳认知结构、奥苏贝尔同化。题干出现尝试、强化、S-R多为行为派；出现理解关系、认知地图、同化、顿悟、认知结构多为认知派，要注意代表人物与理论标签匹配。"
+    }
+   ],
+   "compare": {
+    "title": "易混学习理论人物速查",
+    "headers": [
+     "人物或流派",
+     "核心观点",
+     "常设陷阱"
+    ],
+    "rows": [
+     [
+      "桑代克与联结主义",
+      "学习形成S-R联结",
+      "把正确的S-R判断误判为错误"
+     ],
+     [
+      "苛勒与顿悟说",
+      "通过完形关系把握产生顿悟",
+      "误认为顿悟说没有意识或完形中介"
+     ],
+     [
+      "托尔曼",
+      "目的行为S-O-R、认知地图",
+      "误归为纯粹S-R行为主义"
+     ],
+     [
+      "维果斯基",
+      "社会互动、文化工具、最近发展区",
+      "把成人指导绝对化为“必须”"
+     ],
+     [
+      "奥苏贝尔",
+      "有意义的接受学习、认知同化",
+      "误认为只重机械接受或只主张发现"
+     ]
+    ]
+   },
+   "mnemonic": "桑S-R，托S-O-R，苛勒顿悟有完形；布鲁纳发现重结构，奥氏接受要意义；维氏互动非必须成人。",
+   "mnemonicExplain": "用字母图式记桑代克与托尔曼，再依次记苛勒、布鲁纳、奥苏贝尔和维果斯基的核心词。",
+   "traps": [
+    "误把桑代克主张S-R联结判错，或把维果斯基强调社会互动绝对化为必须由成人指导。",
+    "认为苛勒顿悟说没有意识或完形中介，混淆认知派与行为主义。",
+    "把奥苏贝尔的有意义接受学习误作机械接受，或把接受学习与发现学习看成价值绝对对立。"
+   ],
+   "exam": "先抓关键词定型：S-R联结是桑代克，S-O-R与认知地图是托尔曼，顿悟是苛勒，发现与三过程是布鲁纳，有意义接受与同化是奥苏贝尔，社会互动与最近发展区是维果斯基。判断题看到“必须”先排查是否绝对化。",
+   "qids": [
+    "p4-3-29",
+    "p4-3-72"
+   ],
+   "sectionTitle": "认知主义"
+  },
+  {
+   "id": "t-p4-4-1",
+   "sec": "p4-4",
+   "title": "布卢姆掌握学习理论精讲",
+   "subtitle": "用足够时间、及时反馈与针对性补救，帮助绝大多数学生达标",
+   "tags": [
+    "高频",
+    "易混",
+    "难点"
+   ],
+   "oneLine": "掌握学习的核心是给予足够时间和适切帮助，通过单元测验、及时反馈与补救矫正，使绝大多数学生达到80%～90%正确率的掌握标准，而不是完全自定进度或只让80%～90%的学生达标。",
+   "core": [
+    {
+     "h": "理论内涵与培养目标",
+     "p": "掌握学习由布卢姆系统提出，其基本信念是：只要提供足够的学习时间和适当的教学帮助，绝大多数学生都能掌握所学内容。它承认学生掌握知识的速度有快有慢，但反对把学习速度差异直接等同于最终能力或达标水平的永久差距。教学应面向绝大多数学生，而不是只关注少数优等生，也不是降低标准迁就落后学生。"
+    },
+    {
+     "h": "实施流程与补救机制",
+     "p": "实施时先将内容划分为若干相对独立的小学习单元，按单元组织教学并进行形成性测验。学生达到掌握标准后再进入下一单元；未达标者获得额外练习、补充材料、同伴互助或教师一对一指导等矫正性帮助，并再次检验，直到掌握为止。因此，该模式的关键不是简单重复，而是“诊断—反馈—矫正—复核”的闭环。"
+    },
+    {
+     "h": "核心优势与常见误解",
+     "p": "题干方案的主要优势在于：一旦学生未通过测验，教师能及时发现薄弱点并提供针对性补救，帮助其缩小差距后再继续学习，体现掌握学习的反馈矫正功能。它不是完全自定进度学习，也不是允许学生自由跳学；单元顺序和达标要求仍具约束性。掌握学习强调的是给予不同学生不同的时间与帮助，而不是放弃统一的最低掌握标准。"
+    },
+    {
+     "h": "掌握标准与学情差异",
+     "p": "掌握学习常以掌握测验约80%～90%的正确率作为掌握水平的参照，但这不等于只要求80%～90%的学生达标；其追求的是绝大多数学生达到规定标准。学生之间可能存在学习快慢、练习数量和拓展内容上的差异，这不同于最终掌握水平的高低差距。评价时要区分“达到标准的正确率”与“达到标准的学生比例”两个概念。"
+    }
+   ],
+   "compare": {
+    "title": "掌握学习、完全自定进度与传统整齐划一教学对比",
+    "headers": [
+     "对比维度",
+     "掌握学习",
+     "容易混淆的模式"
+    ],
+    "rows": [
+     [
+      "学习路径",
+      "按单元顺序推进，达标后学习下一单元",
+      "完全自定进度：学生可自由决定内容与速度，易被误当成掌握学习"
+     ],
+     [
+      "时间与帮助",
+      "允许不同学生使用不同时间和补救方式，但最终要求掌握",
+      "只统一讲授、统一时间，未达标者缺少额外帮助"
+     ],
+     [
+      "反馈矫正",
+      "每个单元后测验，未过者获得针对性练习和指导并复核",
+      "只作期末总结性评价，发现问题时已难以及时补救"
+     ],
+     [
+      "达标要求",
+      "追求绝大多数学生达到80%～90%正确率的掌握标准",
+      "把80%～90%误解为达标学生比例，或误认为可以降低标准"
+     ]
+    ]
+   },
+   "mnemonic": "单元过关、测验反馈；未过补救、达标再进；八九成是分数，不是人数；人人都可掌握，速度可以有别。",
+   "mnemonicExplain": "前两句概括“分单元—形成性测验—针对性矫正—复核后再前进”的实施闭环；第三句区分80%～90%的正确率标准与学生比例；末句说明掌握学习承认学习速度差异，但追求绝大多数学生最终达标。",
+   "traps": [
+    "把掌握学习等同于完全自定进度或自由跳学，忽视单元顺序、达标后再前进的要求。",
+    "把80%～90%的掌握测验正确率误当成只要求80%～90%的学生达标。",
+    "把学习速度快慢、练习量或拓展内容差异，误认为学生最终掌握水平可以不达统一标准。",
+    "只看到测验和升级，忽视未通过时提供额外练习、一对一辅导等针对性补救才是关键优势。"
+   ],
+   "exam": "单选题优先抓“额外练习、一对一指导、反馈矫正、足够时间、达标再进”等关键词；判断正误时警惕“完全自定进度”“只要求80%～90%学生达标”“降低掌握标准”等绝对化表述。涉及80%～90%时，先判断说的是测验正确率还是学生比例。",
+   "qids": [
+    "p4-4-02",
+    "p4-4-04"
+   ],
+   "sectionTitle": "掌握学习"
+  },
+  {
+   "id": "t-p4-5-1",
+   "sec": "p4-5",
+   "title": "建构主义渊源与助产术",
+   "subtitle": "厘清三大心理学渊源，理解助产术的自主建构意蕴",
+   "tags": [
+    "易混",
+    "高频"
+   ],
+   "oneLine": "杜威、皮亚杰、维果斯基是建构主义的三大心理学渊源，苏格拉底助产术是其教学范例。",
+   "core": [
+    {
+     "h": "三条心理学渊源",
+     "p": "建构主义的心理学渊源常考三条：杜威的经验学习论强调在经验与行动中生成知识；皮亚杰发生认识论揭示同化、顺应与平衡中的主动建构；维果斯基文化—历史发展论强调社会文化互动与最近发展区。桑代克试误说属行为主义联结说，罗杰斯属人本主义，二者不是其直接心理学渊源。"
+    },
+    {
+     "h": "助产术为何符合建构主义",
+     "p": "苏格拉底助产术以连续提问、反问和诘问暴露矛盾，促使学习者自己澄清概念、发现结论并生成认识；教师只作引导者，不把现成答案直接灌输。知识不是由教师传递进学生头脑，而是在师生对话中由学生主动建构，因此它是建构主义教学的早期成功范例。"
+    },
+    {
+     "h": "建构主义的知识观与教学主张",
+     "p": "建构主义认为知识不是对客观世界的最终答案，而是个体在经验、情境与协商中主动建构的假设和解释，具有情境性、社会性和动态性。教学应创设真实或接近真实的问题情境，组织协作与会话，让学习者基于原有经验同化、顺应，教师由灌输者转为促进者和组织者。"
+    }
+   ],
+   "compare": {
+    "title": "建构主义相关人物与理论辨析表",
+    "headers": [
+     "人物或理论",
+     "核心观点",
+     "与建构主义的关系"
+    ],
+    "rows": [
+     [
+      "杜威经验学习论",
+      "在经验、行动和问题解决中学习",
+      "是建构主义的心理学思想渊源"
+     ],
+     [
+      "皮亚杰发生认识论",
+      "通过同化、顺应和平衡主动建构认知结构",
+      "是建构主义的心理学思想渊源"
+     ],
+     [
+      "维果斯基文化—历史发展论",
+      "重视社会文化互动和最近发展区",
+      "是建构主义的心理学思想渊源"
+     ],
+     [
+      "桑代克试误学习论",
+      "通过刺激—反应联结与试误形成行为",
+      "属行为主义联结说，不是其渊源"
+     ],
+     [
+      "罗杰斯人本主义学习论",
+      "强调自我实现、情感和师生关系",
+      "属人本主义，不是直接心理学渊源"
+     ]
+    ]
+   },
+   "mnemonic": "杜皮维，三渊源；桑行罗人莫混入；助产问答促自建。",
+   "mnemonicExplain": "杜威、皮亚杰、维果斯基是三大心理学渊源；桑代克属行为主义、罗杰斯属人本主义，不能混入；苏格拉底助产术依靠问答引导学生自主建构。",
+   "traps": [
+    "漏选杜威的经验学习论，只记住皮亚杰和维果斯基，导致多选题失分。",
+    "误认为苏格拉底助产术是教师直接灌输结论，从而把建构主义教学范例判错。",
+    "把桑代克试误学习论或罗杰斯人本主义误列为建构主义的直接心理学渊源。"
+   ],
+   "exam": "多选题抓“心理学渊源”限定词，优先核对杜威、皮亚杰、维果斯基三人；判断题看到“问答、诘问、自己发现、教师不灌输”应关联主动建构；遇到桑代克、罗杰斯要按学派属性排除。",
+   "qids": [
+    "p4-5-02",
+    "p4-5-17"
+   ],
+   "sectionTitle": "建构主义"
+  },
+  {
+   "id": "t-p4-5-2",
+   "sec": "p4-5",
+   "title": "随机通达与认知学徒辨析",
+   "subtitle": "抓住理论标签、核心做法与适用学习类型，避免教学模式张冠李戴",
+   "tags": [
+    "易混",
+    "难点",
+    "高频"
+   ],
+   "oneLine": "随机通达对应认知灵活性理论，认知学徒式学习对应真实现场活动中的认知工具学习。",
+   "core": [
+    {
+     "h": "随机通达教学",
+     "p": "随机通达教学由斯皮罗等人依据建构主义认知灵活性理论提出，主要面向结构不良领域的高级学习。它主张学习者通过不同途径、不同方式多次进入同一学习内容，每次侧重不同侧面，从而形成对知识的多角度、灵活而完整的理解，而非一次机械记忆结论。"
+    },
+    {
+     "h": "认知学徒式学习",
+     "p": "认知学徒式学习把传统学徒制引入认知领域，主张学习者在真实现场活动中获取、发展和使用认知工具，参与专家实践活动。教师通过示范、指导、脚手架和逐步退隐，以及让学习者表达、反思和探索，使其从边缘参与走向独立完成特定领域任务。"
+    },
+    {
+     "h": "支架式教学及关键区别",
+     "p": "支架式教学以维果斯基最近发展区为理论基础，强调教师或同伴提供暂时性支持，把复杂任务分解到学习者可完成的水平，随能力提升逐步撤除支架。它与认知学徒式学习都含指导与退隐，但支架式侧重临时支持，认知学徒式更突出真实现场、认知工具和实践共同体参与。"
+    },
+    {
+     "h": "情境教学与随机通达不可混同",
+     "p": "情境教学强调创设真实、有意义的问题情境，使学习在解决实际问题中发生；抛锚式教学是其典型，以真实事件或问题为“锚”。随机通达虽也重视情境与多角度进入，但其理论标签是认知灵活性理论，不能与情境教学理论混同。"
+    }
+   ],
+   "compare": {
+    "title": "建构主义主要教学模式对比表",
+    "headers": [
+     "教学模式",
+     "理论依据或提出者",
+     "核心做法与辨析"
+    ],
+    "rows": [
+     [
+      "随机通达教学",
+      "斯皮罗等；认知灵活性理论",
+      "不同途径多次进入同一内容，形成多角度理解，针对高级学习"
+     ],
+     [
+      "认知学徒式学习",
+      "情境认知与认知学徒制理论",
+      "在真实现场活动中获取、发展和使用认知工具，教师示范、指导并退隐"
+     ],
+     [
+      "支架式教学",
+      "维果斯基最近发展区",
+      "提供暂时性支持并逐步撤除，强调学习者独立水平的发展"
+     ],
+     [
+      "情境教学或抛锚式教学",
+      "建构主义情境认知取向",
+      "以真实问题为“锚”，在情境中解决问题，不能替代随机通达的理论标签"
+     ]
+    ]
+   },
+   "mnemonic": "斯皮罗通灵活，多次进入多角度；认知学徒真现场，工具实践师退场；支架临时帮一程，随机通达非情境。",
+   "mnemonicExplain": "随机通达记住“斯皮罗、认知灵活性、多次进入、多角度”；认知学徒记住“真实现场、认知工具、实践与教师退隐”；支架式只是暂时帮助；随机通达不能归为情境教学理论。",
+   "traps": [
+    "把随机通达教学误归到情境教学理论，忽视其真正的理论依据是认知灵活性理论。",
+    "把认知学徒式学习误选为支架式学习，只看到教师支持，忽视真实现场活动和认知工具的获取与使用。",
+    "混淆支架式与认知学徒式：前者突出暂时性支持及撤除，后者突出真实实践共同体中的认知工具学习。"
+   ],
+   "exam": "单选题先找题干关键词：“多次进入、多角度、高级学习、结构不良”选随机通达；“真实现场、认知工具、示范指导退隐”选认知学徒；“暂时支持、逐步撤除、最近发展区”选支架式；同时核对题目问的是教学模式还是其理论基础。",
+   "qids": [
+    "p4-5-19",
+    "p4-5-22"
+   ],
+   "sectionTitle": "建构主义"
+  },
+  {
+   "id": "t-p4-6-1",
+   "sec": "p4-6",
+   "title": "罗杰斯有意义学习与非指导教学",
+   "subtitle": "抓住学习四要素与促进气氛三条件，避免漏选",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "罗杰斯有意义学习重个人参与、自发、渗透与自我评价，非指导教学靠真诚、关注和共情营造气氛。",
+   "core": [
+    {
+     "h": "罗杰斯有意义学习的四个特点",
+     "p": "罗杰斯所说的有意义学习不是奥苏贝尔的符号意义获得，而是学习者全人投入、与个人需要和情感密切相关的学习。其特点包括个人参与、自发、渗透性和自我评价：学生主动发起并全身心参与，学习影响态度、情感与人格，并由学生自己判断学习是否满足需要。题干中“自发、渗透性、个人参与”均正确，教师评价和内容仅由教师决定不符合其精神。"
+    },
+    {
+     "h": "非指导性教学不是放任自流",
+     "p": "非指导性教学强调教师充分相信学生的自我发展潜能，从知识灌输者和命令者转为促进者、资源提供者和合作者。教师不替学生规定全部目标和内容，而是帮助学生澄清需要、制定计划、选择资源并自我评价。但“非指导”绝非不负责任或放任不管，教师仍需提供安全、真诚、尊重的人际气氛，并在学生需要时给予支持，促进学生自主负责地学习。"
+    },
+    {
+     "h": "促进学习气氛的三个条件",
+     "p": "罗杰斯认为有利于学生成长和有意义学习的心理气氛主要取决于三个态度性条件：真诚一致，即教师真实、不戴面具，内外一致；无条件积极关注，即无附加条件地尊重、接纳学生；同理心或共情理解，即设身处地体会学生感受并准确反馈。三者相互联系，教学技巧、设备或单纯提供探究环境不能替代这些核心人际态度。"
+    }
+   ],
+   "compare": {
+    "title": "罗杰斯有意义学习与奥苏贝尔有意义学习对比",
+    "headers": [
+     "比较维度",
+     "罗杰斯有意义学习",
+     "奥苏贝尔有意义学习"
+    ],
+    "rows": [
+     [
+      "核心关注",
+      "全人发展、情感体验与个人意义",
+      "新知识与已有认知结构建立非人为、实质性联系"
+     ],
+     [
+      "学习动力",
+      "学生自发、自我发起并满足个人需要",
+      "主要关注认知同化过程，可由教师组织有意义材料"
+     ],
+     [
+      "评价与结果",
+      "强调自我评价，影响态度、情感和人格",
+      "强调知识理解与保持，可通过测验检验掌握情况"
+     ]
+    ]
+   },
+   "mnemonic": "参与自发渗透深，自己评价才算真；真诚关注加共情，非指导不是不作为。",
+   "mnemonicExplain": "前句对应罗杰斯有意义学习的个人参与、自发、渗透性和自我评价；后句对应促进学习气氛的真诚一致、无条件积极关注和同理心，并提醒非指导教学不等于放任自流。",
+   "traps": [
+    "把“自发”漏掉，只选个人参与和渗透性；有意义学习必须由学生主动发起并投入。",
+    "把学生自我评价误换成教师评价，或认为学习内容只能由教师决定。",
+    "把非指导性教学理解为教师完全不管，忽视教师仍需创设真诚、接纳、共情的气氛。",
+    "促进气氛三条件漏选同理心，只记真诚一致和无条件积极关注。"
+   ],
+   "exam": "多选题先抓固定搭配：有意义学习四特点为“参与、自发、渗透、自评”；促进气氛三条件为“真诚、关注、共情”。看到“教师决定内容、教师评价、放任不管、只有技巧”等表述要警惕，题干问核心态度条件时不要被环境或技巧选项干扰。",
+   "qids": [
+    "p4-6-04",
+    "p4-6-12"
+   ],
+   "sectionTitle": "人本主义"
+  },
+  {
+   "id": "t-p4-6-2",
+   "sec": "p4-6",
+   "title": "共情移情与促进学习气氛三条件",
+   "subtitle": "将心比心就是移情共情，警惕与近因、期望和安慰剂效应混淆",
+   "tags": [
+    "易混",
+    "高频"
+   ],
+   "oneLine": "移情共情是设身处地体验并理解他人情绪，是教师营造促进性学习气氛的核心条件之一。",
+   "core": [
+    {
+     "h": "移情或共情的基本含义",
+     "p": "移情又称共情、同理心，是个体设身处地进入他人的立场，理解其处境、感受和需要，并能把这种理解准确传达给对方。它既包括认知上的观点采择，也包括情感上的共鸣，但不等同于替别人下判断或简单同情。教育中“将心比心”“换位思考”所体现的正是移情机制，教师据此理解学生的困难与情绪，学生才更愿意表达和参与。"
+    },
+    {
+     "h": "共情与其他心理效应的区别",
+     "p": "近因效应指最近获得的信息对判断影响更大；期望效应即罗森塔尔效应，强调他人期待改变个体表现；安慰剂效应指接受无实际疗效的处理后因心理预期产生改善。这些概念都涉及判断或行为变化，但不以设身处地体验他人情绪为核心。题干“将心比心”指向理解他人立场和感受，因此应选移情或共情，不能因选项中出现“效应”就误选。"
+    },
+    {
+     "h": "共情在促进学习气氛中的作用",
+     "p": "罗杰斯把同理心理解列为促进学习气氛的三个核心条件之一，与真诚一致、无条件积极关注并列。教师共情不是无原则赞同学生，而是准确感知并反馈学生的情绪与经验，使其感到被理解、被接纳，从而降低防御并愿意自主学习。只有真诚和关注而缺少共情，教师可能态度和善却抓不住学生真实体验；只讲共情技巧而缺少真诚，也会显得机械。"
+    }
+   ],
+   "compare": {
+    "title": "移情共情与易混心理效应对比",
+    "headers": [
+     "概念",
+     "核心机制",
+     "典型表现或题干信号"
+    ],
+    "rows": [
+     [
+      "移情/共情",
+      "设身处地理解他人立场、情绪并作相应反馈",
+      "“将心比心”“换位思考”“同理心”，教师准确理解学生感受"
+     ],
+     [
+      "期望效应",
+      "他人的积极期待影响个体行为与表现",
+      "教师相信学生行，学生因此表现更好，也称罗森塔尔效应"
+     ],
+     [
+      "近因效应/安慰剂效应",
+      "最近信息主导判断；虚假处理借预期产生效果",
+      "最后印象影响评价；无药效处理却因相信有效而改善"
+     ]
+    ]
+   },
+   "mnemonic": "将心比心是移情，换位理解又共鸣；最近信息近因效，他人期待期望生。",
+   "mnemonicExplain": "“将心比心、换位理解又共鸣”对应移情共情；“最近信息”对应近因效应，“他人期待”对应期望效应，帮助把题干中的情境机制与概念名称一一对应。",
+   "traps": [
+    "把“将心比心”误判为近因效应、期望效应或安慰剂效应，忽视其核心是体验他人感受。",
+    "把共情理解等同于同情、安慰或无原则赞同，忽略准确理解并反馈学生真实体验。",
+    "促进学习气氛时漏选同理心，只记真诚一致和无条件积极关注。",
+    "只强调共情技巧，忘记真诚一致和接纳是共情发挥作用的态度的基础。"
+   ],
+   "exam": "单选题抓情境关键词：“设身处地、换位、将心比心、理解感受”选移情或共情；“最近信息影响判断”选近因效应；“期待导致表现改变”选期望效应；“无实际疗效却有效”选安慰剂效应。多选题则把同理心与真诚一致、无条件积极关注作为固定三条件整体记忆。",
+   "qids": [
+    "p4-6-12",
+    "p4-6-14"
+   ],
+   "sectionTitle": "人本主义"
+  },
+  {
+   "id": "t-p5-1-1",
+   "sec": "p5-1",
+   "title": "知识分类维度与传递难易",
+   "subtitle": "先看题目按什么标准分类，再判断知识属于哪一类。",
+   "tags": [
+    "易混",
+    "高频"
+   ],
+   "oneLine": "分类标准决定类别：传递难易看编码化与意会，来源才看直接与间接经验。",
+   "core": [
+    {
+     "h": "传递难易：编码化知识与意会知识",
+     "p": "编码化知识是能够用言语、文字、符号、数据等明确表达和传播的知识，易于外显、存储与交流，如文字材料、数据陈述和处理。意会知识则依附于个体经验与情境，难以言传，如诀窍、直觉和身体经验。判断时必须抓住题干中“可用言语传递、可以外显”等信号，故应选编码化知识，而不能按来源误选间接经验。"
+    },
+    {
+     "h": "来源维度：直接经验与间接经验",
+     "p": "按知识来源，个体通过亲身实践、直接接触客观事物获得的经验是直接经验；通过书本、教师讲授或他人传递获得的经验是间接经验。它回答“从哪里来”，不回答“是否容易言传”。同一个知识点既可能来自间接经验，也可能被编码化表达。因此看到“文字、数据”不能直接判成间接经验，必须回到题干的分类标准。"
+    },
+    {
+     "h": "多维属性可并存：程序与显性不冲突",
+     "p": "同一种知识可同时具有多种属性：数学老师板书解题思路和详细步骤，内容回答“怎样推导”，属于程序性知识；又以公开板书供学生理解和复述，属于显性知识。程序性与显性是两个维度的标签，并非互斥。感性知识与理性知识则按认知抽象水平划分，不能用来替代“公开可说、便于传递”的判断信号。"
+    }
+   ],
+   "compare": {
+    "title": "知识分类标准与类别对照",
+    "headers": [
+     "分类标准",
+     "对应类别",
+     "识别关键"
+    ],
+    "rows": [
+     [
+      "传递难易",
+      "编码化知识；意会知识",
+      "能否用言语、文字、数据清晰传递"
+     ],
+     [
+      "知识来源",
+      "直接经验知识；间接经验知识",
+      "亲身实践获得，还是书本、他人传递"
+     ],
+     [
+      "呈现与可言说性",
+      "显性知识；隐性知识",
+      "公开可表达，还是难以外显、依赖情境经验"
+     ],
+     [
+      "抽象水平",
+      "感性知识；理性知识",
+      "直观形象、感知经验，还是概念、判断、推理"
+     ]
+    ]
+   },
+   "mnemonic": "传递难易编码会，来源直接对间接；外显公开隐性藏，感性形象理性抽。",
+   "mnemonicExplain": "“编码会”指传递困难者分为可编码传递的知识与难以言传的意会知识；“来源直接对间接”提醒直接、间接经验是来源维度；“外显公开隐性藏”对应显性与隐性；“感性形象理性抽”对应感性、理性知识。",
+   "traps": [
+    "把“文字、数据可陈述传递”误按知识来源判成间接经验，忽略题干标准是传递难易。",
+    "见“解题思路与步骤”仍按陈述性知识处理；其实它讲怎样推导，属程序性，同时公开板书又是显性。",
+    "将程序性、显性、感性当成互斥标签，忽略同一知识可按不同标准同时归类。"
+   ],
+   "exam": "先圈出分类标准：问“传递难易”找编码化或意会，问“来源”找直接或间接，问“能否公开言说”找显性或隐性；多选题要允许同一对象同时贴上不同维度标签。",
+   "qids": [
+    "p5-1-02",
+    "p5-1-08"
+   ],
+   "sectionTitle": "知识的学习"
+  },
+  {
+   "id": "t-p5-1-2",
+   "sec": "p5-1",
+   "title": "陈述性与程序性知识辨别",
+   "subtitle": "抓住“是什么”与“怎么做”，并辨清程序性知识的三类组成与二者关系。",
+   "tags": [
+    "高频",
+    "易混",
+    "难点"
+   ],
+   "oneLine": "陈述性回答是什么、为什么；程序性回答怎么做，含智慧技能、动作技能和认知策略。",
+   "core": [
+    {
+     "h": "两类知识的对象与例子",
+     "p": "陈述性知识是关于是什么、为什么和怎么样的知识，常以事实、原理、概念、符号等形式存在，可用言语说明，如物理基本原理、化学元素符号；程序性知识是关于怎么做、按什么步骤操作的知识，表现为规则、技巧、运算与动作程序，如语文句子规则、体育动作技巧和数学运算技能。判断时问一句“它是在描述事实，还是在支配操作”。"
+    },
+    {
+     "h": "程序性知识的三类组成",
+     "p": "按性质和特点，程序性知识分为智慧技能、动作技能和认知策略：智慧技能是头脑中的操作程序，动作技能是外显身体动作程序，认知策略是调控自身认知活动的程序。命题网络、知识结构等是陈述性知识的表征形式，不属于程序性知识。多选题看到“程序性知识分为”应完整勾选三类，防止漏掉认知策略。"
+    },
+    {
+     "h": "二者的联系与无绝对高低",
+     "p": "陈述性知识常是程序性知识学习的基础：儿童先记住乘法口诀这一可陈述规则，再据口诀练习乘法计算，体现由“知道规则”到“会操作”的学习顺序。但两类知识没有绝对高低级，程序性知识也可能是简单、自动化的动作；程序性知识也可反过来支持对陈述性原理的理解，不能把“基础”误说成“后者更高深”。"
+    }
+   ],
+   "compare": {
+    "title": "陈述性知识与程序性知识对比",
+    "headers": [
+     "比较维度",
+     "陈述性知识",
+     "程序性知识"
+    ],
+    "rows": [
+     [
+      "核心问题",
+      "是什么、为什么、怎么样",
+      "怎么做、按什么程序做"
+     ],
+     [
+      "典型内容",
+      "事实、原理、概念、符号",
+      "规则、智慧技能、动作技能、认知策略"
+     ],
+     [
+      "表征与掌握",
+      "命题网络、图式；能说出、说明",
+      "产生式系统、操作程序；能正确执行"
+     ],
+     [
+      "学习联系",
+      "常为程序学习提供规则基础",
+      "练习后趋于熟练、自动化，也可支持理解"
+     ]
+    ]
+   },
+   "mnemonic": "什么为什么是陈述，怎么做是程序；智慧动作加策略，程序三类要记齐；陈述可作程序基，却无绝对高与低。",
+   "mnemonicExplain": "前两句用设问区分陈述性与程序性；中间一句列出程序性知识的三类；末句强调陈述性知识常是程序性学习基础，但两类知识不存在绝对的高低等级。",
+   "traps": [
+    "漏选“语文句子规则”，误把带语言材料的规则都当陈述性知识；规则指导怎样组词成句，应属程序性。",
+    "程序性分类只选智慧技能和动作技能，漏掉认知策略；命题网络则误归程序性。",
+    "把“先背口诀再学计算”误判为程序性知识深化，忽略题干强调陈述性规则为程序操作奠基。",
+    "把“陈述性知识常是程序性知识的基础”推成程序性知识更高级、更复杂。"
+   ],
+   "exam": "看关键词：事实、原理、符号、概念关系多指陈述性；规则、步骤、技巧、技能、运算、操作多指程序性。问关系时慎选“绝对高低级”，问分类时牢记智慧技能、动作技能、认知策略三类。",
+   "qids": [
+    "p5-1-07",
+    "p5-1-08",
+    "p5-1-13",
+    "p5-1-14",
+    "p5-1-16"
+   ],
+   "sectionTitle": "知识的学习"
+  },
+  {
+   "id": "t-p5-1-3",
+   "sec": "p5-1",
+   "title": "策略性知识与知识表征形式",
+   "subtitle": "区分广义程序知识与认知调控策略，并准确辨认四种常见心理表征。",
+   "tags": [
+    "易混",
+    "难点"
+   ],
+   "oneLine": "调控学习与思维的是策略性知识；心理图像是表象，知识框架是图式，句子意义是命题，如果—那么是产生式。",
+   "core": [
+    {
+     "h": "策略性知识：调控自身认知",
+     "p": "策略性知识是个体对自身学习、记忆、思考和解题过程进行计划、监控与调节的知识。题干出现“学习时如何有效记忆、解决问题时如何明确思维方向”，重点不是说明事实，也不是泛指一切操作程序，而是对认知活动进行调控，故优先选策略性知识。程序性知识范围较宽，必须看到“监控、调节、选择方法”等策略信号才精确。"
+    },
+    {
+     "h": "分类口径差异：策略与程序不矛盾",
+     "p": "在知识三分中，常把策略性知识单列，以突出其调节认知活动的功能；而在程序性知识按性质和特点分类时，又把认知策略与智慧技能、动作技能并列。两种口径并不矛盾：前者强调策略的独特功能，后者强调它也是一种操作程序。答题要服从题干层次，问“如何学习、如何思考”选策略性知识，问“程序性包括哪些”则三类都选。"
+    },
+    {
+     "h": "四种知识表征形式",
+     "p": "表象是头脑中形成的与现实情境相似的心理图像，具有直观形象性；图式是概括化的知识结构与框架；命题以句子意义或概念间关系表征知识；产生式以“如果—那么”的条件—动作规则表征操作程序。看到“情境相似的心理图像”应选表象，不能因“图像似乎也是框架”而误选图式。"
+    }
+   ],
+   "compare": {
+    "title": "四种知识表征形式对照",
+    "headers": [
+     "表征形式",
+     "核心含义",
+     "典型判断信号"
+    ],
+    "rows": [
+     [
+      "表象",
+      "与现实情境相类似的心理图像",
+      "脑海出现画面、声音、场景，具有直观形象性"
+     ],
+     [
+      "图式",
+      "概括化的知识结构与组织框架",
+      "按类别、关系组织的认知框架、脚本、模板"
+     ],
+     [
+      "命题",
+      "以句子意义表征的概念或事实关系",
+      "“A是B”“A具有B”等意义关系"
+     ],
+     [
+      "产生式",
+      "“如果—那么”的条件动作规则",
+      "遇到某条件就执行某操作，指向怎样做"
+     ]
+    ]
+   },
+   "mnemonic": "图像表象框架图式，句子意义叫命题；如果那么产生式，计划监控选策略。",
+   "mnemonicExplain": "“图像表象、框架图式”区分形象画面与概括结构；“句子意义叫命题”对应概念关系；“如果那么产生式”对应条件动作规则；“计划监控选策略”突出策略性知识的调控功能。",
+   "traps": [
+    "见“如何记忆、如何明确思维方向”只选宽泛的程序性知识，没有精确落到策略性知识。",
+    "把“与现实情境类似的心理图像”误判为图式；图式重概括结构和框架，表象重直观形象。",
+    "程序性知识分类漏选认知策略，或把命题网络误当程序性知识的表征。",
+    "把产生式等同于一般陈述性命题，忽略其“如果—那么”的操作条件性质。"
+   ],
+   "exam": "题干见“计划、监控、调节、选择学习方法、明确思维方向”优先策略性知识；见“心理图像”选表象，见“框架、结构”选图式，见“如果—那么”选产生式。注意不同题目分类口径不同，但要根据题干重心精确作答。",
+   "qids": [
+    "p5-1-15",
+    "p5-1-16",
+    "p5-1-19"
+   ],
+   "sectionTitle": "知识的学习"
+  },
+  {
+   "id": "t-p5-1-4",
+   "sec": "p5-1",
+   "title": "概念教学与知识掌握阶段",
+   "subtitle": "选对概念例证与教学方式，并依据联系旧知还是改造结构判断掌握阶段。",
+   "tags": [
+    "易混",
+    "难点"
+   ],
+   "oneLine": "正例变式助概括、反例助排除、发现法未必高效；新知识纳入旧结构是生长，改旧结构是重构。",
+   "core": [
+    {
+     "h": "发现式教学并非必然高效",
+     "p": "概念教学可用例子—规则—例子的发现式组织，也可用规则—例子—规则的接受式组织。发现学习能让学生参与归纳，但较耗时，不能笼统说它一定提高效率，须依概念难度、学生基础和课时选择。因此“发现学习均能提高效率”说法错误；正例包含不同无关特征属于变式思路，能防止概括不足，并不是错误。"
+    },
+    {
+     "h": "正例、反例、变式与比较的配合",
+     "p": "概念教学要正例、反例、变式和比较配合：正例呈现概念肯定例证，变式通过改变无关特征、保留本质特征帮助学生抓住共同属性；反例用于排除非本质特征、防止过度概括；比较可凸显易混概念。只给同一模样的正例易导致概括不足，只给反例或过多无关信息又会干扰本质特征的提取。"
+    },
+    {
+     "h": "生长、重构与协调三阶段",
+     "p": "当学生把相对零散、独立的新知识与原有知识建立联系并纳入原有认知结构时，处于生长阶段，知识在数量与系统上扩展；当原有结构因新信息而发生质变和重新组织时是重构；当不同知识之间出现矛盾或不一致、需要相互调整以形成协调整体时是协调。题干出现“与原有知识建立联系”，应选生长而非其他阶段。"
+    }
+   ],
+   "compare": {
+    "title": "知识掌握三阶段判断对照",
+    "headers": [
+     "阶段",
+     "核心变化",
+     "题干关键词"
+    ],
+    "rows": [
+     [
+      "生长",
+      "新知识与原有知识建立联系并纳入旧结构",
+      "建立联系、纳入、扩展、由零散变系统"
+     ],
+     [
+      "重构",
+      "原有认知结构发生质变与重新组织",
+      "打破旧框架、重新组合、结构改变"
+     ],
+     [
+      "协调",
+      "不同知识或表征之间相互调整以保持一致",
+      "消除冲突、协调关系、达成一致"
+     ]
+    ]
+   },
+   "mnemonic": "联系旧知是生长，改造旧构才重构；冲突调整求协调，先例后规发现慢。",
+   "mnemonicExplain": "“联系旧知、纳入旧构”对应生长；“改造旧构、质变重组”对应重构；“冲突调整”对应协调。末句提醒例证—规则的发现式教学虽有价值，但可能耗时，不能无条件视为高效。",
+   "traps": [
+    "误把包含不同无关特征的正例变式判为错误；变式恰能突出本质特征、防止概括不足。",
+    "把例证—规则—例证的发现学习理想化，笼统认定它比接受式教学更高效。",
+    "看到知识“零散、独立”就误判为重构；题干核心是“与原有知识建立联系”，应判生长。",
+    "混淆重构与协调：改造原有结构是重构，调整不同知识间冲突以一致是协调。"
+   ],
+   "exam": "概念教学题重点看例证顺序和例证功能：变式改无关留本质，反例排干扰防过度概括，发现法不是效率保证。知识掌握题抓“联系旧知、改造旧构、冲突调整”三类关键词分别对应生长、重构、协调。",
+   "qids": [
+    "p5-1-29",
+    "p5-1-33"
+   ],
+   "sectionTitle": "知识的学习"
+  },
+  {
+   "id": "t-p5-2-1",
+   "sec": "p5-2",
+   "title": "程序性知识与技能分类辨",
+   "subtitle": "厘清传统技能、程序性知识及心智与动作技能边界",
+   "tags": [
+    "易混",
+    "高频"
+   ],
+   "oneLine": "传统技能被纳入程序性知识范畴，但不能把技能等同于全部程序性知识；技能分类要看主要执行成分。",
+   "core": [
+    {
+     "h": "程序性知识对技能的容纳",
+     "p": "现代信息加工心理学把传统上被称为技能的东西纳入程序性知识的范畴，强调关于“如何做”的操作性知识。程序性知识不仅包括动作技能和心智技能，还涉及认知策略等，因此只能说传统技能被纳入程序性知识，不能把技能与全部程序性知识直接画等号。题干“传统上被称为技能的东西”是正确限定。"
+    },
+    {
+     "h": "心智技能与动作技能划分",
+     "p": "心智技能以内部认知活动为主，借助内部言语在头脑中完成，如阅读构思、运算解题、观察记忆、色彩构图中的观察想象与审美构思；动作技能以骨骼肌的外部运动为主，如吹拉弹唱需发声和肢体操作。判断关键看活动的主要执行成分，而不是看是否与艺术或学习有关。"
+    },
+    {
+     "h": "争议题的处理原则",
+     "p": "遇到“色彩构图”等争议选项，应抓住其核心是观察、想象和审美构思，外部动作只是辅助，因此归入心智技能；吹拉弹唱虽包含听觉审美，但必须依靠发声、手指和肢体操作，归入动作技能。该题按给定答案ABCD记忆，E排除，避免因“艺术性”误判。"
+    }
+   ],
+   "compare": {
+    "title": "心智技能与动作技能对比表",
+    "headers": [
+     "维度",
+     "心智技能",
+     "动作技能"
+    ],
+    "rows": [
+     [
+      "活动主要成分",
+      "内部认知操作、表象与内部言语",
+      "骨骼肌外部运动、动作协调"
+     ],
+     [
+      "典型例子",
+      "阅读构思、运算解题、观察记忆、色彩构图",
+      "吹拉弹唱、写字、操作仪器、安装书架"
+     ],
+     [
+      "判断关键词",
+      "头脑中完成、构思、记忆、审美想象",
+      "发声、肢体、动手操作、动作协调"
+     ],
+     [
+      "二者联系",
+      "调节动作技能，是动作技能的内部程序",
+      "是心智技能的外部表现和操作基础"
+     ]
+    ]
+   },
+   "mnemonic": "传统技能入程序，心智动心不动手；吹拉弹唱靠肢体，色彩构图重构思。",
+   "mnemonicExplain": "前句记程序性知识对传统技能的容纳关系；后两句用典型例子区分心智技能与动作技能，强调看主要执行成分。",
+   "traps": [
+    "把传统技能与程序性知识完全等同，忽略“纳入范畴”的限定",
+    "看到色彩构图有艺术性就误判为动作技能",
+    "把吹拉弹唱因含审美体验而归为心智技能",
+    "判断技能类别只看学科内容，不看主要执行成分"
+   ],
+   "exam": "判断题先抓“传统上被称为技能的东西”这一限定；多选题按主要活动成分归类，凡需发声、肢体操作、外部动作协调的优先考虑动作技能。争议题按给定答案记忆，色彩构图归心智技能，吹拉弹唱归动作技能。",
+   "qids": [
+    "p5-2-02",
+    "p5-2-09"
+   ],
+   "sectionTitle": "技能的形成"
+  },
+  {
+   "id": "t-p5-2-2",
+   "sec": "p5-2",
+   "title": "动作技能形成阶段判别",
+   "subtitle": "抓关键词区分认知、模仿、联系形成与自动化阶段",
+   "tags": [
+    "高频",
+    "易混",
+    "难点"
+   ],
+   "oneLine": "看说明书、想步骤是认知阶段；照示范尝试是模仿；串动作成整体是联系形成；边做边聊是自动化。",
+   "core": [
+    {
+     "h": "认知阶段重定向",
+     "p": "认知阶段是动作技能形成的起点，学习者要理解任务要求、明确动作方式和顺序，并在头脑中形成动作表象。典型表现是参照说明书尝试、时刻想着每一步、边看乐谱边想象下一步动作。此时尚未稳定再现示范动作，不能因为出现“尝试”就判为模仿阶段。"
+    },
+    {
+     "h": "模仿与联系形成辨析",
+     "p": "模仿阶段是参照示范尝试再现动作，动作较紧张、不协调、有多余动作，需要较多意识控制；联系形成阶段则把已分解的动作连成整体，减少干扰和多余动作，逐步协调。靠说明书和头脑画面进行定向属于认知阶段，不是联系形成阶段；联系形成的关键是动作链条的整合。"
+    },
+    {
+     "h": "自动化阶段特征",
+     "p": "自动化阶段经过长期练习，动作程序高度熟练，意识控制减少，注意可分配到其他任务，如边弹琴边聊天。自动化不是完全无意识，学习者仍能监控整体和纠错；但它与认知阶段需边看边想、模仿阶段需参照示范形成鲜明对比。题干由看谱想象到边弹边聊，对应认知阶段到自动化阶段。"
+    }
+   ],
+   "compare": {
+    "title": "动作技能形成四阶段对比表",
+    "headers": [
+     "阶段",
+     "核心特征",
+     "典型判断词"
+    ],
+    "rows": [
+     [
+      "认知阶段",
+      "理解任务、明确动作方式与顺序、形成动作表象",
+      "说明书、示范讲解、边看边想、头脑画面"
+     ],
+     [
+      "模仿阶段",
+      "参照示范尝试再现，动作紧张不协调、有多余动作",
+      "照着做、模仿示范、动作不到位"
+     ],
+     [
+      "联系形成阶段",
+      "把分解动作连成整体，减少干扰和多余动作",
+      "分解动作串联、逐步协调、减少提示"
+     ],
+     [
+      "自动化阶段",
+      "动作程序化、意识控制减少、注意可分配",
+      "熟练完成、边做边聊、一心二用"
+     ]
+    ]
+   },
+   "mnemonic": "看图想步是认知，照样尝试才模仿；串成整体联系成，边做边聊已自动。",
+   "mnemonicExplain": "用“看图想步”对应认知定向，“照样尝试”对应模仿，“串成整体”对应联系形成，“边做边聊”对应自动化，帮助按关键词定阶段。",
+   "traps": [
+    "把边看乐谱边想象下一步误判为模仿阶段",
+    "把参照说明书和头脑画面定向误判为联系形成阶段",
+    "认为自动化阶段完全不需要意识监控",
+    "混淆模仿与联系形成，忽略动作整合与协调程度"
+   ],
+   "exam": "做阶段判断题先圈关键词：说明书、头脑画面、理解步骤多归认知阶段；照示范做、动作紧张多归模仿；分解动作串联、减少干扰多归联系形成；长期练习后边做边聊、注意分配多归自动化。",
+   "qids": [
+    "p5-2-12",
+    "p5-2-13"
+   ],
+   "sectionTitle": "技能的形成"
+  },
+  {
+   "id": "t-p5-2-3",
+   "sec": "p5-2",
+   "title": "心智技能内化阶段辨析",
+   "subtitle": "区分出声外部言语、无声外部言语与内部言语",
+   "tags": [
+    "易混",
+    "难点"
+   ],
+   "oneLine": "无声外部言语仍有表象支柱和展开动作；内部言语才高度简缩、自动化，心算直接得答案属内部言语。",
+   "core": [
+    {
+     "h": "加里培林五阶段序列",
+     "p": "加里培林认为心智技能由外部活动向内部活动转化，依次经历活动定向、物质或物质化活动、出声的外部言语、无声的外部言语、内部言语五个阶段。总体趋势是由外到内、由出声到无声、由展开到简缩。判断阶段时要看言语是否出声、是否仍需完整展开和表象支持。"
+    },
+    {
+     "h": "无声外部言语的支柱",
+     "p": "无声的外部言语阶段，动作已不出声，但仍以词的声音表象、动觉表象为支柱进行智力活动，言语动作还较完整、需要展开，如默读、默算。它不同于内部言语：内部言语已高度简缩和自动化，不再逐字展开，也不需要这些表象作主要支柱。"
+    },
+    {
+     "h": "心算与默算的界限",
+     "p": "题干说“通过心算直接得出答案”，强调运算已高度压缩、自动化，属于内部言语阶段；若仍需不出声地逐句默念、默算，则属于无声的外部言语阶段。学生误选常因把“不出声”都当作内部言语，忽略了无声外部言语仍有言语动作残留和表象支持。"
+    }
+   ],
+   "compare": {
+    "title": "三种言语阶段对比表",
+    "headers": [
+     "言语阶段",
+     "主要特征",
+     "典型表现"
+    ],
+    "rows": [
+     [
+      "出声的外部言语",
+      "出声或低声说出动作过程，言语完整展开",
+      "自言自语、低声念解题步骤"
+     ],
+     [
+      "无声的外部言语",
+      "不出声但仍以词的声音表象、动觉表象为支柱，需展开",
+      "默读、默算、心里逐句念"
+     ],
+     [
+      "内部言语",
+      "高度简缩、自动化，直接内部操作",
+      "心算直接得答案、快速内部判断"
+     ]
+    ]
+   },
+   "mnemonic": "出声念、无声默，表象支柱尚未脱；高度压缩自动化，才是内部言语阶。",
+   "mnemonicExplain": "前两句记无声外部言语仍依赖声音表象、动觉表象并需展开；后两句记内部言语的核心是高度简缩和自动化。",
+   "traps": [
+    "把以声音表象、动觉表象为支柱判为内部言语",
+    "把心算与默算混为一谈，认为不出声就是内部言语",
+    "忽略无声外部言语仍需较完整展开",
+    "把出声外部言语与无声外部言语颠倒"
+   ],
+   "exam": "先看是否出声：出声念过程是出声外部言语；不出声但仍有表象支柱、逐句展开是无声外部言语；高度压缩、直接得出答案才是内部言语。遇到“心算”优先想内部言语，遇到“默算、默读”优先想无声外部言语。",
+   "qids": [
+    "p5-2-36",
+    "p5-2-38"
+   ],
+   "sectionTitle": "技能的形成"
+  },
+  {
+   "id": "t-p5-3-1",
+   "sec": "p5-3",
+   "title": "结构问题与解决过程辨析",
+   "subtitle": "辨清结构良好与结构不良问题，掌握问题解决阶段及知识作用条件",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "结构不良看起点、目标、路径；问题解决按发现、明确、假设、检验；知识重结构而非唯数量。",
+   "core": [
+    {
+     "h": "结构良好与结构不良问题的判定",
+     "p": "结构良好问题通常有明确初始状态、明确或唯一的目标状态以及确定的解决路径；结构不良问题则初始状态、目标状态和解决路径或所需信息至少一项不清晰。判断结构不良问题要抓住“起点、目标、路径或信息”三条线，不能把基本概念是否明确当成划分标准。题中“基本概念是否明确”并非结构不良问题的特点，故不属于。"
+    },
+    {
+     "h": "问题解决的基本过程",
+     "p": "问题解决是从问题情境出发，经过一定思维操作达到目标的过程，一般包括发现问题、明确问题、提出假设、检验假设四个阶段。提出假设可采用算法式或启发式策略。不要把流程简化成“理解问题—解决问题”两步，也不要把“提出问题”与“检验假设”调换；选择题和判断题常考阶段名称的完整性与顺序。"
+    },
+    {
+     "h": "知识储备的作用条件",
+     "p": "知识储备是解决问题的重要条件，但并非储备量越大就越有利。知识只有形成结构化网络、能被准确提取和灵活迁移，才能支持问题表征与策略选择；若知识零散、组织不良或受定势束缚，反而可能干扰问题解决。因此“知识储备量越大越有利于问题解决”属于绝对化表述，应判错。"
+    }
+   ],
+   "compare": {
+    "title": "结构良好问题与结构不良问题对比",
+    "headers": [
+     "对比维度",
+     "结构良好问题",
+     "结构不良问题"
+    ],
+    "rows": [
+     [
+      "初始状态",
+      "清晰、明确、信息较充分",
+      "可能模糊、信息不全或多重解释"
+     ],
+     [
+      "目标状态",
+      "唯一或明确限定",
+      "笼统、多重或不明确"
+     ],
+     [
+      "解决路径与所需信息",
+      "常规路径清楚，所需信息可确定",
+      "路径不明，需自行界定并补充信息"
+     ],
+     [
+      "判定提醒",
+      "按既定程序或规则即可求解",
+      "看起点、目标、路径是否清晰，不以基本概念是否明确作标准"
+     ]
+    ]
+   },
+   "mnemonic": "不良问题看三线，起点目标路径偏；解决四步发现明，假设检验记心间。",
+   "mnemonicExplain": "用“三线”判断结构不良问题；用“发现—明确—假设—检验”记住问题解决四阶段，避免压缩为两步。",
+   "traps": [
+    "把结构不良问题中“目标状态不明确”误判为非特点。",
+    "把“基本概念是否明确”混作结构不良问题的划分标准。",
+    "把问题解决四阶段误记为“理解问题、解决问题”等简化流程。",
+    "把知识储备理解成数量越多越有利，忽视知识组织与灵活提取。"
+   ],
+   "exam": "先判断问题结构类型，再对照问题解决四阶段；看到“越多越有利”“只要……就……”等绝对化表达优先警惕。选择题抓起点、目标、路径三要素，判断题抓阶段术语与限定词。",
+   "qids": [
+    "p5-3-02",
+    "p5-3-40",
+    "p5-3-35"
+   ],
+   "sectionTitle": "问题解决与创造性"
+  },
+  {
+   "id": "t-p5-3-2",
+   "sec": "p5-3",
+   "title": "启发策略与专家新手表征",
+   "subtitle": "分清手段—目的与爬山，理解专家新手的表征差异和因素边界",
+   "tags": [
+    "高频",
+    "难点",
+    "易混"
+   ],
+   "oneLine": "能暂时扩大差异的是手段—目的；常规题专家快，困难新题专家也会深表征；因素作用不作绝对化。",
+   "core": [
+    {
+     "h": "手段—目的分析与爬山法",
+     "p": "手段—目的分析法先把总目标分解为若干子目标，再选择手段逐个实现；当直接缩小差异受阻时，允许暂时扩大当前状态与目标状态的差异，以绕开障碍、服务总目标。爬山法则通过局部比较，选择使当前状态与目标状态差异逐步缩小的步骤，像爬山一样步步逼近。题干强调必要时扩大差异，应判手段—目的分析。"
+    },
+    {
+     "h": "专家与新手的问题表征差异",
+     "p": "专家与新手在问题表征上存在差异：面对常规问题，专家凭丰富的图式和经验能迅速抓住关键，表征更快；面对困难而新颖的问题，专家为避免套用旧图式，往往也会投入较多时间深入表征，不能笼统说新手表征时间更长。题干把“常规问题”与“困难新问题”混在一起，前后失当，故判断为错。"
+    },
+    {
+     "h": "影响因素表述的绝对化边界",
+     "p": "影响问题解决的表述要避免绝对化：定势与功能固着既可能妨碍也可能促进解决；知识总量不等于解题效率；原型与问题需有本质相似并能被迁移，并非只要表面相似就必然产生启发；思维策略、动机情绪和情境等因素共同起作用。题中“思维策略直接影响效率”是稳妥正确项，而“有相似性就一定启发”错误。"
+    },
+    {
+     "h": "知识数量不等于解决能力",
+     "p": "知识储备对问题解决的作用取决于知识的组织与提取，而非单纯数量。结构良好、层次清晰、条件化的知识网络有助于识别问题类型和调用策略；零散堆积或只记结论容易形成定势、造成机械套用。因此教学既要扩充知识，也要促进联系、变式与迁移，不能把储备量大直接等同于解决能力强。"
+    }
+   ],
+   "compare": {
+    "title": "常用启发式策略对比",
+    "headers": [
+     "策略",
+     "核心操作",
+     "识别关键词"
+    ],
+    "rows": [
+     [
+      "手段—目的分析",
+      "把总目标分解为子目标，必要时暂时扩大当前差异以绕开障碍",
+      "分解目标、绕行、暂时扩大差异"
+     ],
+     [
+      "爬山法",
+      "比较相邻状态，选择使当前差异逐步缩小的步骤",
+      "步步逼近、局部择优、差异渐小"
+     ],
+     [
+      "逆向搜索",
+      "从目标状态倒推回初始状态，寻找可行路径",
+      "倒推、由果溯因、从目标往回走"
+     ]
+    ]
+   },
+   "mnemonic": "目的分解可绕路，爬山只向低差异；常规专家快表征，新难专家也深读。",
+   "mnemonicExplain": "手段—目的分析允许暂时扩大差异再绕行；爬山法强调逐步缩小差异。专家对常规问题快，对困难新问题也可能花时间深入表征。",
+   "traps": [
+    "把“必要时扩大当前与目标差异”误选为爬山法，混淆手段—目的分析与爬山法。",
+    "把常规问题与困难新问题的表征规律混为一谈，误判新手总比专家表征久。",
+    "认为只要原型与问题有相似性就必然产生启发。",
+    "把定势、功能固着看成只有消极作用，或把知识总量直接等同于解题效率。"
+   ],
+   "exam": "先圈画限定词：常规或新颖困难、暂时扩大或逐步缩小、是否本质相似。策略题看核心动作而非例子表面；专家新手题一定先看问题类型；因素判断题用绝对化词语排错。",
+   "qids": [
+    "p5-3-16",
+    "p5-3-32",
+    "p5-3-35",
+    "p5-3-36"
+   ],
+   "sectionTitle": "问题解决与创造性"
+  },
+  {
+   "id": "t-p5-3-3",
+   "sec": "p5-3",
+   "title": "定势固着与原型酝酿辨析",
+   "subtitle": "厘清定势、功能固着、原型启发与酝酿效应的联系和区别",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "功能固着是广义定势的特例；久思后暂离顿悟是酝酿，外部相似原型直接提示才是原型启发。",
+   "core": [
+    {
+     "h": "思维定势与功能固着的关系",
+     "p": "思维定势是先前活动形成的心理准备状态，使后继问题解决带有倾向性；功能固着则是只看到物体的通常功能而看不到其他可能用途，是定势在物体功能使用上的特殊表现。二者不是绝对对立：习惯杯子只用来喝水，因而想不到插花，既可称功能固着，也可纳入广义思维定势，题干判断为对。"
+    },
+    {
+     "h": "酝酿效应与原型启发的区分",
+     "p": "酝酿效应指长期思考某一问题未获解决，暂时放下后，在无意识加工或情境转换中突然产生顿悟。凯库勒长期困惑于苯结构，暂离问题后于梦中形成蛇咬尾意象并猛然悟出苯环，突出的是潜伏加工后的顿悟，应按题意判酝酿效应。原型启发则强调外部原型的相似特征直接提示解法，判断时要看题干重心。"
+    },
+    {
+     "h": "影响问题解决的因素归类",
+     "p": "影响问题解决的主要因素是一个综合系统。题中功能固着、原型启发、定势或削足适履式僵化、酝酿效应、情绪与动机状态，均可归入影响因素，不能因某项不像具体策略就排除。另一方面，这些因素的作用并非单向：定势和功能固着可能出现积极或消极影响，原型启发也需与问题存在可迁移的本质联系。"
+    }
+   ],
+   "compare": {
+    "title": "定势、功能固着、原型启发与酝酿效应对比",
+    "headers": [
+     "概念或现象",
+     "核心机制",
+     "典型识别点"
+    ],
+    "rows": [
+     [
+      "思维定势",
+      "先前经验形成心理准备状态，使当前解决带有固定倾向",
+      "习惯性套用旧方法，作用可正可负"
+     ],
+     [
+      "功能固着",
+      "只看到物体的通常功能，看不到其他可能用途",
+      "杯子只想到喝水；是广义定势的特殊表现"
+     ],
+     [
+      "原型启发",
+      "从其他事物的相似特征中获得解决当前问题的提示",
+      "外部原型直接提示本质相似或可迁移之处"
+     ],
+     [
+      "酝酿效应",
+      "暂时搁置问题后，无意识加工或情境转换带来突然顿悟",
+      "久思不得—暂离问题—突然明白"
+     ]
+    ]
+   },
+   "mnemonic": "杯子只喝是定势，功能固着其特例；原型看外物相似，酝酿靠暂离心悟。",
+   "mnemonicExplain": "杯子用途受限可视为定势的特殊表现；原型启发强调外部原型提示，酝酿效应强调暂离后的潜伏加工与顿悟。",
+   "traps": [
+    "把思维定势与功能固着绝对对立，杯子题误判为错。",
+    "见凯库勒梦蛇就选原型启发，忽视长期困惑后暂离再顿悟符合酝酿效应。",
+    "漏选“削足适履”所体现的定势或僵化，误认为它不属于影响因素。",
+    "认为原型启发不需要本质相似和可迁移联系。"
+   ],
+   "exam": "先分是物体用途受限还是旧经验倾向，再看有无外部原型或暂离后顿悟；多选题把每个具体现象逐一归入因素，不因名称陌生漏选；同时警惕“只要有相似性就一定启发”等绝对化表述。",
+   "qids": [
+    "p5-3-21",
+    "p5-3-30",
+    "p5-3-34",
+    "p5-3-36"
+   ],
+   "sectionTitle": "问题解决与创造性"
+  },
+  {
+   "id": "t-p5-3-4",
+   "sec": "p5-3",
+   "title": "问题解决教学与因素综判",
+   "subtitle": "用有效教学措施促进迁移，在综合情境中准确判断影响因素",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "有效教学重组织、变式、讨论与反思，轻机械记步骤；综合因素须逐项归类、避免绝对化。",
+   "core": [
+    {
+     "h": "促进问题解决的课堂措施",
+     "p": "促进学生解决问题，应少用只让学生模仿、背诵固定步骤的机械训练，多用图形化组织帮助梳理数量关系与知识结构，多角度分析激活表征，反思总结提炼可迁移的策略，案例讨论呈现不同思路和条件。选项A只停留在记步骤，容易造成套用；B、C、D、E都指向理解、监控与迁移，因此应选BCDE。"
+    },
+    {
+     "h": "按问题解决过程组织教学",
+     "p": "问题解决教学要遵循发现问题、明确问题、提出假设、检验假设的一般过程，而不是压缩为“理解问题、解决问题”两步。教师既要训练提出假设的算法式与启发式，也要留出验证、修正和反思的时间；同时关注动机、情绪、定势、功能固着、原型和酝酿效应，避免把某一因素的作用绝对化。"
+    },
+    {
+     "h": "以结构化知识支撑迁移",
+     "p": "知识教学要追求结构化、条件化与可迁移，而非单纯堆量。教师可通过概念图、比较辨析、变式练习和错误分析，帮助学生形成层次清晰的知识网络；再通过反思总结让学生知道何时、为何选用某策略。这样知识才能支持问题表征和策略监控，避免“记得多却不会用”或受旧经验束缚。"
+    }
+   ],
+   "compare": {
+    "title": "问题解决教学措施的正反对比",
+    "headers": [
+     "教学措施",
+     "促进机制",
+     "判断题眼"
+    ],
+    "rows": [
+     [
+      "图形化组织",
+      "把条件和数量关系可视化，降低表征负担，突出结构",
+      "概念图、线段图、结构图通常为正向措施"
+     ],
+     [
+      "多角度分析",
+      "激活多种表征与假设，减少单一思路和定势",
+      "鼓励不同解法、变换条件属于正向措施"
+     ],
+     [
+      "反思总结",
+      "提炼策略使用条件，促进监控与迁移",
+      "回顾为何这样做比只记答案更重要"
+     ],
+     [
+      "案例讨论",
+      "比较不同思路和情境条件，促进灵活迁移",
+      "交流、辨析、修正属于正向措施"
+     ],
+     [
+      "机械模仿固定步骤",
+      "只形成程序记忆，遇到变式题容易套用失败",
+      "“照例题记住步骤”通常是干扰项"
+     ]
+    ]
+   },
+   "mnemonic": "图化多角勤反思，案例讨论促迁移；死背步骤难活用，因素综合莫绝对。",
+   "mnemonicExplain": "正向教学措施可记为图形化、多角度、反思总结、案例讨论；机械模仿固定步骤是反例，综合因素题要逐项判断并排除绝对化说法。",
+   "traps": [
+    "误选“让学生模仿并记住固定解题步骤”，把机械训练当成能力培养。",
+    "漏选案例讨论、多角度分析、反思总结等能促进理解与迁移的措施。",
+    "把问题解决流程误记成“理解问题、解决问题”两步，导致多选B。",
+    "把知识越多越好或某一因素单向起作用当成正确表述。"
+   ],
+   "exam": "教学措施题优先选理解、组织、讨论、反思、迁移类，排除机械模仿；流程题核对四个阶段；因素题将每个选项分别归类，再用绝对化、阶段错位和单向归因作为排错切口。",
+   "qids": [
+    "p5-3-39",
+    "p5-3-34",
+    "p5-3-40",
+    "p5-3-35"
+   ],
+   "sectionTitle": "问题解决与创造性"
+  },
+  {
+   "id": "t-p5-4-1",
+   "sec": "p5-4",
+   "title": "态度结构与品德核心辨析",
+   "subtitle": "分清态度三成分，抓住品德的核心、外部标志与评价标准。",
+   "tags": [
+    "易混",
+    "高频"
+   ],
+   "oneLine": "态度喜欢看理由，品德后天非天生；道德认识是核心，道德行为是评价根本尺度。",
+   "core": [
+    {
+     "h": "态度三成分的判定",
+     "p": "态度通常包含认知、情感、行为倾向三种成分。认知成分是对态度对象的认识、理解、信念和评价；情感成分是喜欢、厌恶、自豪等直接体验；行为倾向是准备以何种方式反应的意向。判断“喜欢”属于哪一成分，不能只看情绪词，要看喜欢背后的理由：若基于成绩第一、能带来荣誉等价值判断，主要是认知成分。"
+    },
+    {
+     "h": "品德与道德的区别",
+     "p": "品德是道德在个体身上的内化，是个体在社会生活和教育影响下形成的、相对稳定的道德心理与行为特征，属于个体心理品质；道德则是社会规范、舆论和人际关系的总和，属于社会现象。品德具有后天性、相对稳定性、社会制约性和个体差异性，是道德认识与道德行为的统一，不能视为先天禀赋，也不能把个人品德等同于整个社会道德。"
+    },
+    {
+     "h": "品德心理结构及核心",
+     "p": "品德心理结构通常包括道德认识、道德情感、道德意志和道德行为。道德认识是对是非善恶及其意义的认识，是品德形成的基础和核心成分；道德情感是伴随认识产生的内心体验，是品德发展的动力；道德意志是自觉克服困难的调节力量；道德行为是品德的外部标志和最终体现。基础、核心与外部标志不能互换。"
+    },
+    {
+     "h": "品德评价的根本标准",
+     "p": "衡量学生思想品德水平高低的根本标准是道德行为及其实践表现，而不是道德认识。道德认识是形成品德的基础，只有转化为稳定的行为习惯，才具有现实道德意义。德育应坚持知、情、意、行统一，既提高认识、陶冶情感，又训练意志并落实行为，不能“唯认识论”，更不能把思想认识等同于品德水平。"
+    }
+   ],
+   "compare": {
+    "title": "态度三成分与品德心理结构考法对照",
+    "headers": [
+     "成分",
+     "实质与功能",
+     "考法落点"
+    ],
+    "rows": [
+     [
+      "认知成分",
+      "对对象的认识、理解、信念与评价；品德结构中为基础和核心",
+      "因带来荣誉、意义重大而喜欢，选认知而非情感"
+     ],
+     [
+      "情感成分",
+      "喜欢、厌恶、羞愧等内心体验；品德发展中起动力作用",
+      "直接喜欢、厌恶或羞愧体验才优先判为情感"
+     ],
+     [
+      "行为倾向/道德行为",
+      "准备反应的意向；道德行为是品德外部标志和最终体现",
+      "衡量品德水平高低看行为及实践，不看认识口号"
+     ]
+    ]
+   },
+   "mnemonic": "认同看理由，情感看体验；品德非天生，认识为核心，行为作尺子。",
+   "mnemonicExplain": "“认同看理由”指态度中的认知题要抓价值判断和信念；“情感看体验”指直接情绪反应才是情感成分；“行为作尺子”指评价品德高低最终看道德行为。",
+   "traps": [
+    "看到“喜欢”就机械选情感，忽略“成绩第一、带来荣誉”属于评价性认识。",
+    "把品德说成先天禀赋，或把个人品德等同于社会道德。",
+    "把道德行为当成品德的核心成分，或把道德认识当成评价品德水平的根本标准。"
+   ],
+   "exam": "先圈出“因为、认为、说明”等理由词：有信念和价值评价选认知，有直接喜恶体验选情感，有准备怎么做选行为倾向。遇到品德概念题坚持“个体、后天、稳定、知情意行统一”；遇到评价标准题坚持“行为及实践表现”。",
+   "qids": [
+    "p5-4-02",
+    "p5-4-04",
+    "p5-4-05",
+    "p5-4-10"
+   ],
+   "sectionTitle": "态度与品德"
+  },
+  {
+   "id": "t-p5-4-2",
+   "sec": "p5-4",
+   "title": "品德形成阶段与失调应用",
+   "subtitle": "识别依从、认同与内化，正确用认知失调促态度改变。",
+   "tags": [
+    "易混",
+    "难点"
+   ],
+   "oneLine": "依从怕奖惩，认同向榜样，内化成本心；失调要制造利害冲突而非替错误找借口。",
+   "core": [
+    {
+     "h": "依从、认同与内化",
+     "p": "态度与品德形成一般经历依从、认同和内化三个阶段。依从主要受外部奖惩或权威压力支配，行为具有表面性、情境性；认同是个体主动以榜样或群体为参照，使自己的思想、情感和行为与其保持一致，如“三人行，必有我师”；内化是价值观念转化为个体稳定、自主的信念系统，能在不同情境中独立指导行为。三者由外到内逐步深化。"
+    },
+    {
+     "h": "认知失调的基本机制",
+     "p": "认知失调理论认为，当个体头脑中两个或多个认知因素相互矛盾时，会产生不愉快的紧张状态，并驱动其改变认知、态度或行为以恢复协调。用于矫正不认真学习时，应让学生看清当前行为与重要目标、切身危害之间的冲突，使其感到有责任改变；不能替错误行为寻找“合理”借口，否则会降低失调并强化原有态度。"
+    },
+    {
+     "h": "有效引发失调的条件",
+     "p": "引发和利用认知失调要注意三点：新信息必须与个体原有认知形成足够冲突；冲突内容对其具有重要性；个体应能意识到自己对错误行为负有选择责任。教育中可通过呈现事实、追问后果、小组讨论等方式激活失调，同时提供可达成的改进方案和必要支持，使学生不只感到焦虑，而且知道如何改变。"
+    }
+   ],
+   "compare": {
+    "title": "品德形成三阶段对比",
+    "headers": [
+     "阶段",
+     "主要动力与特征",
+     "判断关键词"
+    ],
+    "rows": [
+     [
+      "依从",
+      "受外部奖惩、权威压力控制，表面、暂时、易反复",
+      "怕罚、为了奖励、老师在场才做"
+     ],
+     [
+      "认同",
+      "以榜样或集体为参照，主动趋同并保持一致",
+      "向他学习、看齐、与榜样一致、三人行必有我师"
+     ],
+     [
+      "内化",
+      "形成稳定自主的信念系统，能独立指导行为",
+      "真正相信、自觉坚持、无人监督也做到"
+     ]
+    ]
+   },
+   "mnemonic": "依从怕奖惩，认同向榜样，内化成本心；失调怕冲突，理由不能顺错误。",
+   "mnemonicExplain": "前三句区分品德形成三阶段；后两句提醒认知失调要靠重要认知冲突和责任意识促改变，给错误行为找理由只会自我合理化。",
+   "traps": [
+    "把向榜样学习、与榜样保持一致误判为内化，忽略其可能仍处于认同阶段。",
+    "认为替学生的不认真学习找出“合理原因”能制造失调，实际会降低失调、强化错误态度。",
+    "把依从的暂时服从当成已经形成稳定品德。"
+   ],
+   "exam": "看到“三人行必有我师”“向他人看齐”优先判认同；看到“ autonomously? 自己坚信、无人监督仍坚持”才判内化。认知失调题先问：材料是否让其看到行为与目标、危害的冲突？若是促改变；若是在为错误行为辩解，通常不选。",
+   "qids": [
+    "p5-4-12",
+    "p5-4-35"
+   ],
+   "sectionTitle": "态度与品德"
+  },
+  {
+   "id": "t-p5-4-3",
+   "sec": "p5-4",
+   "title": "皮亚杰道德判断阶段辨析",
+   "subtitle": "把握年龄参考性，区分可逆性与公正，锁定责任判断依据。",
+   "tags": [
+    "易混",
+    "高频"
+   ],
+   "oneLine": "年龄不是死标签；协商改规则属可逆，同情个别情境属公正，责任判断由看后果转向看动机。",
+   "core": [
+    {
+     "h": "四个阶段及年龄参考",
+     "p": "皮亚杰把儿童道德判断的发展大致分为自我中心、权威他律、可逆性和公正四个阶段，年龄只是参考而非绝对界限。学前儿童主要以自我中心为特征，约6～8岁进入以外在权威和规则不可改变为特征的权威阶段；随后能理解规则可由同伴协商，进入可逆性阶段；再到兼顾同情、关心与具体情境作出公道判断的公正阶段。"
+    },
+    {
+     "h": "责任判断的发展方向",
+     "p": "皮亚杰区分道德判断的整体趋势与具体依据：整体上儿童从他律走向自律；而在判断行为对错和责任时，则从客观责任逐步转向主观责任。年幼儿童主要依据行为造成的实际后果判断，年长后才逐渐考虑行为动机和意图。因此题干若问“判断行为对错时”，应锁定“看后果到看动机”，不能只答他律到自律。"
+    },
+    {
+     "h": "可逆性阶段与公正阶段",
+     "p": "可逆性阶段的标志是儿童意识到规则是同伴共同约定的，可以经全体协商、投票等方式修改，判断中强调平等互惠和合作；公正阶段则进一步根据同情、关心和个别情况进行公道判断，能在形式平等之外作出有差别的公正处理。只出现“协商改规则、互惠一致”时选可逆性；还兼顾弱者与具体情境时选公正阶段。"
+    },
+    {
+     "h": "年龄表述的绝对化陷阱",
+     "p": "年龄表述要防止绝对化。题目把3～6岁儿童一概说成以外在权威为准、视规范绝对必须服从，限定过宽：该年龄总体以自我中心为多，权威他律多在6～8岁，且同一阶段内部存在个体差异。皮亚杰阶段不是严格年龄表，判断时必须看儿童对规则的来源、可变性和惩罚公平性的具体理解，而不能只按年龄贴标签。"
+    }
+   ],
+   "compare": {
+    "title": "皮亚杰道德发展阶段对比",
+    "headers": [
+     "阶段",
+     "大致年龄与规则观",
+     "典型判断关键词"
+    ],
+    "rows": [
+     [
+      "自我中心阶段",
+      "约2～5岁；规则尚未成为真正约束，游戏各玩各的",
+      "自我中心、规则意识弱、按自己想法行动"
+     ],
+     [
+      "权威他律阶段",
+      "约6～8岁；服从成人权威，认为规则不可改变",
+      "老师说的、绝对服从、只看后果重惩罚"
+     ],
+     [
+      "可逆性阶段",
+      "约8～10岁；规则由同伴共同约定，可以协商修改",
+      "共同制定、投票、互惠、平等合作"
+     ],
+     [
+      "公正阶段",
+      "约10～12岁；在平等基础上兼顾同情和个别情境",
+      "关心弱者、具体分析、公道而非机械一律"
+     ]
+    ]
+   },
+   "mnemonic": "年龄只是大致框，自我中心到权威；可逆协商改规则，公正同情看情况；责任先果后动机。",
+   "mnemonicExplain": "前两句提醒阶段年龄具有参考性；第三、四句区分可逆性与公正阶段；末句锁定“判断对错和责任”时由客观后果到主观动机的发展。",
+   "traps": [
+    "把3～6岁儿童一概说成以外在权威为准、视规范绝对，年龄限定过宽。",
+    "看到共同协商修改规则就误选公正阶段，忽略题干没有同情和个别情境判断。",
+    "题干问判断行为对错的依据时误选整体上的“他律到自律”，漏掉“客观责任到主观责任”。"
+   ],
+   "exam": "先找题干核心动作：协商改规则、互惠—可逆性；同情弱者、具体情境公道—公正阶段；问对错依据—客观责任到主观责任；问整体发展—他律到自律。遇到具体年龄的判断题，注意“所有、绝对、必须”等词，防止把参考年龄绝对化。",
+   "qids": [
+    "p5-4-14",
+    "p5-4-17",
+    "p5-4-19"
+   ],
+   "sectionTitle": "态度与品德"
+  },
+  {
+   "id": "t-p5-4-4",
+   "sec": "p5-4",
+   "title": "科尔伯格与亲社会取向判断",
+   "subtitle": "辨清后习俗两取向，按阶段匹配德育策略，区分需求与移情。",
+   "tags": [
+    "高频",
+    "难点"
+   ],
+   "oneLine": "普遍生命与公正属普遍伦理原则，契约程序才判社会契约；移情重在设身处地而非仅知他人有需要。",
+   "core": [
+    {
+     "h": "科尔伯格三水平六取向",
+     "p": "科尔伯格用道德两难故事把道德判断分为三水平六取向：前习俗水平包括惩罚与服从取向、相对功利取向，关注直接奖惩和个人利益；习俗水平包括好孩子取向、维护权威或秩序取向，关注赞许、规则和社会秩序；后习俗水平包括社会契约定向和普遍伦理原则取向，关注公共契约、人权、生命价值与普遍公正。"
+    },
+    {
+     "h": "普遍原则与社会契约的区分",
+     "p": "“海因兹偷药”中，被试承认救妻可以理解，却强调必须考虑所有人生命的价值、对他人公正，依据的是超越具体法律和人际认可的普遍伦理原则，属于后习俗水平。社会契约取向的关键是法律和规则由公众协商产生并可依程序修改；本题没有突出契约程序，只是强调普遍生命价值与公正，所以选普遍原则而不选社会契约。"
+    },
+    {
+     "h": "按阶段匹配教育策略",
+     "p": "按科尔伯格理论设计教育，应从学生现有判断水平出发，适度高于当前水平一级左右，用其能理解的道德冲突促进发展。惩罚与服从取向学生关注直接奖惩和权威后果，应说明违规会带来什么实际后果并建立清晰一致的奖惩；只讲抽象的“遵守规则很重要”难以奏效。对前习俗学生用“会受罚”解释，反而符合其认知特点。"
+    },
+    {
+     "h": "艾森伯格亲社会取向",
+     "p": "艾森伯格的亲社会道德推理由自我中心、他人需求、赞许与人际关系、移情取向逐步发展，后期还可出现内化价值观取向。他人需求取向只根据对方是否需要帮助作简单判断；移情取向则能设身处地体验对方处境，出于同情而关心他人。小学高年级及中学生“同情并换位思考”正是自我投射的、移情的取向。"
+    }
+   ],
+   "compare": {
+    "title": "典型道德判断线索与理论归属",
+    "headers": [
+     "判断线索",
+     "所属阶段或取向",
+     "教育与做题提示"
+    ],
+    "rows": [
+     [
+      "怕受罚、为了奖励才遵守",
+      "前习俗：惩罚与服从/相对功利",
+      "讲清直接后果和奖惩，不能只讲抽象规则"
+     ],
+     [
+      "做老师眼中的好孩子、维护秩序",
+      "习俗：好孩子/权威秩序",
+      "用榜样、集体规范和角色期待引导"
+     ],
+     [
+      "强调公众协商、规则可依程序修改",
+      "后习俗：社会契约",
+      "抓“契约、程序、公众同意”关键词"
+     ],
+     [
+      "强调所有人生命价值与普遍公正",
+      "后习俗：普遍伦理原则",
+      "没有契约程序而有普遍人权、公正，选此取向"
+     ],
+     [
+      "因同情而设身处地关心他人",
+      "艾森伯格：移情取向",
+      "“换位思考、共情”是关键词；只说对方有需要是需求取向"
+     ]
+    ]
+   },
+   "mnemonic": "前习俗看奖惩，习俗看他律规范，后习俗看契约与普遍公正；需求只知要帮助，移情能设身处地。",
+   "mnemonicExplain": "前两句概括科尔伯格三水平的核心关注点；第三句区分后习俗两个取向；最后一句区分艾森伯格他人需求取向与移情取向。",
+   "traps": [
+    "看到后习俗就只选社会契约，漏掉“所有人生命价值、公正”对应的普遍伦理原则。",
+    "认为对惩罚与服从取向学生讲“遵守规则的重要性”即可，忽略其仍依赖直接奖惩和权威后果。",
+    "把“知道他人需要帮助”与“同情并设身处地”都判成移情取向，混淆他人需求取向和移情取向。"
+   ],
+   "exam": "后习俗题抓判断依据：有公众协商、依法修改规则→社会契约；有普遍人权、生命价值、绝对公正→普遍原则。教育策略题遵循“略高于现有水平、学生能理解”的原则，不脱离阶段讲空道理。亲社会题看到“同情、共情、换位思考”选移情，只有“他需要帮助”选他人需求取向。",
+   "qids": [
+    "p5-4-28",
+    "p5-4-30",
+    "p5-4-33"
+   ],
+   "sectionTitle": "态度与品德"
+  },
+  {
+   "id": "t-p5-4-5",
+   "sec": "p5-4",
+   "title": "知情意行培养与说服策略",
+   "subtitle": "抓准德育落点，理解说服的条件性，坚持知情意行统一。",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "羞愧移情属情感，公约实践促行为；知情意行并进，说服效果受对象和条件制约。",
+   "core": [
+    {
+     "h": "道德情感的培养",
+     "p": "道德情感是个体根据一定道德标准评价自己或他人行为时产生的内心体验，如羞愧、同情、责任感、集体荣誉感等。培养道德情感可通过创设情境、移情训练、榜样感染、艺术陶冶和及时评价等方式，让学生在真实体验中形成健康情感。学生因迟到被要求唱歌而出现羞愧，关键落点正是利用羞愧感这一情感体验来约束行为。"
+    },
+    {
+     "h": "道德行为的培养",
+     "p": "道德行为是品德的外部标志与最终体现，培养要落实为反复练习、行为训练、实践锻炼和习惯养成。组织学生共同讨论制定班级公约，能增强规则的集体认同和履行责任，并通过日常监督、评价与强化转化为稳定行为，因此“有助于培养道德行为”成立。不能因为讨论过程含有道德认识，就否定其行为养成价值。"
+    },
+    {
+     "h": "道德培养策略的正确表述",
+     "p": "道德培养应知情意行并进。利用不同道德判断引发认知冲突，有助于提升道德认识；组织共同讨论公约，有助于规范认同与行为落实；分析基本道德观念，有助于形成正确道德认识。但说服效果受年龄、原有态度、信息内容和教育情境制约：双面论据并非对任何人都更好，情感性内容也不是越强越有效，不能作绝对化判断。"
+    },
+    {
+     "h": "说服与行为落实的条件",
+     "p": "运用说服时，低龄或原有态度单一时可先用单面论据，面对较高水平或存在相反观点者适当采用双面论据；适度情感唤起能增强说服，但过度恐惧或煽情可能干扰理解。道德两难讨论和小组认知冲突可促使学生主动重组判断，公约制定后还要配合监督、反馈和强化，才能把认识与情感转化为道德行为。"
+    }
+   ],
+   "compare": {
+    "title": "知情意行培养切入点对比",
+    "headers": [
+     "切入点",
+     "常用方法",
+     "判断关键词"
+    ],
+    "rows": [
+     [
+      "道德认识",
+      "说服讲解、概念分析、两难讨论、认知冲突",
+      "明辨是非、分析观念、不同判断引发冲突"
+     ],
+     [
+      "道德情感",
+      "情境体验、移情训练、榜样感染、艺术陶冶",
+      "羞愧、同情、责任感、换位体验"
+     ],
+     [
+      "道德意志",
+      "设置适度困难、坚持训练、自我调节",
+      "克服困难、坚持到底、抵制诱惑"
+     ],
+     [
+      "道德行为",
+      "行为训练、实践锻炼、共同公约、监督反馈与强化",
+      "落实行动、形成习惯、班级公约、日常实践"
+     ]
+    ]
+   },
+   "mnemonic": "羞愧同情责任是情感，公约监督实践成行为；冲突分析促认知，说服效果看条件而非越满越好。",
+   "mnemonicExplain": "前两句抓情感与行为两类落点；第三句记认知冲突和概念分析；末句提醒双面论据、情感材料都要看年龄和原有态度，不能绝对化。",
+   "traps": [
+    "看到唱歌出现羞愧却未识别其落点是情感培养，误以为只是惩罚或行为训练。",
+    "因共同制定公约含有讨论、认识成分，就否定其有助于培养道德行为，忽略“有助于”和后续监督实践。",
+    "认为双面论据一定优于单面论据、情感性内容一定越强越好，忽略年龄、原有态度和内容条件。",
+    "漏选“共同讨论公约促进行为”和“分析基本道德观念提升认识”等正确策略。"
+   ],
+   "exam": "先看材料最终利用的是认识、情绪体验还是实际行动：羞愧、同情、责任→情感；公约、练习、监督、习惯→行为；概念、讨论、冲突→认识。遇到“更有效、更好”的绝对表述要警惕，说服题坚持因年龄、原有态度、论据性质和情境而变。判断题中的“有助于”通常只需合理即可，不要求纯属某一成分。",
+   "qids": [
+    "p5-4-40",
+    "p5-4-41",
+    "p5-4-42"
+   ],
+   "sectionTitle": "态度与品德"
   }
  ],
  "questions": [
@@ -11150,6 +20290,5188 @@ window.JYX_DATA = {
     "t-6-reform"
    ],
    "source": "第六章 课程 刷题"
+  },
+  {
+   "id": "p2-1-02",
+   "sec": "p2-1",
+   "no": 2,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "桑代克奠基",
+   "stem": "桑代克从“人是一个生物的存在”这个角度建立自己的教育心理学体系，并在1903 年出版了《教育心理学》专著，这一著作奠定了教育心理学发展基础。（）",
+   "options": [],
+   "mine": "错",
+   "answer": "√（正确）",
+   "analysis": "题干表述正确。桑代克从“人是一个生物的存在”角度构建教育心理学体系，1903年出版《教育心理学》专著，奠定了教育心理学发展的基础。学生判为错，混淆了桑代克著作的地位与其他人物的贡献。",
+   "tip": "桑代克从生物存在角度建体系，1903年专著是奠基之作。",
+   "special": "",
+   "errorType": "记忆偏差",
+   "importance": 3,
+   "topicIds": [
+    "t-p2-1-1"
+   ],
+   "source": "P2一 Q2",
+   "mislabeled": false
+  },
+  {
+   "id": "p2-1-05",
+   "sec": "p2-1",
+   "no": 5,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "学科特点",
+   "stem": "关于教育心理学的学科特点，下列说法正确的是（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "教育心理学是心理学的一个分支学科"
+    },
+    {
+     "k": "B",
+     "v": "教育心理学是教育学与心理学的交叉学科"
+    },
+    {
+     "k": "C",
+     "v": "教育心理学是一门理论学科，不具备应用属性"
+    },
+    {
+     "k": "D",
+     "v": "教育心理学体现了自然科学与人文科学的交叉"
+    },
+    {
+     "k": "E",
+     "v": "教育心理学是理论性与应用性并重的学科"
+    }
+   ],
+   "mine": "BDE",
+   "answer": "ABDE",
+   "analysis": "A正确，教育心理学是心理学分支；B正确，是教育学与心理学交叉学科；C错误，教育心理学具有应用属性；D正确，体现自然科学与人文科学交叉；E正确，理论性与应用性并重。学生选BDE，漏选A。",
+   "tip": "教育心理学既是心理学分支，又是交叉学科，理论应用并重。",
+   "special": "",
+   "errorType": "漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-p2-1-1"
+   ],
+   "source": "P2一 Q5",
+   "mislabeled": false
+  },
+  {
+   "id": "p2-1-08",
+   "sec": "p2-1",
+   "no": 8,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "独特研究课题",
+   "stem": "教育心理学有自身独特的研究课题，即（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "如何教"
+    },
+    {
+     "k": "B",
+     "v": "如何管"
+    },
+    {
+     "k": "C",
+     "v": "如何学"
+    },
+    {
+     "k": "D",
+     "v": "学与教之间的相互作用"
+    },
+    {
+     "k": "E",
+     "v": "如何评价"
+    }
+   ],
+   "mine": "ACDE",
+   "answer": "ACD",
+   "analysis": "教育心理学独特研究课题是如何学、如何教以及学与教之间的相互作用，即A、C、D。如何管和如何评价不属于其独特研究课题。学生选ACDE，多选了E“如何评价”。",
+   "tip": "独特课题记“如何学、如何教、学教相互作用”。",
+   "special": "",
+   "errorType": "多选",
+   "importance": 3,
+   "topicIds": [
+    "t-p2-1-1"
+   ],
+   "source": "P2一 Q8",
+   "mislabeled": false
+  },
+  {
+   "id": "p2-1-16",
+   "sec": "p2-1",
+   "no": 16,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "教学环境地位",
+   "stem": "在教育心理学中，（）既是课堂管理研究的主要范畴，也是学习过程研究和教学设计研究不容忽视的内容。",
+   "options": [
+    {
+     "k": "A",
+     "v": "教学内容"
+    },
+    {
+     "k": "B",
+     "v": "教学环境"
+    },
+    {
+     "k": "C",
+     "v": "教学媒体"
+    },
+    {
+     "k": "D",
+     "v": "教学过程"
+    }
+   ],
+   "mine": "D",
+   "answer": "B",
+   "analysis": "教学环境既是课堂管理研究的主要范畴，又影响学习过程与教学设计，是学习过程研究和教学设计研究不可忽视的内容。学生误选D“教学过程”；题干中“课堂管理主要范畴”和“不可忽视的内容”均指向教学环境，而非教学过程。故正确答案为B。",
+   "tip": "教学环境关涉课堂管理与学习、教学设计，勿混教学过程。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p2-1-2"
+   ],
+   "source": "P2一 Q16",
+   "mislabeled": false
+  },
+  {
+   "id": "p2-1-18",
+   "sec": "p2-1",
+   "no": 18,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "评价反思过程",
+   "stem": "学与教过程中的评价/反思包括哪些内容?（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "学生学习的评价与反思"
+    },
+    {
+     "k": "B",
+     "v": "教学之前的预测和评判"
+    },
+    {
+     "k": "C",
+     "v": "教学过程中的监视和分析"
+    },
+    {
+     "k": "D",
+     "v": "教学之后的检验和反思"
+    },
+    {
+     "k": "E",
+     "v": "学生学习的检验和评判"
+    }
+   ],
+   "mine": "ABCDE",
+   "answer": "BCD",
+   "analysis": "学与教过程中的评价与反思包括教学之前的预测和评判、教学过程中的监视和分析、教学之后的检验和反思，即B、C、D。A“学生学习的评价与反思”和E“学生学习的检验和评判”属于对学生学习的评价，不是该过程对教学的评价反思内容。学生多选了A、E，故正确答案为BCD。",
+   "tip": "评价反思分教学前、中、后三段，勿把学生学习评价混入。",
+   "special": "",
+   "errorType": "多选",
+   "importance": 3,
+   "topicIds": [
+    "t-p2-1-2"
+   ],
+   "source": "P2一 Q18",
+   "mislabeled": false
+  },
+  {
+   "id": "p2-1-20",
+   "sec": "p2-1",
+   "no": 20,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "教育心理学作用",
+   "stem": "李老师发现班里一名学生的阅读方面存在问题，对此他运用了教育心理学的理论和研究方法，对他的问题进行了追根溯源，找到了困难的症结。这表明教育心理学具有（）的作用。",
+   "options": [
+    {
+     "k": "A",
+     "v": "为了实际教学提供科学的理论指导"
+    },
+    {
+     "k": "B",
+     "v": "帮助教师预测并干预学生"
+    },
+    {
+     "k": "C",
+     "v": "帮助教师准确地了解问题"
+    },
+    {
+     "k": "D",
+     "v": "帮助教师结合实际教学进行研究"
+    }
+   ],
+   "mine": "A",
+   "answer": "C",
+   "analysis": "题干中教师运用教育心理学的理论和方法，对个别学生的阅读问题追根溯源并找到困难症结，体现“帮助教师准确地了解问题”，应选C。学生误选A，“提供科学理论指导”过于笼统，未体现诊断具体问题；B侧重预测干预，D侧重结合实际研究，均不合题意。",
+   "tip": "“追根溯源、找到症结”对应准确了解问题，不是泛泛指导。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p2-1-3"
+   ],
+   "source": "P2一 Q20",
+   "mislabeled": false
+  },
+  {
+   "id": "p3-1-06",
+   "sec": "p3-1",
+   "no": 6,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "心理发展顺序性",
+   "stem": "下列表述体现了个体心理发展具有顺序性特征的有（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "道德判断的发展从自律到他律"
+    },
+    {
+     "k": "B",
+     "v": "思维发展从动作到形象再到抽象"
+    },
+    {
+     "k": "C",
+     "v": "记忆发展从机械记忆到意义记忆"
+    },
+    {
+     "k": "D",
+     "v": "言语发展从独白语向对话语发展"
+    },
+    {
+     "k": "E",
+     "v": "学习兴趣由直接兴趣向间接兴趣发展"
+    }
+   ],
+   "mine": "BD",
+   "answer": "BCE",
+   "analysis": "顺序性指发展由低级到高级、由简单到复杂，不可逆、不可跳跃。B思维由动作到形象到抽象、C记忆由机械到意义、E兴趣由直接到间接均体现顺序。A道德应由他律到自律；D言语应由对话语到独白语。学生选BD，D方向颠倒，并漏选CE。",
+   "tip": "顺序看“由…到…”方向；自律在他律后，独白晚于对话，勿倒置。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p3-1-1"
+   ],
+   "source": "P3一 Q6",
+   "mislabeled": false
+  },
+  {
+   "id": "p3-1-11",
+   "sec": "p3-1",
+   "no": 11,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "个别差异性",
+   "stem": "学校根据年龄编班、根据学习能力分组进行教学，这样的教学组织主要是考虑到儿童发展具有（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "顺序性"
+    },
+    {
+     "k": "B",
+     "v": "阶段性"
+    },
+    {
+     "k": "C",
+     "v": "差异性"
+    },
+    {
+     "k": "D",
+     "v": "稳定性"
+    }
+   ],
+   "mine": "B",
+   "answer": "C",
+   "analysis": "按年龄编班考虑阶段特征，但再按学习能力分组，是因学生能力水平存在个体差异，便于因材施教，突出的是差异性。学生选B只看到年龄段特征，忽略“学习能力分组”所指向的个体间差异，故C正确。",
+   "tip": "年龄分班看阶段性，能力分组看差异性；题干重心在“分组”。",
+   "special": "",
+   "errorType": "审题漏限定词",
+   "importance": 3,
+   "topicIds": [
+    "t-p3-1-2"
+   ],
+   "source": "P3一 Q11",
+   "mislabeled": false
+  },
+  {
+   "id": "p3-1-13",
+   "sec": "p3-1",
+   "no": 13,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "心理发展不平衡性",
+   "stem": "心理发展可以因进行的速度到达的时间和最终达到的高度，而表现出多样化的发展模式，体现个体心理发展哪种基本特征（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "连续性与阶段性"
+    },
+    {
+     "k": "B",
+     "v": "定向性与顺序性"
+    },
+    {
+     "k": "C",
+     "v": "不平衡性"
+    },
+    {
+     "k": "D",
+     "v": "差异性"
+    }
+   ],
+   "mine": "A",
+   "answer": "C",
+   "analysis": "题干强调心理发展速度、到达时间和最终高度呈现多样化模式，是同一发展过程在不同方面或时期快慢不同，属不平衡性。连续性与阶段性强调量变到质变、年龄阶段划分。学生选A混淆了两者，故应选C。",
+   "tip": "速度、时间、高度各不相同＝不平衡性；连续又有阶段才选连续性阶段性。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p3-1-1"
+   ],
+   "source": "P3一 Q13",
+   "mislabeled": false
+  },
+  {
+   "id": "p3-1-15",
+   "sec": "p3-1",
+   "no": 15,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "个别差异性",
+   "stem": "班主任王老师在班级教育教学过程中，从不用一刀切，他认识到人身心发展具有（）性。",
+   "options": [
+    {
+     "k": "A",
+     "v": "阶段性"
+    },
+    {
+     "k": "B",
+     "v": "连续性"
+    },
+    {
+     "k": "C",
+     "v": "差异性"
+    },
+    {
+     "k": "D",
+     "v": "顺序性"
+    }
+   ],
+   "mine": "A",
+   "answer": "C",
+   "analysis": "王老师“从不用一刀切”，说明他根据学生个体特点区别施教，关注人与人之间的不同，体现个别差异性。阶段性针对不同年龄段不能混同，题干未强调年龄阶段差异，学生选A理解偏了，故C正确。",
+   "tip": "同一班级学生各有特点、因材施教看差异性；跨年龄要求不同看阶段性。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p3-1-2"
+   ],
+   "source": "P3一 Q15",
+   "mislabeled": false
+  },
+  {
+   "id": "p3-2-05",
+   "sec": "p3-2",
+   "no": 5,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "同化过程判断",
+   "stem": "以下活动中发生“同化”过程的有（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "儿童用所学到的方法去完成作业"
+    },
+    {
+     "k": "B",
+     "v": "儿童将学到的礼貌用语应用于人际交往"
+    },
+    {
+     "k": "C",
+     "v": "小学生运用刚学过的加法法则计算数学题"
+    },
+    {
+     "k": "D",
+     "v": "儿童在自然数概念的基础上掌握有理数概念"
+    },
+    {
+     "k": "E",
+     "v": "儿童改变了原来认为的“会飞的就是鸟”的观念"
+    }
+   ],
+   "mine": "ABCD",
+   "answer": "ABC",
+   "analysis": "同化是用原有图式纳入新对象而不改变图式。A作业、B礼貌用语、C加法法则均是已有方法或规则的应用，属同化；D由自然数到有理数需扩展改造数概念，属顺应；E改变“会飞就是鸟”也属顺应。学生选ABCD，多选D；E本非正确项，未选不算漏选。故答案ABC。",
+   "tip": "旧图式直接套用＝同化；旧概念需扩充或改变＝顺应，D、E均属后者。",
+   "special": "",
+   "errorType": "多选",
+   "importance": 3,
+   "topicIds": [
+    "t-p3-2-1"
+   ],
+   "source": "P3二 Q5",
+   "mislabeled": false
+  },
+  {
+   "id": "p3-2-07",
+   "sec": "p3-2",
+   "no": 7,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "知识建构同化",
+   "stem": "学生一旦在新信息与原有认知经验之间建立逻辑联系，就可以利用相关的背景知识对新信息做出进一步的推理和预期，从而“超越给定的信息”，进一步生成更丰富的理解，这一知识建构的心理机制是（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "同化"
+    },
+    {
+     "k": "B",
+     "v": "顺应"
+    },
+    {
+     "k": "C",
+     "v": "平衡"
+    },
+    {
+     "k": "D",
+     "v": "重组"
+    }
+   ],
+   "mine": "B",
+   "answer": "A",
+   "analysis": "新信息与原有认知经验建立逻辑联系后，利用背景知识推理、预期并超越给定信息，是原有认知结构主动吸收并生成新理解，属于同化。顺应需改变原有图式，平衡是调节状态，重组是结构改组。学生选B，误把生成理解当图式改变，故A正确。",
+   "tip": "用已有知识推出未给信息、生成理解＝同化；必须改旧图式才选顺应。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p3-2-1"
+   ],
+   "source": "P3二 Q7",
+   "mislabeled": false
+  },
+  {
+   "id": "p3-2-10",
+   "sec": "p3-2",
+   "no": 10,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "图式与同化",
+   "stem": "小张购买东西只认牌子，因为他感觉品牌的东西质量有保障。按照皮亚杰的观点，这种行为属于（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "同化"
+    },
+    {
+     "k": "B",
+     "v": "顺应"
+    },
+    {
+     "k": "C",
+     "v": "图式"
+    },
+    {
+     "k": "D",
+     "v": "平衡"
+    }
+   ],
+   "mine": "A",
+   "answer": "C",
+   "analysis": "学生选A错误。小张只认牌子，是已有“品牌质量有保障”的认知结构在支配购买行为，属于图式；同化是运用图式解释新事物的过程。学生把行为所依据的图式误作同化过程，未区分结构与过程，正确答案为C。",
+   "tip": "图式是结构，同化是过程；只认牌子体现已有图式。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p3-2-1"
+   ],
+   "source": "P3二 Q10",
+   "mislabeled": false
+  },
+  {
+   "id": "p3-2-14",
+   "sec": "p3-2",
+   "no": 14,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "感知运动末期",
+   "stem": "在皮亚杰的认知发展阶段理论中，刚刚20 个月大的孩子可能会呈现出哪些特征?（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "延迟模仿的产生"
+    },
+    {
+     "k": "B",
+     "v": "早期的信号功能"
+    },
+    {
+     "k": "C",
+     "v": "感觉和动作的分化"
+    },
+    {
+     "k": "D",
+     "v": "客体永久性"
+    },
+    {
+     "k": "E",
+     "v": "自我中心性"
+    }
+   ],
+   "mine": "CD",
+   "answer": "ACD",
+   "analysis": "学生选CD，漏选A，错误。20个月处于感知运动阶段末期，可出现延迟模仿、感觉与动作分化及客体永久性，故选ACD。B早期信号功能和E自我中心性更多属于前运算阶段。学生漏掉A，未把握延迟模仿出现的时间。",
+   "tip": "20月龄感知运动末期：延迟模仿、动作分化、客体永久。",
+   "special": "",
+   "errorType": "漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-p3-2-2"
+   ],
+   "source": "P3二 Q14",
+   "mislabeled": false
+  },
+  {
+   "id": "p3-2-17",
+   "sec": "p3-2",
+   "no": 17,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "前运算自我中心",
+   "stem": "丽丽看到奶奶不太高兴，她赶快从罐子里拿了自己最喜欢的巧克力给奶奶，还说：“奶奶，我每次不高兴的时候，妈妈给我吃了巧克力我就高兴了，您吃了巧克力也会高兴的。”由此可见，丽丽的认知发展处在（）阶段。",
+   "options": [
+    {
+     "k": "A",
+     "v": "感知运动"
+    },
+    {
+     "k": "B",
+     "v": "前运算"
+    },
+    {
+     "k": "C",
+     "v": "具体运算"
+    },
+    {
+     "k": "D",
+     "v": "形式运算"
+    }
+   ],
+   "mine": "C",
+   "answer": "B",
+   "analysis": "学生选C错误。丽丽用自己的经验推断奶奶吃了巧克力也会高兴，体现以己推人、不能真正采择他人观点，属于前运算阶段自我中心思维。具体运算阶段已能去自我中心并理解他人不同经验。学生误把简单安慰行为当作具体运算，正确答案为B。",
+   "tip": "以己推人是前运算自我中心；能换位是具体运算。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p3-2-2",
+    "t-p3-2-3"
+   ],
+   "source": "P3二 Q17",
+   "mislabeled": false
+  },
+  {
+   "id": "p3-2-21",
+   "sec": "p3-2",
+   "no": 21,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "象征性游戏",
+   "stem": "丫丫最近喜欢和妈妈玩角色扮演游戏，她扮演老师，妈妈扮演小朋友。“老师”会要求“小朋友”先洗手再吃点心，如果“小朋友”没有洗手就会被“老师”批评。丫丫的这种行为说明她正处于（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "感知运动阶段"
+    },
+    {
+     "k": "B",
+     "v": "前运算阶段"
+    },
+    {
+     "k": "C",
+     "v": "具体运算阶段"
+    },
+    {
+     "k": "D",
+     "v": "形式运算阶段"
+    }
+   ],
+   "mine": "C",
+   "answer": "B",
+   "analysis": "学生选C错误。丫丫扮演老师、妈妈扮演小朋友，以人代人并按模仿的规则行动，属于前运算阶段象征性游戏，思维仍带自我中心。具体运算阶段儿童能真正理解规则并进行合作游戏。学生误把角色扮演当作规则内化，正确答案为B。",
+   "tip": "角色扮演、以人代人是前运算象征性游戏。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p3-2-2",
+    "t-p3-2-3"
+   ],
+   "source": "P3二 Q21",
+   "mislabeled": false
+  },
+  {
+   "id": "p3-2-36",
+   "sec": "p3-2",
+   "no": 36,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "前运算表象思维",
+   "stem": "小北和小夏是好朋友，小北经常去小夏家玩。小夏家养了一只小狗，小北很喜欢这只小狗，经常逗弄小狗。有一天，小北的妈妈告诉小北打算买一只小狗陪伴她，问小北想要什么样的小狗。小北照着小夏家小狗的样子画了幅画，告诉妈妈就想要这样的小狗。由此可以判断，小北的认知发展已经到了（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "感知运动阶段"
+    },
+    {
+     "k": "B",
+     "v": "前运算阶段"
+    },
+    {
+     "k": "C",
+     "v": "具体运算阶段"
+    },
+    {
+     "k": "D",
+     "v": "形式运算阶段"
+    }
+   ],
+   "mine": "C",
+   "answer": "B",
+   "analysis": "小北按小夏家小狗的样子作画，说明他能用头脑中的表象表征事物，并借助绘画表达，这是前运算阶段符号功能与表象思维的表现。具体运算阶段需出现守恒、可逆、去中心化等逻辑运算特征；仅凭形象模仿不能判为具体运算，学生选C是把具体形象思维等同于具体运算。",
+   "tip": "表象模仿绘画属前运算，别把具体形象当具体运算。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p3-2-2",
+    "t-p3-2-3"
+   ],
+   "source": "P3二 Q36",
+   "mislabeled": false
+  },
+  {
+   "id": "p3-2-47",
+   "sec": "p3-2",
+   "no": 47,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "阶段教学策略",
+   "stem": "下列适应儿童发展阶段的教学策略有（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "对处于具体运算阶段的学生，安排活动让他们练习递减或递加分类概念"
+    },
+    {
+     "k": "B",
+     "v": "对处于前运算阶段的学生，允许他们通过主动探索、与他人的互动来学习"
+    },
+    {
+     "k": "C",
+     "v": "对处于形式运算阶段的学生，在学习抽象概念时，提供大量具体、熟悉的例子"
+    },
+    {
+     "k": "D",
+     "v": "对处于前运算阶段的学生，尽量多地让他们在活动中轮流承担不同的职务和角色"
+    },
+    {
+     "k": "E",
+     "v": "对处于具体运算阶段的学生，尽量多地让他们参与面积、重量或体积守恒的置换活动"
+    }
+   ],
+   "mine": "ADE",
+   "answer": "ABDE",
+   "analysis": "学生漏选B。前运算阶段儿童可通过主动探索和与他人互动学习，符合其表象思维和去自我中心需要，故B应选；A、D、E分别利用具体运算的分类、前运算的角色轮换与具体运算守恒活动，均适宜。C对形式运算阶段仍提供大量具体例子，易限制抽象推理，不选。",
+   "tip": "对照各阶段思维特点；前运算可通过探索和互动学习，别误排B。",
+   "special": "",
+   "errorType": "漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-p3-2-4"
+   ],
+   "source": "P3二 Q47",
+   "mislabeled": false
+  },
+  {
+   "id": "p3-2-48",
+   "sec": "p3-2",
+   "no": 48,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "形式运算阶段判断",
+   "stem": "专家建议，对处于这一阶段的儿童，教师和家长不宜采用过多的命令和强制性的教育，而是激励和指导他们自己做出决定，同时对他们考虑不全面的地方提出建议和改进意见。根据推测，这一阶段最可能是（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "感知运动阶段"
+    },
+    {
+     "k": "B",
+     "v": "前运算阶段"
+    },
+    {
+     "k": "C",
+     "v": "具体运算阶段"
+    },
+    {
+     "k": "D",
+     "v": "形式运算阶段"
+    }
+   ],
+   "mine": "B",
+   "answer": "D",
+   "analysis": "学生选B有误。题干强调尊重自主决定、仅对考虑不周提出建议，符合形式运算阶段抽象逻辑与假设推理发展后，教师宜引导其独立决策；前运算阶段儿童思维具体、中心化且自我调节弱，尚不宜过多自主决定。因此选D。",
+   "tip": "看到“自己决定并改进”指向形式运算阶段的自主反思，不是前运算。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p3-2-4"
+   ],
+   "source": "P3二 Q48",
+   "mislabeled": false
+  },
+  {
+   "id": "p3-3-05",
+   "sec": "p3-3",
+   "no": 5,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "心理机能发展标志",
+   "stem": "下列选项中，属于维果茨基提出的心理机能由低级向高级发展的标志的有（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "心理活动的随意机能不断发展"
+    },
+    {
+     "k": "B",
+     "v": "心理活动的抽象—概括机能不断提高"
+    },
+    {
+     "k": "C",
+     "v": "高级心理结构的形成"
+    },
+    {
+     "k": "D",
+     "v": "心理活动的社会文化历史制约性"
+    },
+    {
+     "k": "E",
+     "v": "心理活动的个性化"
+    }
+   ],
+   "mine": "ABCE",
+   "answer": "ABCDE",
+   "analysis": "学生漏选D。维果茨基提出的由低级向高级发展的标志包括随意机能发展、抽象概括提高、高级心理结构形成、社会文化历史制约性以及个性化，A至E均正确。D不是背景条件，而是高级心理机能的重要标志，不能排除。",
+   "tip": "牢记五项标志：随意、概括、结构、社会制约、个性化，D不可漏。",
+   "special": "",
+   "errorType": "漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-p3-3-1"
+   ],
+   "source": "P3二 Q5",
+   "mislabeled": false
+  },
+  {
+   "id": "p3-4-18",
+   "sec": "p3-4",
+   "no": 18,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "青少年同一性冲突",
+   "stem": "埃里克森认为，个体在每个发展阶段都会出现一个核心的心理社会冲突。教师的下列做法最有利于青少年积极应对其阶段冲突的是（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "强调考试成绩，促进学业自律"
+    },
+    {
+     "k": "B",
+     "v": "鼓励学生模仿社会成功人士的行为"
+    },
+    {
+     "k": "C",
+     "v": "提供多样化的社团与职业体验机会"
+    },
+    {
+     "k": "D",
+     "v": "鼓励学生设定合理的目标并为之努力"
+    }
+   ],
+   "mine": "D",
+   "answer": "C",
+   "analysis": "青少年核心冲突是同一性对角色混乱。你选D，设定目标并努力更贴近学龄期勤奋感对自卑感的培养，未直指身份与角色探索。C通过多样社团和职业体验促进探索、形成承诺，最有利于化解同一性危机，故应选C。",
+   "tip": "青春期先看同一性探索；社团与职业体验优于一般目标训练。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p3-4-1"
+   ],
+   "source": "P3三 Q18",
+   "mislabeled": false
+  },
+  {
+   "id": "p3-4-32",
+   "sec": "p3-4",
+   "no": 32,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "合理化辨析",
+   "stem": "下列不属于心理防御机制中合理化机制的是（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "吃不到葡萄说葡萄酸"
+    },
+    {
+     "k": "B",
+     "v": "塞翁失马焉知非福"
+    },
+    {
+     "k": "C",
+     "v": "阿Q 精神"
+    },
+    {
+     "k": "D",
+     "v": "事后诸葛亮"
+    }
+   ],
+   "mine": "C",
+   "answer": "D",
+   "analysis": "合理化又称文饰，是用看似合理的理由为行为或失败开脱。A酸葡萄、B塞翁失马、C阿Q精神胜利法均属文饰表现；D事后诸葛亮是后见之明偏差，不是该防御机制。学生误选C，混淆了阿Q精神与否认等机制，正确答案为D。",
+   "tip": "阿Q精神属合理化；事后诸葛亮属后见之明偏差。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p3-4-2"
+   ],
+   "source": "P3三 Q32",
+   "mislabeled": false
+  },
+  {
+   "id": "p3-4-36",
+   "sec": "p3-4",
+   "no": 36,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "口误与文饰",
+   "stem": "“口误”是自我防御机制中文饰作用的典型表现。（）",
+   "options": [],
+   "mine": "对",
+   "answer": "×（错误）",
+   "analysis": "口误多属精神分析中的失误行为，是潜意识愿望或冲突的偶然流露，并非文饰作用。文饰是用看似合理的理由为失败或行为辩解，典型表现为酸葡萄、推诿等。题干把口误说成文饰的典型表现，判断错误。",
+   "tip": "口误是潜意识流露；文饰是找合理借口，不可混同。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p3-4-2"
+   ],
+   "source": "P3三 Q36",
+   "mislabeled": false
+  },
+  {
+   "id": "p3-4-37",
+   "sec": "p3-4",
+   "no": 37,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "躯体化防御",
+   "stem": "晓君学习成绩一直比较差，经常被老师批评。这几天她一进校门就肚子痛，去医院检查生理上没有问题。晓君表现出的可能是躯体化自我心理防御。（）",
+   "options": [],
+   "mine": "错",
+   "answer": "√（正确）",
+   "analysis": "躯体化是把心理冲突或压力转化为身体症状。晓君长期因成绩差受批评，一进校门即腹痛而生理检查无异常，说明腹痛与学校压力相关，可能是躯体化防御。题干用“可能”表述准确，故应判断正确；学生判错忽略了身心联系。",
+   "tip": "查无生理原因、与压力同步的躯体症状，提示躯体化。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p3-4-2"
+   ],
+   "source": "P3三 Q37",
+   "mislabeled": false
+  },
+  {
+   "id": "p3-4-47",
+   "sec": "p3-4",
+   "no": 47,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "维持性期望效应",
+   "stem": "教师对成绩突然进步的学生持怀疑态度，甚至会问学生是不是通过不正常手段获得好成绩这属于（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "社会刻板效应"
+    },
+    {
+     "k": "B",
+     "v": "维持性期望效应"
+    },
+    {
+     "k": "C",
+     "v": "罗森塔尔效应"
+    },
+    {
+     "k": "D",
+     "v": "自我应验效应"
+    }
+   ],
+   "mine": "A",
+   "answer": "B",
+   "analysis": "教师对成绩突然进步的学生仍持怀疑态度，甚至怀疑其通过不正常手段取得好成绩，说明教师原有期望固定不变、未随新信息调整，属于维持性期望效应。学生误选社会刻板效应；刻板效应是对某类群体的固定印象，题干针对具体学生原有期望的维持，故B成立。",
+   "tip": "维持性期望是旧期望不随新信息调整。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p3-4-3"
+   ],
+   "source": "P3三 Q47",
+   "mislabeled": false
+  },
+  {
+   "id": "p3-4-48",
+   "sec": "p3-4",
+   "no": 48,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "社会助长",
+   "stem": "个体与别人在一起活动或有别人在场时，行为效率提高的现象是（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "利他效应"
+    },
+    {
+     "k": "B",
+     "v": "从众效应"
+    },
+    {
+     "k": "C",
+     "v": "社会助长"
+    },
+    {
+     "k": "D",
+     "v": "社会惰化"
+    }
+   ],
+   "mine": "B",
+   "answer": "C",
+   "analysis": "题干说个体与别人一起活动或有别人在场时行为效率提高，这是社会助长，也称社会促进。学生误选从众效应；从众是群体压力下态度行为与多数一致。社会惰化是群体中个体努力减少。故正确答案为C，学生的B项错在概念混淆。",
+   "tip": "他人在场提高效率是社会助长，降低效率是社会抑制。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p3-4-3"
+   ],
+   "source": "P3三 Q48",
+   "mislabeled": false
+  },
+  {
+   "id": "p3-5-03",
+   "sec": "p3-5",
+   "no": 3,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "主导活动",
+   "stem": "在小学阶段，游戏是儿童的主导活动，对儿童的心理发展具有重要作用。（）",
+   "options": [],
+   "mine": "对",
+   "answer": "×（错误）",
+   "analysis": "题干关键限定词是“小学阶段”。小学儿童的主导活动是学习，游戏是幼儿期即学前期的主导活动，虽在小学仍有作用但不是主导活动。学生判断为“对”，混淆了幼儿期与小学阶段的主导活动，正确答案为“错”。",
+   "tip": "幼儿期游戏主导，小学阶段学习主导。",
+   "special": "",
+   "errorType": "记忆偏差",
+   "importance": 3,
+   "topicIds": [
+    "t-p3-5-1"
+   ],
+   "source": "P3四 Q3",
+   "mislabeled": false
+  },
+  {
+   "id": "p3-5-04",
+   "sec": "p3-5",
+   "no": 4,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "游戏本质",
+   "stem": "游戏是儿童自发的，不需要成人引导的，伴有愉悦体验的活动。（）【争议】",
+   "options": [],
+   "mine": "错",
+   "answer": "√（正确）",
+   "analysis": "题干关键限定词是“不需要成人引导”。游戏本质上是儿童自发、自愿、伴随愉悦体验的活动，不必依赖成人指令或强制引导；成人可以引导，但不是游戏成立的必要条件。学生判“错”把不需要引导理解为绝对禁止成人参与，属于过度推理，正确答案为“对”。",
+   "tip": "游戏自发自愿愉悦，不依赖成人指令，但可有引导。",
+   "special": "",
+   "errorType": "过度推理",
+   "importance": 3,
+   "topicIds": [
+    "t-p3-5-1"
+   ],
+   "source": "P3四 Q4",
+   "mislabeled": false
+  },
+  {
+   "id": "p3-5-07",
+   "sec": "p3-5",
+   "no": 7,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "识记目的性",
+   "stem": "孙老师是一位小学一年级语文老师，她经常向学生们提出具体的识记任务，明确要求哪些课文要背诵或复述，并检查每个人的背诵情况，没过关的学生会被要求继续背诵，直到过关为止。孙老师这一做法主要是因为小学低段儿童（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "无意记忆占主导地位"
+    },
+    {
+     "k": "B",
+     "v": "较多运用机械记忆"
+    },
+    {
+     "k": "C",
+     "v": "以形象记忆为主"
+    },
+    {
+     "k": "D",
+     "v": "识记目的性较差"
+    }
+   ],
+   "mine": "B",
+   "answer": "D",
+   "analysis": "孙老师明确提出背诵或复述任务并检查落实，主要针对小学低段儿童识记目的性较差，需要教师明确任务、督促完成。学生误选B；低段儿童较多机械记忆是记忆方式特点，但不能解释教师为何要明确识记任务并检查。A、C也不是该做法的主要依据，故正确答案为D。",
+   "tip": "明确任务并检查，针对低段儿童识记目的性差。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p3-5-1"
+   ],
+   "source": "P3四 Q7",
+   "mislabeled": false
+  },
+  {
+   "id": "p3-5-09",
+   "sec": "p3-5",
+   "no": 9,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "小学生自我意识",
+   "stem": "关于小学生自我意识的发展，下列说法正确的有（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "自我描述从比较具体的外部特征向比较抽象的内部特征发展"
+    },
+    {
+     "k": "B",
+     "v": "自我评价由“自律”向“他律”发展"
+    },
+    {
+     "k": "C",
+     "v": "可以用心理词汇描述自己，但仍然主要以具体形式看待自己"
+    },
+    {
+     "k": "D",
+     "v": "在回答“我是谁”这个问题时，他们常常会提到姓名、年龄、性别等"
+    },
+    {
+     "k": "E",
+     "v": "能够用统一的标准对自己进行前后一致的评价"
+    }
+   ],
+   "mine": "ABCD",
+   "answer": "ACD",
+   "analysis": "A正确，自我描述由具体外部特征向抽象内部特征发展；B错误，自我评价应由他律向自律发展，而非自律向他律；C正确，能用心理词汇描述但仍较具体；D正确，常提姓名、年龄、性别；E错误，小学生尚难用统一标准前后一致评价。学生选ABCD，多选了B，正确项未漏，正确答案为ACD。",
+   "tip": "自我评价从他律到自律，不是相反；B为反向错误。",
+   "special": "",
+   "errorType": "多选",
+   "importance": 3,
+   "topicIds": [
+    "t-p3-5-2"
+   ],
+   "source": "P3四 Q9",
+   "mislabeled": false
+  },
+  {
+   "id": "p3-5-10",
+   "sec": "p3-5",
+   "no": 10,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "自我意识发展规律",
+   "stem": "儿童自我意识与自我教育能力的发展是有规律的，一般是从自我中心发展到“他律”，再从“他律”发展到“自律”。（）",
+   "options": [],
+   "mine": "错",
+   "answer": "√（正确）",
+   "analysis": "儿童自我意识与自我教育能力的发展一般遵循从自我中心到他律、再从他律到自律的规律，符合个体由外部规范逐渐转向内部自律的发展特点。题干表述正确，学生判错。关键限定词是“从自我中心到他律再到自律”，正确答案为对。",
+   "tip": "自我发展顺序：自我中心—他律—自律。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p3-5-2"
+   ],
+   "source": "P3四 Q10",
+   "mislabeled": false
+  },
+  {
+   "id": "p3-5-12",
+   "sec": "p3-5",
+   "no": 12,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "青少年自我中心",
+   "stem": "初中生小聪最近特别关注自己的外貌和穿着，总觉得同学们都在评价他的一举一动，甚至因为一次回答问题的失误而闷闷不乐一整天。该案例反映了（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "自我意识的发展有助于青少年建立自我认同感"
+    },
+    {
+     "k": "B",
+     "v": "青少年自我中心化的特点可能导致他们高估自己的重要性"
+    },
+    {
+     "k": "C",
+     "v": "青少年自我认同的发展与埃里克森的“自我同一性”概念无关"
+    },
+    {
+     "k": "D",
+     "v": "青少年容易出现“假想观众”现象，过度关注他人对自己的评价"
+    },
+    {
+     "k": "E",
+     "v": "良好的家庭支持可以帮助青少年更顺利地度过自我意识发展阶段"
+    }
+   ],
+   "mine": "ABCE",
+   "answer": "BD",
+   "analysis": "案例中小聪关注外貌、觉得同学评价一举一动、因失误闷闷不乐，体现青少年自我中心导致高估自身重要性，以及假想观众现象，故B、D成立。学生多选A、C、E：A、E是一般论述而非案例直接反映，C称无关错误；同时漏选D。正确答案BD。",
+   "tip": "假想观众不等于人人评价，解题要紧扣案例。",
+   "special": "",
+   "errorType": "多选",
+   "importance": 3,
+   "topicIds": [
+    "t-p3-5-3"
+   ],
+   "source": "P3四 Q12",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-1-02",
+   "sec": "p4-1",
+   "no": 2,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "学习定义",
+   "stem": "学习是因经验而引起的行为变化。（）",
+   "options": [],
+   "mine": "对",
+   "answer": "×（错误）",
+   "analysis": "学习是因经验引起的相对持久变化，这种变化既可能是外显行为变化，也可能是行为潜能、能力或心理倾向变化。题干只说“行为变化”，表述不完整且易将学习等同于行为改变。学生判对忽略行为潜能等限定，正确答案为错。",
+   "tip": "学习不等于行为变化，还包括潜能和倾向。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-1-1"
+   ],
+   "source": "P4一 Q2",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-1-05",
+   "sec": "p4-1",
+   "no": 5,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "学习结果表现",
+   "stem": "学习是由经验引起的较为持久的行为变化，因此学习结果将会以行为变化的形式表现出来。（）",
+   "options": [],
+   "mine": "对",
+   "answer": "×（错误）",
+   "analysis": "学习是经验引起的相对持久变化，但学习结果未必立即或直接以行为变化形式表现出来，也可能表现为行为潜能、认知或心理倾向变化。题干“因此……将会以行为变化形式表现出来”过于绝对。学生判对忽略“将会”这一绝对限定，正确答案为错。",
+   "tip": "学习结果不等于外显行为，潜能也可体现。",
+   "special": "",
+   "errorType": "审题漏限定词",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-1-1"
+   ],
+   "source": "P4一 Q5",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-1-06",
+   "sec": "p4-1",
+   "no": 6,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "学习定义",
+   "stem": "学习是可以用经验或练习来解释的可观察的行为变化。（）",
+   "options": [],
+   "mine": "对",
+   "answer": "×（错误）",
+   "analysis": "学习可由经验或练习解释，但并非只限于可观察的行为变化，还包括行为潜能、能力和心理倾向变化；且可观察行为变化未必都是学习。题干关键限定词“可观察的行为变化”过窄，表述错误。学生判对忽略该限定，正确答案为错。",
+   "tip": "学习不可只限定为可观察行为变化。",
+   "special": "",
+   "errorType": "审题漏限定词",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-1-1"
+   ],
+   "source": "P4一 Q6",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-1-09",
+   "sec": "p4-1",
+   "no": 9,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "学习判定条件",
+   "stem": "从心理学的角度看，中小学生每天做广播体操的行为属于学习。（）",
+   "options": [],
+   "mine": "对",
+   "answer": "×（错误）",
+   "analysis": "每天做广播体操若已熟练，是技能自动化和习惯性重复，并未体现由经验引起新的相对持久变化；学习强调变化过程而非重复表现。题干关键限定词“每天做广播体操”不能直接判为学习。学生判对把重复行为当学习，正确答案为错。",
+   "tip": "重复表现不等于新学习，熟练非新变化。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-1-2"
+   ],
+   "source": "P4一 Q9",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-1-10",
+   "sec": "p4-1",
+   "no": 10,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "学习现象判断",
+   "stem": "下列属于学习的是（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "每天跑步"
+    },
+    {
+     "k": "B",
+     "v": "视力下降"
+    },
+    {
+     "k": "C",
+     "v": "装修房屋"
+    },
+    {
+     "k": "D",
+     "v": "不怕见生人了"
+    }
+   ],
+   "mine": "A",
+   "answer": "D",
+   "analysis": "学习是经验引起的相对持久变化。“不怕见生人了”体现经验引起的心理倾向和行为改变，属于学习；每天跑步是重复行为，未体现新变化；视力下降属生理变化；装修房屋是环境改变而非学习。学生选A误把重复行为当学习，正确答案D。",
+   "tip": "看经验引起持久变化，不是看重复动作。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-1-2"
+   ],
+   "source": "P4一 Q10",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-1-11",
+   "sec": "p4-1",
+   "no": 11,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "学习现象判断",
+   "stem": "下列现象属于学习的有（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "见贤思齐"
+    },
+    {
+     "k": "B",
+     "v": "吃一堑，长一智"
+    },
+    {
+     "k": "C",
+     "v": "含梅生津"
+    },
+    {
+     "k": "D",
+     "v": "近朱者赤，近墨者黑"
+    },
+    {
+     "k": "E",
+     "v": "守株待兔"
+    }
+   ],
+   "mine": "ABD",
+   "answer": "ABDE",
+   "analysis": "A见贤思齐属观察学习；B吃一堑长一智属经验总结；C含梅生津是先天反射，不是学习；D近朱者赤属环境经验影响；E守株待兔是偶然经验引起期待和行为变化，属学习。学生漏选E，其余判断正确，正确答案ABDE。",
+   "tip": "含梅生津非学习，守株待兔属经验学习。",
+   "special": "",
+   "errorType": "漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-1-2"
+   ],
+   "source": "P4一 Q11",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-1-12",
+   "sec": "p4-1",
+   "no": 12,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "学习行为判断",
+   "stem": "学习是学习者因经验而引起的行为、能力和心理倾向的比较持久的变化。下列属于学习行为的有（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "猴子模仿游人剥橘子"
+    },
+    {
+     "k": "B",
+     "v": "孩子每天叫爸爸"
+    },
+    {
+     "k": "C",
+     "v": "一朝被蛇咬，十年怕井绳"
+    },
+    {
+     "k": "D",
+     "v": "被老师批评后小静再也没有迟到过"
+    },
+    {
+     "k": "E",
+     "v": "鸠占鹊巢"
+    }
+   ],
+   "mine": "ABCD",
+   "answer": "ACD",
+   "analysis": "A猴子模仿剥橘子属观察学习；B孩子每天叫爸爸多属成熟或重复习惯，未体现新经验变化；C被蛇咬后怕井绳属条件反射泛化；D批评后不迟到属经验引起持久行为改变；E鸠占鹊巢是本能。学生多选B，正确答案ACD。",
+   "tip": "模仿、条件反射、行为改变属学习；重复习惯非新学习。",
+   "special": "",
+   "errorType": "多选",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-1-2"
+   ],
+   "source": "P4一 Q12",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-1-17",
+   "sec": "p4-1",
+   "no": 17,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "本能与后天学习",
+   "stem": "与低等动物相比，高等动物出生时本能反应较小，行为后天成分在生活中起作用更大。（）",
+   "options": [],
+   "mine": "错",
+   "answer": "√（正确）",
+   "analysis": "学生选错，正确答案为对。与低等动物相比，高等动物出生时本能反应较少，神经系统可塑性和学习能力更强，后天习得行为在生活中所占作用更大。这体现了动物进化中本能作用下降、学习作用上升，题干表述正确。",
+   "tip": "高等动物：本能少、可塑性大、后天学习作用更大。",
+   "special": "",
+   "errorType": "记忆偏差",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-1-3"
+   ],
+   "source": "P4一 Q17",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-1-19",
+   "sec": "p4-1",
+   "no": 19,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "学生学习特点",
+   "stem": "学生的学习特点有（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "以直接经验的掌握为主线"
+    },
+    {
+     "k": "B",
+     "v": "以间接经验的掌握为主线"
+    },
+    {
+     "k": "C",
+     "v": "计划性和组织性"
+    },
+    {
+     "k": "D",
+     "v": "目的性"
+    },
+    {
+     "k": "E",
+     "v": "被动性"
+    }
+   ],
+   "mine": "BCD",
+   "answer": "BCDE",
+   "analysis": "学生选BCD，漏选E。学生学习以间接经验为主线，具计划性、组织性、目的性，并有一定程度的被动性，故应选BCDE。A错误，直接经验只是辅助，不是主线；E体现学生受教师指导、尚在发展中的受动特点，不能排除。",
+   "tip": "间接经验为主线；有目的计划组织；还有一定被动性。",
+   "special": "",
+   "errorType": "漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-1-3"
+   ],
+   "source": "P4一 Q19",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-1-26",
+   "sec": "p4-1",
+   "no": 26,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "态度与动作技能",
+   "stem": "学会打排球后，兰兰爱上了这项运动，经常在课余时间练习。根据加涅的分类学习理论，这种学习属于（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "知识策略的学习"
+    },
+    {
+     "k": "B",
+     "v": "智慧技能的学习"
+    },
+    {
+     "k": "C",
+     "v": "运动技能的学习"
+    },
+    {
+     "k": "D",
+     "v": "态度的学习"
+    }
+   ],
+   "mine": "C",
+   "answer": "D",
+   "analysis": "学生选C错误，正确答案为D。打排球本身含运动技能，但题干强调学会后“爱上了这项运动，经常课余练习”，落点是习得的行为倾向和情感态度，属于态度学习。运动技能只指协调完成排球动作本身，不能涵盖喜爱与坚持练习。",
+   "tip": "抓住“爱上、经常练习”：是态度改变，不是单纯动作技能。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-1-4"
+   ],
+   "source": "P4一 Q26",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-1-30",
+   "sec": "p4-1",
+   "no": 30,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "动作技能学习",
+   "stem": "小林在中学实习两周后，学会了使用电子白板上课，根据加涅对学习结果的分类，小林的学习属于（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "智力技能"
+    },
+    {
+     "k": "B",
+     "v": "认知策略"
+    },
+    {
+     "k": "C",
+     "v": "言语信息"
+    },
+    {
+     "k": "D",
+     "v": "动作技能"
+    }
+   ],
+   "mine": "A",
+   "answer": "D",
+   "analysis": "学生选A错误，正确答案为D。小林学会使用电子白板上课，核心是通过练习形成规范、协调、连贯的操作动作序列，属于动作技能学习。智力技能侧重运用符号、概念和规则进行认知判断与问题解决，不能涵盖白板按键、触控等身体操作。",
+   "tip": "使用仪器、设备、工具的操作能力，优先判为动作技能。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-1-4"
+   ],
+   "source": "P4一 Q30",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-1-31",
+   "sec": "p4-1",
+   "no": 31,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "智慧与动作技能",
+   "stem": "儿童学会用拍手表示高兴和欢迎，用挥手表示再见。从加涅的学习结果分类来看，这属于（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "言语信息"
+    },
+    {
+     "k": "B",
+     "v": "认知策略"
+    },
+    {
+     "k": "C",
+     "v": "动作技能"
+    },
+    {
+     "k": "D",
+     "v": "智慧技能"
+    }
+   ],
+   "mine": "C",
+   "answer": "D",
+   "analysis": "学生选C错误，正确答案为D。拍手、挥手虽含动作，但儿童学到的是用约定手势传达“高兴欢迎”“再见”的符号意义，属于运用符号与环境交流的智慧技能；动作技能强调身体动作本身的协调熟练。若只训练动作幅度速度才是动作技能。",
+   "tip": "有约定含义的拍手挥手是符号交流；别被外在动作迷惑。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-1-4"
+   ],
+   "source": "P4一 Q31",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-1-34",
+   "sec": "p4-1",
+   "no": 34,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "规则学习条件",
+   "stem": "规则学习的先决条件是（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "定义性概念"
+    },
+    {
+     "k": "B",
+     "v": "具体概念"
+    },
+    {
+     "k": "C",
+     "v": "知觉辨别"
+    },
+    {
+     "k": "D",
+     "v": "操作程序"
+    }
+   ],
+   "mine": "C",
+   "answer": "A",
+   "analysis": "规则学习是掌握概念间关系并形成原理，其直接先决条件是定义性概念，即先理解概念的本质定义。学生选知觉辨别，只是更低级的智慧技能，不能直接支撑规则学习，故错误。",
+   "tip": "规则之前须先掌握定义性概念，辨别只是低阶基础。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-1-5"
+   ],
+   "source": "P4一 Q34",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-1-42",
+   "sec": "p4-1",
+   "no": 42,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "信号学习",
+   "stem": "小明每次听到下课铃声就立即收拾书包。这种对特定信号的条件反射属于（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "信号学习"
+    },
+    {
+     "k": "B",
+     "v": "刺激-反应学习"
+    },
+    {
+     "k": "C",
+     "v": "连锁学习"
+    },
+    {
+     "k": "D",
+     "v": "辨别学习"
+    }
+   ],
+   "mine": "B",
+   "answer": "A",
+   "analysis": "听到铃声就收拾书包，是先接受特定信号再作出反应，属于经典条件反射式的信号学习。学生选刺激—反应学习，但该层次强调行为后受强化而增加，不强调信号先行，故混淆。",
+   "tip": "先有信号后有反应是信号学习；反应后强化才S-R。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-1-5"
+   ],
+   "source": "P4一 Q42",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-1-47",
+   "sec": "p4-1",
+   "no": 47,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "规则学习",
+   "stem": "学生学习了重力的计算公式G=mg，以此计算出质量为5kg 的物体所受的重力。这种学习属于（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "辨别学习"
+    },
+    {
+     "k": "B",
+     "v": "概念学习"
+    },
+    {
+     "k": "C",
+     "v": "规则学习"
+    },
+    {
+     "k": "D",
+     "v": "解决问题的学习"
+    }
+   ],
+   "mine": "D",
+   "answer": "C",
+   "analysis": "学习G=mg后直接代入质量计算重力，是按已学公式进行运算，属于规则学习。学生选问题解决属过度推理；问题解决需综合运用规则处理新情境，不是简单套公式。",
+   "tip": "直接套用公式计算是规则学习，综合运用才是问题解决。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-1-5"
+   ],
+   "source": "P4一 Q47",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-1-54",
+   "sec": "p4-1",
+   "no": 54,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "奥苏贝尔学习分类",
+   "stem": "根据奥苏贝尔对学习的分类，下列说法正确的有（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "学生记乘法口诀表属于有意义的接受学习"
+    },
+    {
+     "k": "B",
+     "v": "学生通过试误尝试解决问题属于机械的发现学习"
+    },
+    {
+     "k": "C",
+     "v": "学生对现实问题进行研究属于有意义的发现学习"
+    },
+    {
+     "k": "D",
+     "v": "学生在导师的指导下完成毕业论文的写作属于机械的发现学习"
+    },
+    {
+     "k": "E",
+     "v": "学生在老师的引导下弄清概念之间的关系属于有意义的接受学习"
+    }
+   ],
+   "mine": "BDE",
+   "answer": "BCE",
+   "analysis": "B为试误式机械发现，C为解决现实问题式有意义发现，E为在引导下理解概念关系的有意义接受，均正确；A乘法口诀是机械接受而非有意义，D论文写作也不是机械发现。学生选BDE，漏C且误选D。",
+   "tip": "接受与发现看内容先否呈现，机械与意义看新旧知识有无实质联系，两维可交叉。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-1-6"
+   ],
+   "source": "P4一 Q54",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-1-56",
+   "sec": "p4-1",
+   "no": 56,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "有意义与发现学习",
+   "stem": "听教师精心设计的教学既是有意义学习，也是有指导的发现学习。（）",
+   "options": [],
+   "mine": "错",
+   "answer": "√（正确）",
+   "analysis": "教师精心设计的教学并非机械灌输，若借助问题情境引导学生主动思考并建立新旧知识联系，既可成为有意义学习，也可含教师指导下的发现过程。学生判错是把“听教师教”一律等同接受学习，故错误。",
+   "tip": "“听讲”不等于机械接受，“精心设计”可包含启发探究，关键看学生是否主动建构。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-1-6"
+   ],
+   "source": "P4一 Q56",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-1-58",
+   "sec": "p4-1",
+   "no": 58,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "学习分类维度",
+   "stem": "奥苏贝尔依据接受和发现、机械与有意义两个互不依赖、彼此独立的维度对学生的学习类型进行了分类，依据此分类，学生运用公式解题属于（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "有指导的独立发现式机械学习"
+    },
+    {
+     "k": "B",
+     "v": "有指导的发现式机械学习"
+    },
+    {
+     "k": "C",
+     "v": "有指导的发现式有意义学习"
+    },
+    {
+     "k": "D",
+     "v": "有指导的接受式有意义学习"
+    }
+   ],
+   "mine": "D",
+   "answer": "B",
+   "analysis": "学生运用公式解题并非直接接受现成答案，需在教师指导下尝试、操作并自行求通，属发现；若只套公式而未形成实质理解，属机械，故为有指导的发现式机械学习。D把发现误作接受、机械误作意义。",
+   "tip": "套公式不一定有意义：未理解关系只机械，过程需自行尝试则偏发现。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-1-6"
+   ],
+   "source": "P4一 Q58",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-1-59",
+   "sec": "p4-1",
+   "no": 59,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "我国学习分类",
+   "stem": "学生学习是人类学习的一种特殊形式，我国教育心理学家把学生的学习分为（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "审美的学习"
+    },
+    {
+     "k": "B",
+     "v": "行为规范的学习"
+    },
+    {
+     "k": "C",
+     "v": "知识的学习"
+    },
+    {
+     "k": "D",
+     "v": "解决问题的学习"
+    },
+    {
+     "k": "E",
+     "v": "技能的学习"
+    }
+   ],
+   "mine": "CE",
+   "answer": "BCE",
+   "analysis": "我国教育心理学通常把学生学习分为知识学习、技能学习和行为规范学习三类。B行为规范、C知识、E技能正确；A审美和D解决问题不是该分类并列项。学生只选CE，漏掉B，属漏选。",
+   "tip": "记忆口诀“知、技、规”：知识、技能、行为规范三类，勿把解决问题单列。",
+   "special": "",
+   "errorType": "漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-1-3"
+   ],
+   "source": "P4一 Q59",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-2-06",
+   "sec": "p4-2",
+   "no": 6,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "桑代克准备律",
+   "stem": "小辰计划放学后去操场学习踢足球，可临近放学时突然下雨，只好取消计划，这让小辰心情很低落。这可以用行为主义学习理论的（）来解释。",
+   "options": [
+    {
+     "k": "A",
+     "v": "准备律"
+    },
+    {
+     "k": "B",
+     "v": "效果律"
+    },
+    {
+     "k": "C",
+     "v": "近因律"
+    },
+    {
+     "k": "D",
+     "v": "消退律"
+    }
+   ],
+   "mine": "B",
+   "answer": "A",
+   "analysis": "小辰已形成放学踢球的准备状态，因下雨计划突然受阻，需要未获满足而低落，正体现准备律。效果律讲反应后奖惩对联结的影响，本题并无实际行为结果强化；学生误把消极情绪当效果。",
+   "tip": "计划落空、准备受阻而烦恼，是准备律；行为后满意或烦恼才看效果律。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-2-1"
+   ],
+   "source": "P4二 Q6",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-2-07",
+   "sec": "p4-2",
+   "no": 7,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "桑代克练习律",
+   "stem": "在桑代克的试误理论中，特别强调联结的应用的学习律是（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "准备律"
+    },
+    {
+     "k": "B",
+     "v": "练习律"
+    },
+    {
+     "k": "C",
+     "v": "效果律"
+    },
+    {
+     "k": "D",
+     "v": "强化律"
+    }
+   ],
+   "mine": "C",
+   "answer": "B",
+   "analysis": "桑代克练习律强调S—R联结因重复和应用而增强，包括应用律与失用律，题干“强调联结的应用”正指练习律。效果律强调伴随满意结果使联结加强，并非单指应用；学生选C混淆二者。",
+   "tip": "反复应用使联结强是练习律；结果满意使联结强是效果律，抓住“应用/满意”。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-2-1"
+   ],
+   "source": "P4二 Q7",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-2-14",
+   "sec": "p4-2",
+   "no": 14,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "效果律与练习律",
+   "stem": "桑代克的实验研究对后继研究有重要的启发作用，他提出的学习效果律逐渐发展为今天的学习动机，而练习律逐渐演化为强化理论。（）",
+   "options": [],
+   "mine": "对",
+   "answer": "×（错误）",
+   "analysis": "桑代克效果律强调反应后满意结果增强联结，后来演化为强化理论；练习律强调联结因练习增强、不用减弱，并非演化为强化理论。题干把两律的后继发展说反，故判断错误。学生答“对”混淆两律。",
+   "tip": "效果律演化为强化理论，练习律强调练习与不用，二者不可颠倒。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-2-1"
+   ],
+   "source": "P4二 Q14",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-2-19",
+   "sec": "p4-2",
+   "no": 19,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "第一信号系统",
+   "stem": "下列心理现象属于第一信号系统的是（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "狗听到铃声分泌唾液"
+    },
+    {
+     "k": "B",
+     "v": "听到禽流感感到害怕"
+    },
+    {
+     "k": "C",
+     "v": "谈虎色变"
+    },
+    {
+     "k": "D",
+     "v": "学生听到铃声走进课堂"
+    },
+    {
+     "k": "E",
+     "v": "见风流泪"
+    }
+   ],
+   "mine": "ABDE",
+   "answer": "AD",
+   "analysis": "第一信号系统由具体物理刺激引起：A铃声、D铃声均是具体声音信号，正确；B“禽流感”是语词，属第二信号系统；C“谈虎色变”由言语引起，属第二信号；E见风流泪是无条件反射。答案AD，学生多选B、E，未漏选。",
+   "tip": "动物听铃声可属第一信号；语词属第二信号，见风流泪非条件反射。",
+   "special": "",
+   "errorType": "多选",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-2-2"
+   ],
+   "source": "P4二 Q19",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-2-21",
+   "sec": "p4-2",
+   "no": 21,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "经典条件作用",
+   "stem": "利利小时候经过稻草垛时，被草垛里突然窜出来的大黑狗咬伤了后背，从此她看到草垛不仅感到害怕，还会绕开走。根据行为主义理论，下列说法最恰当的是（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "利利对草垛的害怕是后天习得的"
+    },
+    {
+     "k": "B",
+     "v": "利利绕道走的行为是由无意识控制的"
+    },
+    {
+     "k": "C",
+     "v": "利利对草垛的害怕是因为她对草垛有不合理的认知"
+    },
+    {
+     "k": "D",
+     "v": "利利绕道走的行为是因为她看到草垛时的生理唤醒"
+    }
+   ],
+   "mine": "D",
+   "answer": "A",
+   "analysis": "行为主义认为，利利被黑狗咬伤时，草垛与伤害体验结合形成刺激—反应联结，此后怕草垛、绕开走是后天习得的恐惧条件作用，A正确。学生选D把看到草垛的生理唤醒当作绕道行为原因，混淆情绪成分与行为习得，且行为主义强调联结。",
+   "tip": "行为主义看后天刺激—反应联结；生理唤醒不是绕道行为的根本原因。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-2-2",
+    "t-p4-2-6"
+   ],
+   "source": "P4二 Q21",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-2-23",
+   "sec": "p4-2",
+   "no": 23,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "刺激分化",
+   "stem": "在海洋馆里的海狮表演中，当饲养员问“1 加2 等于几?”时，海狮推倒写有数字“3”的牌子，我们会看到饲养员投喂并抚摸海狮，如果海狮没有做出正确反应或做出错误反应，就不会得到任何反馈。这是巴甫洛夫的经典性条件作用理论规律中的（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "分化"
+    },
+    {
+     "k": "B",
+     "v": "泛化"
+    },
+    {
+     "k": "C",
+     "v": "消退"
+    },
+    {
+     "k": "D",
+     "v": "获得"
+    }
+   ],
+   "mine": "D",
+   "answer": "A",
+   "analysis": "海狮对正确数字牌作出反应时得到投喂抚摸，对错误反应不予强化，从而学会只对特定正确刺激作出反应，这体现选择性强化下的刺激分化。获得是新条件反应建立过程，非此处重点。学生选D未抓住“正确强化、错误不强化”的区分作用。",
+   "tip": "只强化正确反应、不强化错误反应，是分化不是获得。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-2-2"
+   ],
+   "source": "P4二 Q23",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-2-25",
+   "sec": "p4-2",
+   "no": 25,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "高级条件作用",
+   "stem": "测验失败开始也许只是一个中性事件，但若逐渐与家长或教师的批评联系起来，而批评本身又是引起学生焦虑的条件刺激，久而久之，测验失败就会引起焦虑，再进一步与测验情境有关的线索也可能成为条件刺激。例如：当学生走进考场时，或者当教师宣布即将举行考试时，学生常会感到非常焦虑，这种情况的产生可以用（）解释。",
+   "options": [
+    {
+     "k": "A",
+     "v": "泛化"
+    },
+    {
+     "k": "B",
+     "v": "分化"
+    },
+    {
+     "k": "C",
+     "v": "消退"
+    },
+    {
+     "k": "D",
+     "v": "高级条件作用"
+    }
+   ],
+   "mine": "A",
+   "answer": "D",
+   "analysis": "测验失败先与批评结合产生焦虑，随后进考场、教师宣布考试等新线索又与已具信号作用的焦虑刺激结合，形成新的条件反应，属于高级条件作用。泛化是对相似刺激作相同反应。学生选A未看到“线索再作为条件刺激”的层级建立。",
+   "tip": "一个条件刺激再充当无条件刺激去建立新反应，是高级条件作用。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-2-2",
+    "t-p4-2-6"
+   ],
+   "source": "P4二 Q25",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-2-26",
+   "sec": "p4-2",
+   "no": 26,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "条件反射建立",
+   "stem": "如果我们想建立某种条件反射，下列做法错误的是（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "同时呈现中性刺激和无条件刺激"
+    },
+    {
+     "k": "B",
+     "v": "先呈现中性刺激，紧接着呈现条件刺激"
+    },
+    {
+     "k": "C",
+     "v": "先呈现无条件刺激，紧接着呈现中性刺激"
+    },
+    {
+     "k": "D",
+     "v": "先呈现中性刺激，紧接着呈现无条件刺激"
+    }
+   ],
+   "mine": "B",
+   "answer": "C",
+   "analysis": "建立条件反射时，中性刺激应先于或同时与无条件刺激呈现，使中性刺激获得信号意义；先呈现无条件刺激再呈现中性刺激不利于建立。C做法错误。学生选B，B是中性刺激在前，方向符合建立顺序；错在未审清“错误做法”及刺激先后。",
+   "tip": "建立条件反射要中性刺激在前或同时，不能先无条件后中性。",
+   "special": "",
+   "errorType": "审题漏限定词",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-2-2"
+   ],
+   "source": "P4二 Q26",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-2-29",
+   "sec": "p4-2",
+   "no": 29,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "操作性条件反射",
+   "stem": "桑代克和斯金纳的学习理论从性质上看都属于操作性条件反射。（）",
+   "options": [],
+   "mine": "错",
+   "answer": "√（正确）",
+   "analysis": "判断为对。桑代克迷笼实验中的试误学习与斯金纳箱实验都以行为结果调节反应，属于操作性（工具性）条件作用传统；学生判错，误把桑代克的联结说排除在操作性条件反射之外，混淆了理论名称与实验范式。",
+   "tip": "桑代克试误、斯金纳操作，均重行为后果调节，二者同属操作性传统。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-2-1",
+    "t-p4-2-3",
+    "t-p4-2-6"
+   ],
+   "source": "P4二 Q29",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-2-35",
+   "sec": "p4-2",
+   "no": 35,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "惩罚的判定",
+   "stem": "小刚是个臭名远扬的校园恶霸，但他也很有绘画的天赋。一次，教师当众表扬他的画，但这使他感到耻辱，从此再也不画画了。是什么改变了小刚的画画行为？（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "正强化"
+    },
+    {
+     "k": "B",
+     "v": "负强化"
+    },
+    {
+     "k": "C",
+     "v": "惩罚"
+    },
+    {
+     "k": "D",
+     "v": "以上都不是"
+    }
+   ],
+   "mine": "D",
+   "answer": "C",
+   "analysis": "教师当众表扬本属正强化形式，但对小刚却造成耻辱，功能上成为厌恶刺激，并使其画画行为减少，故按行为后果判定为惩罚。学生选“以上都不是”错在只看刺激表面性质，忽视个体体验和行为频率变化，故应选C。",
+   "tip": "表扬若令个体难受并减少行为，功能上也是惩罚。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-2-4"
+   ],
+   "source": "P4二 Q35",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-2-38",
+   "sec": "p4-2",
+   "no": 38,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "负强化判断",
+   "stem": "一批学教育心理学的大学生发现，如果他们合上笔记本，看教室后面的钟，教授就会停止授课。从此，学生们开始每天提前一点把书收好，他们知道把书收起来就可以让老师提前下课。可以很好解释这种现象的是（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "正强化"
+    },
+    {
+     "k": "B",
+     "v": "获得"
+    },
+    {
+     "k": "C",
+     "v": "负强化"
+    },
+    {
+     "k": "D",
+     "v": "分化"
+    }
+   ],
+   "mine": "B",
+   "answer": "C",
+   "analysis": "学生收好书本后教授停止授课，等于撤除了他们不喜欢的上课刺激，使提前收书行为增加，符合负强化。学生选“获得”并非该理论中的强化分类，且未看清“停止授课”是撤销厌恶刺激，不是给予奖励，故应选C。",
+   "tip": "收书换来停课或提前下课，撤厌恶增行为是负强化。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-2-4"
+   ],
+   "source": "P4二 Q38",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-2-39",
+   "sec": "p4-2",
+   "no": 39,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "斯金纳学生观",
+   "stem": "按照斯金纳的学习理论，学生在学习过程中是一个被动接受信息的人。（）",
+   "options": [],
+   "mine": "错",
+   "answer": "√（正确）",
+   "analysis": "按题设与斯金纳操作性条件作用理论，学习是刺激—反应—结果之间联结的形成，由外部强化安排行为，学生主要处于接受外部塑造的地位，因此该判断为对。学生判错，可能把它与强调主动建构的建构主义学生观相混淆。",
+   "tip": "斯金纳重外部强化塑造，别套用建构主义的主动建构观。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-2-3",
+    "t-p4-2-6"
+   ],
+   "source": "P4二 Q39",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-2-41",
+   "sec": "p4-2",
+   "no": 41,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "逃避与回避",
+   "stem": "小东害怕见生人不敢上街；小西过马路时听到汽车喇叭声后迅速躲避。上述行为均属于（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "逃避条件作用"
+    },
+    {
+     "k": "B",
+     "v": "回避条件作用"
+    },
+    {
+     "k": "C",
+     "v": "正强化"
+    },
+    {
+     "k": "D",
+     "v": "本能"
+    }
+   ],
+   "mine": "A",
+   "answer": "B",
+   "analysis": "逃避条件作用是厌恶刺激已经出现后作出反应以脱离；回避条件作用是预警信号出现时提前反应，防止厌恶刺激到来。小东预先不上街避开生人，小西闻喇叭声提前躲避，均发生在厌恶刺激真正出现前，故属回避，学生选A混淆二者。",
+   "tip": "刺激已出现再躲是逃避，见预警信号先避是回避，务必区分。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-2-4"
+   ],
+   "source": "P4二 Q41",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-2-45",
+   "sec": "p4-2",
+   "no": 45,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "强化与惩罚运用",
+   "stem": "强化和惩罚是老师经常采用的教育手段。下列有关说法正确的是（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "普雷马克原理属于正强化"
+    },
+    {
+     "k": "B",
+     "v": "惩罚只有符合负强化的意义才能产生最大的教育价值"
+    },
+    {
+     "k": "C",
+     "v": "负惩罚是为了降低行为发生的概率，负强化是为了增强行为发生的概率"
+    },
+    {
+     "k": "D",
+     "v": "消退是一种无强化的过程，是减少不良行为、消除坏习惯的有效方法"
+    },
+    {
+     "k": "E",
+     "v": "过度的惩罚容易使学生产生对抗心理，导致师生关系的对立"
+    }
+   ],
+   "mine": "ACDE",
+   "answer": "ABCDE",
+   "analysis": "A普雷马克原理用高频活动强化低频活动，属正强化；B惩罚须遵循负强化原理，引导替代行为并避免厌恶泛化，方能增效；C负惩罚减行为、负强化增行为，方向正确；D消退是无强化并减少不良行为；E过度惩罚易致对抗。故全选。",
+   "tip": "惩罚不是越严越好，须防对抗并配合替代行为强化。",
+   "special": "",
+   "errorType": "漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-2-4",
+    "t-p4-2-6"
+   ],
+   "source": "P4二 Q45",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-2-50",
+   "sec": "p4-2",
+   "no": 50,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "程序教学基础",
+   "stem": "程序教学模式的理论基础是认知结构学习理论。（）",
+   "options": [],
+   "mine": "对",
+   "answer": "×（错误）",
+   "analysis": "程序教学由斯金纳提出，以操作性条件反射和行为主义强化理论为基础，强调小步子、及时反馈和强化；认知结构学习理论是布鲁纳的主张。学生判“对”把程序教学的理论基础误记为认知结构理论，故正确答案为错。",
+   "tip": "程序教学联斯金纳＝行为主义强化；认知结构联布鲁纳。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-2-3",
+    "t-p4-2-6"
+   ],
+   "source": "P4二 Q50",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-2-60",
+   "sec": "p4-2",
+   "no": 60,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "社会学习理论",
+   "stem": "最能解释“言传不如身教”这一现象的理论是（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "建构主义学习理论"
+    },
+    {
+     "k": "B",
+     "v": "认知结构学习理论"
+    },
+    {
+     "k": "C",
+     "v": "联结学习理论"
+    },
+    {
+     "k": "D",
+     "v": "社会学习理论"
+    }
+   ],
+   "mine": "C",
+   "answer": "D",
+   "analysis": "“言传不如身教”强调成人以身作则，儿童通过观察榜样习得行为，最能由班杜拉社会学习理论解释。学生选C联结学习理论过于强调刺激—反应联结，忽视榜样示范和观察模仿，故错误；正确答案为D。",
+   "tip": "身教榜样选社会学习；联结理论强调刺激—反应，忽视观察模仿。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-2-5",
+    "t-p4-2-6"
+   ],
+   "source": "P4二 Q60",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-2-67",
+   "sec": "p4-2",
+   "no": 67,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "观察学习效应",
+   "stem": "数学课上，付老师发现学生知道正确答案，但不主动回答问题。于是他邀请了一个内向的学生来回答，虽然该学生回答得并不完美，但付老师仍给予肯定，之后陆续有学生主动回答问题。付老师利用了观察学习的（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "习得效应"
+    },
+    {
+     "k": "B",
+     "v": "引发效应"
+    },
+    {
+     "k": "C",
+     "v": "抑制效应"
+    },
+    {
+     "k": "D",
+     "v": "去抑制效应"
+    }
+   ],
+   "mine": "D",
+   "answer": "B",
+   "analysis": "引发效应指榜样行为引发观察者已习得但原先未表现的相似行为。学生本知道答案却不主动回答，老师肯定示范者后陆续主动回答，说明示范引发了已有行为表现。去抑制强调原先因恐惧等受抑制的行为恢复；此处重在榜样带动表现，故B成立。学生选D混淆了引发与去抑制。",
+   "tip": "知道会而不做，榜样带动属引发；因害怕受抑后敢做属去抑制。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-2-5"
+   ],
+   "source": "P4二 Q67",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-2-70",
+   "sec": "p4-2",
+   "no": 70,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "观察学习四过程",
+   "stem": "李明看到张红帮助老师擦黑板，但日后他自己不一定这样做，因为他未看到老师表扬张红。这属于观察学习的（）过程。",
+   "options": [
+    {
+     "k": "A",
+     "v": "注意"
+    },
+    {
+     "k": "B",
+     "v": "保持"
+    },
+    {
+     "k": "C",
+     "v": "动作再现"
+    },
+    {
+     "k": "D",
+     "v": "动机"
+    }
+   ],
+   "mine": "A",
+   "answer": "D",
+   "analysis": "动机过程决定已习得的行为是否实际表现，受直接强化、替代强化和自我强化影响。李明已看到张红助人，说明注意发生；但未看到老师表扬，缺少替代强化，故日后不一定表现，属于动机过程。学生选A混淆了注意与表现条件。",
+   "tip": "看到但未必做，卡在动机；是否注意到示范才是注意。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-2-5"
+   ],
+   "source": "P4二 Q70",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-2-71",
+   "sec": "p4-2",
+   "no": 71,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "观察学习四过程",
+   "stem": "根据班杜拉的观察学习理论，（）又被称为强化与自我调节过程，始终贯穿于观察学习过程中。",
+   "options": [
+    {
+     "k": "A",
+     "v": "注意过程"
+    },
+    {
+     "k": "B",
+     "v": "保持过程"
+    },
+    {
+     "k": "C",
+     "v": "再现过程"
+    },
+    {
+     "k": "D",
+     "v": "动机过程"
+    }
+   ],
+   "mine": "B",
+   "answer": "D",
+   "analysis": "班杜拉的动机过程又称强化与自我调节过程，涉及直接强化、替代强化和自我强化，决定习得行为是否表现，并贯穿观察学习。保持过程是将示范信息编码储存，不是强化调节过程。学生选B属概念记忆偏差，正确答案为D。",
+   "tip": "强化与自我调节对应动机过程，注意保持再现动机要记牢。",
+   "special": "",
+   "errorType": "记忆偏差",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-2-5"
+   ],
+   "source": "P4二 Q71",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-2-75",
+   "sec": "p4-2",
+   "no": 75,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "强化类型辨识",
+   "stem": "小宇每次考试成绩达到自己的预期，就去看一场喜欢的电影犒劳自己。小宇的行为属于（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "直接强化"
+    },
+    {
+     "k": "B",
+     "v": "替代强化"
+    },
+    {
+     "k": "C",
+     "v": "自我强化"
+    },
+    {
+     "k": "D",
+     "v": "负强化"
+    }
+   ],
+   "mine": "A",
+   "answer": "C",
+   "analysis": "自我强化是个体依据自定标准评价自己行为，达到目标后给予自我奖赏。小宇达到自己预期后看电影犒劳自己，属于自我强化。直接强化强调外部他人或环境给予奖惩，电影是自己安排的自我奖励，故C成立。学生选A混淆了自我奖赏与外部直接强化。",
+   "tip": "他人奖励是直接强化，自己达标奖励自己是自我强化。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-2-5",
+    "t-p4-2-6"
+   ],
+   "source": "P4二 Q75",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-3-15",
+   "sec": "p4-3",
+   "no": 15,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "学科基本结构",
+   "stem": "布鲁纳主张，学习的目的在于以发现学习的方式使学科的基本结构转变为学生头脑中的认知结构，学科基本结构是指学科的（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "基本概念"
+    },
+    {
+     "k": "B",
+     "v": "基本原理"
+    },
+    {
+     "k": "C",
+     "v": "基本态度"
+    },
+    {
+     "k": "D",
+     "v": "基本方法"
+    },
+    {
+     "k": "E",
+     "v": "基本程序"
+    }
+   ],
+   "mine": "AB",
+   "answer": "ABCD",
+   "analysis": "布鲁纳所说的学科基本结构，包括学科的基本概念、基本原理、基本态度和基本方法。学生只选A、B，漏掉C基本态度、D基本方法，属于漏选；E“基本程序”不是其并列要素。正确答案为ABCD。",
+   "tip": "学科结构四要素：概念、原理、态度、方法；注意不是程序。",
+   "special": "",
+   "errorType": "漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-3-1"
+   ],
+   "source": "P4二 Q15",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-3-17",
+   "sec": "p4-3",
+   "no": 17,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "序列原则",
+   "stem": "教学中，许老师一旦发现教学效果不理想，就立即根据学生的实际状况修正、改变原有的教学顺序。许老师这样做符合布鲁纳提出的（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "动机原则"
+    },
+    {
+     "k": "B",
+     "v": "结构原则"
+    },
+    {
+     "k": "C",
+     "v": "序列原则"
+    },
+    {
+     "k": "D",
+     "v": "强化原则"
+    }
+   ],
+   "mine": "B",
+   "answer": "C",
+   "analysis": "布鲁纳教学四原则为动机、结构、序列、强化。教师根据学生实际不断修正教学顺序，体现按最佳序列组织知识、由易到难且及时调整，符合序列原则。学生选结构原则，误把“调整顺序”当成组织学科结构，故错，选C。",
+   "tip": "改教学顺序选“序列”；呈现学科结构选“结构”，审清动作对象。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-3-1"
+   ],
+   "source": "P4二 Q17",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-3-19",
+   "sec": "p4-3",
+   "no": 19,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "符号表征",
+   "stem": "布鲁纳认为，任何知识结构都可以用表征形式来呈现。对于小学高年级段的学生来说，知识的最佳呈现形式是（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "符号表征"
+    },
+    {
+     "k": "B",
+     "v": "动作表征"
+    },
+    {
+     "k": "C",
+     "v": "图像表征"
+    },
+    {
+     "k": "D",
+     "v": "情感表征"
+    }
+   ],
+   "mine": "C",
+   "answer": "A",
+   "analysis": "布鲁纳提出动作、映象和符号三种表征方式，大致依次对应幼儿、学龄初期和学龄中后期。小学高年级学生已能用语言、符号和概念把握知识，最佳呈现形式是符号表征。学生选图像表征，停留在映象水平，故错，选A。",
+   "tip": "动作—图像—符号按年龄发展；高年级优先符号表征。",
+   "special": "",
+   "errorType": "记忆偏差",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-3-1"
+   ],
+   "source": "P4二 Q19",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-3-25",
+   "sec": "p4-3",
+   "no": 25,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "发现法特征",
+   "stem": "蒋老师善于运用发现法进行教学，在教学过程中，蒋老师一般不会指示学生如何做，而是让学生自己试着做，并鼓励学生采用跃进或捷径的方式边做边想。蒋老师的教学行为反映了发现法的哪一特征？（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "强调知识获得"
+    },
+    {
+     "k": "B",
+     "v": "强调直觉思维"
+    },
+    {
+     "k": "C",
+     "v": "强调内在动机"
+    },
+    {
+     "k": "D",
+     "v": "强调环境因素"
+    }
+   ],
+   "mine": "C",
+   "answer": "B",
+   "analysis": "题干中“不指示学生如何做”“自己试着做”“采用跃进或捷径边做边想”，突出猜测、跳跃式思维，反映发现法强调直觉思维。学生选C内在动机，内在动机强调由内在兴趣驱动，与题干描述不符。正确答案B。",
+   "tip": "跃进、捷径、边做边想对应直觉思维；内在动机看兴趣驱动。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-3-1"
+   ],
+   "source": "P4二 Q25",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-3-28",
+   "sec": "p4-3",
+   "no": 28,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "布鲁纳教学理论",
+   "stem": "下列观点符合布鲁纳教学理论的有（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "强调教学内容的理论性和学术性"
+    },
+    {
+     "k": "B",
+     "v": "鼓励发展学生的直觉思维能力"
+    },
+    {
+     "k": "C",
+     "v": "注重激发学生对知识的探求"
+    },
+    {
+     "k": "D",
+     "v": "突出发挥教师的主导作用"
+    },
+    {
+     "k": "E",
+     "v": "重视推动学生情意的发展"
+    }
+   ],
+   "mine": "ACD",
+   "answer": "ABC",
+   "analysis": "布鲁纳强调学科内容的理论性和学术性、发展直觉思维、激发学生探求；A、B、C符合。D突出教师主导不是其核心，发现学习更重学生主动探究；E情意发展也非重点。学生漏选B、多选D。",
+   "tip": "布鲁纳重学科结构、直觉思维、探究；教师主导和情意非核心。",
+   "special": "",
+   "errorType": "多选",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-3-1"
+   ],
+   "source": "P4二 Q28",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-3-29",
+   "sec": "p4-3",
+   "no": 29,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "学习理论辨析",
+   "stem": "下列关于学习的说法，错误的是（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "托尔曼认为学习不是S-R，而是S-O-R"
+    },
+    {
+     "k": "B",
+     "v": "奥苏贝尔认为要根据学生原有知识进行教学"
+    },
+    {
+     "k": "C",
+     "v": "桑代克认为学习的实质是形成S-R 之间的联结"
+    },
+    {
+     "k": "D",
+     "v": "维果斯基认为儿童必须在成人的指导下进行学习"
+    }
+   ],
+   "mine": "C",
+   "answer": "D",
+   "analysis": "A托尔曼主张S-O-R，B奥苏贝尔重视原有知识，C桑代克主张形成S-R联结，均正确。D错误在“必须”：维果斯基强调社会互动和最近发展区，但并非儿童学习都必须由成人指导，表述绝对化。学生误把C正确观点当错误。",
+   "tip": "维果斯基重社会互动，但“必须成人指导”绝对化；桑代克S-R正确。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-3-6"
+   ],
+   "source": "P4二 Q29",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-3-36",
+   "sec": "p4-3",
+   "no": 36,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "知识学习分类",
+   "stem": "根据知识本身的存在形式和复杂程度，知识学习可分为三类。其中，（）的例子包括历史课上历史事件的学习、地理课上地形的学习等。",
+   "options": [
+    {
+     "k": "A",
+     "v": "符号学习"
+    },
+    {
+     "k": "B",
+     "v": "连锁学习"
+    },
+    {
+     "k": "C",
+     "v": "过程学习"
+    },
+    {
+     "k": "D",
+     "v": "命题学习"
+    }
+   ],
+   "mine": "D",
+   "answer": "A",
+   "analysis": "按知识存在形式和复杂程度可分为符号学习、概念学习、命题学习。历史事件、地形等事实性知识属于符号学习或表征学习；命题学习是掌握概念间关系。学生选D命题学习错误，正确答案A。",
+   "tip": "事实、事件、地形多属符号学习；概念间关系才是命题学习。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-3-3"
+   ],
+   "source": "P4二 Q36",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-3-39",
+   "sec": "p4-3",
+   "no": 39,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "命题学习分类",
+   "stem": "“成都是一座历史悠久的城市”属于概括性命题。（）",
+   "options": [],
+   "mine": "对",
+   "answer": "×（错误）",
+   "analysis": "题干关键“成都是一座历史悠久的城市”是具体城市的事实陈述，属于非概括性命题或事实性命题；概括性命题需反映一类事物的普遍本质联系。学生判为概括性命题错误，正确答案为错。",
+   "tip": "具体事实陈述不等于概括性命题；概括性命题要有普遍性。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-3-3"
+   ],
+   "source": "P4二 Q39",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-3-41",
+   "sec": "p4-3",
+   "no": 41,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "布鲁纳学习过程",
+   "stem": "布鲁纳认为，学生学习必须“超越给定信息”这一观点强调的学习过程是（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "获得"
+    },
+    {
+     "k": "B",
+     "v": "转化"
+    },
+    {
+     "k": "C",
+     "v": "评价"
+    },
+    {
+     "k": "D",
+     "v": "动机"
+    }
+   ],
+   "mine": "A",
+   "answer": "B",
+   "analysis": "布鲁纳认为学习过程包括获得、转化、评价。“超越给定信息”指对获得的信息进行改造、重组并超越原信息，对应转化；获得只是获取新信息，评价是检验加工是否适当。学生选A错误，正确答案B。",
+   "tip": "获得是拿信息，转化是超越重组，评价是检验。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-3-2"
+   ],
+   "source": "P4二 Q41",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-3-42",
+   "sec": "p4-3",
+   "no": 42,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "认知同化机制",
+   "stem": "学生一旦在新信息与原有认知经验之间建立了逻辑联系，就可以利用相关的背景知识对新信息做出进一步的推理和预期，从而“超越给定的信息”生产更丰富的理解。这一知识建构的心理机制是（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "同化"
+    },
+    {
+     "k": "B",
+     "v": "顺应"
+    },
+    {
+     "k": "C",
+     "v": "平衡"
+    },
+    {
+     "k": "D",
+     "v": "重组"
+    }
+   ],
+   "mine": "B",
+   "answer": "A",
+   "analysis": "同化指新信息与原有认知经验建立逻辑联系后，被纳入已有图式，并能利用背景知识进一步推理、预期，从而超越给定信息；题干正体现这一点。顺应需改变原有图式以适应新信息，题干未体现图式改组；平衡是认知冲突后的调节，重组也不是此处机制。错选B是把同化误作顺应。",
+   "tip": "同化纳新不改图式，顺应则须改变原有图式来适应新信息。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-3-2"
+   ],
+   "source": "P4二 Q42",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-3-49",
+   "sec": "p4-3",
+   "no": 49,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "认知同化类型",
+   "stem": "下列关于认知同化过程的判断，正确的有（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "学生先学习“轴对称图形”的概念，再学习“圆也是轴对称图形”。这属于下位学习"
+    },
+    {
+     "k": "B",
+     "v": "学生先学习“胡萝卜、豌豆、菠菜”的概念，再学习“蔬菜”的概念。这属于下位学习"
+    },
+    {
+     "k": "C",
+     "v": "学生先学习“猫会爬树”，再学习“邻居家的猫正在爬门前的那棵树”。这属于下位学习"
+    },
+    {
+     "k": "D",
+     "v": "学生先学习“杠杆”的概念，了解杠杆的力臂原理，再学习“定滑轮”的知识。这属于上位学习"
+    },
+    {
+     "k": "E",
+     "v": "学生先学习“平行四边形”的概念，再学习“菱形是四条边一样长的平行四边形”这一命题来界定菱形。这属于上位学习"
+    }
+   ],
+   "mine": "ACE",
+   "answer": "AC",
+   "analysis": "A先学轴对称图形再学圆，是下位学习，正确；B由具体蔬菜到“蔬菜”概念是上位学习，错误；C由猫会爬树到邻居家的猫爬树，是派生类属下位，正确；D杠杆到定滑轮属下位或相关类属，不是上位；E平行四边形到菱形是下位而非上位。正确答案AC，学生多选E。",
+   "tip": "圆、菱形都是特例，归入上位概念是下位；具体到总类是上位。",
+   "special": "",
+   "errorType": "多选",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-3-4"
+   ],
+   "source": "P4二 Q49",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-3-50",
+   "sec": "p4-3",
+   "no": 50,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "相关类属学习",
+   "stem": "赵老师建议同学们记忆单词时不要只记它在课文中的汉语释义，还要通过课外阅读留心它在其他情境下的意义和用法。该学习过程属于相关类属学习。（）",
+   "options": [],
+   "mine": "错",
+   "answer": "√（正确）",
+   "analysis": "相关类属学习指新知识纳入原有概念后使原有概念意义得到扩展、深化或修饰。记单词时从课文释义扩展到其他情境中的意义和用法，原有词义理解被丰富扩展，属于相关类属学习，不是派生类属。题干判断正确，学生误判为错。",
+   "tip": "派生类属只例证不改概念，相关类属会扩展原概念。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-3-4"
+   ],
+   "source": "P4二 Q50",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-3-53",
+   "sec": "p4-3",
+   "no": 53,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "上下位学习特点",
+   "stem": "上位学习与下位学习是获得知识的两种不同机制，下列关于两者的特点表述正确的有（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "下位学习遵循从一般到特殊的过程，属于发现学习"
+    },
+    {
+     "k": "B",
+     "v": "下位学习由教师或教科书呈现新知识"
+    },
+    {
+     "k": "C",
+     "v": "上位学习对学生获得基本概念与规则具有重要意义"
+    },
+    {
+     "k": "D",
+     "v": "上位学习相对于下位学习来说，学习新知识效率更高"
+    },
+    {
+     "k": "E",
+     "v": "上位学习由教师或教科书呈现结论或反馈信息"
+    }
+   ],
+   "mine": "CDE",
+   "answer": "BCE",
+   "analysis": "A错，下位学习虽一般到特殊，但不属于发现学习；B对，下位学习常由教师或教科书呈现新知识；C对，上位学习对获得基本概念与规则重要；D错，上位学习需概括，效率不一定更高；E对，上位学习可由教师或教科书呈现结论或反馈。正确答案BCE，学生选CDE，多D漏B。",
+   "tip": "下位学习多由教材呈现，上位学习需概括；效率更高无依据。",
+   "special": "",
+   "errorType": "多选、漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-3-4"
+   ],
+   "source": "P4二 Q53",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-3-54",
+   "sec": "p4-3",
+   "no": 54,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "认知同化理论",
+   "stem": "曾老师在讲解新的化学反应原理前，先给学生展示与之有关的生活现象，以此来帮助学生更好地解新知识。曾老师的这种做法运用了（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "认知同化学习理论"
+    },
+    {
+     "k": "B",
+     "v": "认知发现学习理论"
+    },
+    {
+     "k": "C",
+     "v": "符号学习理论"
+    },
+    {
+     "k": "D",
+     "v": "完形学习理论"
+    }
+   ],
+   "mine": "B",
+   "answer": "A",
+   "analysis": "教师先展示生活现象，为化学反应原理提供引导性、上位性的固定点，使学生把新知识纳入已有经验，运用的是奥苏贝尔认知同化学习理论。发现学习强调学生自主探究并获得结论；符号、完形理论均不符。学生错选B，误把教师引导当发现。",
+   "tip": "教师先给引导材料再讲解，多为同化而非发现。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-3-2"
+   ],
+   "source": "P4二 Q54",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-3-61",
+   "sec": "p4-3",
+   "no": 61,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "解释性组织者",
+   "stem": "在给学生讲解记述文时，先给学生设计一个组织者，补充记述文的六要素：时间、地点、人物、事件、起因和结果。学生可以利用这一知识去同化所学课文。这一组织者属于（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "解释性组织者"
+    },
+    {
+     "k": "B",
+     "v": "比较性组织者"
+    },
+    {
+     "k": "C",
+     "v": "派生性组织者"
+    },
+    {
+     "k": "D",
+     "v": "并列性组织者"
+    }
+   ],
+   "mine": "B",
+   "answer": "A",
+   "analysis": "记述文六要素是学生尚未具备的上位、概括性框架，先呈现后可同化具体课文，属于解释性（陈述性）组织者。学生选B错误：材料并非用已有相似观念作比较和辨别，比较性组织者强调新旧知识异同，故B不成立。",
+   "tip": "新材料陌生→解释性上位框架；有旧知需辨析→比较性。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-3-4"
+   ],
+   "source": "P4二 Q61",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-3-65",
+   "sec": "p4-3",
+   "no": 65,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "布鲁纳与奥苏贝尔",
+   "stem": "对布鲁纳与奥苏贝尔学习理论的联系的描述，正确的是（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "布鲁纳强调发现学习，奥苏贝尔强调接受学习"
+    },
+    {
+     "k": "B",
+     "v": "布鲁纳强调能力的培养，奥苏贝尔强调知识的掌握"
+    },
+    {
+     "k": "C",
+     "v": "布鲁纳和奥苏贝尔都强调新旧知识之间的联"
+    },
+    {
+     "k": "D",
+     "v": "布鲁纳和奥苏贝尔的学习理论都有利于学生掌握系统的知识"
+    },
+    {
+     "k": "E",
+     "v": "二者都关注特殊到一般的联系"
+    }
+   ],
+   "mine": "AB",
+   "answer": "ABC",
+   "analysis": "A、B分别指出发现与接受、能力与知识的侧重，C也正确：布鲁纳认知结构观与奥苏贝尔同化论都强调新旧知识联系。学生漏选C。D不准确，发现学习不以掌握系统知识为直接优势；奥苏贝尔强调一般到特殊，E也不成立。",
+   "tip": "相同点抓新旧联系；差异记发现/接受、能力/知识。",
+   "special": "",
+   "errorType": "漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-3-4"
+   ],
+   "source": "P4二 Q65",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-3-66",
+   "sec": "p4-3",
+   "no": 66,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "加涅信息加工模式",
+   "stem": "加涅根据现代信息加工理论提出了学习过程的基本模式，在他的理论中，整个学习过程都是在（）这两个结构的作用下进行的。",
+   "options": [
+    {
+     "k": "A",
+     "v": "学生的反应器和感受器"
+    },
+    {
+     "k": "B",
+     "v": "学生的期望事项和执行控制"
+    },
+    {
+     "k": "C",
+     "v": "学生的长时记忆和短时记忆"
+    },
+    {
+     "k": "D",
+     "v": "学生的感受器和感觉登记"
+    }
+   ],
+   "mine": "C",
+   "answer": "B",
+   "analysis": "加涅模式中，感觉登记、短时与长时记忆是信息加工的结构；期望事项与执行控制是贯穿全程的调控系统，决定学习动机、注意选择和加工策略，因此整个学习过程受二者作用。学生选C只看到记忆结构，忽略上位调控。",
+   "tip": "记忆结构管贮存，期望与执行控制管全程调控，勿混。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-3-5"
+   ],
+   "source": "P4二 Q66",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-3-71",
+   "sec": "p4-3",
+   "no": 71,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "加涅保持阶段",
+   "stem": "在英语课上，邓老师在教同学们记单词时，鼓励他们把一些跟生活紧密相关的单词写出来，贴在相应的物品上，例如在家具上贴上英文单词，使自己看到对应物品时就记住相应的单词。结合加涅的信息加工学习理论，学生所利用的单词记忆方法属于教学活动中的（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "选择阶段"
+    },
+    {
+     "k": "B",
+     "v": "获得阶段"
+    },
+    {
+     "k": "C",
+     "v": "概括阶段"
+    },
+    {
+     "k": "D",
+     "v": "保持阶段"
+    }
+   ],
+   "mine": "B",
+   "answer": "D",
+   "analysis": "把单词贴到对应物品上，借环境线索反复接触，目的是延长保持、防止遗忘，属于保持阶段的教学安排。获得阶段指首次编码把新信息纳入记忆；选择在知觉注意阶段，概括强调迁移，故学生选B不当。",
+   "tip": "贴标签助巩固是保持；首次理解编码才是获得。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-3-5"
+   ],
+   "source": "P4二 Q71",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-3-72",
+   "sec": "p4-3",
+   "no": 72,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "认知派学习理论",
+   "stem": "下列关于认知派学习理论各代表人物的观点，说法正确的是（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "苛勒认为学习是一个顿悟的过程，刺激和反应之间无需以意识为中介"
+    },
+    {
+     "k": "B",
+     "v": "布鲁纳的认知—结构学习理论认为学习的环节包括获得、转化和评价三个过程"
+    },
+    {
+     "k": "C",
+     "v": "奥苏伯尔认为学校情境中的学习主要是有意义的发现学习"
+    },
+    {
+     "k": "D",
+     "v": "先行组织者是一种先于学习任务本身出现的一种引导性的材料"
+    },
+    {
+     "k": "E",
+     "v": "认知派学习理论强调学习不是被动地形成反应，而是主动地形成认知结构的过程。"
+    }
+   ],
+   "mine": "ABD",
+   "answer": "BDE",
+   "analysis": "B、D、E正确：布鲁纳提出获得—转化—评价三过程；先行组织者是先于任务的引导材料；认知派主张主动形成认知结构。A错，苛勒顿悟恰恰强调意识或完形中介；C错，奥苏贝尔主张有意义的接受学习。学生多选A且漏选E。",
+   "tip": "苛勒顿悟有中介；奥苏贝尔重接受；布鲁纳三过程获转评。",
+   "special": "",
+   "errorType": "多选",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-3-6"
+   ],
+   "source": "P4二 Q72",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-4-02",
+   "sec": "p4-4",
+   "no": 2,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "掌握学习优势",
+   "stem": "老师为小涵设计了一套学习方案：将学习内容分成多个小的学习单元，每完成一个单元学习后进行测验。如果通过测验可进入下一单元的学习；如果未通过，老师会为他提供额外的练习和一对一指导，直到掌握该知识点。根据掌握学习理论，该方案的优势是（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "小涵可以得到额外的指导"
+    },
+    {
+     "k": "B",
+     "v": "小涵能够跳过不感兴趣的内容"
+    },
+    {
+     "k": "C",
+     "v": "小涵可以根据自己的速度进行学习"
+    },
+    {
+     "k": "D",
+     "v": "小涵可以通过大量练习来代替理解"
+    }
+   ],
+   "mine": "C",
+   "answer": "A",
+   "analysis": "该方案关键是在未过关时提供额外练习与一对一指导，故优势是获得针对性补救，选A。学生选C错在把掌握学习等同于完全自定进度：单元顺序固定、达标才前进，材料并未强调自由调快慢；B、D更违背掌握学习要求。",
+   "tip": "掌握学习重在足够时间加及时反馈矫正，不等于自由跳学或自定进度。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-4-1"
+   ],
+   "source": "P4二 Q2",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-4-04",
+   "sec": "p4-4",
+   "no": 4,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "掌握学习论断",
+   "stem": "掌握学习由布卢姆最先提出，下列有关掌握学习的论断错误的是（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "掌握学习要求80%～90%的学生达到掌握的水平"
+    },
+    {
+     "k": "B",
+     "v": "在掌握学习中，学生达到同样标准所需要的时间可能不同"
+    },
+    {
+     "k": "C",
+     "v": "掌握学习，最终会加大学生间的差距"
+    },
+    {
+     "k": "D",
+     "v": "掌握学习也是一种累积性学习"
+    }
+   ],
+   "mine": "C",
+   "answer": "A",
+   "analysis": "A错误：80%～90%通常是掌握测验的正确率，并非只要求该比例学生达标，掌握学习追求绝大多数学生掌握。C不宜理解为达标水平差距，学生混淆了学习快慢、拓展量与掌握差距；B、D符合理论，故指定错误项为A。",
+   "tip": "掌握学习追求绝大多数达标；勿把正确率80%～90%误当达标学生比例。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-4-1"
+   ],
+   "source": "P4二 Q4",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-5-02",
+   "sec": "p4-5",
+   "no": 2,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "建构主义思想渊源",
+   "stem": "建构主义学习理论的心理学思想渊源有（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "桑代克的试误学习论"
+    },
+    {
+     "k": "B",
+     "v": "杜威的经验学习论"
+    },
+    {
+     "k": "C",
+     "v": "皮亚杰的发生认识论"
+    },
+    {
+     "k": "D",
+     "v": "维果斯基的文化—历史发展论"
+    },
+    {
+     "k": "E",
+     "v": "罗杰斯的人本主义心理学"
+    }
+   ],
+   "mine": "CD",
+   "answer": "BCD",
+   "analysis": "建构主义的心理学思想渊源主要包括杜威的经验学习论、皮亚杰的发生认识论和维果斯基的文化—历史发展论，故BCD正确。A桑代克试误学习论属行为主义联结说，E罗杰斯人本主义也不是其直接心理学渊源。学生选CD，漏选了B杜威的经验学习论。",
+   "tip": "记牢杜威经验、皮亚杰发生、维果文化历史三条渊源。",
+   "special": "",
+   "errorType": "漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-5-1"
+   ],
+   "source": "P4二 Q2",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-5-17",
+   "sec": "p4-5",
+   "no": 17,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "苏格拉底助产术",
+   "stem": "从建构主义的观点来看，苏格拉底的“助产术”无疑是建构主义教学的成功范例。（）",
+   "options": [],
+   "mine": "错",
+   "answer": "√（正确）",
+   "analysis": "苏格拉底“助产术”通过持续问答、诘问引导学生自己发现并生成认识，教师不直接灌输结论，符合建构主义自主建构观。学生判错，误解了助产术与建构主义的关系；正确答案为对。",
+   "tip": "助产术引导自主生成，不是教师直接灌输。",
+   "special": "",
+   "errorType": "知识盲区",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-5-1"
+   ],
+   "source": "P4二 Q17",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-5-19",
+   "sec": "p4-5",
+   "no": 19,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "随机通达教学",
+   "stem": "随机通达教学是斯皮罗等人在（）的指导下提出的针对高级学习的教学方式。",
+   "options": [
+    {
+     "k": "A",
+     "v": "干扰说理论"
+    },
+    {
+     "k": "B",
+     "v": "概括化理论"
+    },
+    {
+     "k": "C",
+     "v": "认知灵活性理论"
+    },
+    {
+     "k": "D",
+     "v": "情境教学理论"
+    }
+   ],
+   "mine": "D",
+   "answer": "C",
+   "analysis": "随机通达教学由斯皮罗等人在建构主义认知灵活性理论指导下提出，针对高级学习，主张通过不同途径多次进入同一内容以获得多角度理解。学生选D“情境教学理论”混淆了相近教学理念；正确答案C。",
+   "tip": "随机通达对应认知灵活性理论，不是情境教学理论。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-5-2"
+   ],
+   "source": "P4二 Q19",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-5-22",
+   "sec": "p4-5",
+   "no": 22,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "认知学徒式学习",
+   "stem": "（）主张通过在真正现场活动中获取、发展和使用认知工具来进行特定领域的学习。",
+   "options": [
+    {
+     "k": "A",
+     "v": "抛锚式学习"
+    },
+    {
+     "k": "B",
+     "v": "认知学徒式学习"
+    },
+    {
+     "k": "C",
+     "v": "随机通达学习"
+    },
+    {
+     "k": "D",
+     "v": "支架式学习"
+    }
+   ],
+   "mine": "D",
+   "answer": "B",
+   "analysis": "认知学徒式学习主张在真实现场活动中获取、发展和使用认知工具，通过示范、指导、退隐等让学习者参与实践。学生选D支架式学习，误把提供支持等同于现场认知工具学习；正确答案B。",
+   "tip": "真实现场活动与认知工具学习对应认知学徒式学习。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-5-2"
+   ],
+   "source": "P4二 Q22",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-6-04",
+   "sec": "p4-6",
+   "no": 4,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "罗杰斯有意义学习要素",
+   "stem": "罗杰斯认为，学习方式主要有两种，即无意义学习和有意义学习。其中，有意义学习的要素包括（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "学习是自发的"
+    },
+    {
+     "k": "B",
+     "v": "渗透性的"
+    },
+    {
+     "k": "C",
+     "v": "由教师评价的"
+    },
+    {
+     "k": "D",
+     "v": "具有个人参与的性质"
+    },
+    {
+     "k": "E",
+     "v": "学习内容仅由教师决定"
+    }
+   ],
+   "mine": "BD",
+   "answer": "ABD",
+   "analysis": "罗杰斯有意义学习具有个人参与、自发、渗透性、由学生自我评价等特点。A自发、B渗透性、D个人参与正确；C由教师评价、E内容仅由教师决定错误。学生选BD漏A，属漏选；正确答案ABD。",
+   "tip": "有意义学习要素记个人参与、自发、渗透、自我评价。",
+   "special": "",
+   "errorType": "漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-6-1"
+   ],
+   "source": "P4二 Q4",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-6-12",
+   "sec": "p4-6",
+   "no": 12,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "非指导性教学气氛条件",
+   "stem": "罗杰斯提出的非指导性教学，并不是对学生放任自流，而是要充分相信学生，为学生创设有利于学习的气氛。创设有利于学生学习的气氛，应满足的条件是（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "无条件的积极关注"
+    },
+    {
+     "k": "B",
+     "v": "同理心"
+    },
+    {
+     "k": "C",
+     "v": "真诚一致"
+    },
+    {
+     "k": "D",
+     "v": "提供探究环境"
+    },
+    {
+     "k": "E",
+     "v": "教学技巧"
+    }
+   ],
+   "mine": "AB",
+   "answer": "ABC",
+   "analysis": "罗杰斯认为促进学习的气氛需真诚一致、无条件的积极关注和同理心三个条件。A、B、C正确；D提供探究环境、E教学技巧不是其提出的核心条件。学生选AB漏C；正确答案ABC。",
+   "tip": "促进气氛三条件：真诚一致、无条件积极关注、同理心。",
+   "special": "",
+   "errorType": "漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-6-1",
+    "t-p4-6-2"
+   ],
+   "source": "P4二 Q12",
+   "mislabeled": false
+  },
+  {
+   "id": "p4-6-14",
+   "sec": "p4-6",
+   "no": 14,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "移情作用",
+   "stem": "教师常常教育学生要“将心比心”，其心理机制是（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "移情作用"
+    },
+    {
+     "k": "B",
+     "v": "近因效应"
+    },
+    {
+     "k": "C",
+     "v": "期望效应"
+    },
+    {
+     "k": "D",
+     "v": "安慰剂效应"
+    }
+   ],
+   "mine": "C",
+   "answer": "A",
+   "analysis": "“将心比心”要求设身处地理解他人的感受和立场，心理学上称为移情或共情，即体验他人情绪并产生相应反应。近因效应指最近信息影响判断，期望效应是他人期望引起表现改变，安慰剂效应由虚假处理产生效果，均非换位思考机制。",
+   "tip": "将心比心=换位体验他人情绪；期望效应强调外部期望改变行为。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p4-6-2"
+   ],
+   "source": "P4二 Q14",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-1-02",
+   "sec": "p5-1",
+   "no": 2,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "知识传递分类",
+   "stem": "根据知识传递的难易程度，可将知识分为不同类型，其中，易于用言语传递，可以外显的知识，如文字、数据的陈述和处理等属于（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "间接经验知识"
+    },
+    {
+     "k": "B",
+     "v": "直接经验知识"
+    },
+    {
+     "k": "C",
+     "v": "编码化知识"
+    },
+    {
+     "k": "D",
+     "v": "生产化知识"
+    }
+   ],
+   "mine": "A",
+   "answer": "C",
+   "analysis": "按知识传递难易程度，可把知识分为易于言语表达和传播的编码化知识与难以言传的意会知识。题干强调可外显、可用文字数据陈述传递，故为C编码化知识。A间接经验知识是按来源划分，并非该标准下的类别。",
+   "tip": "“传递难易”看编码化/意会；“来源”才分直接/间接经验。",
+   "special": "",
+   "errorType": "审题漏限定词",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-1-1"
+   ],
+   "source": "P5一 Q2",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-1-07",
+   "sec": "p5-1",
+   "no": 7,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "程序性知识",
+   "stem": "下列选项中属于程序性知识的有（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "语文中的句子规则"
+    },
+    {
+     "k": "B",
+     "v": "物理中的基本原理"
+    },
+    {
+     "k": "C",
+     "v": "体育中的动作技巧"
+    },
+    {
+     "k": "D",
+     "v": "化学中的元素符号"
+    },
+    {
+     "k": "E",
+     "v": "数学中的运算技能"
+    }
+   ],
+   "mine": "CE",
+   "answer": "ACE",
+   "analysis": "语文句子规则是关于如何组词成句、如何表达的规则程序，属程序性知识，故A应选；物理基本原理、化学元素符号主要是可陈述的事实与符号，属陈述性知识。体育动作技巧、数学运算技能也是程序性知识。学生选CE漏A，应选ACE。",
+   "tip": "规则、技巧、运算技能属程序性；原理、符号事实属陈述性。",
+   "special": "",
+   "errorType": "漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-1-2"
+   ],
+   "source": "P5一 Q7",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-1-08",
+   "sec": "p5-1",
+   "no": 8,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "知识类型辨别",
+   "stem": "数学老师在讲解几何题时，往往会在黑板上写出解题思路与详细步骤，引导学生去推导出正确的答案。在这个过程中，数学老师实际上是在传授（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "陈述性知识"
+    },
+    {
+     "k": "B",
+     "v": "隐性知识"
+    },
+    {
+     "k": "C",
+     "v": "程序性知识"
+    },
+    {
+     "k": "D",
+     "v": "显性知识"
+    },
+    {
+     "k": "E",
+     "v": "感性知识"
+    }
+   ],
+   "mine": "AD",
+   "answer": "CD",
+   "analysis": "数学老师写出解题思路和详细步骤，内容是关于“怎样推导”的操作程序，属程序性知识；又以板书公开呈现，便于言语理解，属显性知识。A陈述性知识与前者不符，B隐性知识与公开板书相反，E感性知识不属此分类。学生选AD，多选A且漏C，正确CD。",
+   "tip": "板书讲步骤：公开可说=显性，解决怎么做=程序性。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-1-1",
+    "t-p5-1-2"
+   ],
+   "source": "P5一 Q8",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-1-13",
+   "sec": "p5-1",
+   "no": 13,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "程序性知识基础",
+   "stem": "儿童先背诵乘法口诀，然后学习乘法计算，在计算时还要边念口诀边计算。这说明（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "陈述性知识常常是学习程序性知识的基础"
+    },
+    {
+     "k": "B",
+     "v": "程序性知识常常为执行某个实际操作程序提供必要的信息"
+    },
+    {
+     "k": "C",
+     "v": "程序性知识常常是创造的基础"
+    },
+    {
+     "k": "D",
+     "v": "陈述性知识的掌握也会促进程序性知识的深化"
+    }
+   ],
+   "mine": "D",
+   "answer": "A",
+   "analysis": "儿童先背乘法口诀形成可陈述的规则知识，再据口诀边念边算，体现陈述性知识往往是学习程序性知识的基础，故A成立。B把二者作用方向说反；C无关；D虽提联系，但题干突出的是“先知道规则再学会操作”，不是程序性深化。学生选D不恰当。",
+   "tip": "先记口诀后学计算，体现陈述性知识为程序性学习奠基。",
+   "special": "",
+   "errorType": "过度推理",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-1-2"
+   ],
+   "source": "P5一 Q13",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-1-14",
+   "sec": "p5-1",
+   "no": 14,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "程序性知识关系",
+   "stem": "关于程序性知识和陈述性知识的关系，下列说法错误的是（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "程序性知识的掌握可以促进陈述性知识的理解"
+    },
+    {
+     "k": "B",
+     "v": "陈述性知识和程序性知识都需要理解和记忆两个加工过程"
+    },
+    {
+     "k": "C",
+     "v": "陈述性知识常常是程序性知识的基础，因此程序性知识是高级复杂的"
+    },
+    {
+     "k": "D",
+     "v": "对于一个知识点，学习者既可以形成陈述性知识也可以形成程序性知识"
+    }
+   ],
+   "mine": "未作答",
+   "answer": "C",
+   "analysis": "C错误在于把“陈述性知识常是程序性知识基础”推成“程序性知识高级复杂”。两类知识只是性质与表征不同，并无绝对高低；程序性知识可为简单自动化动作。A、B、D均符合联系与区别。学生未作答，应识别错误项C。",
+   "tip": "陈述与程序无绝对高低级；“是基础”不等于“后者更高级”。",
+   "special": "",
+   "errorType": "知识盲区",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-1-2"
+   ],
+   "source": "P5一 Q14",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-1-15",
+   "sec": "p5-1",
+   "no": 15,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "策略性知识",
+   "stem": "人头脑中出现的“学习时如何有效记忆，解决问题时如何明确思维方向”等知识属于（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "陈述性知识"
+    },
+    {
+     "k": "B",
+     "v": "程序性知识"
+    },
+    {
+     "k": "C",
+     "v": "策略性知识"
+    },
+    {
+     "k": "D",
+     "v": "感性知识"
+    }
+   ],
+   "mine": "B",
+   "answer": "C",
+   "analysis": "题干强调学习时如何记忆、解题时如何明确思维方向，是对自身认知活动进行计划、监控和调节的策略，属于策略性知识，答案C。程序性知识虽涵盖智慧技能、动作技能和认知策略，但B过于宽泛；此处需突出调控认知的策略性质。学生选B未准确落到策略性知识。",
+   "tip": "“如何学习、如何思考”是监控调节认知的策略性知识。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-1-3"
+   ],
+   "source": "P5一 Q15",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-1-16",
+   "sec": "p5-1",
+   "no": 16,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "程序性知识分类",
+   "stem": "按照程序性知识的性质和特点，可以把程序性知识分为（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "智慧技能"
+    },
+    {
+     "k": "B",
+     "v": "动作技能"
+    },
+    {
+     "k": "C",
+     "v": "认知策略"
+    },
+    {
+     "k": "D",
+     "v": "命题网络"
+    },
+    {
+     "k": "E",
+     "v": "知识结构"
+    }
+   ],
+   "mine": "AB",
+   "answer": "ABC",
+   "analysis": "程序性知识按性质和特点可分为智慧技能、动作技能与认知策略，分别指脑内操作程序、外显动作程序和调控认知活动的程序，故ABC均选。命题网络和知识结构是陈述性知识的表征形式，不属程序性知识。学生选AB漏C，应补选认知策略。",
+   "tip": "程序性三类：智慧技能、动作技能、认知策略；命题网络属陈述性。",
+   "special": "",
+   "errorType": "漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-1-2",
+    "t-p5-1-3"
+   ],
+   "source": "P5一 Q16",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-1-19",
+   "sec": "p5-1",
+   "no": 19,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "知识表征形式",
+   "stem": "知识的表征指知识在头脑中的表示形式和组织结构，其中（）是人们头脑中形成的与现实世界的情境相类似的心理图像。",
+   "options": [
+    {
+     "k": "A",
+     "v": "图式"
+    },
+    {
+     "k": "B",
+     "v": "表象"
+    },
+    {
+     "k": "C",
+     "v": "命题"
+    },
+    {
+     "k": "D",
+     "v": "产生式"
+    }
+   ],
+   "mine": "A",
+   "answer": "B",
+   "analysis": "表象是人们头脑中形成的与现实情境相似的心理图像，具有直观形象性。图式是概括化的知识结构或框架；命题以句子意义表征知识；产生式是“如果—那么”的动作规则。故应选B，学生选A混淆了表象与图式。",
+   "tip": "心理图像选表象；知识框架选图式，二者别混。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-1-3"
+   ],
+   "source": "P5一 Q19",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-1-29",
+   "sec": "p5-1",
+   "no": 29,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "概念教学策略",
+   "stem": "下列关于概念学习说法错误的是（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "突出概念的关键特征，控制无关特征，以降低学生认知负荷"
+    },
+    {
+     "k": "B",
+     "v": "同时呈现多个包含许多无关特征的正例，防止学生对概念概括不足"
+    },
+    {
+     "k": "C",
+     "v": "适当运用反例帮助学生排除无关特征的干扰，加深对概念本质的认识"
+    },
+    {
+     "k": "D",
+     "v": "采用“例子—规则—例子”程序的发现学习，以提高学习效率"
+    }
+   ],
+   "mine": "B",
+   "answer": "D",
+   "analysis": "A、C正确；B强调用多正例包含不同无关特征，属于变式思路，可防止概括不足，故B并非错误。D错误在于“例子—规则—例子”的发现学习虽可引导学生归纳，但较耗时，不能笼统说提高效率，应据概念类型选用。故选D。",
+   "tip": "发现学习不等于高效；正例变式防概括不足。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-1-4"
+   ],
+   "source": "P5一 Q29",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-1-33",
+   "sec": "p5-1",
+   "no": 33,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "知识掌握阶段",
+   "stem": "当学生试图将已获得的相对零散和独立的知识与自己原有知识建立联系时，表明学生对知识的掌握处于（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "重构阶段"
+    },
+    {
+     "k": "B",
+     "v": "生长阶段"
+    },
+    {
+     "k": "C",
+     "v": "协调阶段"
+    },
+    {
+     "k": "D",
+     "v": "提取阶段"
+    }
+   ],
+   "mine": "A",
+   "answer": "B",
+   "analysis": "生长阶段指新知识与原有知识建立联系并纳入原有认知结构，使知识由零散走向系统；重构是原有结构发生质变重组，协调是不同知识间调整一致。题中强调与原有知识建立联系，故属生长阶段，B正确，学生选A混淆。",
+   "tip": "建立联系、纳入旧结构是生长；改旧结构才是重构。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-1-4"
+   ],
+   "source": "P5一 Q33",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-2-02",
+   "sec": "p5-2",
+   "no": 2,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "程序性知识概念",
+   "stem": "在心理学中，传统上被称为技能的东西，在现代信息加工心理学中被称为程序性知识。（）",
+   "options": [],
+   "mine": "错",
+   "answer": "√（正确）",
+   "analysis": "题干限定为“传统上被称为技能的东西”在现代信息加工心理学中的称谓。现代信息加工心理学把传统技能纳入程序性知识范畴，强调如何做的知识，故该表述正确。学生判错，是把技能与程序性知识完全等同的误解，或忽略了“传统技能被纳入其范畴”的限定。",
+   "tip": "传统技能纳入程序性知识范畴，但技能不等于全部程序性知识。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-2-1"
+   ],
+   "source": "P5二 Q2",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-2-09",
+   "sec": "p5-2",
+   "no": 9,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "心智技能分类",
+   "stem": "下列选项中属于心智技能的有（）。【争议】",
+   "options": [
+    {
+     "k": "A",
+     "v": "语文学习中掌握的阅读与构思技能"
+    },
+    {
+     "k": "B",
+     "v": "数学学习中获得的运算与解题技能"
+    },
+    {
+     "k": "C",
+     "v": "美术学习中获得的色彩、构图技能"
+    },
+    {
+     "k": "D",
+     "v": "自然科学学习中发展的观察与记忆技能"
+    },
+    {
+     "k": "E",
+     "v": "音乐学习中形成的吹、拉、弹、唱技能"
+    }
+   ],
+   "mine": "未作答",
+   "answer": "ABCD",
+   "analysis": "A阅读构思、B运算解题、D观察记忆均以内部认知活动为主；C色彩构图以观察、想象和审美构思为核心，也属心智技能。E吹拉弹唱需发声和肢体操作，属动作技能。学生未作答，漏选A、B、C、D；E不应选，答案ABCD。",
+   "tip": "ABCD属心智，E吹拉弹唱是动作技能；争议题按答案记。",
+   "special": "",
+   "errorType": "漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-2-1"
+   ],
+   "source": "P5二 Q9",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-2-12",
+   "sec": "p5-2",
+   "no": 12,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "动作技能阶段判别",
+   "stem": "小华在学习弹钢琴的过程中，最开始需要边看乐谱边弹奏，在头脑中想象下一步是什么样子，根据头脑中乐谱内容进行弹奏；经过长时间练习后他可以一边弹奏曲子一边和别人聊天。这两个阶段分别属于动作技能形成的（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "认知阶段和联系阶段"
+    },
+    {
+     "k": "B",
+     "v": "认知阶段和自动化阶段"
+    },
+    {
+     "k": "C",
+     "v": "模仿阶段和联系阶段"
+    },
+    {
+     "k": "D",
+     "v": "模仿阶段和自动化阶段"
+    }
+   ],
+   "mine": "D",
+   "answer": "B",
+   "analysis": "最初边看乐谱边在头脑中想象下一步并据此弹奏，是理解要领、建立动作表象的认知阶段，不是模仿阶段；长期练习后可边弹边聊天，说明动作已自动化，无需意识控制。故为认知阶段和自动化阶段，应选B。学生选D，错在把认知阶段误判为模仿阶段。",
+   "tip": "看谱想象是认知定向，非模仿；边弹边聊是自动化。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-2-2"
+   ],
+   "source": "P5二 Q12",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-2-13",
+   "sec": "p5-2",
+   "no": 13,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "动作技能认知阶段",
+   "stem": "谢老师在学习安装一个书架时，需要参照说明书上的步骤进行尝试，并时刻想着每一个步骤，头脑中还会形成一个个画面，如想象“给4 寸的螺丝拧上螺帽”是怎样的。谢老师处于动作技能形成的（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "认知阶段"
+    },
+    {
+     "k": "B",
+     "v": "联系阶段"
+    },
+    {
+     "k": "C",
+     "v": "练习阶段"
+    },
+    {
+     "k": "D",
+     "v": "自动化阶段"
+    }
+   ],
+   "mine": "B",
+   "answer": "A",
+   "analysis": "谢老师需参照说明书尝试，并时刻想着每一步，还在头脑中形成“给螺丝拧螺帽”等动作画面，说明其仍在理解任务、明确动作方式和顺序，属认知阶段。联系形成阶段重在将分解动作连成整体、减少干扰。学生选B，错在阶段混淆，正确答案为A。",
+   "tip": "靠说明书和头脑画面定向是认知，非联系形成。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-2-2"
+   ],
+   "source": "P5二 Q13",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-2-36",
+   "sec": "p5-2",
+   "no": 36,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "无声外部言语",
+   "stem": "学生以词的声音表象、动觉表象为支柱进行智力活动，这表明其处于心智技能的（）阶段。",
+   "options": [
+    {
+     "k": "A",
+     "v": "物质活动或物质化活动"
+    },
+    {
+     "k": "B",
+     "v": "出声的外部言语"
+    },
+    {
+     "k": "C",
+     "v": "无声的外部言语"
+    },
+    {
+     "k": "D",
+     "v": "内部言语"
+    }
+   ],
+   "mine": "D",
+   "answer": "C",
+   "analysis": "学生误选D。以词的声音表象、动觉表象为支柱进行智力活动，说明动作虽不出声但仍依赖言语表象支持，属无声的外部言语阶段，应选C。内部言语阶段已高度简缩、自动化，不再需要这些表象作支柱；D混淆了无声外部言语与内部言语。",
+   "tip": "无声外部言语仍有表象支柱，内部言语高度简缩自动化。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-2-3"
+   ],
+   "source": "P5二 Q36",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-2-38",
+   "sec": "p5-2",
+   "no": 38,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "内部言语阶段",
+   "stem": "“在进行加法运算时，个体通过心算来得出答案”，这属于知识经验内化过程中的（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "出声的外部言语活动阶段"
+    },
+    {
+     "k": "B",
+     "v": "内部言语活动阶段"
+    },
+    {
+     "k": "C",
+     "v": "不出声的外部言语活动阶段"
+    },
+    {
+     "k": "D",
+     "v": "物质化活动的阶段"
+    }
+   ],
+   "mine": "C",
+   "answer": "B",
+   "analysis": "加里培林认为，出声外部言语之后进入不出声的外部言语，此时仍保留较完整的言语动作；最终转入内部言语，活动高度简缩、自动化。题干“心算”直接得出答案，体现内部言语阶段，故选B。学生选C混淆了“不出声的外部言语”与“内部言语”，前者仍需展开默读默算，后者已压缩为内部操作。",
+   "tip": "心算≠默算：默算仍有外部言语动作残留；心算已高度压缩、自动化。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-2-3"
+   ],
+   "source": "P5二 Q38",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-3-02",
+   "sec": "p5-3",
+   "no": 2,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "结构不良问题",
+   "stem": "对于结构不良问题，下列不属于其特点的是（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "问题的初始状态不明确"
+    },
+    {
+     "k": "B",
+     "v": "问题的目标状态不明确"
+    },
+    {
+     "k": "C",
+     "v": "问题的基本概念不明确"
+    },
+    {
+     "k": "D",
+     "v": "问题的解决方案不明确"
+    }
+   ],
+   "mine": "B",
+   "answer": "C",
+   "analysis": "结构不良问题的特点是初始状态、目标状态及解决路径或所需信息不明确，但基本概念是否明确不是其划分特征，故不属于的是C。学生选B，把“目标状态不明确”误判为非特点；它恰恰是结构不良问题的典型特点。",
+   "tip": "结构不良看起点、目标、路径是否清晰；不要把基本概念混入特征。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-3-1"
+   ],
+   "source": "P5三 Q2",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-3-16",
+   "sec": "p5-3",
+   "no": 16,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "问题解决策略",
+   "stem": "有时人们为了达到目的，不得不扩大目标状态与初始状态的差异，以实现最终目标。这里的解决策略是（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "手段-目的分析法"
+    },
+    {
+     "k": "B",
+     "v": "最近发展区"
+    },
+    {
+     "k": "C",
+     "v": "算法式"
+    },
+    {
+     "k": "D",
+     "v": "爬山法"
+    }
+   ],
+   "mine": "D",
+   "answer": "A",
+   "analysis": "题干强调必要时扩大当前状态与目标状态的差异，这是手段—目的分析法允许的暂时绕行，为总目标服务。爬山法通常通过局部比较逐步缩小差异、逼近目标，学生选D混淆二者。A成立，故选A。",
+   "tip": "可暂时扩大差异选手段—目的；爬山法通常步步逼近。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-3-2"
+   ],
+   "source": "P5三 Q16",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-3-21",
+   "sec": "p5-3",
+   "no": 21,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "思维定势",
+   "stem": "习惯了杯子是用来喝水的，就想不到杯子也可以用来插花，这是一种思维定势。（）",
+   "options": [],
+   "mine": "错",
+   "answer": "√（正确）",
+   "analysis": "题干中习惯杯子用来喝水后想不到插花，是已形成的使用习惯限制了思路。功能固着是物体功能固定化的特殊表现，也可视为广义思维定势的一种；题干说“思维定势”可成立。学生判错是把二者绝对对立，属概念混淆。故正确答案为对。",
+   "tip": "功能固着是定势在物体功能上的特殊表现，勿绝对割裂。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-3-3"
+   ],
+   "source": "P5三 Q21",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-3-30",
+   "sec": "p5-3",
+   "no": 30,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "酝酿效应",
+   "stem": "化学家凯库勒长期被苯分子的结构所困惑。一天晚上，他梦到一条蛇咬住自己的尾巴不停旋转，他触电般地猛然醒来，提出了苯分子的结构简式—苯环。这种现象被称为（）。【争议】",
+   "options": [
+    {
+     "k": "A",
+     "v": "反应定势"
+    },
+    {
+     "k": "B",
+     "v": "功能固着"
+    },
+    {
+     "k": "C",
+     "v": "原型启发"
+    },
+    {
+     "k": "D",
+     "v": "酝酿效应"
+    }
+   ],
+   "mine": "C",
+   "answer": "D",
+   "analysis": "凯库勒长期思考苯结构而不得，暂离问题后于梦中无意识加工，醒来突然顿悟，符合酝酿效应。原型启发需由外部原型的相似特征直接促成；本题强调长期困惑后的潜伏加工与顿悟，故按题意选D。",
+   "tip": "长期思考后放下再顿悟是酝酿，不是直接原型启发。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-3-3"
+   ],
+   "source": "P5三 Q30",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-3-32",
+   "sec": "p5-3",
+   "no": 32,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "专家问题表征",
+   "stem": "在表征常规问题时，专家比新手快得多;在解决困难的新问题时，新手用于表征问题的时间比专家要长一些。（）",
+   "options": [],
+   "mine": "对",
+   "answer": "×（错误）",
+   "analysis": "关键限定词是“常规问题”和“困难新问题”。专家对常规问题表征快，因知识经验丰富；面对困难新问题，专家也会花更多时间深入表征，并非新手更长。题干前后矛盾，故错误。",
+   "tip": "常规专家快，新颖困难题专家也可能慢在表征。",
+   "special": "",
+   "errorType": "知识盲区",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-3-2"
+   ],
+   "source": "P5三 Q32",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-3-34",
+   "sec": "p5-3",
+   "no": 34,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "问题解决因素",
+   "stem": "下列事例属于影响问题解决的主要因素的有（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "人们只记得纯净水可以饮用，而忘记它还可以漱口"
+    },
+    {
+     "k": "B",
+     "v": "科学家根据鸟的飞翔特点研制出飞机"
+    },
+    {
+     "k": "C",
+     "v": "因为鞋小脚大，就把脚削去一块来适应鞋的大小"
+    },
+    {
+     "k": "D",
+     "v": "小王解不出一道物理题，打完篮球后找到了答案"
+    },
+    {
+     "k": "E",
+     "v": "小鲍受到老师的表扬后，解决了一道数学难题"
+    }
+   ],
+   "mine": "ABDE",
+   "answer": "ABCDE",
+   "analysis": "A体现功能固着，B是原型启发，C是定势或削足适履的思维僵化，D是酝酿效应，E是情绪与动机影响。五者都属于影响问题解决的主要因素。学生漏选C，误以为其非因素。",
+   "tip": "功能固着、原型、定势、酝酿、情绪动机均属影响因素。",
+   "special": "",
+   "errorType": "漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-3-3",
+    "t-p5-3-4"
+   ],
+   "source": "P5三 Q34",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-3-35",
+   "sec": "p5-3",
+   "no": 35,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "知识储备与解决",
+   "stem": "知识的储备是个体解决问题的条件，因此知识储备量越大，越有利于问题的解决。（）",
+   "options": [],
+   "mine": "对",
+   "answer": "×（错误）",
+   "analysis": "知识储备是解决问题的重要条件，但并非越多越好。若知识组织不良、受定势束缚或不能灵活提取，反而可能妨碍解决；知识需结构化并能迁移。题干“越大越有利”绝对化，故错误。",
+   "tip": "知识不是越多越好，关键是结构化和灵活提取。",
+   "special": "",
+   "errorType": "过度推理",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-3-1",
+    "t-p5-3-2",
+    "t-p5-3-4"
+   ],
+   "source": "P5三 Q35",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-3-36",
+   "sec": "p5-3",
+   "no": 36,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "问题解决因素",
+   "stem": "关于影响问题解决的因素，下列表述正确的是（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "思维定势和功能固着会妨碍问题解决"
+    },
+    {
+     "k": "B",
+     "v": "思维策略是影响个体解决问题效率的最直接因素之一"
+    },
+    {
+     "k": "C",
+     "v": "在学科问题上，掌握的知识总量越多，解题效率越高"
+    },
+    {
+     "k": "D",
+     "v": "原型与要解决的问题在特征上有相似性，就具有启发作用"
+    }
+   ],
+   "mine": "D",
+   "answer": "B",
+   "analysis": "B正确，思维策略直接影响问题解决效率。A错，定势和功能固着有消极也有积极可能；C错，知识总量不等于解题效率；D错，原型与问题需有本质相似且能启发，并非有相似性就一定。学生选D过度绝对。",
+   "tip": "定势功能固着非全坏，原型启发需相似且可迁移。",
+   "special": "",
+   "errorType": "过度推理",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-3-2",
+    "t-p5-3-3"
+   ],
+   "source": "P5三 Q36",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-3-39",
+   "sec": "p5-3",
+   "no": 39,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "问题解决教学",
+   "stem": "在一次数学课上，老师发现学生在解决应用题时存在困难。为了帮助学生提高解决问题的能力，老师可以采取的措施有（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "给出解题步骤，让学生模仿和记忆"
+    },
+    {
+     "k": "B",
+     "v": "教授学生使用图形化工具组织和理解问题"
+    },
+    {
+     "k": "C",
+     "v": "引导学生从不同角度分析问题，鼓励多角度思考"
+    },
+    {
+     "k": "D",
+     "v": "鼓励学生在解决问题后反思解题过程，总结经验"
+    },
+    {
+     "k": "E",
+     "v": "通过案例分析，让学生参与讨论，共同探索解题策略"
+    }
+   ],
+   "mine": "ABCDE",
+   "answer": "BCDE",
+   "analysis": "B图形化组织、C多角度分析、D反思总结、E案例讨论均能促进理解与策略迁移；A只模仿记忆步骤，易形成机械套用，不利于灵活解决问题。学生多选A。",
+   "tip": "给步骤死记不如图形化、多角度、反思和讨论。",
+   "special": "",
+   "errorType": "多选",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-3-4"
+   ],
+   "source": "P5三 Q39",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-3-40",
+   "sec": "p5-3",
+   "no": 40,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "问题解决概述",
+   "stem": "关于问题解决，下面的描述中正确的是（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "问题解决包括常规性问题解决和创造性问题解决"
+    },
+    {
+     "k": "B",
+     "v": "问题解决过程分为发现问题、理解问题、提出假设和解决问题"
+    },
+    {
+     "k": "C",
+     "v": "提出假设的方法有算法式和启发式两种"
+    },
+    {
+     "k": "D",
+     "v": "个体的智力水平、性格特征、情绪状态、认知风格等会影响问题解决的效果"
+    },
+    {
+     "k": "E",
+     "v": "在问题解决中，应鼓励学生进行自我评价和反思"
+    }
+   ],
+   "mine": "ABCDE",
+   "answer": "ACDE",
+   "analysis": "A、C、D、E均正确。B错误，问题解决一般分为发现问题、明确问题、提出假设、检验假设，而非“理解问题、解决问题”等表述；且提出假设方法有算法式与启发式。学生多选B。",
+   "tip": "四阶段是发现、明确、假设、检验假设，别记混。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-3-1",
+    "t-p5-3-4"
+   ],
+   "source": "P5三 Q40",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-4-02",
+   "sec": "p5-4",
+   "no": 2,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "态度心理成分",
+   "stem": "某同学特别喜欢数学，因为在他看来，“在同学中，我的数学成绩总是第一，这可以为我带来荣誉”。该同学这种对数学的积极态度体现的主要是态度成分中的（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "认知成分"
+    },
+    {
+     "k": "B",
+     "v": "情感成分"
+    },
+    {
+     "k": "C",
+     "v": "意志成分"
+    },
+    {
+     "k": "D",
+     "v": "行为倾向成分"
+    }
+   ],
+   "mine": "B",
+   "answer": "A",
+   "analysis": "态度的认知成分表现为对态度对象的认识、理解、信念与评价。该生因“数学成绩总第一、能带来荣誉”而喜欢数学，核心是对数学意义和自己成绩的评价性认识，并非单纯情绪体验，故选A。",
+   "tip": "“喜欢”未必是情感，须看理由：涉及价值判断、信念的是认知。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-4-1"
+   ],
+   "source": "P5四 Q2",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-4-04",
+   "sec": "p5-4",
+   "no": 4,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "品德基本特征",
+   "stem": "下列关于品德的理解正确的有（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "品德是后天学习形成的"
+    },
+    {
+     "k": "B",
+     "v": "品德是个体的先天禀赋"
+    },
+    {
+     "k": "C",
+     "v": "品德具有相对稳定性"
+    },
+    {
+     "k": "D",
+     "v": "品德是认知和行为的统一"
+    },
+    {
+     "k": "E",
+     "v": "品德是道德品质的简称，它等同于道德"
+    }
+   ],
+   "mine": "ACDE",
+   "answer": "ACD",
+   "analysis": "品德是个体后天在社会生活和教育中形成的稳定道德品质，具有相对稳定性，是道德认识与行为的统一。A、C、D正确。B把品德当先天禀赋错误；E把个体品德等同于社会道德错误。",
+   "tip": "品德≠道德：品德属个体心理品质，道德属社会规范现象；品德是后天形成。",
+   "special": "",
+   "errorType": "多选",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-4-1"
+   ],
+   "source": "P5四 Q4",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-4-05",
+   "sec": "p5-4",
+   "no": 5,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "品德核心成分",
+   "stem": "个人品德的核心成分是（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "认识"
+    },
+    {
+     "k": "B",
+     "v": "情感"
+    },
+    {
+     "k": "C",
+     "v": "意志"
+    },
+    {
+     "k": "D",
+     "v": "行为"
+    }
+   ],
+   "mine": "D",
+   "answer": "A",
+   "analysis": "品德心理结构通常包括道德认识、情感、意志和行为。道德认识是个体对是非善恶及其意义的认识，是品德形成与发展的基础，也是品德结构的核心成分；道德行为则是品德的外部标志和最终体现，故选A。",
+   "tip": "核心/基础是道德认识，外部标志/最终体现是道德行为，勿把二者颠倒。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-4-1"
+   ],
+   "source": "P5四 Q5",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-4-10",
+   "sec": "p5-4",
+   "no": 10,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "品德评价标准",
+   "stem": "俗话说：“思路决定出路，态度决定高度。”教育学生就要从思想认识上彻底塑造，因为衡量学生思想水平高低的根本标准就是道德认识。（）",
+   "options": [],
+   "mine": "对",
+   "answer": "×（错误）",
+   "analysis": "评定学生思想品德水平的根本标准是道德行为及其实践表现，不是道德认识；认识只有转化为行为才有实际意义。德育还应知情意行统一培养，不能仅从思想认识塑造。题干把认识当根本标准，故错误。",
+   "tip": "认识是基础，行为是衡量品德高低的根本尺度；不可唯认识论。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-4-1"
+   ],
+   "source": "P5四 Q10",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-4-12",
+   "sec": "p5-4",
+   "no": 12,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "认知失调应用",
+   "stem": "要纠正一个学生不认真学习的态度，按认知失调理论，最恰当的做法是（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "当学生认真学习时及时表扬"
+    },
+    {
+     "k": "B",
+     "v": "当学生学习不认真时进行严厉批评"
+    },
+    {
+     "k": "C",
+     "v": "让学生为自己的不认真学习找出理由"
+    },
+    {
+     "k": "D",
+     "v": "使学生认识到学习不认真对自己的危害"
+    }
+   ],
+   "mine": "C",
+   "answer": "D",
+   "analysis": "认知失调理论强调让个体觉察现有态度与重要目标间的冲突。D使其认识不认真学习的危害，会引发认知失调并促使其改变态度。C为错误行为找理由反而可能合理化行为、降低失调，强化不认真学习，故D更恰当。",
+   "tip": "失调法要制造利害冲突促改变，不是替错误行为找理由自我合理化。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-4-2"
+   ],
+   "source": "P5四 Q12",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-4-14",
+   "sec": "p5-4",
+   "no": 14,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "皮亚杰阶段年龄",
+   "stem": "3～6 岁的学前儿童判断是非的标准来自于成人和外在权威，并认为道德原则和规范是绝对的，必须服从。（）【争议】",
+   "options": [],
+   "mine": "对",
+   "answer": "×（错误）",
+   "analysis": "题干把3～6岁笼统说成以外在权威为准且视规范绝对，限定过宽。皮亚杰理论中3～6岁主要为自我中心阶段，约6～8岁才进入权威他律阶段，且并非所有3～6岁儿童都如此，故判断错误。",
+   "tip": "关键限定词“3～6岁”和“绝对”：此段以自我中心为主，权威他律多在6～8岁。",
+   "special": "",
+   "errorType": "审题漏限定词",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-4-3"
+   ],
+   "source": "P5四 Q14",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-4-17",
+   "sec": "p5-4",
+   "no": 17,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "可逆性阶段",
+   "stem": "在玩捉迷藏之前，小东和同学决定重新制定游戏规则，且需要全体成员共同协商并投票一致通过才行。根据皮亚杰的儿童道德发展阶段理论，小东和同学最有可能处于（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "权威阶段"
+    },
+    {
+     "k": "B",
+     "v": "自我中心阶段"
+    },
+    {
+     "k": "C",
+     "v": "可逆性阶段"
+    },
+    {
+     "k": "D",
+     "v": "公正阶段"
+    }
+   ],
+   "mine": "D",
+   "answer": "C",
+   "analysis": "可逆性阶段儿童认识到规则由同伴共同约定，经协商可以改变，强调合作与互惠。题干只体现共同协商、投票改规则，属可逆性阶段；公正阶段还要依据同情、关心和具体情境作公道判断，故选C。",
+   "tip": "能协商改规则、讲互惠→可逆性；兼顾同情与个别情境的平等→公正阶段。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-4-3"
+   ],
+   "source": "P5四 Q17",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-4-19",
+   "sec": "p5-4",
+   "no": 19,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "责任判断发展",
+   "stem": "皮亚杰认为，儿童在判断行为对错时，是（）",
+   "options": [
+    {
+     "k": "A",
+     "v": "从他律向自律发展"
+    },
+    {
+     "k": "B",
+     "v": "从自律向他律发展"
+    },
+    {
+     "k": "C",
+     "v": "从客观责任向主观责任发展"
+    },
+    {
+     "k": "D",
+     "v": "从主观责任向客观责任发展"
+    }
+   ],
+   "mine": "A",
+   "answer": "C",
+   "analysis": "题干限定“判断行为对错时”，皮亚杰指出儿童判断责任由客观责任向主观责任发展：先只看行为后果，后逐渐考虑动机和意图。A是从他律到自律的整体发展方向，非题干所问具体判断依据，故选C。",
+   "tip": "关键限定“判断对错时”：看后果→看动机；不要误选整体他律到自律。",
+   "special": "",
+   "errorType": "审题漏限定词",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-4-3"
+   ],
+   "source": "P5四 Q19",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-4-28",
+   "sec": "p5-4",
+   "no": 28,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "后习俗与普遍原则",
+   "stem": "运用“海因兹偷药”问题对被试进行测试，得到的回答是:“不该偷，因为海因兹设法救妻子的性命无可非议，但他没有考虑所有人的生命的价值，别人也可能急需这种药，他这么做，对别人是不公正的。”据此判断被试处于（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "习俗水平"
+    },
+    {
+     "k": "B",
+     "v": "后习俗水平"
+    },
+    {
+     "k": "C",
+     "v": "社会契约的道德定向阶段"
+    },
+    {
+     "k": "D",
+     "v": "普通原则的道德定向阶段"
+    },
+    {
+     "k": "E",
+     "v": "前习俗水平"
+    }
+   ],
+   "mine": "BC",
+   "answer": "BD",
+   "analysis": "回答承认救妻可理解，却强调应顾及所有人的生命价值、对他人公正，依据普遍、可逆的公正原则，属于后习俗水平中的普遍伦理原则定向，故B、D正确。社会契约定向侧重规则是公众协商的契约，此处未突出契约程序，故C不选；A、E也不符。学生漏选D且多选C。",
+   "tip": "兼顾所有人生命与公正=普遍原则；契约程序才是C。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-4-4"
+   ],
+   "source": "P5四 Q28",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-4-30",
+   "sec": "p5-4",
+   "no": 30,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "阶段匹配教育策略",
+   "stem": "依据科尔伯格道德发展理论，下列做法不恰当的是（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "对于六岁左右的儿童，让他们遵守既定的行为规范"
+    },
+    {
+     "k": "B",
+     "v": "对处于惩罚和服从取向阶段的学生，跟其讲解遵守规则的重要性"
+    },
+    {
+     "k": "C",
+     "v": "对于前习俗水平的学生，向他们解释不遵守班级制度时会受到的惩罚"
+    },
+    {
+     "k": "D",
+     "v": "对于后习俗水平的学生，让其根据社会普遍存在的原则，参与班级制度的制定"
+    }
+   ],
+   "mine": "C",
+   "answer": "B",
+   "analysis": "B不恰当：惩罚与服从定向学生主要依据直接奖惩和权威后果判断，只讲“遵守规则的重要性”过于抽象，超出其水平。C对前习俗学生说明违规会受罚，符合其外部后果取向；A、D也分别符合低龄与后习俗特点。学生误选C，实际C是恰当做法。",
+   "tip": "教育要略高于阶段但不能脱离；对怕罚者讲空道理无效。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-4-4"
+   ],
+   "source": "P5四 Q30",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-4-33",
+   "sec": "p5-4",
+   "no": 33,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "移情取向判断",
+   "stem": "根据艾森伯格的亲社会行为发展理论，一些小学高年级的学生及中学生能出于同情而关心他人，设身处地为他人着想。这说明他们处于（）取向阶段。",
+   "options": [
+    {
+     "k": "A",
+     "v": "他人需求"
+    },
+    {
+     "k": "B",
+     "v": "赞许和人际关系"
+    },
+    {
+     "k": "C",
+     "v": "自我投射的、移情的"
+    },
+    {
+     "k": "D",
+     "v": "自我关注"
+    }
+   ],
+   "mine": "A",
+   "answer": "C",
+   "analysis": "小学高年级及中学生因同情而关心他人、能设身处地为他人着想，体现观点采择和共情体验，属于自我投射的、移情的取向，故C正确。A他人需求取向只是根据对方是否需要帮助作简单判断，缺少设身处地的情感体验；B重赞许，D重自我利害，均不符。学生误选A。",
+   "tip": "“同情+设身处地”是移情取向；只说需要是A。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-4-4"
+   ],
+   "source": "P5四 Q33",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-4-35",
+   "sec": "p5-4",
+   "no": 35,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "品德形成认同阶段",
+   "stem": "“三人行，必有我师焉”，这句话强调了要主动学习别人的思想、情感、品质等方面的优秀之处，并使自己与之保持一致。这体现了品德形成的（）阶段。",
+   "options": [
+    {
+     "k": "A",
+     "v": "服从"
+    },
+    {
+     "k": "B",
+     "v": "依从"
+    },
+    {
+     "k": "C",
+     "v": "认同"
+    },
+    {
+     "k": "D",
+     "v": "内化"
+    }
+   ],
+   "mine": "D",
+   "answer": "C",
+   "analysis": "“三人行必有我师”强调主动学习他人的思想、情感和品质并与之保持一致，是以榜样为参照的模仿和趋同，符合认同阶段。内化要求价值观念已成为个体稳定、自主的信念系统并能独立指导行为；这里只强调向他人看齐，未体现完全内化，故学生误选D。",
+   "tip": "向榜样看齐、与之一致是认同；形成自主信念才是内化。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-4-2"
+   ],
+   "source": "P5四 Q35",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-4-40",
+   "sec": "p5-4",
+   "no": 40,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "道德情感培养",
+   "stem": "伍老师规定上课迟到的学生要到讲台上面对全体同学唱一首歌，后来发现这些学生在唱歌时大多出现了羞愧的表情。伍老师利用学生的羞愧感来减少迟到行为的做法属于（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "道德认知的培养方法"
+    },
+    {
+     "k": "B",
+     "v": "道德情感的培养方法"
+    },
+    {
+     "k": "C",
+     "v": "道德行为的培养方法"
+    },
+    {
+     "k": "D",
+     "v": "品德的综合培养方法"
+    }
+   ],
+   "mine": "未作答",
+   "answer": "B",
+   "analysis": "唱歌时学生产生羞愧，羞愧属于道德情感，伍老师以情境体验引发羞耻感来抑制迟到，属于道德情感培养方法。A侧重道德认识，C侧重行为训练，D须综合多方面；本题落点是利用羞愧感这一情感体验。",
+   "tip": "羞愧、同情、责任感属道德情感；抓情绪体验定情感培养。",
+   "special": "",
+   "errorType": "知识盲区",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-4-5"
+   ],
+   "source": "P5四 Q40",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-4-41",
+   "sec": "p5-4",
+   "no": 41,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "道德行为培养",
+   "stem": "新学期第一次班会上，班主任王老师和同学们一起讨论制定班级公约，该方法有助于培养同学们的道德行为。（）",
+   "options": [],
+   "mine": "错",
+   "answer": "√（正确）",
+   "analysis": "班主任组织学生共同讨论制定班级公约，使规则成为集体认同的规范，能增强执行意愿，并在日常监督与练习中落实为行为习惯，因此有助于培养道德行为。不能因讨论含认知成分就否定其行为养成作用；判断中的“有助于”使该说法成立。",
+   "tip": "共同制定公约既明认知又约行为；看到“有助于”不等于只能认知。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-4-5"
+   ],
+   "source": "P5四 Q41",
+   "mislabeled": false
+  },
+  {
+   "id": "p5-4-42",
+   "sec": "p5-4",
+   "no": 42,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "道德培养策略",
+   "stem": "下列关于学生道德培养说法，正确的有（）。",
+   "options": [
+    {
+     "k": "A",
+     "v": "讲解道德观念时，提供正反两方面的论据比提供正面论据效果更好"
+    },
+    {
+     "k": "B",
+     "v": "向学生说明某个道理时，富有感情色彩、生动感人的说服内容比逻辑性强、说理充分的内容更有效"
+    },
+    {
+     "k": "C",
+     "v": "小组讨论时，将道德判断、思想认识不同的学生编在一组，更有利于提高学生的道德判断水平"
+    },
+    {
+     "k": "D",
+     "v": "让学生集体对道德公约、规则进行充分讨论并达成一致，更有利于学生道德行为的培养"
+    },
+    {
+     "k": "E",
+     "v": "让学生对道德中最一般的概念和观念进行分析，有利于提高学生的道德认知水平"
+    }
+   ],
+   "mine": "ABC",
+   "answer": "CDE",
+   "analysis": "A、B表述绝对：双面论据、情感性内容是否有效受年龄、原有态度和内容影响，不能一概说更好。C利用不同判断引发认知冲突，D共同讨论公约促进行为，E分析基本道德观念提升认知，均正确。学生误选A、B，且漏选D、E。",
+   "tip": "说服效果看对象与条件；C认知冲突、D共同规范、E概念分析要记牢。",
+   "special": "",
+   "errorType": "多选",
+   "importance": 3,
+   "topicIds": [
+    "t-p5-4-5"
+   ],
+   "source": "P5四 Q42",
+   "mislabeled": false
   }
  ],
  "targeted": [
@@ -11794,6 +26116,11 @@ window.JYX_DATA = {
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-17",
+   "title": "第二至五章 599 题全量入库",
+   "text": "新增 P2 教育心理学概述、P3 心理发展与教育、P4 学习与学习理论、P5 不同类型的学习：140 道错题、55 个专题、每題详细解析与技巧。"
+  },
   {
    "date": "2026-12-03",
    "text": "建站：收录第一章三节 43 道错题 + 1 道作答规范，整理 17 个知识专题。"
