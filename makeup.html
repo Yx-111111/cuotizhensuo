@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12324f">
+<title>错题补录 · 教育学4-5章 / 心理学第1章</title>
+<style>
+:root{--bg:#f3f5f8;--card:#fff;--ink:#1b2430;--muted:#6b7787;--line:#e3e8ef;--ok:#12805c;--red:#b3261e;--amber:#b45309}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;font-size:15px;line-height:1.6}
+.wrap{max-width:900px;margin:0 auto;padding:0 14px 80px}
+header{position:sticky;top:0;z-index:20;background:rgba(243,245,248,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px 0 8px}
+.hin{max-width:900px;margin:0 auto;padding:0 14px}
+h1{font-size:17px;margin:0}
+.sub{font-size:12px;color:var(--muted);margin-top:2px}
+.bar{height:7px;background:#e6ebf2;border-radius:99px;overflow:hidden;margin-top:8px}
+.bar>i{display:block;height:100%;background:var(--ok);width:0;transition:width .25s}
+.row{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:#fff;border-radius:99px;padding:5px 11px;font-size:12.5px;font-weight:600;color:#44505f}
+.chip.on{background:#12324f;color:#fff;border-color:#12324f}
+.search{flex:1;min-width:150px;border:1px solid var(--line);border-radius:10px;padding:7px 10px;font-size:13px;background:#fff}
+h2.sec{font-size:13px;color:var(--muted);margin:16px 0 8px;letter-spacing:1px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:12px;margin-bottom:9px}
+.q.mastered{opacity:.55}
+.qtop{display:flex;gap:7px;align-items:center;flex-wrap:wrap;font-size:11.5px;color:var(--muted)}
+.tag{background:#eef2f7;border-radius:6px;padding:2px 7px;font-weight:700;color:#44505f}
+.tag.red{background:#fdecea;color:var(--red)}
+.stem{font-size:14.5px;margin:7px 0}
+.opt{font-size:13.5px;color:#33414f;margin:2px 0 2px 4px}
+.ansbox{display:none;margin-top:9px;border-top:1px dashed var(--line);padding-top:9px}
+.q.show .ansbox{display:block}
+.line{font-size:13.5px;margin:3px 0}
+.line b.mine{color:var(--red)}
+.line b.right{color:var(--ok)}
+.expl{font-size:13px;color:#4b5765;margin-top:6px;background:#f7f9fc;border-radius:8px;padding:8px 10px}
+.acts{display:flex;gap:8px;margin-top:9px}
+.btn{border:1px solid var(--line);background:#fff;border-radius:9px;padding:6px 12px;font-size:13px;font-weight:600;color:#33414f}
+.btn.primary{background:#12324f;color:#fff;border-color:#12324f}
+.btn.ok{background:#e8f6ef;color:var(--ok);border-color:#c9e9db}
+.empty{text-align:center;color:var(--muted);padding:40px 0;font-size:14px}
+.foot{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.96);border-top:1px solid var(--line);padding:8px 12px calc(8px + env(safe-area-inset-bottom));display:flex;gap:8px}
+.foot .btn{flex:1}
+</style></head>
+<body>
+<header><div class="hin">
+  <h1>错题补录 · 34 题</h1>
+  <div class="sub">教育学 第四、五章 · 站内原来只有题目没有专题，这里补齐 ｜ 答案默认隐藏，先重做再看</div>
+  <div class="bar"><i id="pbar"></i></div>
+  <div class="row">
+    <button class="chip on" data-ch="all">全部</button>
+    <button class="chip" data-ch="edu4">教育学·第四章 (3)</button>
+    <button class="chip" data-ch="edu5">教育学·第五章 (31)</button>
+    <button class="chip" id="onlyUn">只看未掌握</button>
+  </div>
+  <div class="row"><input class="search" id="q" placeholder="搜题干关键词，如：终身教育 / 冯特"></div>
+</div></header>
+
+<div class="wrap"><main id="view"></main></div>
+
+<div class="foot">
+  <button class="btn" id="showAll">全部显示答案</button>
+  <button class="btn" id="hideAll">全部隐藏</button>
+  <button class="btn primary" id="exportBtn">导出记录</button>
+</div>
+
+<script src="data/makeup.js"></script>
+<script>
+const DATA = window.JY_MAKEUP || {chapters:[]};
+const KEY='jyx.makeup.mastered.v1';
+let mastered = {};
+try{ mastered = JSON.parse(localStorage.getItem(KEY)||'{}'); }catch(e){}
+let ch='all', onlyUn=false, kw='';
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const allQ=()=>DATA.chapters.flatMap(c=>c.wrong.map(q=>({...q,ch:c.id,chName:c.name})));
+const keyOf=(c,q)=>c+'-'+q.no;
+
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(mastered)); }catch(e){} }
+
+function render(){
+  const v=document.getElementById('view');
+  const list=allQ().filter(x=>{
+    if(ch!=='all' && x.ch!==ch) return false;
+    if(onlyUn && mastered[keyOf(x.ch,x)]) return false;
+    if(kw && !(x.stem.includes(kw)||(x.kp||'').includes(kw))) return false;
+    return true;
+  });
+  const total=allQ().length, m=allQ().filter(x=>mastered[keyOf(x.ch,x)]).length;
+  document.getElementById('pbar').style.width=(total?m/total*100:0)+'%';
+  document.querySelector('h1').textContent='错题补录 · '+total+' 题 · 已掌握 '+m;
+
+  if(!list.length){ v.innerHTML='<div class="empty">没有符合条件的题。换个筛选试试。</div>'; return; }
+  let html='', last='';
+  for(const x of list){
+    if(x.chName!==last){ html+='<h2 class="sec">'+esc(x.chName)+'</h2>'; last=x.chName; }
+    const k=keyOf(x.ch,x), done=!!mastered[k];
+    html+=`<div class="q ${done?'mastered':''}" data-k="${k}">
+      <div class="qtop"><span class="tag">第 ${esc(x.no)} 题</span><span class="tag">${esc(x.type)}</span>
+        ${x.kp?`<span class="tag">${esc(x.kp)}</span>`:''}
+        <span class="tag red">你的答案 ${esc(x.mine)}</span></div>
+      <div class="stem">${esc(x.stem)}</div>
+      ${(x.options||[]).map(o=>`<div class="opt">${esc(o)}</div>`).join('')}
+      <div class="ansbox">
+        <div class="line">正确答案：<b class="right">${esc(x.answer)}</b></div>
+        ${x.analysis?`<div class="expl">${esc(x.analysis)}</div>`:''}
+        ${x.tip?`<div class="expl" style="background:#fff8ec">易错提醒：${esc(x.tip)}</div>`:''}
+      </div>
+      <div class="acts">
+        <button class="btn" data-toggle>${'显示答案'}</button>
+        <button class="btn ${done?'ok':''}" data-master>${done?'已掌握 ✓':'标记已掌握'}</button>
+      </div>
+    </div>`;
+  }
+  v.innerHTML=html;
+  v.querySelectorAll('.q').forEach(el=>{
+    const k=el.dataset.k;
+    el.querySelector('[data-toggle]').onclick=()=>{
+      el.classList.toggle('show');
+      el.querySelector('[data-toggle]').textContent = el.classList.contains('show')?'收起答案':'显示答案';
+    };
+    el.querySelector('[data-master]').onclick=()=>{
+      mastered[k]=!mastered[k]; save();
+      if(onlyUn && mastered[k]){ render(); } else {
+        el.classList.toggle('mastered', !!mastered[k]);
+        el.querySelector('[data-master]').textContent = mastered[k]?'已掌握 ✓':'标记已掌握';
+        el.querySelector('[data-master]').classList.toggle('ok', !!mastered[k]);
+        const total=allQ().length, m=allQ().filter(x=>mastered[keyOf(x.ch,x)]).length;
+        document.getElementById('pbar').style.width=(total?m/total*100:0)+'%';
+        document.querySelector('h1').textContent='错题补录 · '+total+' 题 · 已掌握 '+m;
+      }
+    };
+  });
+}
+
+document.querySelectorAll('[data-ch]').forEach(b=>b.onclick=()=>{
+  ch=b.dataset.ch;
+  document.querySelectorAll('[data-ch]').forEach(x=>x.classList.toggle('on',x===b));
+  render();
+});
+document.getElementById('onlyUn').onclick=function(){ onlyUn=!onlyUn; this.classList.toggle('on',onlyUn); render(); };
+document.getElementById('q').oninput=e=>{ kw=e.target.value.trim(); render(); };
+document.getElementById('showAll').onclick=()=>{ document.querySelectorAll('.q').forEach(q=>{q.classList.add('show'); const b=q.querySelector('[data-toggle]'); if(b) b.textContent='收起答案';}); };
+document.getElementById('hideAll').onclick=()=>{ document.querySelectorAll('.q').forEach(q=>{q.classList.remove('show'); const b=q.querySelector('[data-toggle]'); if(b) b.textContent='显示答案';}); };
+document.getElementById('exportBtn').onclick=()=>{
+  const txt=JSON.stringify({mastered},null,1);
+  navigator.clipboard? navigator.clipboard.writeText(txt).then(()=>alert('已复制到剪贴板')).catch(()=>prompt('复制下面内容：',txt)) : prompt('复制下面内容：',txt);
+};
+render();
+</script>
+</body></html>

@@ -60,11 +60,42 @@
     document.body.appendChild(box);
   })();
 </script>
-<div id="jyx-quick" style="position:fixed;right:12px;bottom:78px;z-index:9997;display:flex;flex-direction:column;gap:8px">
-  <a href="plan.html" style="display:block;background:#12324f;color:#fff;text-decoration:none;font:600 13px/1 system-ui,'Microsoft YaHei';padding:11px 14px;border-radius:12px;box-shadow:0 8px 22px rgba(18,50,79,.28)">📅 计划表</a>
-  <a href="mindmap.html" style="display:block;background:#0f766e;color:#fff;text-decoration:none;font:600 13px/1 system-ui,'Microsoft YaHei';padding:11px 14px;border-radius:12px;box-shadow:0 8px 22px rgba(15,118,110,.28)">🧠 思维导图</a>
-  <a href="makeup.html" style="display:block;background:#fff;color:#12324f;text-decoration:none;font:600 13px/1 system-ui,'Microsoft YaHei';padding:11px 14px;border-radius:12px;border:1px solid #d9e0e8;box-shadow:0 8px 22px rgba(18,50,79,.12)">📚 错题补录</a>
-  <a href="papers.html" style="display:block;background:#fff;color:#12324f;text-decoration:none;font:600 13px/1 system-ui,'Microsoft YaHei';padding:11px 14px;border-radius:12px;border:1px solid #d9e0e8;box-shadow:0 8px 22px rgba(18,50,79,.12)">🎯 真题精析</a>
+<style>
+/* 右下角快捷入口：可收起；AI 助教打开时完全隐藏，不挡聊天内容 */
+#jyx-quick-wrap{position:fixed;right:12px;bottom:78px;z-index:9997;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+#jyx-quick{display:flex;flex-direction:column;gap:8px}
+#jyx-quick-wrap.is-hidden #jyx-quick{display:none}
+#jyx-quick-toggle{border:1px solid #d9e0e8;background:rgba(255,255,255,.96);color:#12324f;border-radius:999px;padding:7px 12px;font:600 12px/1 system-ui,'Microsoft YaHei',sans-serif;box-shadow:0 6px 18px rgba(18,50,79,.16);cursor:pointer;white-space:nowrap}
+#jyx-quick-wrap.is-hidden #jyx-quick-toggle{background:#12324f;color:#fff;border-color:#12324f}
+body.tutor-open #jyx-quick-wrap{display:none!important}
+</style>
+<div id="jyx-quick-wrap">
+  <button id="jyx-quick-toggle" type="button" aria-expanded="true" aria-controls="jyx-quick">收起 ▾</button>
+  <div id="jyx-quick">
+    <a href="plan.html" style="display:block;background:#12324f;color:#fff;text-decoration:none;font:600 13px/1 system-ui,'Microsoft YaHei';padding:11px 14px;border-radius:12px;box-shadow:0 8px 22px rgba(18,50,79,.28)">📅 计划表</a>
+    <a href="mindmap.html" style="display:block;background:#0f766e;color:#fff;text-decoration:none;font:600 13px/1 system-ui,'Microsoft YaHei';padding:11px 14px;border-radius:12px;box-shadow:0 8px 22px rgba(15,118,110,.28)">🧠 思维导图</a>
+    <a href="makeup.html" style="display:block;background:#fff;color:#12324f;text-decoration:none;font:600 13px/1 system-ui,'Microsoft YaHei';padding:11px 14px;border-radius:12px;border:1px solid #d9e0e8;box-shadow:0 8px 22px rgba(18,50,79,.12)">📚 错题补录</a>
+    <a href="papers.html" style="display:block;background:#fff;color:#12324f;text-decoration:none;font:600 13px/1 system-ui,'Microsoft YaHei';padding:11px 14px;border-radius:12px;border:1px solid #d9e0e8;box-shadow:0 8px 22px rgba(18,50,79,.12)">🎯 真题精析</a>
+  </div>
 </div>
+<script>
+(function(){
+  var wrap=document.getElementById('jyx-quick-wrap');
+  var btn=document.getElementById('jyx-quick-toggle');
+  try{ if(localStorage.getItem('jyx_quick_hidden')==='1') wrap.classList.add('is-hidden'); }catch(e){}
+  function sync(){
+    var hidden=wrap.classList.contains('is-hidden');
+    btn.textContent=hidden?'工具 ▴':'收起 ▾';
+    btn.setAttribute('aria-expanded',hidden?'false':'true');
+    btn.title=hidden?'展开快捷入口':'收起快捷入口（下次打开仍保持）';
+  }
+  sync();
+  btn.addEventListener('click',function(){
+    wrap.classList.toggle('is-hidden');
+    try{ localStorage.setItem('jyx_quick_hidden',wrap.classList.contains('is-hidden')?'1':'0'); }catch(e){}
+    sync();
+  });
+})();
+</script>
 </body>
 </html>
