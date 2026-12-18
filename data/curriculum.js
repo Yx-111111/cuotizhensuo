@@ -2031,3 +2031,21 @@ window.JY_CURRICULUM = {
  ],
  "updated": "2026-12-18"
 };
+
+(function(){
+ var C=window.JY_CURRICULUM, D=window.JYX_DATA; if(!C||!D) return;
+ C.chapters.forEach(function(cc){
+  var ch=D.chapters.filter(function(x){return x.id===cc.id;})[0];
+  if(!ch){ ch={id:cc.id,module:cc.module,no:cc.no,title:cc.title,short:cc.title.replace(/^第.+?章\s*/,""),intro:"",sections:[]}; D.chapters.push(ch); }
+  ch.module=cc.module; ch.no=cc.no; ch.title=cc.title; ch.short=cc.title.replace(/^第.+?章\s*/,"");
+  ch.sections=ch.sections||[];
+  cc.sections.forEach(function(cs){
+   var s=ch.sections.filter(function(x){return x.id===cs.id;})[0];
+   if(!s){ s={id:cs.id,no:cs.no,chapter:cc.title,title:cs.title,short:cs.short||cs.title,stats:{answered:0,correct:0,wrong:0,format:0,rate:0},diagnosis:null}; ch.sections.push(s); }
+   s.no=cs.no; s.chapter=cc.title; s.title=cs.title; s.short=cs.short||cs.title;
+   if(cs.keywords)s.keywords=cs.keywords;
+   if(!s.stats)s.stats={answered:0,correct:0,wrong:0,format:0,rate:0};
+  });
+ });
+ D.modules.forEach(function(m){ m.chapters=D.chapters.filter(function(c){return (c.module||"edu")===m.id;}).length; });
+})();

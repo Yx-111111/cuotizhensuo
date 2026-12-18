@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0f766e">
-<title>思维导图 · 教育法 | 错题诊所</title>
+<title>思维导图 · 错题诊所</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="assets/icon-192.png">
 <style>
@@ -56,6 +56,11 @@ a{color:var(--brand);text-decoration:none}
 .pill.busy{background:#e9f0fb;color:#315ca8}
 .tools{display:flex;align-items:center;gap:6px;margin-top:8px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
 .tools::-webkit-scrollbar{display:none}
+.map-tabs{display:flex;align-items:center;gap:6px;flex:0 0 auto;padding-right:8px;margin-right:2px;border-right:1px solid var(--line-strong)}
+.map-tabs:empty{display:none}
+.map-tab{flex:0 0 auto;border:1px solid var(--line-strong);background:#fff;border-radius:999px;padding:5px 12px;font-size:12.5px;font-weight:700;color:var(--ink-2);white-space:nowrap}
+.map-tab:hover{border-color:#b9d8d2;background:var(--brand-wash);color:var(--brand-2)}
+.map-tab.on{background:var(--brand);border-color:var(--brand);color:#fff}
 .btn{
   flex:0 0 auto;background:#fff;border:1px solid var(--line-strong);border-radius:9px;
   padding:6px 10px;font-size:12.5px;font-weight:600;color:var(--ink-2);white-space:nowrap;
@@ -229,6 +234,7 @@ a{color:var(--brand);text-decoration:none}
     <span class="pill" id="syncState">本机保存</span>
   </div>
   <div class="tools">
+    <div class="map-tabs" id="mapTabs"></div>
     <button class="btn" data-cmd="expand">展开全部</button>
     <button class="btn" data-cmd="collapse">收起全部</button>
     <button class="btn primary" data-cmd="addChapter">＋ 新增章节</button>
@@ -260,7 +266,7 @@ a{color:var(--brand);text-decoration:none}
 <input type="file" id="fileInput" accept=".json,application/json" hidden>
 <div class="toast" id="toast"></div>
 
-<script src="data/mindmap.js"></script>
+<script src="data/mindmap.js?v=20261218"></script>
 <script>
 (function(){
   "use strict";
@@ -408,6 +414,7 @@ a{color:var(--brand);text-decoration:none}
     tree.appendChild(oldSvg);
     tree.appendChild(branchEl(map.root, 0));
 
+    renderMapTabs();
     renderRail();
     applyZoom(state.zoom);
     requestAnimationFrame(function(){
@@ -493,6 +500,15 @@ a{color:var(--brand);text-decoration:none}
         '<span class="t">' + esc(n.text) + '</span></a>';
     }).join("");
     rail.innerHTML = '<h2>章节导航</h2>' + items;
+  }
+
+  function renderMapTabs(){
+    var el = $("mapTabs");
+    if(!el) return;
+    if(state.maps.length < 2){ el.innerHTML = ""; return; }
+    el.innerHTML = state.maps.map(function(m){
+      return '<button class="map-tab' + (m.id === state.activeMapId ? " on" : "") + '" data-map="' + esc(m.id) + '">' + esc(m.short || m.title) + '</button>';
+    }).join("");
   }
 
   function drawLinks(){
@@ -742,6 +758,17 @@ a{color:var(--brand);text-decoration:none}
   });
 
   document.addEventListener("click", function(e){
+    var mb = e.target.closest && e.target.closest("[data-map]");
+    if (mb) {
+      var mid = mb.getAttribute("data-map");
+      if (mid && mid !== state.activeMapId) {
+        state.activeMapId = mid;
+        selectedId = ""; editingId = ""; didFit = false;
+        markDirty(); save(); render();
+        var vp = $("viewport"); if (vp) { vp.scrollLeft = 0; vp.scrollTop = 0; }
+      }
+      return;
+    }
     var b = e.target.closest("[data-cmd]"); if (!b) return;
     var cmd = b.getAttribute("data-cmd");
     if (cmd === "expand") { setAllCollapsed(null, false); toast("已展开全部"); }
@@ -790,7 +817,7 @@ a{color:var(--brand);text-decoration:none}
   }
 
   function resetDefault(){
-    if (!confirm("恢复默认会用内置的教育法导图覆盖你现在的增删改，确定？")) return;
+    if (!confirm("恢复默认会用内置导图（教育学 / 教育心理学 / 教育法）覆盖你现在的增删改，确定？")) return;
     pushUndo();
     state.maps = clone(DEFAULTS);
     state.activeMapId = DEFAULTS[0] ? DEFAULTS[0].id : "";
