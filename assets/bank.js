@@ -24,6 +24,16 @@
       .replace(/[√✓]/g, "√").replace(/[×✗]/g, "×")
       .replace(/[，。；、：？！“”‘’（）()\s]/g, "");
   }
+  function normJudge(s) {
+    s = String(s == null ? "" : s).trim();
+    if (/^(√|对|正确|t|true|yes|是)/i.test(s)) return "√";
+    if (/^(×|错|错误|f|false|no|否)/i.test(s)) return "×";
+    return s;
+  }
+  function optText(o) {
+    if (o && typeof o === "object") return (o.k ? o.k + ". " : "") + (o.v || "");
+    return String(o == null ? "" : o);
+  }
   function rec(id) { return store.rec[id] || (store.rec[id] = { a: 0, c: 0, w: 0, last: 0 }); }
   function secStat(s) {
     var seen = 0, ok = 0, wrong = 0;
@@ -99,8 +109,9 @@
       html += '<div class="fillrow"><input id="fillInput" placeholder="输入答案，多个空用顿号或逗号隔开" autocomplete="off"></div>';
     } else {
       html += '<div class="opts">' + (q.options.length ? q.options.map(function (o) {
-        var letter = (o.match(/^([A-E])[.、．]/) || [])[1] || "";
-        return '<div class="opt" data-act="sel" data-v="' + letter + '">' + esc(o) + "</div>";
+        var os = optText(o);
+        var letter = (os.match(/^([A-E])[.、．]/) || [])[1] || "";
+        return '<div class="opt" data-act="sel" data-v="' + letter + '">' + esc(os) + "</div>";
       }).join("") : '<div class="empty" style="padding:18px">这道题原卷没有录入选项，可直接看答案回忆。</div>') + "</div>";
     }
     html += '<div class="acts"><button class="btn2 primary" data-act="submit">提交</button>' +
@@ -126,6 +137,7 @@
       if (u.length >= 2 && (a.indexOf(u) >= 0 || u.indexOf(a) >= 0)) return true;
       return false;
     }
+    if (type === "判断") return normJudge(user) === normJudge(ans);
     return norm(user) === norm(ans);
   }
 
@@ -145,7 +157,7 @@
     var cls = ok ? "ok" : "no";
     var verdict = ok ? "✓ 答对了" : "✗ 答错了";
     var ans = q.answer || "（暂无）";
-    if (type === "判断") ans = ans === "√" ? "√ 正确" : ans === "×" ? "× 错误" : ans;
+    if (type === "判断") ans = normJudge(ans) === "√" ? "√ 正确" : normJudge(ans) === "×" ? "× 错误" : ans;
     var ana = q.analysis ? '<div class="ana"><span class="lab">解析：</span>' + esc(q.analysis) + "</div>" : '<div class="ana" style="color:#64748b">这题来自题库，暂时没有逐题解析；先记住正确答案，再回错题站看同类题。</div>';
     var tip = q.tip ? '<div class="ana"><span class="lab">易错点：</span>' + esc(q.tip) + "</div>" : "";
     res.className = "res " + cls;

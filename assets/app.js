@@ -61,6 +61,13 @@
 
   function buildIndexes(modId) {
     var mod = MODMAP[modId] || MODULES[0];
+    /* 兼容旧数据：选项必须是字符串，对象形式统一成 "A. 选项文字"，避免显示 [object Object]。 */
+    DATA.questions.forEach(function (q) {
+      if (Array.isArray(q.options)) q.options = q.options.map(function (o) {
+        if (o && typeof o === "object") return (o.k ? o.k + ". " : "") + (o.v || "");
+        return String(o == null ? "" : o);
+      });
+    });
     /* 教材目录里目前没有题目的章（例如心理学第六章、法学第六章）先不显示，
        等上传批改把题归进去后会自动出现；同名章（如“第六章 课程”重复两份）只保留有内容的那份。 */
     var pool = DATA.chapters.filter(function (ch) { return (ch.module || "edu") === mod.id; });
@@ -862,11 +869,13 @@
 
   /* ---------------- question card ---------------- */
   function optionLetter(o) {
-    var m = String(o).match(/^\s*([A-E])[.．]\s*/);
+    if (o && typeof o === "object") return o.k || "";
+    var m = String(o == null ? "" : o).match(/^\s*([A-E])[.．]\s*/);
     return m ? m[1] : "";
   }
   function optionText(o) {
-    return String(o).replace(/^\s*[A-E][.．]\s*/, "");
+    if (o && typeof o === "object") return o.v || "";
+    return String(o == null ? "" : o).replace(/^\s*[A-E][.．]\s*/, "");
   }
   function renderQCard(q, opts) {
     opts = opts || {};
