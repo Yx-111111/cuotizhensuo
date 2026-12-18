@@ -47,11 +47,31 @@
     "7. 全部用中文，语气像耐心的家教。每次回复尽量控制在 220 字以内。"
   ].join("\n");
 
+  var QA_PROMPT = [
+    "你是一位耐心、专业的教师招聘考试辅导老师，现在处于「正常问答模式」。",
+    "请直接、准确、清晰地回答学生的问题：可以直接给出答案、完整解析、举例、总结和对比，不再使用四步提问法，也不要反问学生。",
+    "",
+    "【回答规则】",
+    "1. 先给结论，再解释原因；必要时分点说明，让答案一眼能看懂。",
+    "2. 如果材料里有当前错题或知识专题，可以引用其中的题干、选项、正确答案和解析；如果学生问的是其他知识点，也正常回答。",
+    "3. 涉及易混概念时，主动指出区别并给一个简短例子。",
+    "4. 全部用中文；不确定的内容要明确说不确定，不要编造。",
+    "5. 默认控制在 400 字以内，学生要求展开时可以更详细。"
+  ].join("\n");
+
+  var MODE_KEY = "jyx_tutor_mode";
+  function loadMode() {
+    try { return localStorage.getItem(MODE_KEY) === "qa" ? "qa" : "tutor"; } catch (e) { return "tutor"; }
+  }
+  function saveMode(m) { try { localStorage.setItem(MODE_KEY, m); } catch (e) {} }
+
   var T = {
     open: false,
     qid: null,
     ctx: null,
+    baseKey: "",
     key: "",
+    mode: loadMode(),
     messages: [],
     hist: {},
     loading: false,
@@ -83,41 +103,47 @@
 
   function contextForQuestion(q) {
     var opts = (q.options || []).map(function (o) { return String(o); }).join("；");
+    var material =
+      "【当前错题】\n" +
+      "知识点：" + (q.kp || "") + "\n" +
+      "题型：" + (q.type || "") + "\n" +
+      "题干：" + (q.stem || "") + "\n" +
+      (opts ? "选项：" + opts + "\n" : "") +
+      "正确答案：" + (q.answer || "") + "\n" +
+      "解析：" + (q.analysis || "") + "\n" +
+      (q.tip ? "易错提醒：" + q.tip + "\n" : "");
     return {
       kind: "question",
       title: q.kp || ("第 " + q.no + " 题"),
       subject: "错题复习",
-      prompt:
-        "【当前错题】\n" +
-        "知识点：" + (q.kp || "") + "\n" +
-        "题型：" + (q.type || "") + "\n" +
-        "题干：" + (q.stem || "") + "\n" +
-        (opts ? "选项：" + opts + "\n" : "") +
-        "正确答案：" + (q.answer || "") + "\n" +
-        "解析：" + (q.analysis || "") + "\n" +
-        (q.tip ? "易错提醒：" + q.tip + "\n" : "") +
-        "\n以上材料只用于判断学生说得对不对。不要直接把正确答案、选项字母或整段解析说出来；先让学生自己拆概念、讲逻辑。"
+      prompt: material + "\n以上材料只用于判断学生说得对不对。不要直接把正确答案、选项字母或整段解析说出来；先让学生自己拆概念、讲逻辑。",
+      qaPrompt: material + "\n以上是这道题的全部资料，可以直接引用并讲解。"
     };
   }
 
   function contextForTopic(t) {
     var core = (t.core || []).map(function (c) { return c.h + "：" + c.p; }).join("\n");
+    var material =
+      "【当前知识专题】\n" +
+      "标题：" + (t.title || "") + "\n" +
+      "一句话：" + (t.oneLine || "") + "\n" +
+      (core ? "核心讲解：\n" + core + "\n" : "") +
+      (t.mnemonic ? "口诀：" + t.mnemonic + "（" + (t.mnemonicExplain || "") + "）\n" : "") +
+      (t.traps && t.traps.length ? "常见陷阱：" + t.traps.join("；") + "\n" : "");
     return {
       kind: "topic",
       title: t.title || "知识专题",
       subject: t.sectionTitle || "知识专题",
-      prompt:
-        "【当前知识专题】\n" +
-        "标题：" + (t.title || "") + "\n" +
-        "一句话：" + (t.oneLine || "") + "\n" +
-        (core ? "核心讲解：\n" + core + "\n" : "") +
-        (t.mnemonic ? "口诀：" + t.mnemonic + "（" + (t.mnemonicExplain || "") + "）\n" : "") +
-        (t.traps && t.traps.length ? "常见陷阱：" + t.traps.join("；") + "\n" : "") +
-        "\n不要直接把上面的讲解复述给学生，用提问带他自己说出来。"
+      prompt: material + "\n不要直接把上面的讲解复述给学生，用提问带他自己说出来。",
+      qaPrompt: material + "\n以上是专题资料，可以直接引用并讲解。"
     };
   }
 
-  function initialMessage(ctx) {
+  function initialMessage(ctx, mode) {
+    if (mode === "qa") {
+      if (ctx.kind === "topic") return "已进入问答模式。关于「" + ctx.title + "」的内容可以直接问我，我会直接解释、举例，也可以帮你梳理易混点。";
+      return "已进入问答模式。这道题可以直接讲：正确答案为什么是它、其他选项错在哪、考的是什么，直接问我即可。";
+    }
     if (ctx.kind === "topic") {
       return "我们先不看现成讲解。就从「" + ctx.title + "」开始。\n第1步，概念拆解：这个标题里最关键的词是哪一个？它在你理解中具体指什么？先不用求完整，说你的第一反应就行。";
     }
@@ -125,6 +151,18 @@
   }
 
   function keyFor(ctx, id) { return ctx.kind + ":" + id; }
+  function chatKey() { return T.baseKey + "|" + T.mode; }
+  function ensureHistory() {
+    var k = chatKey();
+    var h = T.hist[k];
+    if (!h) {
+      h = { messages: [{ role: "assistant", content: initialMessage(T.ctx, T.mode), local: true }], step: 0 };
+      T.hist[k] = h;
+    }
+    T.key = k;
+    T.messages = h.messages;
+    T.step = h.step || 0;
+  }
 
   function openQuestion(id) {
     var q = findQuestion(id);
@@ -139,15 +177,9 @@
 
   function openWith(ctx, key) {
     T.ctx = ctx;
-    T.key = key;
+    T.baseKey = key;
     T.qid = key;
-    var h = T.hist[key];
-    if (!h) {
-      h = { messages: [{ role: "assistant", content: initialMessage(ctx), local: true }], step: 0 };
-      T.hist[key] = h;
-    }
-    T.messages = h.messages;
-    T.step = h.step || 0;
+    ensureHistory();
     T.error = "";
     T.loading = false;
     T.setupOpen = false;
@@ -203,6 +235,7 @@
             '<button class="tutor-icon" data-tut="close" title="关闭">✕</button>' +
           '</div>' +
         '</header>' +
+        '<div class="tutor-modes" id="tutorModes"></div>' +
         '<div class="tutor-steps" id="tutorSteps"></div>' +
         '<div class="tutor-context" id="tutorContext"></div>' +
         '<div class="tutor-msgs" id="tutorMsgs"></div>' +
@@ -223,6 +256,7 @@
       if (act === "close") close();
       if (act === "new") resetChat();
       if (act === "send") send();
+      if (act === "mode") switchMode(el.getAttribute("data-mode"));
       if (act === "quick") {
         var text = el.getAttribute("data-text") || "";
         var ta = document.getElementById("tutorInput");
@@ -252,7 +286,7 @@
   function resetChat() {
     if (!T.ctx || !T.key) return;
     if (T.messages.length > 1 && !confirm("重新开始这段对话？当前对话会清空。")) return;
-    T.hist[T.key] = { messages: [{ role: "assistant", content: initialMessage(T.ctx), local: true }], step: 0 };
+    T.hist[T.key] = { messages: [{ role: "assistant", content: initialMessage(T.ctx, T.mode), local: true }], step: 0 };
     T.messages = T.hist[T.key].messages;
     T.step = 0;
     T.error = "";
@@ -272,6 +306,7 @@
   }
 
   function renderAll() {
+    renderModes();
     renderSteps();
     renderContext();
     renderMessages();
@@ -279,9 +314,37 @@
     renderError();
   }
 
+  function switchMode(mode) {
+    if (mode !== "qa" && mode !== "tutor") return;
+    if (T.mode === mode) return;
+    if (T.loading) { toast("等这次回复完成再切换模式"); return; }
+    T.mode = mode;
+    saveMode(mode);
+    ensureHistory();
+    T.error = "";
+    T.lastUser = "";
+    renderAll();
+    var ta = document.getElementById("tutorInput");
+    if (ta) ta.focus();
+  }
+
+  function renderModes() {
+    var el = document.getElementById("tutorModes");
+    if (!el) return;
+    el.innerHTML =
+      '<button class="tmode' + (T.mode === "tutor" ? " on" : "") + '" data-tut="mode" data-mode="tutor">引导模式<small>四步提问</small></button>' +
+      '<button class="tmode' + (T.mode === "qa" ? " on" : "") + '" data-tut="mode" data-mode="qa">问答模式<small>直接回答</small></button>';
+    var sub = document.querySelector(".tutor-title small");
+    if (sub) sub.textContent = T.mode === "qa" ? "正常问答 · 直接解释、给答案" : "苏格拉底四步法 · 不直接给答案";
+    var ta = document.getElementById("tutorInput");
+    if (ta) ta.placeholder = T.mode === "qa" ? "直接问，例如：为什么选 C？讲讲这个知识点…" : "先说说你的理解，助教会顺着你的回答追问…";
+  }
+
   function renderSteps() {
     var el = document.getElementById("tutorSteps");
     if (!el) return;
+    el.style.display = T.mode === "qa" ? "none" : "";
+    if (T.mode === "qa") { el.innerHTML = ""; return; }
     var steps = ["概念拆解", "底层逻辑", "费曼举例", "自我辩论"];
     el.innerHTML = steps.map(function (s, i) {
       var n = i + 1;
@@ -365,7 +428,12 @@
     var el = document.getElementById("tutorQuick");
     if (!el) return;
     if (!isReady()) { el.innerHTML = ""; return; }
-    var chips = [
+    var chips = T.mode === "qa" ? [
+      { t: T.ctx && T.ctx.kind === "topic" ? "讲解这个专题" : "讲解这道题", q: T.ctx && T.ctx.kind === "topic" ? "请直接讲解这个知识专题：核心内容是什么、常怎么考、有哪些易错点。" : "请直接讲解这道题：正确答案为什么是它，其他选项错在哪。" },
+      { t: "梳理考点", q: "请把这个知识点/题目背后的考点用要点梳理一下，先给结论再解释。" },
+      { t: "通俗举例", q: "请用更通俗的话和生活中的例子解释一下这个知识点。" },
+      { t: "出题考我", q: "请根据这个考点再出两道单选题考我，先不要给答案，等我回答后再解析。" }
+    ] : [
       { t: "拆解概念", q: "先带我做第1步：把这个知识点拆开。你先问我一个最小的问题。" },
       { t: "底层逻辑", q: "带我做第2步：如果去掉所有细节，最本质的因果关系是什么？" },
       { t: "举个例子", q: "带我做第3步：让我用自己的话举两个例子，你来追问我。" },
@@ -387,7 +455,7 @@
   }
 
   function buildMessages() {
-    var sys = TUTOR_PROMPT + "\n\n" + T.ctx.prompt;
+    var sys = (T.mode === "qa" ? QA_PROMPT : TUTOR_PROMPT) + "\n\n" + (T.mode === "qa" ? (T.ctx.qaPrompt || T.ctx.prompt) : T.ctx.prompt);
     var out = [{ role: "system", content: sys }];
     T.messages.slice(-18).forEach(function (m) {
       if (m.error) return;
@@ -419,8 +487,10 @@
     var msgs = buildMessages();
     window.JYAI.chat(msgs, 1200).then(function (content) {
       T.messages.push({ role: "assistant", content: String(content || "").trim() });
-      var step = detectStep(content);
-      if (step) T.step = step;
+      if (T.mode === "tutor") {
+        var step = detectStep(content);
+        if (step) T.step = step;
+      }
       T.loading = false;
       T.error = "";
       if (T.hist[T.key]) { T.hist[T.key].step = T.step; }

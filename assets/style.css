@@ -1457,6 +1457,16 @@ body.tutor-open{overflow:hidden}
   box-shadow:0 6px 16px rgba(15,118,110,.2);
 }
 .tutor-head-act{display:flex;gap:4px}
+.tutor-modes{display:flex;gap:6px;padding:9px 16px 0}
+.tmode{
+  flex:1;display:flex;flex-direction:column;align-items:center;gap:1px;
+  border:1px solid var(--line);background:var(--panel);border-radius:10px;
+  padding:5px 8px;font-size:12px;font-weight:700;line-height:1.25;color:var(--ink-2);
+}
+.tmode small{font-weight:400;font-size:9.5px;color:var(--muted)}
+.tmode:hover{border-color:var(--brand)}
+.tmode.on{border-color:var(--brand);background:var(--brand-wash);color:var(--brand-2)}
+.tmode.on small{color:var(--brand-2)}
 .tutor-icon{
   width:32px;height:32px;border-radius:9px;border:1px solid var(--line);
   background:var(--panel);color:var(--ink-2);font-size:15px;line-height:1;
