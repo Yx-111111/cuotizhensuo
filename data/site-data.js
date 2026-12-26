@@ -1,19 +1,19 @@
 window.JYX_DATA = {
  "meta": {
-  "title": "教育心理学 · 错题复习站",
-  "subtitle": "第一至五章 · 599 题全量精析",
+  "title": "错题诊所 · 教育学 / 教育心理学 / 教育法",
+  "subtitle": "教育学 1-10 章 + 教育心理学 1-9 章 + 2024 真题",
   "exam": "教师招聘 · 教育公共基础",
-  "updated": "2026-12-18",
-  "version": "2.6",
+  "updated": "2026-12-26",
+  "version": "2.9",
   "author": "小冲 ⚡",
-  "totalWrong": 345,
-  "totalFormat": 0,
-  "totalTopics": 119,
-  "answered": 1809,
-  "correct": 1464,
-  "rate": 80.9,
+  "totalWrong": 564,
+  "totalFormat": 34,
+  "totalTopics": 166,
+  "answered": 2849,
+  "correct": 2246,
+  "rate": 78.8,
   "defaultModule": "psy",
-  "note": "2026-12-18 修复：复习界面选项不再显示 [object Object]；P2-P5 全部 599 题按章、节录入全题库；修正 4 道被源 PDF 误标为“判断”的单选题和 1 道多选题的选项/题型。",
+  "note": "2026-12-26：新增2024真题、P6-P9、E7-E9、第二部分（师德）；旧题345道解析改为逐项分析并补教材/法条依据。",
   "modules": [
    {
     "id": "edu",
@@ -21,10 +21,10 @@ window.JYX_DATA = {
     "short": "教育学",
     "theme": "teal",
     "enabled": true,
-    "desc": "教育与教育学 · 教育的功能 · 教育目的",
-    "chapters": 3,
-    "answered": 542,
-    "rate": 82.8
+    "desc": "教育学第一至十章（含教学、德育、班级管理、师德）",
+    "chapters": 10,
+    "answered": 1604,
+    "rate": 79.4
    },
    {
     "id": "psy",
@@ -32,10 +32,10 @@ window.JYX_DATA = {
     "short": "心理学",
     "theme": "violet",
     "enabled": true,
-    "desc": "第一章 心理学概述（189 题）",
-    "chapters": 1,
-    "answered": 189,
-    "rate": 87.7
+    "desc": "教育心理学第一至九章（含P6-P9）",
+    "chapters": 9,
+    "answered": 1158,
+    "rate": 78
    },
    {
     "id": "law",
@@ -43,10 +43,21 @@ window.JYX_DATA = {
     "short": "法学",
     "theme": "amber",
     "enabled": false,
-    "desc": "模块已预留，等待录入真题与错题",
-    "chapters": 0,
+    "desc": "教材目录已就绪，等待录入",
+    "chapters": 8,
     "answered": 0,
     "rate": 0
+   },
+   {
+    "id": "real",
+    "name": "真题",
+    "short": "真题",
+    "theme": "teal",
+    "enabled": true,
+    "desc": "2024年四川教招真题 · 87题",
+    "chapters": 1,
+    "answered": 87,
+    "rate": 79.3
    }
   ]
  },
@@ -57,11 +68,11 @@ window.JYX_DATA = {
    "short": "教育学",
    "theme": "teal",
    "enabled": true,
-   "desc": "教育与教育学 · 教育的功能 · 教育目的 · 学校教育制度 · 教师与学生 · 课程",
-   "chapters": 6,
-   "answered": 1021,
-   "rate": 82.4,
-   "correct": 841
+   "desc": "教育学第一至十章（含教学、德育、班级管理、师德）",
+   "chapters": 10,
+   "answered": 1604,
+   "rate": 79.4,
+   "correct": 1274
   },
   {
    "id": "psy",
@@ -69,11 +80,11 @@ window.JYX_DATA = {
    "short": "心理学",
    "theme": "violet",
    "enabled": true,
-   "desc": "第一至五章（第一章189题 + P2-P5 599题）",
-   "chapters": 5,
-   "answered": 788,
-   "rate": 79.1,
-   "correct": 623
+   "desc": "教育心理学第一至九章（含P6-P9）",
+   "chapters": 9,
+   "answered": 1158,
+   "rate": 78,
+   "correct": 903
   },
   {
    "id": "law",
@@ -81,11 +92,23 @@ window.JYX_DATA = {
    "short": "法学",
    "theme": "amber",
    "enabled": false,
-   "desc": "模块已预留，等待录入真题与错题",
-   "chapters": 0,
+   "desc": "教材目录已就绪，等待录入",
+   "chapters": 8,
    "answered": 0,
    "rate": 0,
    "correct": 0
+  },
+  {
+   "id": "real",
+   "name": "真题",
+   "short": "真题",
+   "theme": "teal",
+   "enabled": true,
+   "desc": "2024年四川教招真题 · 87题",
+   "chapters": 1,
+   "answered": 87,
+   "correct": 69,
+   "rate": 79.3
   }
  ],
  "chapters": [
@@ -7059,6 +7082,8401 @@ window.JYX_DATA = {
        "先看 02 的专题精讲，把易混概念做成对比表，再回 01 逐题核对。",
        "判断题先圈限定词（年龄、阶段、唯一、都、只有），再判断。",
        "多选题逐项定性：每个选项都要能说出“对/错”的理由，不能凭感觉凑。"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "z24",
+   "no": "2024",
+   "module": "real",
+   "title": "2024年4月20日四川教招真题",
+   "short": "2024真题",
+   "intro": "2024年4月20日四川省统一公开招聘教师考试《教育公共基础知识》真题。共87题，答对69题，知识性错题17题，作答不清1题；本卷多选与不定项失分最重。",
+   "sections": [
+    {
+     "id": "z24-judge",
+     "no": "判断",
+     "chapter": "2024",
+     "title": "一、判断题（24题）",
+     "short": "判断题",
+     "source": "2024真题 · 24题",
+     "stats": {
+      "answered": 24,
+      "correct": 21,
+      "wrong": 3,
+      "format": 0,
+      "rate": 87.5
+     },
+     "diagnosis": {
+      "summary": "24题对21题，知识性错题3题。失分集中在“桑代克的学习律”、“德育方法：群体约定”、“心理健康的标准”。",
+      "types": [
+       {
+        "name": "判断题",
+        "total": 24,
+        "correct": 21,
+        "wrong": 3,
+        "rate": 87.5
+       }
+      ],
+      "modules": [
+       {
+        "name": "桑代克的学习律",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": -99
+       },
+       {
+        "name": "德育方法：群体约定",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": -99
+       },
+       {
+        "name": "心理健康的标准",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": -99
+       },
+       {
+        "name": "“双减”作业管理",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "教育的本质属性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "影响人身心发展的因素",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "教师教学效能感",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "课程类型：隐性课程",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "新课改的评价观",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "自我意识与自我教育",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "学习习惯与学习策略",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "班级组织建设",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "记忆的类型",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "奥苏贝尔有意义学习分类",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "问题解决能力的培养",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "韦纳的归因理论",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "智力的性别差异",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "教育考试作弊的法律责任",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "教师资格与任用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "学校权利边界与治安责任",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "学生权利：隐私权与人身自由权",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "教育法律救济",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "教师职业道德与职业道德素养",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "教师公正",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       }
+      ],
+      "clusters": [
+       {
+        "title": "桑代克的学习律",
+        "qids": [
+         "z24-j-10"
+        ],
+        "note": ""
+       },
+       {
+        "title": "德育方法：群体约定",
+        "qids": [
+         "z24-j-13"
+        ],
+        "note": ""
+       },
+       {
+        "title": "心理健康的标准",
+        "qids": [
+         "z24-j-17"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，把每个选项的“归属”说清楚。",
+       "多选/不定项逐项定性，先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义。"
+      ]
+     }
+    },
+    {
+     "id": "z24-single",
+     "no": "单选",
+     "chapter": "2024",
+     "title": "二、单项选择题（45题）",
+     "short": "单选题",
+     "source": "2024真题 · 45题",
+     "stats": {
+      "answered": 45,
+      "correct": 38,
+      "wrong": 6,
+      "format": 1,
+      "rate": 84.4
+     },
+     "diagnosis": {
+      "summary": "45题对38题，作答不清1题按0分，知识性错题6题。失分集中在“杜威的儿童中心课程观”、“中学教师专业标准：反思与发展”、“教学原则：理论联系实际”。",
+      "types": [
+       {
+        "name": "单选题",
+        "total": 45,
+        "correct": 38,
+        "wrong": 6,
+        "rate": 84.4
+       }
+      ],
+      "modules": [
+       {
+        "name": "杜威的儿童中心课程观",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": -99
+       },
+       {
+        "name": "中学教师专业标准：反思与发展",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": -99
+       },
+       {
+        "name": "教学原则：理论联系实际",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": -99
+       },
+       {
+        "name": "德育方法：情境陶冶/情境类型",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": -99
+       },
+       {
+        "name": "德育方法：自我修养法",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": -99
+       },
+       {
+        "name": "学校食品安全与营养健康管理规定",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": -99
+       },
+       {
+        "name": "教育的基本要素与教育方法",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "教育形态分类",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "教育的文化功能",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "教育与政治的关系",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "环境对身心发展的影响",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "素质教育的内涵",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "教育目的的价值取向",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "学生的权利：隐私权",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "教师领导方式",
+        "total": 1,
+        "correct": 0,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "教育惩戒的原则",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "课程标准",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "课程类型：校本课程",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "教学过程/接受式学习阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "德育过程的规律",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "德育原则：长善救失",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "幼儿攻击性行为的发展",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "班杜拉的强化分类",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "人本主义学习理论",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "加涅的学习结果分类",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "学习迁移的影响因素",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "学习策略的分类",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "格式塔学习理论：顿悟说",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "品德培养：道德情感",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "品德形成阶段（凯尔曼）",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "学习动机",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "自我价值理论（科温顿）",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "学习动机理论",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "身心发展的一般规律",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "认知风格",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "心理健康概述",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "注意缺陷多动障碍（ADHD）",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "教育法律关系",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "义务教育经费保障",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "学生伤害事故处理",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "义务教育教师待遇与职务",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "教育法：冒名顶替入学",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "教师申诉制度",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "新时代中小学教师职业行为十项准则",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "中小学教师职业道德规范",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       }
+      ],
+      "clusters": [
+       {
+        "title": "杜威的儿童中心课程观",
+        "qids": [
+         "z24-s-06"
+        ],
+        "note": ""
+       },
+       {
+        "title": "中学教师专业标准：反思与发展",
+        "qids": [
+         "z24-s-12"
+        ],
+        "note": ""
+       },
+       {
+        "title": "教学原则：理论联系实际",
+        "qids": [
+         "z24-s-16"
+        ],
+        "note": ""
+       },
+       {
+        "title": "德育方法：情境陶冶/情境类型",
+        "qids": [
+         "z24-s-19"
+        ],
+        "note": ""
+       },
+       {
+        "title": "德育方法：自我修养法",
+        "qids": [
+         "z24-s-20"
+        ],
+        "note": ""
+       },
+       {
+        "title": "学校食品安全与营养健康管理规定",
+        "qids": [
+         "z24-s-39"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，把每个选项的“归属”说清楚。",
+       "多选/不定项逐项定性，先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义。"
+      ]
+     }
+    },
+    {
+     "id": "z24-multi",
+     "no": "多选",
+     "chapter": "2024",
+     "title": "三、多项选择题（10题）",
+     "short": "多选题",
+     "source": "2024真题 · 10题",
+     "stats": {
+      "answered": 10,
+      "correct": 7,
+      "wrong": 3,
+      "format": 0,
+      "rate": 70
+     },
+     "diagnosis": {
+      "summary": "10题对7题，知识性错题3题。失分集中在“学生心理健康工作的基本原则”、“教师的权利：指导评价权”、“教师职业道德规范：爱国守法”。",
+      "types": [
+       {
+        "name": "多选题",
+        "total": 10,
+        "correct": 7,
+        "wrong": 3,
+        "rate": 70
+       }
+      ],
+      "modules": [
+       {
+        "name": "学生心理健康工作的基本原则",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": -99
+       },
+       {
+        "name": "教师的权利：指导评价权",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": -99
+       },
+       {
+        "name": "教师职业道德规范：爱国守法",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": -99
+       },
+       {
+        "name": "劳动教育的内容",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "师生关系的功能",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "美育、跨学科教学与先行组织者",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "皮亚杰认知发展阶段理论",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "自我效能感的提升",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "动作技能形成阶段（冯忠良）",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "德育内容、方法与师德",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       }
+      ],
+      "clusters": [
+       {
+        "title": "学生心理健康工作的基本原则",
+        "qids": [
+         "z24-m-07"
+        ],
+        "note": ""
+       },
+       {
+        "title": "教师的权利：指导评价权",
+        "qids": [
+         "z24-m-08"
+        ],
+        "note": ""
+       },
+       {
+        "title": "教师职业道德规范：爱国守法",
+        "qids": [
+         "z24-m-09"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，把每个选项的“归属”说清楚。",
+       "多选/不定项逐项定性，先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义。"
+      ]
+     }
+    },
+    {
+     "id": "z24-indef",
+     "no": "不定项",
+     "chapter": "2024",
+     "title": "四、不定项选择题（8题）",
+     "short": "不定项",
+     "source": "2024真题 · 8题",
+     "stats": {
+      "answered": 8,
+      "correct": 3,
+      "wrong": 5,
+      "format": 0,
+      "rate": 37.5
+     },
+     "diagnosis": {
+      "summary": "8题对3题，知识性错题5题。失分集中在“学习动机、学习策略与认知发展”、“班主任工作与班级管理”、“班集体建设与德育”。",
+      "types": [
+       {
+        "name": "不定项",
+        "total": 8,
+        "correct": 3,
+        "wrong": 5,
+        "rate": 37.5
+       }
+      ],
+      "modules": [
+       {
+        "name": "学习动机、学习策略与认知发展",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": -99
+       },
+       {
+        "name": "班主任工作与班级管理",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": -99
+       },
+       {
+        "name": "班集体建设与德育",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": -99
+       },
+       {
+        "name": "学生权利、归责原则与法律责任",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": -99
+       },
+       {
+        "name": "归责原则、依法执教与纠纷化解",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": -99
+       },
+       {
+        "name": "直观、思维、注意与教学",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "学习动机、问题解决与教学媒体",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       },
+       {
+        "name": "情绪、同伴、埃里克森与归因",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 1
+       }
+      ],
+      "clusters": [
+       {
+        "title": "学习动机、学习策略与认知发展",
+        "qids": [
+         "z24-i-03"
+        ],
+        "note": ""
+       },
+       {
+        "title": "班主任工作与班级管理",
+        "qids": [
+         "z24-i-05"
+        ],
+        "note": ""
+       },
+       {
+        "title": "班集体建设与德育",
+        "qids": [
+         "z24-i-06"
+        ],
+        "note": ""
+       },
+       {
+        "title": "学生权利、归责原则与法律责任",
+        "qids": [
+         "z24-i-07"
+        ],
+        "note": ""
+       },
+       {
+        "title": "归责原则、依法执教与纠纷化解",
+        "qids": [
+         "z24-i-08"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，把每个选项的“归属”说清楚。",
+       "多选/不定项逐项定性，先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义。"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "psy6",
+   "module": "psy",
+   "no": 6,
+   "title": "第六章 学习心理",
+   "short": "学习心理",
+   "intro": "学习策略、学习迁移、学习动机。P6共183题，重点在策略分类、迁移理论与动机理论。",
+   "sections": [
+    {
+     "id": "p6-1",
+     "no": "第一节",
+     "chapter": "第六章 学习心理",
+     "title": "学习策略",
+     "short": "学习策略",
+     "source": "P6 · 53题",
+     "stats": {
+      "answered": 53,
+      "correct": 43,
+      "wrong": 8,
+      "format": 2,
+      "rate": 84.3
+     },
+     "diagnosis": {
+      "summary": "53题对43题，作答不清2题，错8题。集中在“学习策略的知识类型”、“组织策略”、“学习策略—精加工策略—形象联想法”。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 37,
+        "correct": 31,
+        "wrong": 5,
+        "rate": 86.1
+       },
+       {
+        "name": "多选",
+        "total": 5,
+        "correct": 4,
+        "wrong": 1,
+        "rate": 80
+       },
+       {
+        "name": "判断",
+        "total": 11,
+        "correct": 8,
+        "wrong": 2,
+        "rate": 80
+       }
+      ],
+      "modules": [
+       {
+        "name": "复述策略",
+        "total": 4,
+        "correct": 4,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "精加工策略",
+        "total": 4,
+        "correct": 4,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习策略—精加工策略",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "资源管理策略中的学业求助策略",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习策略分类（资源管理策略）",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习策略的概念与特征",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习策略的实质",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习策略的特征",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习策略的基本特性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习策略的知识类型",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "组织策略",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "过度学习与复述策略",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "记忆术",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习策略—精加工策略—形象联想法",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "学习策略—精加工策略—关键词法",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习策略—元认知策略—监视策略",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "学习策略—精加工策略—教授他人",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "学习策略—精加工策略的多种方法",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习策略—精加工策略的判定",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "精细加工策略中的做笔记策略及教师指导",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "组织策略的含义",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "组织策略中的归类策略",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "组织策略的表现形式",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "组织策略与思维导图",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "组织策略中的表格与提纲",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "组织策略中的示意图",
+        "total": 1,
+        "correct": 0,
+        "wrong": 0,
+        "rate": 0
+       },
+       {
+        "name": "精加工策略与组织策略的区分",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习策略分类——组织策略",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "精加工策略——记忆术的局限",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "精加工策略——深层理解",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "元认知策略——计划、监控与调节",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "元认知策略——时间管理",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "元认知策略——计划策略",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "元认知——监控功能",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "监控策略——领会监控",
+        "total": 1,
+        "correct": 0,
+        "wrong": 0,
+        "rate": 0
+       },
+       {
+        "name": "元认知策略中的监控策略",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "元认知策略",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "资源管理策略中的时间管理策略",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "资源管理策略中的努力管理策略",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "资源管理策略的构成",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "元认知策略中的计划策略",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习策略训练原则（生成性原则）",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习策略训练原则（内化性原则）",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习策略的年龄适宜性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "学习策略的知识类型",
+        "qids": [
+         "p6-1-05"
+        ],
+        "note": ""
+       },
+       {
+        "title": "组织策略",
+        "qids": [
+         "p6-1-07"
+        ],
+        "note": ""
+       },
+       {
+        "title": "学习策略—精加工策略—形象联想法",
+        "qids": [
+         "p6-1-17"
+        ],
+        "note": ""
+       },
+       {
+        "title": "学习策略—元认知策略—监视策略",
+        "qids": [
+         "p6-1-21"
+        ],
+        "note": ""
+       },
+       {
+        "title": "学习策略—精加工策略—教授他人",
+        "qids": [
+         "p6-1-22"
+        ],
+        "note": ""
+       },
+       {
+        "title": "学习策略—精加工策略的判定",
+        "qids": [
+         "p6-1-24"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，逐项说清每个选项的依据。",
+       "多选/不定项先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义或法条。"
+      ]
+     }
+    },
+    {
+     "id": "p6-2",
+     "no": "第二节",
+     "chapter": "第六章 学习心理",
+     "title": "学习迁移",
+     "short": "学习迁移",
+     "source": "P6 · 55题",
+     "stats": {
+      "answered": 55,
+      "correct": 38,
+      "wrong": 17,
+      "format": 0,
+      "rate": 69.1
+     },
+     "diagnosis": {
+      "summary": "55题对38题，错17题。集中在“学习迁移的典型表现”、“学习迁移的表现形式”、“正迁移的判定”。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 35,
+        "correct": 27,
+        "wrong": 8,
+        "rate": 77.1
+       },
+       {
+        "name": "多选",
+        "total": 8,
+        "correct": 4,
+        "wrong": 4,
+        "rate": 50
+       },
+       {
+        "name": "判断",
+        "total": 12,
+        "correct": 7,
+        "wrong": 5,
+        "rate": 58.3
+       }
+      ],
+      "modules": [
+       {
+        "name": "负迁移的判定",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "迁移的方向与性质",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "水平迁移（横向迁移）",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "一般迁移",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "同化性迁移",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "学习迁移的分类——重组性迁移",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "形式训练说",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "共同要素论",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "学习迁移的普遍性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习迁移的典型表现",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "学习迁移的判定",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习迁移与皮亚杰认知发展理论",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习迁移的表现形式",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "学习迁移的类型",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "正迁移的判定",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "学习迁移的类型（顺向/逆向、正/负迁移）",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "垂直迁移（自上而下与自下而上）",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "垂直迁移的方向（自上而下/自下而上）",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "纵向迁移（垂直迁移）",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "横向迁移（水平迁移）",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "垂直迁移的方向（自下而上）",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习迁移分类（具体迁移与一般迁移）",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "具体迁移",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "具体迁移的判定",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "顺应性迁移",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习迁移的分类——同化性迁移",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "学习迁移的分类——高通路迁移",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习迁移的分类——低路迁移",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习迁移的分类——近迁移",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习迁移的分类——远迁移",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习迁移的分类——程序性知识向程序性知识的迁移",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "学习迁移的类型（按知识类型划分）",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习迁移的种类",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "迁移的同化论",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "共同要素说",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习迁移理论——概括化理论",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习迁移理论——相同要素说",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "学习迁移的早期实验研究",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习迁移理论——关系转换说",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "认知结构变量——稳定性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "认知结构变量与知识迁移",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "认知结构变量与教学策略",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "促进学习迁移的教学条件",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习迁移的相似性原理",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "促进学习迁移的教学原则",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "促进学习迁移的教学策略",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习材料的迁移价值",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "学习迁移的典型表现",
+        "qids": [
+         "p6-2-02"
+        ],
+        "note": ""
+       },
+       {
+        "title": "学习迁移的表现形式",
+        "qids": [
+         "p6-2-05"
+        ],
+        "note": ""
+       },
+       {
+        "title": "正迁移的判定",
+        "qids": [
+         "p6-2-08"
+        ],
+        "note": ""
+       },
+       {
+        "title": "迁移的方向与性质",
+        "qids": [
+         "p6-2-10"
+        ],
+        "note": ""
+       },
+       {
+        "title": "学习迁移的类型（顺向/逆向、正/负迁移）",
+        "qids": [
+         "p6-2-12"
+        ],
+        "note": ""
+       },
+       {
+        "title": "垂直迁移的方向（自上而下/自下而上）",
+        "qids": [
+         "p6-2-15"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，逐项说清每个选项的依据。",
+       "多选/不定项先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义或法条。"
+      ]
+     }
+    },
+    {
+     "id": "p6-3",
+     "no": "第三节",
+     "chapter": "第六章 学习心理",
+     "title": "学习动机",
+     "short": "学习动机",
+     "source": "P6 · 75题",
+     "stats": {
+      "answered": 75,
+      "correct": 57,
+      "wrong": 15,
+      "format": 3,
+      "rate": 79.2
+     },
+     "diagnosis": {
+      "summary": "75题对57题，作答不清3题，错15题。集中在“耶克斯-多德森定律”、“韦纳归因理论”、“学习动机的功能”。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 46,
+        "correct": 38,
+        "wrong": 5,
+        "rate": 88.4
+       },
+       {
+        "name": "多选",
+        "total": 12,
+        "correct": 8,
+        "wrong": 4,
+        "rate": 66.7
+       },
+       {
+        "name": "判断",
+        "total": 17,
+        "correct": 11,
+        "wrong": 6,
+        "rate": 64.7
+       }
+      ],
+      "modules": [
+       {
+        "name": "维纳归因理论",
+        "total": 6,
+        "correct": 6,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "耶克斯-多德森定律",
+        "total": 4,
+        "correct": 1,
+        "wrong": 3,
+        "rate": 25
+       },
+       {
+        "name": "卡文顿自我价值理论",
+        "total": 4,
+        "correct": 3,
+        "wrong": 1,
+        "rate": 75
+       },
+       {
+        "name": "马斯洛需要层次理论",
+        "total": 3,
+        "correct": 2,
+        "wrong": 1,
+        "rate": 66.7
+       },
+       {
+        "name": "班杜拉自我效能感理论",
+        "total": 3,
+        "correct": 3,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习动机的功能",
+        "total": 2,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 50
+       },
+       {
+        "name": "附属内驱力",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "自我提高内驱力",
+        "total": 2,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 50
+       },
+       {
+        "name": "阿特金森成就动机理论",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "韦纳成败归因理论",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "韦纳归因理论",
+        "total": 2,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "德韦克成就目标理论",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "学习动机的含义",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习动机的基本成分",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "需要与诱因的区分",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习动机的作用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "耶克斯-多德森定律的应用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "内在动机与外在动机",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习动机的分类（内部动机与外部动机）",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "内部动机",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "内部动机与外部动机的关系",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "外部动机的作用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习动机的分类（高尚动机）",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习动机的分类（内外部、近景远景）",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习动机的分类（近景直接动机）",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "近景学习动机的激发",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习动机的分类（按作用与学习活动的关系）",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习动机的分类（近景间接性动机）",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习动机分类（内部动机、认知内驱力、情境动机）",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "认知内驱力的性质",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习动机的分类与动机与效率的关系",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "奥苏贝尔成就动机分类",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习动机的强化理论",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "强化理论与外部奖励的局限",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "马斯洛缺失性需要与成长性需要",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "马斯洛需要层次顺序",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "马斯洛需要层次的递进关系",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "成就动机理论与奖励规则",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习动机理论匹配",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "习得性无助",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "积极归因模式",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "成就目标定向理论",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "自我效能感的培养与提高",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "自我效能感的影响因素",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教师效能感的提高",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教师个人效能感与一般教育效能感",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "自我决定理论",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "物质奖励与学习动机",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "归因理论的控制点",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "控制点理论",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "归因指导",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "激发学习动机的策略",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习动机激发",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       }
+      ],
+      "clusters": [
+       {
+        "title": "耶克斯-多德森定律",
+        "qids": [
+         "p6-3-07",
+         "p6-3-09",
+         "p6-3-10"
+        ],
+        "note": ""
+       },
+       {
+        "title": "韦纳归因理论",
+        "qids": [
+         "p6-3-53",
+         "p6-3-60"
+        ],
+        "note": ""
+       },
+       {
+        "title": "学习动机的功能",
+        "qids": [
+         "p6-3-05"
+        ],
+        "note": ""
+       },
+       {
+        "title": "内部动机与外部动机的关系",
+        "qids": [
+         "p6-3-15"
+        ],
+        "note": ""
+       },
+       {
+        "title": "学习动机分类（内部动机、认知内驱力、情境动机）",
+        "qids": [
+         "p6-3-23"
+        ],
+        "note": ""
+       },
+       {
+        "title": "自我提高内驱力",
+        "qids": [
+         "p6-3-28"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，逐项说清每个选项的依据。",
+       "多选/不定项先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义或法条。"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "psy7",
+   "module": "psy",
+   "no": 7,
+   "title": "第七章 个别差异与教育",
+   "short": "个别差异",
+   "intro": "人格差异、认知风格、能力差异、学困生与适应性教学。P7共95题。",
+   "sections": [
+    {
+     "id": "p7-1",
+     "no": "第一节",
+     "chapter": "第七章 个别差异与教育",
+     "title": "人格差异与教育",
+     "short": "人格差异",
+     "source": "P7 · 33题",
+     "stats": {
+      "answered": 33,
+      "correct": 26,
+      "wrong": 6,
+      "format": 1,
+      "rate": 81.3
+     },
+     "diagnosis": {
+      "summary": "33题对26题，作答不清1题，错6题。集中在“人格的特征”、“奥尔波特人格特质理论”、“弗洛伊德超我”。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 26,
+        "correct": 22,
+        "wrong": 3,
+        "rate": 88
+       },
+       {
+        "name": "多选",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "判断",
+        "total": 6,
+        "correct": 4,
+        "wrong": 2,
+        "rate": 66.7
+       }
+      ],
+      "modules": [
+       {
+        "name": "气质类型",
+        "total": 6,
+        "correct": 6,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "奥尔波特人格特质理论",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "弗洛伊德超我",
+        "total": 2,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 50
+       },
+       {
+        "name": "家庭教养方式",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "托马斯和切斯的气质类型",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "人格的特征",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "人格的独特性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "人格的功能性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "弗洛伊德人格结构理论",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "家庭教养方式与人格发展",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "巴甫洛夫高级神经活动类型与气质类型的对应",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "多血质与神经活动类型对应",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "气质差异与因材施教",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "多血质学生的教育方法",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "气质类型的行为特征判断",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "多血质的行为特征",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "抑郁质学生的观察指标",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "慢活跃型气质表现",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "气质类型与教育方式",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "荣格性格类型理论",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "性格类型判断",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "气质与性格的关系",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "气质的基本特征",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "气质的社会评价",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "人格的特征",
+        "qids": [
+         "p7-1-01"
+        ],
+        "note": ""
+       },
+       {
+        "title": "奥尔波特人格特质理论",
+        "qids": [
+         "p7-1-04"
+        ],
+        "note": ""
+       },
+       {
+        "title": "弗洛伊德超我",
+        "qids": [
+         "p7-1-08"
+        ],
+        "note": ""
+       },
+       {
+        "title": "家庭教养方式与人格发展",
+        "qids": [
+         "p7-1-11"
+        ],
+        "note": ""
+       },
+       {
+        "title": "多血质学生的教育方法",
+        "qids": [
+         "p7-1-21"
+        ],
+        "note": ""
+       },
+       {
+        "title": "托马斯和切斯的气质类型",
+        "qids": [
+         "p7-1-25"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，逐项说清每个选项的依据。",
+       "多选/不定项先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义或法条。"
+      ]
+     }
+    },
+    {
+     "id": "p7-2",
+     "no": "第二节",
+     "chapter": "第七章 个别差异与教育",
+     "title": "认知风格差异与教育",
+     "short": "认知风格",
+     "source": "P7 · 35题",
+     "stats": {
+      "answered": 35,
+      "correct": 33,
+      "wrong": 2,
+      "format": 0,
+      "rate": 94.3
+     },
+     "diagnosis": {
+      "summary": "35题对33题，错2题。集中在“场独立与场依存学生对反馈的需求差异”、“场独立型与场依存型的比较及教师认知风格”。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 23,
+        "correct": 22,
+        "wrong": 1,
+        "rate": 95.7
+       },
+       {
+        "name": "判断",
+        "total": 12,
+        "correct": 11,
+        "wrong": 1,
+        "rate": 91.7
+       }
+      ],
+      "modules": [
+       {
+        "name": "认知风格差异与教育",
+        "total": 8,
+        "correct": 8,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "加涅的学习方式分类",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "认知风格：场独立与场依存",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "场依存型认知风格的特征",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "场独立型学生的教学策略",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "场独立型学生的学科兴趣倾向",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "场独立与场依存在知觉任务中的表现",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "场依存型学生的学习特征",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "场独立与场依存学生对反馈的需求差异",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "反馈对场独立型学生学习的影响",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "认知风格：场依存型与场独立型",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "场依存型学生的学习特点",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "场独立型学习风格的特点",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "场依存型学生的教学策略",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "场独立型与场依存型的比较及教师认知风格",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "教师认知风格与学生匹配",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "师生认知风格匹配与学业成绩",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "认知风格：冲动型与沉思型",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "认知风格：沉思型与冲动型",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "沉思型与冲动型的比较",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习风格的特征与场认知风格",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "认知风格差异与教育策略",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "整体型与系列型认知风格",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "系列型认知风格",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "整体性策略与系列性策略",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "继时性加工与同时性加工",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "认知风格与学习任务的匹配",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "场独立与场依存学生对反馈的需求差异",
+        "qids": [
+         "p7-2-07"
+        ],
+        "note": ""
+       },
+       {
+        "title": "场独立型与场依存型的比较及教师认知风格",
+        "qids": [
+         "p7-2-13"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，逐项说清每个选项的依据。",
+       "多选/不定项先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义或法条。"
+      ]
+     }
+    },
+    {
+     "id": "p7-3",
+     "no": "第三节",
+     "chapter": "第七章 个别差异与教育",
+     "title": "能力差异与教育",
+     "short": "能力差异",
+     "source": "P7 · 19题",
+     "stats": {
+      "answered": 19,
+      "correct": 17,
+      "wrong": 2,
+      "format": 0,
+      "rate": 89.5
+     },
+     "diagnosis": {
+      "summary": "19题对17题，错2题。集中在“能力的分类（一般能力与特殊能力）”、“流体能力的概念”。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 10,
+        "correct": 8,
+        "wrong": 2,
+        "rate": 80
+       },
+       {
+        "name": "多选",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "判断",
+        "total": 7,
+        "correct": 7,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "modules": [
+       {
+        "name": "能力的分类（一般能力与特殊能力）",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "流体智力与晶体智力的概念",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "流体能力的概念",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "晶体智力的概念",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "流体智力与晶体智力的发展曲线",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "流体智力与晶体智力的区分",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "智力的核心成分",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "智力与学业成绩的关系",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "非智力因素的含义",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "非智力因素对智力的补偿作用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "智力发展的个别差异——速度差异",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "智力表现早晚的差异",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "智力发展的性别差异",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "能力的性别差异",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "个别差异的表现",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "加德纳多元智力理论",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "自然观察智力",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "多元智力与教学匹配",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "多元智力理论与学生观",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "能力的分类（一般能力与特殊能力）",
+        "qids": [
+         "p7-3-01"
+        ],
+        "note": ""
+       },
+       {
+        "title": "流体能力的概念",
+        "qids": [
+         "p7-3-03"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，逐项说清每个选项的依据。",
+       "多选/不定项先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义或法条。"
+      ]
+     }
+    },
+    {
+     "id": "p7-4",
+     "no": "第四节",
+     "chapter": "第七章 个别差异与教育",
+     "title": "学困生与适应性教学",
+     "short": "学困生",
+     "source": "P7 · 8题",
+     "stats": {
+      "answered": 8,
+      "correct": 5,
+      "wrong": 3,
+      "format": 0,
+      "rate": 62.5
+     },
+     "diagnosis": {
+      "summary": "8题对5题，错3题。集中在“学困生的个别差异”、“学困生转化策略”、“适应性教学策略”。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 5,
+        "correct": 4,
+        "wrong": 1,
+        "rate": 80
+       },
+       {
+        "name": "多选",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "判断",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       }
+      ],
+      "modules": [
+       {
+        "name": "学困儿童的心理行为特征",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学困生的个别差异",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "学困生的情感支持与转化",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "知识表征与结构化",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学困生转化策略",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "适应性教学策略",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "特殊学习者与全纳教育",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "适应性教学的内涵",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "学困生的个别差异",
+        "qids": [
+         "p7-4-02"
+        ],
+        "note": ""
+       },
+       {
+        "title": "学困生转化策略",
+        "qids": [
+         "p7-4-05"
+        ],
+        "note": ""
+       },
+       {
+        "title": "适应性教学策略",
+        "qids": [
+         "p7-4-06"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，逐项说清每个选项的依据。",
+       "多选/不定项先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义或法条。"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "psy8",
+   "module": "psy",
+   "no": 8,
+   "title": "第八章 学生心理健康教育",
+   "short": "心理健康",
+   "intro": "心理健康概述与学校心理健康教育。P8共56题。",
+   "sections": [
+    {
+     "id": "p8-1",
+     "no": "第一节",
+     "chapter": "第八章 学生心理健康教育",
+     "title": "心理健康概述",
+     "short": "心理健康概述",
+     "source": "P8 · 21题",
+     "stats": {
+      "answered": 21,
+      "correct": 13,
+      "wrong": 5,
+      "format": 3,
+      "rate": 72.2
+     },
+     "diagnosis": {
+      "summary": "21题对13题，作答不清3题，错5题。集中在“心理问题的判断”、“心理健康的标准”、“心理问题的类型划分”。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 16,
+        "correct": 10,
+        "wrong": 3,
+        "rate": 76.9
+       },
+       {
+        "name": "多选",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "判断",
+        "total": 3,
+        "correct": 1,
+        "wrong": 2,
+        "rate": 0
+       }
+      ],
+      "modules": [
+       {
+        "name": "心理问题的类型划分",
+        "total": 2,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 50
+       },
+       {
+        "name": "强迫症",
+        "total": 2,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 50
+       },
+       {
+        "name": "恐怖症",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "现代健康理念",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "心理健康的层次性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "心理健康的概念与特点",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学生心理健康的标准",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "心理问题的判断",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "心理健康的标准",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "注意缺陷多动障碍的识别",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "儿童多动症的特点",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "自我教导训练",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学习困难综合征",
+        "total": 1,
+        "correct": 0,
+        "wrong": 0,
+        "rate": 0
+       },
+       {
+        "name": "学习困难的教育干预",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "抑郁障碍",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "考试焦虑的辅导",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "抑郁症核心症状",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "抑郁症",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "心理问题的判断",
+        "qids": [
+         "p8-1-05"
+        ],
+        "note": ""
+       },
+       {
+        "title": "心理健康的标准",
+        "qids": [
+         "p8-1-06"
+        ],
+        "note": ""
+       },
+       {
+        "title": "心理问题的类型划分",
+        "qids": [
+         "p8-1-08"
+        ],
+        "note": ""
+       },
+       {
+        "title": "儿童多动症的特点",
+        "qids": [
+         "p8-1-10"
+        ],
+        "note": ""
+       },
+       {
+        "title": "学习困难综合征",
+        "qids": [
+         "p8-1-12"
+        ],
+        "note": ""
+       },
+       {
+        "title": "抑郁障碍",
+        "qids": [
+         "p8-1-14"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，逐项说清每个选项的依据。",
+       "多选/不定项先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义或法条。"
+      ]
+     }
+    },
+    {
+     "id": "p8-2",
+     "no": "第二节",
+     "chapter": "第八章 学生心理健康教育",
+     "title": "学校心理健康教育",
+     "short": "学校心理健康教育",
+     "source": "P8 · 35题",
+     "stats": {
+      "answered": 35,
+      "correct": 24,
+      "wrong": 10,
+      "format": 1,
+      "rate": 70.6
+     },
+     "diagnosis": {
+      "summary": "35题对24题，作答不清1题，错10题。集中在“学校心理健康教育的原则”、“中小学心理健康教育的主要内容”、“心理健康教育的意义”。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 21,
+        "correct": 15,
+        "wrong": 6,
+        "rate": 71.4
+       },
+       {
+        "name": "多选",
+        "total": 5,
+        "correct": 2,
+        "wrong": 3,
+        "rate": 40
+       },
+       {
+        "name": "判断",
+        "total": 9,
+        "correct": 7,
+        "wrong": 1,
+        "rate": 87.5
+       }
+      ],
+      "modules": [
+       {
+        "name": "不合理信念的特征",
+        "total": 3,
+        "correct": 2,
+        "wrong": 1,
+        "rate": 66.7
+       },
+       {
+        "name": "学校心理健康教育的原则",
+        "total": 3,
+        "correct": 1,
+        "wrong": 2,
+        "rate": 33.3
+       },
+       {
+        "name": "行为改变方法——强化法",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "行为改变方法——系统脱敏法",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "学校心理健康教育的途径",
+        "total": 2,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 50
+       },
+       {
+        "name": "学校心理健康教育的基本任务",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学校心理素质教育的首要功能",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "中小学心理健康教育的主要内容",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "不同学段心理健康教育形式",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "心理健康教育的意义",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "行为改变方法——代币奖励法",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "行为改变方法——行为塑造法",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "行为改变方法——肯定性训练",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "理性-情绪疗法——ABC理论",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "艾利斯情绪ABC理论",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "合理情绪疗法",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "人本主义心理健康教育观",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "罗杰斯来访者中心疗法",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学校心理健康教育主题的选择依据",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学校心理健康教育的基本途径",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "发展性心理健康教育途径",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "个别辅导的形式",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "团体心理辅导的作用",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "学校心理健康教育的对象",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学校心理健康教育的目标",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学校心理咨询的原则",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "心理咨询的保密性原则",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "学校心理健康教育的转介与保密",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       }
+      ],
+      "clusters": [
+       {
+        "title": "学校心理健康教育的原则",
+        "qids": [
+         "p8-2-31",
+         "p8-2-32"
+        ],
+        "note": ""
+       },
+       {
+        "title": "中小学心理健康教育的主要内容",
+        "qids": [
+         "p8-2-03"
+        ],
+        "note": ""
+       },
+       {
+        "title": "心理健康教育的意义",
+        "qids": [
+         "p8-2-05"
+        ],
+        "note": ""
+       },
+       {
+        "title": "行为改变方法——强化法",
+        "qids": [
+         "p8-2-06"
+        ],
+        "note": ""
+       },
+       {
+        "title": "行为改变方法——系统脱敏法",
+        "qids": [
+         "p8-2-09"
+        ],
+        "note": ""
+       },
+       {
+        "title": "不合理信念的特征",
+        "qids": [
+         "p8-2-17"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，逐项说清每个选项的依据。",
+       "多选/不定项先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义或法条。"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "psy9",
+   "module": "psy",
+   "no": 9,
+   "title": "第九章 教学心理",
+   "short": "教学心理",
+   "intro": "教学设计与课堂管理。P9共36题。",
+   "sections": [
+    {
+     "id": "p9-1",
+     "no": "第一节",
+     "chapter": "第九章 教学心理",
+     "title": "教学设计",
+     "short": "教学设计",
+     "source": "P9 · 22题",
+     "stats": {
+      "answered": 22,
+      "correct": 12,
+      "wrong": 8,
+      "format": 2,
+      "rate": 60
+     },
+     "diagnosis": {
+      "summary": "22题对12题，作答不清2题，错8题。集中在“克拉斯沃尔情感领域目标分类”、“辛普森动作技能目标分类”、“修订版布卢姆认知目标分类”。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 21,
+        "correct": 11,
+        "wrong": 8,
+        "rate": 57.9
+       },
+       {
+        "name": "多选",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "modules": [
+       {
+        "name": "布卢姆认知领域目标分类——领会",
+        "total": 3,
+        "correct": 2,
+        "wrong": 1,
+        "rate": 66.7
+       },
+       {
+        "name": "辛普森动作技能目标分类",
+        "total": 3,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 33.3
+       },
+       {
+        "name": "克拉斯沃尔情感领域目标分类",
+        "total": 2,
+        "correct": 0,
+        "wrong": 2,
+        "rate": 0
+       },
+       {
+        "name": "布卢姆认知领域目标分类",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "修订版布卢姆认知目标分类",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "布卢姆认知领域目标分类——知识",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "布卢姆认知领域目标分类——应用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "布卢姆认知领域目标分类——分析",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "布卢姆认知领域目标分类——评价",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "布卢姆认知领域目标分类——综合",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "布卢姆认知领域教学目标分类",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "情感领域目标分类与社会主义核心价值观教育",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "课堂导入方式",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "课堂导入方式——温故导入",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "课堂导入方式——问题导入法",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "课堂导入方式——悬念导入",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "课堂导入方式辨析",
+        "total": 1,
+        "correct": 0,
+        "wrong": 0,
+        "rate": 0
+       }
+      ],
+      "clusters": [
+       {
+        "title": "克拉斯沃尔情感领域目标分类",
+        "qids": [
+         "p9-1-12",
+         "p9-1-13"
+        ],
+        "note": ""
+       },
+       {
+        "title": "辛普森动作技能目标分类",
+        "qids": [
+         "p9-1-15",
+         "p9-1-16"
+        ],
+        "note": ""
+       },
+       {
+        "title": "修订版布卢姆认知目标分类",
+        "qids": [
+         "p9-1-02"
+        ],
+        "note": ""
+       },
+       {
+        "title": "布卢姆认知领域目标分类——领会",
+        "qids": [
+         "p9-1-06"
+        ],
+        "note": ""
+       },
+       {
+        "title": "布卢姆认知领域教学目标分类",
+        "qids": [
+         "p9-1-11"
+        ],
+        "note": ""
+       },
+       {
+        "title": "课堂导入方式——问题导入法",
+        "qids": [
+         "p9-1-20"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，逐项说清每个选项的依据。",
+       "多选/不定项先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义或法条。"
+      ]
+     }
+    },
+    {
+     "id": "p9-2",
+     "no": "第二节",
+     "chapter": "第九章 教学心理",
+     "title": "课堂管理",
+     "short": "课堂管理",
+     "source": "P9 · 14题",
+     "stats": {
+      "answered": 14,
+      "correct": 12,
+      "wrong": 2,
+      "format": 0,
+      "rate": 85.7
+     },
+     "diagnosis": {
+      "summary": "14题对12题，错2题。集中在“课堂问题行为的原因——学生认知特点”、“课堂秩序管理的内容”。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 10,
+        "correct": 9,
+        "wrong": 1,
+        "rate": 90
+       },
+       {
+        "name": "多选",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "判断",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "modules": [
+       {
+        "name": "课堂管理的功能——促进功能",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "课堂管理的功能——发展功能",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "课堂管理的要素",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "课堂问题行为矫正策略",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "班级管理策略——团体动力策略",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "课堂问题行为的原因——学生认知特点",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "座位编排方式——秧田式",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "秧田式座位安排的优点",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "座位编排方式的适用人数",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "课堂秩序管理的内容",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "课堂纪律问题处理原则——最少干扰原则",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "课堂问题行为的处理——非言语线索",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "课堂管理",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "课堂作业反馈与课堂管理",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "课堂问题行为的原因——学生认知特点",
+        "qids": [
+         "p9-2-06"
+        ],
+        "note": ""
+       },
+       {
+        "title": "课堂秩序管理的内容",
+        "qids": [
+         "p9-2-10"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，逐项说清每个选项的依据。",
+       "多选/不定项先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义或法条。"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "edu7",
+   "module": "edu",
+   "no": 7,
+   "title": "第七章 教学",
+   "short": "教学",
+   "intro": "教学概述、教学过程、原则与方法、环节、组织形式、策略与评价。E7共279题。",
+   "sections": [
+    {
+     "id": "7-1",
+     "no": "第一节",
+     "chapter": "第七章 教学",
+     "title": "教学概述",
+     "short": "教学概述",
+     "source": "E7 · 13题",
+     "stats": {
+      "answered": 13,
+      "correct": 12,
+      "wrong": 1,
+      "format": 0,
+      "rate": 92.3
+     },
+     "diagnosis": {
+      "summary": "13题对12题，错1题。集中在“教学的任务”。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 7,
+        "correct": 7,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "多选",
+        "total": 3,
+        "correct": 3,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "判断",
+        "total": 3,
+        "correct": 2,
+        "wrong": 1,
+        "rate": 66.7
+       }
+      ],
+      "modules": [
+       {
+        "name": "教学的地位",
+        "total": 3,
+        "correct": 3,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "课程与教学的关系",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "形式教育论",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学的地位与作用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学的内涵",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学的概念",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "形式教育论与实质教育论",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "实质教育论",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学的任务",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       }
+      ],
+      "clusters": [
+       {
+        "title": "教学的任务",
+        "qids": [
+         "7-1-12"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，逐项说清每个选项的依据。",
+       "多选/不定项先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义或法条。"
+      ]
+     }
+    },
+    {
+     "id": "7-2",
+     "no": "第二节",
+     "chapter": "第七章 教学",
+     "title": "教学过程",
+     "short": "教学过程",
+     "source": "E7 · 39题",
+     "stats": {
+      "answered": 39,
+      "correct": 34,
+      "wrong": 2,
+      "format": 3,
+      "rate": 94.4
+     },
+     "diagnosis": {
+      "summary": "39题对34题，作答不清3题，错2题。集中在“教学过程的基本规律——间接经验与直接经验相统一”、“教学过程的基本规律——掌握知识与发展智力相统一”、“掌握知识与发展智力相统一——剪刀差”。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 25,
+        "correct": 23,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "多选",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "判断",
+        "total": 13,
+        "correct": 10,
+        "wrong": 2,
+        "rate": 83.3
+       }
+      ],
+      "modules": [
+       {
+        "name": "教学过程——智力因素与非智力因素的关系",
+        "total": 4,
+        "correct": 3,
+        "wrong": 0,
+        "rate": 75
+       },
+       {
+        "name": "教学过程的基本规律——间接经验与直接经验相统一",
+        "total": 3,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 66.7
+       },
+       {
+        "name": "教学过程的特点——简捷性",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学过程以间接经验为主",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "间接经验与直接经验相统一",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学过程的基本规律——教师主导与学生主体相统一",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教师主导与学生主体相统一",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学过程的基本阶段",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学过程的特点",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学过程的特点——教育性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学过程的特点——交往性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学过程的基本规律——掌握知识与发展智力相统一",
+        "total": 1,
+        "correct": 0,
+        "wrong": 0,
+        "rate": 0
+       },
+       {
+        "name": "教学过程的基本规律——掌握知识与提高能力相统一",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "掌握知识与发展智力相统一——二者非同步",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "掌握知识与发展智力相统一——剪刀差",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "掌握知识与发展能力的关系",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教师主导作用与学生主动性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教师主导作用发挥的衡量标准",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "教师的主导作用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学过程的基本规律——知、情、意统一（教育性教学）",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学过程的基本规律——传授知识与思想品德教育相统一",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学过程的基本规律——传授知识与思想教育相统一",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学模式——传递—接受教学模式",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学模式——凯洛夫教学过程阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学过程阶段与感性认识",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学过程中知识检查的方式",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "巩固知识环节",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "接受式学习的一般步骤",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "教学过程的基本规律——间接经验与直接经验相统一",
+        "qids": [
+         "7-2-12"
+        ],
+        "note": ""
+       },
+       {
+        "title": "教学过程的基本规律——掌握知识与发展智力相统一",
+        "qids": [
+         "7-2-13"
+        ],
+        "note": ""
+       },
+       {
+        "title": "掌握知识与发展智力相统一——剪刀差",
+        "qids": [
+         "7-2-16"
+        ],
+        "note": ""
+       },
+       {
+        "title": "教师主导作用发挥的衡量标准",
+        "qids": [
+         "7-2-22"
+        ],
+        "note": ""
+       },
+       {
+        "title": "教学过程——智力因素与非智力因素的关系",
+        "qids": [
+         "7-2-29"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，逐项说清每个选项的依据。",
+       "多选/不定项先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义或法条。"
+      ]
+     }
+    },
+    {
+     "id": "7-3",
+     "no": "第三节",
+     "chapter": "第七章 教学",
+     "title": "教学原则与教学方法",
+     "short": "教学原则与方法",
+     "source": "E7 · 107题",
+     "stats": {
+      "answered": 107,
+      "correct": 86,
+      "wrong": 20,
+      "format": 1,
+      "rate": 81.1
+     },
+     "diagnosis": {
+      "summary": "107题对86题，作答不清1题，错20题。集中在“理论联系实际原则”、“理论联系实际原则的依据”、“循序渐进原则”。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 79,
+        "correct": 67,
+        "wrong": 11,
+        "rate": 85.9
+       },
+       {
+        "name": "多选",
+        "total": 10,
+        "correct": 5,
+        "wrong": 5,
+        "rate": 50
+       },
+       {
+        "name": "判断",
+        "total": 18,
+        "correct": 14,
+        "wrong": 4,
+        "rate": 77.8
+       }
+      ],
+      "modules": [
+       {
+        "name": "理论联系实际原则",
+        "total": 6,
+        "correct": 5,
+        "wrong": 1,
+        "rate": 83.3
+       },
+       {
+        "name": "教学原则——循序渐进原则",
+        "total": 5,
+        "correct": 5,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "读书指导法",
+        "total": 4,
+        "correct": 3,
+        "wrong": 1,
+        "rate": 75
+       },
+       {
+        "name": "巩固性原则",
+        "total": 3,
+        "correct": 3,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学原则——因材施教原则",
+        "total": 3,
+        "correct": 3,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "暗示教学法",
+        "total": 3,
+        "correct": 3,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "讲解",
+        "total": 3,
+        "correct": 3,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学原则——理论联系实际原则",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "量力性原则",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "掌握学习教学模式",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "参观法",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "实习作业法的判定",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学方法——实习作业法",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "情境教学法",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "课程思政与学科德育",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "课程思政与思政课程的区别",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "科学性与思想性相统一原则",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "科学性与思想性相结合原则",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学的教育性规律",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "课程思政与教学原则",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "直观教学的地位",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "直观教学的类型与启发式教学",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学原则——直观性原则",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "直观教学的类型",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学原则——直观性原则（语言直观）",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "直观教学的类型（模象直观）",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "直观教学手段的分类",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "言语直观",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "模象直观的优点与局限",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "直观性原则的贯彻要求",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "理论联系实际原则的依据",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "间接经验与直接经验相统一规律",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学原则——系统性原则（循序渐进）",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学原则——循序渐进原则的贯彻要求",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学原则——巩固性原则",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "循序渐进原则",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "发展性原则（量力性与难度统一）",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "量力性原则的贯彻要求",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "因材施教原则的内涵",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "因材施教原则的目的",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学原则——理论联系实际、直观性与抽象性结合",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "程序教学——基本特点",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "程序教学——理论基础",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "范例教学基本原则",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "范例教学法",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "暗示教学法原则",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "发现学习",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "讲授法的方式",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "讲演",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "讲授法",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "讲述与讲解的区别",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "讲授法的运用要求",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "讲授法的具体方式",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "课堂问答的基本环节与理答",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "课堂问答的基本环节",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "课堂提问的有效性特征",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "教学方法辨析",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "读书指导法的适用情境",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "读书指导法与谈话法",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "现场教学法",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "演示法",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学方法（演示法、参观法）与教学原则（直观性、理论联系实际）、教学过程规律、课程资源开发",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "演示法的概念",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "实验法与演示法的区别",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "演示法与实验法的结合",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "实验法的判定",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "演示法的判定",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学方法——练习法",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学方法——实践活动法",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学方法——演示法与练习法",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "教学方法——实验法",
+        "total": 1,
+        "correct": 0,
+        "wrong": 0,
+        "rate": 0
+       },
+       {
+        "name": "教学原则与教学方法——循序渐进、启发性、讲授法",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "教学方法辨析——演示法、讲述、讨论法、实践活动法",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学过程中教与学的辩证统一关系",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "常用教学方法辨析",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "情境教学法与讲授法",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "体验式教学",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "一般教学方法与特殊教学方法",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学方法按活动主体分类",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "讲授-接受式教学的优点",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "理论联系实际原则",
+        "qids": [
+         "7-3-07"
+        ],
+        "note": ""
+       },
+       {
+        "title": "理论联系实际原则的依据",
+        "qids": [
+         "7-3-25"
+        ],
+        "note": ""
+       },
+       {
+        "title": "循序渐进原则",
+        "qids": [
+         "7-3-37"
+        ],
+        "note": ""
+       },
+       {
+        "title": "教学原则——理论联系实际、直观性与抽象性结合",
+        "qids": [
+         "7-3-48"
+        ],
+        "note": ""
+       },
+       {
+        "title": "程序教学——基本特点",
+        "qids": [
+         "7-3-49"
+        ],
+        "note": ""
+       },
+       {
+        "title": "程序教学——理论基础",
+        "qids": [
+         "7-3-50"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，逐项说清每个选项的依据。",
+       "多选/不定项先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义或法条。"
+      ]
+     }
+    },
+    {
+     "id": "7-4",
+     "no": "第四节",
+     "chapter": "第七章 教学",
+     "title": "教学工作的基本环节",
+     "short": "教学工作环节",
+     "source": "E7 · 25题",
+     "stats": {
+      "answered": 25,
+      "correct": 18,
+      "wrong": 6,
+      "format": 1,
+      "rate": 75
+     },
+     "diagnosis": {
+      "summary": "25题对18题，作答不清1题，错6题。集中在“教学过程设计与教案的关系”、“组织教学贯穿全课”、“上好课的基本要求”。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 19,
+        "correct": 15,
+        "wrong": 4,
+        "rate": 78.9
+       },
+       {
+        "name": "多选",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "判断",
+        "total": 5,
+        "correct": 3,
+        "wrong": 1,
+        "rate": 75
+       }
+      ],
+      "modules": [
+       {
+        "name": "测验效度",
+        "total": 3,
+        "correct": 3,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学工作的中心环节",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "信度与效度的关系",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "备课的三项工作",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教案的构成",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "课时计划的核心环节",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "编写教案的首要问题",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学过程设计与教案的关系",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "组织教学贯穿全课",
+        "total": 1,
+        "correct": 0,
+        "wrong": 0,
+        "rate": 0
+       },
+       {
+        "name": "教学工作的基本环节",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "组织教学",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "上好课的基本要求",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "学校中心工作",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学过程的基本阶段",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学水平与教学时间分配",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "教学水平分类",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "教学水平",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "信度与效度概念",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "测验区分度",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "测验的效度与题型功能",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "难度与区分度的关系",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       }
+      ],
+      "clusters": [
+       {
+        "title": "教学过程设计与教案的关系",
+        "qids": [
+         "7-4-05"
+        ],
+        "note": ""
+       },
+       {
+        "title": "组织教学贯穿全课",
+        "qids": [
+         "7-4-06"
+        ],
+        "note": ""
+       },
+       {
+        "title": "上好课的基本要求",
+        "qids": [
+         "7-4-10"
+        ],
+        "note": ""
+       },
+       {
+        "title": "教学水平与教学时间分配",
+        "qids": [
+         "7-4-14"
+        ],
+        "note": ""
+       },
+       {
+        "title": "教学水平分类",
+        "qids": [
+         "7-4-15"
+        ],
+        "note": ""
+       },
+       {
+        "title": "信度与效度的关系",
+        "qids": [
+         "7-4-23"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，逐项说清每个选项的依据。",
+       "多选/不定项先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义或法条。"
+      ]
+     }
+    },
+    {
+     "id": "7-5",
+     "no": "第五节",
+     "chapter": "第七章 教学",
+     "title": "教学组织形式",
+     "short": "教学组织形式",
+     "source": "E7 · 61题",
+     "stats": {
+      "answered": 61,
+      "correct": 47,
+      "wrong": 13,
+      "format": 1,
+      "rate": 78.3
+     },
+     "diagnosis": {
+      "summary": "61题对47题，作答不清1题，错13题。集中在“个别教学制的历史实例”、“现场教学的特点与局限”、“复式教学的特点与要求”。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 44,
+        "correct": 36,
+        "wrong": 7,
+        "rate": 83.7
+       },
+       {
+        "name": "多选",
+        "total": 8,
+        "correct": 4,
+        "wrong": 4,
+        "rate": 50
+       },
+       {
+        "name": "判断",
+        "total": 9,
+        "correct": 7,
+        "wrong": 2,
+        "rate": 77.8
+       }
+      ],
+      "modules": [
+       {
+        "name": "道尔顿制",
+        "total": 4,
+        "correct": 3,
+        "wrong": 1,
+        "rate": 75
+       },
+       {
+        "name": "翻转课堂",
+        "total": 3,
+        "correct": 3,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "设计教学法的优点",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "协同教学",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "个别教学制的优点",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "个别教学制的历史实例",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "个别教学制的含义",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "孔子教学组织形式",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学组织形式的分类",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "个别辅导的要求",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "现场教学与课堂教学的关系",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "现场教学的特点与局限",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "复式教学的特点与要求",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "复式教学的含义与特点",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "复式教学的定义",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "复式教学的特点",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "复式教学的主要特点",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学组织形式的历史与班级授课制",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "教学组织形式·班级规模",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学组织形式·小班教学",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "教学组织形式·班级授课制优缺点",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学组织形式·班级授课制特征",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学组织形式·现场教学",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学组织形式·现场教学作用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学组织形式·班级授课制优点",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "教学组织形式·分组教学类型",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "分组教学——外部分组",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "分组教学——内部分组",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学组织形式与个体差异",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "走班制教学",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "走班制的意义",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "班级教学与走班制",
+        "total": 1,
+        "correct": 0,
+        "wrong": 0,
+        "rate": 0
+       },
+       {
+        "name": "走班制",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "设计教学法",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "设计教学法及其创立者",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "设计教学法中教师的角色",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "设计教学法的基本主张",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "道尔顿制与设计教学法的区别",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "特朗普制",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "协同教学与特朗普制辨析",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "导生制",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "贝尔—兰卡斯特制（导生制）",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学组织形式——贝尔—兰卡斯特制",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学组织形式——文纳特卡制",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学组织形式——二部制",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学组织形式——个别教学特征",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "翻转课堂——教师作用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "翻转课堂——概念",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "翻转课堂——课前学习内容",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "教学组织形式——道尔顿制与翻转课堂",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "翻转课堂的特点",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "信息技术与教育结合的教学模式",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "慕课的特点",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "慕课",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "个别教学制的历史实例",
+        "qids": [
+         "7-5-02"
+        ],
+        "note": ""
+       },
+       {
+        "title": "现场教学的特点与局限",
+        "qids": [
+         "7-5-08"
+        ],
+        "note": ""
+       },
+       {
+        "title": "复式教学的特点与要求",
+        "qids": [
+         "7-5-09"
+        ],
+        "note": ""
+       },
+       {
+        "title": "教学组织形式的历史与班级授课制",
+        "qids": [
+         "7-5-14"
+        ],
+        "note": ""
+       },
+       {
+        "title": "教学组织形式·小班教学",
+        "qids": [
+         "7-5-16"
+        ],
+        "note": ""
+       },
+       {
+        "title": "教学组织形式·班级授课制优点",
+        "qids": [
+         "7-5-21"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，逐项说清每个选项的依据。",
+       "多选/不定项先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义或法条。"
+      ]
+     }
+    },
+    {
+     "id": "7-6",
+     "no": "第六节",
+     "chapter": "第七章 教学",
+     "title": "课堂教学策略",
+     "short": "课堂教学策略",
+     "source": "E7 · 7题",
+     "stats": {
+      "answered": 7,
+      "correct": 5,
+      "wrong": 2,
+      "format": 0,
+      "rate": 71.4
+     },
+     "diagnosis": {
+      "summary": "7题对5题，错2题。集中在“课堂教学策略的类型”、“教学策略与教学方法”。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 4,
+        "correct": 3,
+        "wrong": 1,
+        "rate": 75
+       },
+       {
+        "name": "判断",
+        "total": 3,
+        "correct": 2,
+        "wrong": 1,
+        "rate": 66.7
+       }
+      ],
+      "modules": [
+       {
+        "name": "教学策略的特征",
+        "total": 4,
+        "correct": 4,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "制定和选择教学策略的依据",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "课堂教学策略的类型",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "教学策略与教学方法",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       }
+      ],
+      "clusters": [
+       {
+        "title": "课堂教学策略的类型",
+        "qids": [
+         "7-6-06"
+        ],
+        "note": ""
+       },
+       {
+        "title": "教学策略与教学方法",
+        "qids": [
+         "7-6-07"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，逐项说清每个选项的依据。",
+       "多选/不定项先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义或法条。"
+      ]
+     }
+    },
+    {
+     "id": "7-7",
+     "no": "第七节",
+     "chapter": "第七章 教学",
+     "title": "课堂教学评价",
+     "short": "课堂教学评价",
+     "source": "E7 · 27题",
+     "stats": {
+      "answered": 27,
+      "correct": 26,
+      "wrong": 1,
+      "format": 0,
+      "rate": 96.3
+     },
+     "diagnosis": {
+      "summary": "27题对26题，错1题。集中在“教学评价的类型”。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 19,
+        "correct": 18,
+        "wrong": 1,
+        "rate": 94.7
+       },
+       {
+        "name": "多选",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "判断",
+        "total": 6,
+        "correct": 6,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "modules": [
+       {
+        "name": "教学评价的类型",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "教学评价的分类——诊断性评价",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学评价的类型——诊断性评价",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "形成性评价与总结性评价的区分",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学评价的分类——总结性评价",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "形成性评价的功能",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "诊断性评价与形成性评价的区分",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "形成性评价的典型形式",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "诊断性评价的含义与功能",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学评价的类型——形成性评价",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学评价的类型——总结性评价",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "形成性评价的特点",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "终结性评价的目的",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "常模参照性测验",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "相对性评价（常模参照性评价）",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学评价的类型——绝对性评价",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "标准参照评价与常模参照评价的区分",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "个体内差异评价",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "标准参照测验",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "量化评价与质性评价的方法",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "定性评价",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "质性评价——成长记录袋",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "质性评价",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教学评价的分类",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "教学评价的类型",
+        "qids": [
+         "7-7-01"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，逐项说清每个选项的依据。",
+       "多选/不定项先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义或法条。"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "edu8",
+   "module": "edu",
+   "no": 8,
+   "title": "第八章 德育",
+   "short": "德育",
+   "intro": "德育概述、原则、方法与途径、德育模式。E8共148题。",
+   "sections": [
+    {
+     "id": "8-1",
+     "no": "第一节",
+     "chapter": "第八章 德育",
+     "title": "德育概述",
+     "short": "德育概述",
+     "source": "E8 · 38题",
+     "stats": {
+      "answered": 38,
+      "correct": 24,
+      "wrong": 14,
+      "format": 0,
+      "rate": 63.2
+     },
+     "diagnosis": {
+      "summary": "38题对24题，错14题。集中在“德育的个体性功能”、“德育概述——知情意行统一规律”、“德育的社会功能”。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 28,
+        "correct": 19,
+        "wrong": 9,
+        "rate": 67.9
+       },
+       {
+        "name": "多选",
+        "total": 5,
+        "correct": 2,
+        "wrong": 3,
+        "rate": 40
+       },
+       {
+        "name": "判断",
+        "total": 5,
+        "correct": 3,
+        "wrong": 2,
+        "rate": 60
+       }
+      ],
+      "modules": [
+       {
+        "name": "德育内容的分类",
+        "total": 3,
+        "correct": 3,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育概述——知情意行统一规律",
+        "total": 3,
+        "correct": 1,
+        "wrong": 2,
+        "rate": 33.3
+       },
+       {
+        "name": "德育的个体性功能",
+        "total": 2,
+        "correct": 0,
+        "wrong": 2,
+        "rate": 0
+       },
+       {
+        "name": "德育的社会功能",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "德育的社会性功能",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育的范畴",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "道德意志的培养",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "道德情感",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "德育的性质与功能",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育的功能",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "德育内容的依据",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "德育与心理健康教育的关系",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育的构成（道德教育）",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "德育的概念",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "德育过程与品德形成过程的关系",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "德育过程的概念",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育过程与品德形成过程的区别",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育过程的要素关系",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育过程的基本矛盾",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育过程主要矛盾的表现",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "品德的心理结构",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "德育目的构成三因素论",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "道德认识",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "道德意志的锻炼",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育概述——知情意行",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育概述——道德认识",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育概述——德育过程规律",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "德育概述——知情意行统一体",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       }
+      ],
+      "clusters": [
+       {
+        "title": "德育的个体性功能",
+        "qids": [
+         "8-1-01",
+         "8-1-07"
+        ],
+        "note": ""
+       },
+       {
+        "title": "德育概述——知情意行统一规律",
+        "qids": [
+         "8-1-35",
+         "8-1-36"
+        ],
+        "note": ""
+       },
+       {
+        "title": "德育的社会功能",
+        "qids": [
+         "8-1-02"
+        ],
+        "note": ""
+       },
+       {
+        "title": "德育的功能",
+        "qids": [
+         "8-1-08"
+        ],
+        "note": ""
+       },
+       {
+        "title": "德育内容的依据",
+        "qids": [
+         "8-1-12"
+        ],
+        "note": ""
+       },
+       {
+        "title": "德育的构成（道德教育）",
+        "qids": [
+         "8-1-16"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，逐项说清每个选项的依据。",
+       "多选/不定项先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义或法条。"
+      ]
+     }
+    },
+    {
+     "id": "8-2",
+     "no": "第二节",
+     "chapter": "第八章 德育",
+     "title": "德育原则",
+     "short": "德育原则",
+     "source": "E8 · 41题",
+     "stats": {
+      "answered": 41,
+      "correct": 32,
+      "wrong": 7,
+      "format": 2,
+      "rate": 82.1
+     },
+     "diagnosis": {
+      "summary": "41题对32题，作答不清2题，错7题。集中在“德育原则——疏导原则”、“德育原则——严格要求与尊重信任相结合”、“德育原则——尊重学生与严格要求相结合”。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 33,
+        "correct": 26,
+        "wrong": 5,
+        "rate": 83.9
+       },
+       {
+        "name": "多选",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "判断",
+        "total": 7,
+        "correct": 6,
+        "wrong": 1,
+        "rate": 85.7
+       }
+      ],
+      "modules": [
+       {
+        "name": "德育原则——疏导原则",
+        "total": 5,
+        "correct": 4,
+        "wrong": 1,
+        "rate": 80
+       },
+       {
+        "name": "德育原则——导向性原则",
+        "total": 5,
+        "correct": 4,
+        "wrong": 0,
+        "rate": 80
+       },
+       {
+        "name": "德育原则——发扬积极因素与克服消极因素相结合",
+        "total": 3,
+        "correct": 2,
+        "wrong": 1,
+        "rate": 66.7
+       },
+       {
+        "name": "德育原则——知行统一",
+        "total": 3,
+        "correct": 3,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育原则——正面教育与纪律约束相结合",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育原则——长善救失（发扬积极因素克服消极因素）",
+        "total": 2,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 50
+       },
+       {
+        "name": "德育原则——教育影响的一致性和连贯性原则",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育的途径——课程思政",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育原则——严格要求与尊重学生相结合原则",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育原则——严格要求与尊重信任相结合",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "德育原则——严格要求学生与尊重学生相结合",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育原则——尊重学生与严格要求相结合",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "德育原则——尊重信任与严格要求学生相结合",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育原则——长善救失原则",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育原则——因材施教原则",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育原则——长善救失、因材施教",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "德育原则——导向性原则、知行统一原则",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "德育原则——理论与生活相结合",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育过程——内化于心外化于行",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "德育原则——理论和实践相结合",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育原则——教育影响的一致性和连贯性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育的途径——全员德育",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育的途径——德育渗透",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育的途径——学科教学中的德育渗透",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育的途径——德育渗透性原则",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "德育原则——疏导原则",
+        "qids": [
+         "8-2-01"
+        ],
+        "note": ""
+       },
+       {
+        "title": "德育原则——严格要求与尊重信任相结合",
+        "qids": [
+         "8-2-07"
+        ],
+        "note": ""
+       },
+       {
+        "title": "德育原则——尊重学生与严格要求相结合",
+        "qids": [
+         "8-2-09"
+        ],
+        "note": ""
+       },
+       {
+        "title": "德育原则——发扬积极因素与克服消极因素相结合",
+        "qids": [
+         "8-2-14"
+        ],
+        "note": ""
+       },
+       {
+        "title": "德育原则——长善救失（发扬积极因素克服消极因素）",
+        "qids": [
+         "8-2-15"
+        ],
+        "note": ""
+       },
+       {
+        "title": "德育原则——长善救失、因材施教",
+        "qids": [
+         "8-2-20"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，逐项说清每个选项的依据。",
+       "多选/不定项先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义或法条。"
+      ]
+     }
+    },
+    {
+     "id": "8-3",
+     "no": "第三节",
+     "chapter": "第八章 德育",
+     "title": "德育方法与途径",
+     "short": "德育方法与途径",
+     "source": "E8 · 61题",
+     "stats": {
+      "answered": 61,
+      "correct": 43,
+      "wrong": 15,
+      "format": 3,
+      "rate": 74.1
+     },
+     "diagnosis": {
+      "summary": "61题对43题，作答不清3题，错15题。集中在“德育方法——榜样示范法”、“德育方法——陶冶教育法”、“德育方法——自我修养法”。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 55,
+        "correct": 40,
+        "wrong": 12,
+        "rate": 76.9
+       },
+       {
+        "name": "多选",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "判断",
+        "total": 4,
+        "correct": 2,
+        "wrong": 2,
+        "rate": 50
+       }
+      ],
+      "modules": [
+       {
+        "name": "德育方法——榜样示范法",
+        "total": 12,
+        "correct": 8,
+        "wrong": 2,
+        "rate": 66.7
+       },
+       {
+        "name": "德育方法——情感陶冶法",
+        "total": 6,
+        "correct": 5,
+        "wrong": 1,
+        "rate": 83.3
+       },
+       {
+        "name": "德育方法——品德评价法",
+        "total": 5,
+        "correct": 5,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育方法——陶冶教育法",
+        "total": 3,
+        "correct": 1,
+        "wrong": 2,
+        "rate": 33.3
+       },
+       {
+        "name": "德育方法——说服教育法",
+        "total": 3,
+        "correct": 2,
+        "wrong": 1,
+        "rate": 66.7
+       },
+       {
+        "name": "德育方法——实际锻炼法",
+        "total": 3,
+        "correct": 2,
+        "wrong": 1,
+        "rate": 66.7
+       },
+       {
+        "name": "德育方法——自我修养法",
+        "total": 3,
+        "correct": 1,
+        "wrong": 2,
+        "rate": 33.3
+       },
+       {
+        "name": "德育方法——情感陶冶法（艺术陶冶）",
+        "total": 2,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 50
+       },
+       {
+        "name": "德育途径",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "德育方法——陶冶法",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "德育方法——榜样示范法与皮格马利翁效应",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "德育方法——情境陶冶法",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "德育方法——环境熏陶法（陶冶教育法）",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育方法——人格感化（陶冶教育法）",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育方法——艺术陶冶",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育方法——陶冶法（环境陶冶）",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育方法——环境陶冶法",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育方法综合运用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育方法——情感陶冶法（环境陶冶）",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育方法——说理教育法",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育方法——实际锻炼法（锻炼）",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育方法辨析——榜样示范法与参观法",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育方法——自我教育法",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育方法——情感陶冶法与自我修养法辨析",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育方法——品德修养法",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "德育方法——自我修养法与榜样示范法",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "德育途径——基本途径",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育途径——直接与间接道德教育",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育途径分类",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育途径与方法、德育原则",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育方法",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "德育方法——榜样示范法",
+        "qids": [
+         "8-3-04",
+         "8-3-06",
+         "8-3-33",
+         "8-3-40"
+        ],
+        "note": ""
+       },
+       {
+        "title": "德育方法——陶冶教育法",
+        "qids": [
+         "8-3-02",
+         "8-3-43"
+        ],
+        "note": ""
+       },
+       {
+        "title": "德育方法——自我修养法",
+        "qids": [
+         "8-3-46",
+         "8-3-49"
+        ],
+        "note": ""
+       },
+       {
+        "title": "德育方法——陶冶法",
+        "qids": [
+         "8-3-01"
+        ],
+        "note": ""
+       },
+       {
+        "title": "德育方法——说服教育法",
+        "qids": [
+         "8-3-05"
+        ],
+        "note": ""
+       },
+       {
+        "title": "德育方法——榜样示范法与皮格马利翁效应",
+        "qids": [
+         "8-3-09"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，逐项说清每个选项的依据。",
+       "多选/不定项先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义或法条。"
+      ]
+     }
+    },
+    {
+     "id": "8-4",
+     "no": "第四节",
+     "chapter": "第八章 德育",
+     "title": "德育模式",
+     "short": "德育模式",
+     "source": "E8 · 8题",
+     "stats": {
+      "answered": 8,
+      "correct": 5,
+      "wrong": 3,
+      "format": 0,
+      "rate": 62.5
+     },
+     "diagnosis": {
+      "summary": "8题对5题，错3题。集中在“德育模式（社会学习理论）”、“德育模式·认知模式”、“德育模式·体谅模式特征”。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 4,
+        "correct": 4,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "多选",
+        "total": 2,
+        "correct": 0,
+        "wrong": 2,
+        "rate": 0
+       },
+       {
+        "name": "判断",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       }
+      ],
+      "modules": [
+       {
+        "name": "德育模式",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育模式·体谅模式",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育模式（社会学习理论）",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "德育模式·认知模式",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "德育模式·体谅模式特征",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "德育模式·价值澄清模式",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "德育模式（社会学习理论）",
+        "qids": [
+         "8-4-03"
+        ],
+        "note": ""
+       },
+       {
+        "title": "德育模式·认知模式",
+        "qids": [
+         "8-4-05"
+        ],
+        "note": ""
+       },
+       {
+        "title": "德育模式·体谅模式特征",
+        "qids": [
+         "8-4-06"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，逐项说清每个选项的依据。",
+       "多选/不定项先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义或法条。"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "edu9",
+   "module": "edu",
+   "no": 9,
+   "title": "第九章 班级管理与班主任工作",
+   "short": "班级管理",
+   "intro": "班级管理与班主任工作。E9共83题。",
+   "sections": [
+    {
+     "id": "9-1",
+     "no": "第一节",
+     "chapter": "第九章 班级管理与班主任工作",
+     "title": "班级管理",
+     "short": "班级管理",
+     "source": "E9 · 45题",
+     "stats": {
+      "answered": 45,
+      "correct": 25,
+      "wrong": 17,
+      "format": 3,
+      "rate": 59.5
+     },
+     "diagnosis": {
+      "summary": "45题对25题，作答不清3题，错17题。集中在“非正式组织类型”、“班级组织的功能”、“班集体发展阶段”。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 38,
+        "correct": 21,
+        "wrong": 15,
+        "rate": 58.3
+       },
+       {
+        "name": "多选",
+        "total": 2,
+        "correct": 0,
+        "wrong": 2,
+        "rate": 0
+       },
+       {
+        "name": "判断",
+        "total": 5,
+        "correct": 4,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "modules": [
+       {
+        "name": "非正式组织类型",
+        "total": 5,
+        "correct": 2,
+        "wrong": 2,
+        "rate": 40
+       },
+       {
+        "name": "班级组织的功能",
+        "total": 5,
+        "correct": 2,
+        "wrong": 3,
+        "rate": 40
+       },
+       {
+        "name": "课堂纪律的类型",
+        "total": 4,
+        "correct": 4,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "班级目标管理",
+        "total": 2,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 50
+       },
+       {
+        "name": "班集体发展阶段",
+        "total": 2,
+        "correct": 0,
+        "wrong": 2,
+        "rate": 0
+       },
+       {
+        "name": "班级管理·班级成员构成",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "班级管理·班级性质",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "班级管理·班级地位",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "正式群体与非正式群体的关系",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "学生群体类型",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "正式群体与参照群体",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "非正式群体的特点",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "非正式群体的管理策略",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "班规制定的原则",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "班级管理模式",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "班级民主管理",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "班级管理模式综合",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "班级目标管理原则",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "民主型班级管理",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "班级活动类型",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "班级管理的工作内容",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "班级教学管理的核心",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "班级管理的核心工作",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "班级组织建设与课堂教学的关系",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "课堂气氛的类型",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "对抗的课堂气氛",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "消极课堂气氛的特点",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "班集体建设的基本阶段",
+        "total": 1,
+        "correct": 0,
+        "wrong": 0,
+        "rate": 0
+       },
+       {
+        "name": "健全班集体的要素",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "班集体形成的主要标志",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "班集体建设中的正常秩序",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "班级管理的原则与目标",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "非正式组织类型",
+        "qids": [
+         "9-1-05",
+         "9-1-06",
+         "9-1-07"
+        ],
+        "note": ""
+       },
+       {
+        "title": "班级组织的功能",
+        "qids": [
+         "9-1-14",
+         "9-1-15",
+         "9-1-17"
+        ],
+        "note": ""
+       },
+       {
+        "title": "班集体发展阶段",
+        "qids": [
+         "9-1-44",
+         "9-1-45"
+        ],
+        "note": ""
+       },
+       {
+        "title": "班级管理·班级地位",
+        "qids": [
+         "9-1-03"
+        ],
+        "note": ""
+       },
+       {
+        "title": "正式群体与非正式群体的关系",
+        "qids": [
+         "9-1-04"
+        ],
+        "note": ""
+       },
+       {
+        "title": "非正式群体的特点",
+        "qids": [
+         "9-1-12"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，逐项说清每个选项的依据。",
+       "多选/不定项先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义或法条。"
+      ]
+     }
+    },
+    {
+     "id": "9-2",
+     "no": "第二节",
+     "chapter": "第九章 班级管理与班主任工作",
+     "title": "班主任工作",
+     "short": "班主任工作",
+     "source": "E9 · 38题",
+     "stats": {
+      "answered": 38,
+      "correct": 25,
+      "wrong": 13,
+      "format": 0,
+      "rate": 65.8
+     },
+     "diagnosis": {
+      "summary": "38题对25题，错13题。集中在“家访工作要求”、“班主任了解学生的方法辨析”、“班主任了解和研究学生的常用方法”。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 22,
+        "correct": 17,
+        "wrong": 5,
+        "rate": 77.3
+       },
+       {
+        "name": "多选",
+        "total": 5,
+        "correct": 1,
+        "wrong": 4,
+        "rate": 20
+       },
+       {
+        "name": "判断",
+        "total": 11,
+        "correct": 7,
+        "wrong": 4,
+        "rate": 63.6
+       }
+      ],
+      "modules": [
+       {
+        "name": "家访工作要求",
+        "total": 2,
+        "correct": 0,
+        "wrong": 2,
+        "rate": 0
+       },
+       {
+        "name": "课外活动与课堂教学的关系",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "班主任基本品质",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "班主任角色",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "班级文化分类",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "家访注意事项",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "班主任了解学生的方法——观察法",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "班主任工作的前提——了解和研究学生",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教育研究方法——实验法的适用条件",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "班主任了解学生的方法辨析",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "班主任了解和研究学生的常用方法",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "班主任工作的中心环节——班集体建设",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "班主任核心工作——班集体建设",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "班主任工作重点——品德教育",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "班主任工作的首要任务",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "班主任工作的中心任务",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "课外活动的特点——实践性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "课外活动的特点——自主性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "课外教育的范围",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "课外活动的基本组织形式",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "课外活动的特点",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "课外活动与课堂教学的异同",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "课外校外教育中教师的地位",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "课外活动的基本要求",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "班集体的地位与作用",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "操行评定的目的",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "操行评定的内容与要求",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "德育方法——品德评价法",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "班主任个别教育工作原则",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "班主任个别教育工作",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "后进生的特点",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "个别教育工作与集体教育的关系",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "个别教育工作的对象",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "班级建设策略",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "班级文化建设",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "异性交往教育与班级偶发事件处理",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       }
+      ],
+      "clusters": [
+       {
+        "title": "家访工作要求",
+        "qids": [
+         "9-2-04",
+         "9-2-06"
+        ],
+        "note": ""
+       },
+       {
+        "title": "班主任了解学生的方法辨析",
+        "qids": [
+         "9-2-10"
+        ],
+        "note": ""
+       },
+       {
+        "title": "班主任了解和研究学生的常用方法",
+        "qids": [
+         "9-2-11"
+        ],
+        "note": ""
+       },
+       {
+        "title": "班主任核心工作——班集体建设",
+        "qids": [
+         "9-2-13"
+        ],
+        "note": ""
+       },
+       {
+        "title": "班主任工作重点——品德教育",
+        "qids": [
+         "9-2-14"
+        ],
+        "note": ""
+       },
+       {
+        "title": "班主任工作的首要任务",
+        "qids": [
+         "9-2-15"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，逐项说清每个选项的依据。",
+       "多选/不定项先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义或法条。"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "edu10",
+   "module": "edu",
+   "no": 10,
+   "title": "教师职业道德",
+   "short": "教师职业道德",
+   "intro": "教师职业道德概述、范畴、规范与养成。第二部分共73题。",
+   "sections": [
+    {
+     "id": "10-1",
+     "no": "第一节",
+     "chapter": "教师职业道德",
+     "title": "教师职业道德概述",
+     "short": "师德概述",
+     "source": "PART2 · 10题",
+     "stats": {
+      "answered": 10,
+      "correct": 8,
+      "wrong": 1,
+      "format": 1,
+      "rate": 88.9
+     },
+     "diagnosis": {
+      "summary": "10题对8题，作答不清1题，错1题。集中在“教师职业道德的调节功能”。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 4,
+        "correct": 2,
+        "wrong": 1,
+        "rate": 66.7
+       },
+       {
+        "name": "判断",
+        "total": 6,
+        "correct": 6,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "modules": [
+       {
+        "name": "教师职业道德的功能",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教师职业道德的调节功能",
+        "total": 2,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "教师职业道德的构成与要求",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教师职业道德的内涵",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教师职业道德的社会作用",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教师职业道德与专业发展",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "师德师风建设机制",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教师职业道德的教育功能",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "教师职业道德的调节功能",
+        "qids": [
+         "10-1-07",
+         "10-1-08"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，逐项说清每个选项的依据。",
+       "多选/不定项先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义或法条。"
+      ]
+     }
+    },
+    {
+     "id": "10-2",
+     "no": "第二节",
+     "chapter": "教师职业道德",
+     "title": "教师职业道德范畴",
+     "short": "师德范畴",
+     "source": "PART2 · 13题",
+     "stats": {
+      "answered": 13,
+      "correct": 7,
+      "wrong": 6,
+      "format": 0,
+      "rate": 53.8
+     },
+     "diagnosis": {
+      "summary": "13题对7题，错6题。集中在“教师个体基本道德品质”、“教师良心的特征”、“教师良心的特点”。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 8,
+        "correct": 5,
+        "wrong": 3,
+        "rate": 62.5
+       },
+       {
+        "name": "多选",
+        "total": 3,
+        "correct": 0,
+        "wrong": 3,
+        "rate": 0
+       },
+       {
+        "name": "判断",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "modules": [
+       {
+        "name": "教师个体基本道德品质",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "教师道德范畴的广义与狭义",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教师良心的特征",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "教师良心的内隐性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教师良心的特点",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "教师仁慈",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "教师公正",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教师仁慈与教学公正",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "教育威信形成条件",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教师职业道德范畴",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教师人格修养",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教师威信构成",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "教师伦理范畴",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "教师个体基本道德品质",
+        "qids": [
+         "10-2-11"
+        ],
+        "note": ""
+       },
+       {
+        "title": "教师良心的特征",
+        "qids": [
+         "10-2-13"
+        ],
+        "note": ""
+       },
+       {
+        "title": "教师良心的特点",
+        "qids": [
+         "10-2-15"
+        ],
+        "note": ""
+       },
+       {
+        "title": "教师仁慈",
+        "qids": [
+         "10-2-16"
+        ],
+        "note": ""
+       },
+       {
+        "title": "教师仁慈与教学公正",
+        "qids": [
+         "10-2-18"
+        ],
+        "note": ""
+       },
+       {
+        "title": "教师威信构成",
+        "qids": [
+         "10-2-22"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，逐项说清每个选项的依据。",
+       "多选/不定项先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义或法条。"
+      ]
+     }
+    },
+    {
+     "id": "10-3",
+     "no": "第三节",
+     "chapter": "教师职业道德",
+     "title": "教师职业道德规范",
+     "short": "师德规范",
+     "source": "PART2 · 39题",
+     "stats": {
+      "answered": 39,
+      "correct": 27,
+      "wrong": 10,
+      "format": 2,
+      "rate": 73
+     },
+     "diagnosis": {
+      "summary": "39题对27题，作答不清2题，错10题。集中在“教师职业道德规范——爱岗敬业的内涵”、“教师职业道德规范——核心与灵魂”、“教师职业道德规范——教书育人要求”。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 25,
+        "correct": 18,
+        "wrong": 5,
+        "rate": 78.3
+       },
+       {
+        "name": "多选",
+        "total": 2,
+        "correct": 0,
+        "wrong": 2,
+        "rate": 0
+       },
+       {
+        "name": "判断",
+        "total": 12,
+        "correct": 9,
+        "wrong": 3,
+        "rate": 75
+       }
+      ],
+      "modules": [
+       {
+        "name": "教师职业道德规范——为人师表",
+        "total": 3,
+        "correct": 2,
+        "wrong": 1,
+        "rate": 66.7
+       },
+       {
+        "name": "教师职业道德规范——关爱学生",
+        "total": 3,
+        "correct": 3,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教师职业道德规范——终身学习",
+        "total": 3,
+        "correct": 3,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教师职业道德规范——爱岗敬业",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教师职业道德规范——为人师表（廉洁从教）",
+        "total": 2,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 50
+       },
+       {
+        "name": "爱国守法",
+        "total": 2,
+        "correct": 2,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "新时代中小学教师职业行为十项准则",
+        "total": 2,
+        "correct": 1,
+        "wrong": 1,
+        "rate": 50
+       },
+       {
+        "name": "教育公正与因材施教",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教师职业道德规范——爱岗敬业的意义",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教师职业道德规范——敬业奉献",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教师职业道德规范——爱岗敬业的内涵",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "教师职业道德规范——核心与灵魂",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "教师职业道德规范——教书育人",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教师职业道德规范——教书育人要求",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "教师职业道德修养——仪表修饰",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教师职业道德规范——为人师表内容",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "关爱学生的内涵",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "体罚与教师职业道德",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "关爱学生",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "热爱学生、诲人不倦",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "2008年《中小学教师职业道德规范》新增内容",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "《中小学教师职业道德规范》解读",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "教师职业道德规范——爱国守法",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "教师职业道德规范综合理解",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教师职业道德的特点",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "教师职业道德的核心",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "传播优秀文化",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "潜心教书育人",
+        "total": 1,
+        "correct": 0,
+        "wrong": 0,
+        "rate": 0
+       },
+       {
+        "name": "教师职业行为规范",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "教师职业道德规范——爱岗敬业的内涵",
+        "qids": [
+         "10-3-28"
+        ],
+        "note": ""
+       },
+       {
+        "title": "教师职业道德规范——核心与灵魂",
+        "qids": [
+         "10-3-29"
+        ],
+        "note": ""
+       },
+       {
+        "title": "教师职业道德规范——教书育人要求",
+        "qids": [
+         "10-3-31"
+        ],
+        "note": ""
+       },
+       {
+        "title": "教师职业道德规范——为人师表",
+        "qids": [
+         "10-3-33"
+        ],
+        "note": ""
+       },
+       {
+        "title": "教师职业道德规范——为人师表（廉洁从教）",
+        "qids": [
+         "10-3-35"
+        ],
+        "note": ""
+       },
+       {
+        "title": "2008年《中小学教师职业道德规范》新增内容",
+        "qids": [
+         "10-3-45"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，逐项说清每个选项的依据。",
+       "多选/不定项先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义或法条。"
+      ]
+     }
+    },
+    {
+     "id": "10-4",
+     "no": "第四节",
+     "chapter": "教师职业道德",
+     "title": "教师职业道德养成",
+     "short": "师德养成",
+     "source": "PART2 · 11题",
+     "stats": {
+      "answered": 11,
+      "correct": 9,
+      "wrong": 2,
+      "format": 0,
+      "rate": 81.8
+     },
+     "diagnosis": {
+      "summary": "11题对9题，错2题。集中在“教师职业道德自我养成的作用”、“师德修养的社会要求属性”。",
+      "types": [
+       {
+        "name": "单选",
+        "total": 4,
+        "correct": 3,
+        "wrong": 1,
+        "rate": 75
+       },
+       {
+        "name": "判断",
+        "total": 7,
+        "correct": 6,
+        "wrong": 1,
+        "rate": 85.7
+       }
+      ],
+      "modules": [
+       {
+        "name": "教师职业道德自我修养",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教师职业道德自我养成的作用",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "教师职业道德修养的起点与前提",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "师德修养的途径：社会实践与知行统一",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "师德修养的长期性",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "师德养成的内外因关系",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "师德修养的社会要求属性",
+        "total": 1,
+        "correct": 0,
+        "wrong": 1,
+        "rate": 0
+       },
+       {
+        "name": "师德认识是师德养成的前提",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教师职业道德与职业道德素养的区别",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "师德养成的内外因素",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       },
+       {
+        "name": "教师职业道德养成",
+        "total": 1,
+        "correct": 1,
+        "wrong": 0,
+        "rate": 100
+       }
+      ],
+      "clusters": [
+       {
+        "title": "教师职业道德自我养成的作用",
+        "qids": [
+         "10-4-64"
+        ],
+        "note": ""
+       },
+       {
+        "title": "师德修养的社会要求属性",
+        "qids": [
+         "10-4-69"
+        ],
+        "note": ""
+       }
+      ],
+      "strategy": [
+       "先看错题解析，逐项说清每个选项的依据。",
+       "多选/不定项先定必选项，再处理疑似项。",
+       "判断题圈限定词，回到教材定义或法条。"
       ]
      }
     }
@@ -15303,6 +23721,3721 @@ window.JYX_DATA = {
     "p5-4-42"
    ],
    "sectionTitle": "态度与品德"
+  },
+  {
+   "id": "t-z24-judge",
+   "sec": "z24-judge",
+   "title": "2024判断错题：学习律、德育方法与心理健康",
+   "subtitle": "三道判断都错在“把相似概念当同一个”",
+   "tags": [
+    "真题",
+    "概念辨析"
+   ],
+   "oneLine": "桑代克三律要分清；群体约定重“行为”；心理健康不是“没有消极情绪”。",
+   "core": [
+    {
+     "h": "桑代克三律",
+     "p": "准备律看学习前的定势/准备；练习律看重复练习；效果律看满意或烦恼的结果。新课前复习旧知主要是巩固旧知，不能直接等同于准备律。"
+    },
+    {
+     "h": "群体约定",
+     "p": "班主任组织学生共同讨论制定公约，能增强规范认同，把外部规则转化为行为约束，有助于培养道德行为。"
+    },
+    {
+     "h": "心理健康",
+     "p": "心理健康者与人相处时积极态度多于消极态度，并非完全没有畏惧、猜疑等消极情绪；心理健康是相对、动态的。"
+    }
+   ],
+   "compare": {
+    "title": "三组易混",
+    "headers": [
+     "概念",
+     "关键判断",
+     "本题对应"
+    ],
+    "rows": [
+     [
+      "准备律",
+      "学习前的动机/定势",
+      "复习旧知≠准备律"
+     ],
+     [
+      "练习律",
+      "重复练习强化联结",
+      "复习旧知更接近巩固/练习"
+     ],
+     [
+      "群体约定",
+      "共同制定规范并执行",
+      "有助于行为养成"
+     ]
+    ]
+   },
+   "mnemonic": "准备看心向，练习靠重复，效果看结果；群体约定落到行为。",
+   "mnemonicExplain": "先问“这个选项讲的是学习前、练习中，还是结果后”。",
+   "traps": [
+    "把“复习旧知”直接当准备律",
+    "把心理健康说成“不会有任何消极情绪”",
+    "把“群体约定”只当成提高道德认识"
+   ],
+   "exam": "判断题先圈“不会”“只有”“主要”等限定词，再回到概念定义。",
+   "qids": [
+    "z24-j-10",
+    "z24-j-13",
+    "z24-j-17"
+   ],
+   "sectionTitle": "2024真题"
+  },
+  {
+   "id": "t-z24-single",
+   "sec": "z24-single",
+   "title": "2024单选错题：课程观、教师标准、教学原则与德育方法",
+   "subtitle": "六个错题集中在“概念归属”和“方法名称”",
+   "tags": [
+    "真题",
+    "高频"
+   ],
+   "oneLine": "儿童生活题材→儿童中心；反思与发展≠沟通合作；用公式测面积→理论联系实际；日记反省→自我修养。",
+   "core": [
+    {
+     "h": "课程观",
+     "p": "杜威主张儿童中心、活动中心、经验中心；教材内容围绕儿童生活与经验组织，体现儿童中心课程观。"
+    },
+    {
+     "h": "教师专业标准",
+     "p": "“反思与发展”包括反思改进、探索研究、制定发展规划；与同事合作交流属于“沟通与合作”。"
+    },
+    {
+     "h": "教学原则",
+     "p": "用所学公式测量真实房间面积，体现理论联系实际；不是直观性、巩固性。"
+    },
+    {
+     "h": "德育方法",
+     "p": "设置“站报纸”冲突体验是情境陶冶/情境类型；让学生写日记自我反思、自我承诺是自我修养法。"
+    },
+    {
+     "h": "食品安全",
+     "p": "学校食品安全实行校长（园长）负责制；每餐由学校相关负责人陪餐，不是家长陪餐。"
+    }
+   ],
+   "compare": {
+    "title": "易混方法对照",
+    "headers": [
+     "方法",
+     "核心动作",
+     "本题"
+    ],
+    "rows": [
+     [
+      "自我修养",
+      "自我反思、自我承诺",
+      "日记对照规范"
+     ],
+     [
+      "品德评价",
+      "教师/集体奖惩评比",
+      "不是学生自评"
+     ],
+     [
+      "理论联系实际",
+      "学以致用、解决真实问题",
+      "测量房间面积"
+     ],
+     [
+      "直观性",
+      "实物/模象/言语直观",
+      "不是真实测量"
+     ]
+    ]
+   },
+   "mnemonic": "儿童生活选儿童；测面积选理论联系实际；写日记选自我修养；陪餐选学校负责人。",
+   "mnemonicExplain": "每个选项只抓一个“动作词”，不要凭感觉。",
+   "traps": [
+    "把“与同事合作”算进反思与发展",
+    "把“测量”只当巩固练习",
+    "把“写日记”当品德评价"
+   ],
+   "exam": "先定“题干问的是理念、原则还是方法”，再找动作词。",
+   "qids": [
+    "z24-s-06",
+    "z24-s-12",
+    "z24-s-16",
+    "z24-s-19",
+    "z24-s-20",
+    "z24-s-39"
+   ],
+   "sectionTitle": "2024真题"
+  },
+  {
+   "id": "t-z24-multi",
+   "sec": "z24-multi",
+   "title": "2024多选错题：心理健康原则、教师权利与师德规范",
+   "subtitle": "多选失分点：漏选、错选、没把“原则”与“措施”分开",
+   "tags": [
+    "真题",
+    "多选"
+   ],
+   "oneLine": "心理健康四原则不含“健康监测”；教师权利按法条分项；师德“爱国”不同于“守法”。",
+   "core": [
+    {
+     "h": "心理健康工作原则",
+     "p": "坚持全面发展、健康第一、提升能力、系统治理；健康监测是具体措施，不是基本原则。"
+    },
+    {
+     "h": "教师指导评价权",
+     "p": "指导学生发展、评定学生品行和学业成绩属于指导评价权；开展科研、参与民主管理分别属于科研权、民主管理权。"
+    },
+    {
+     "h": "师德爱国与守法",
+     "p": "爱国：国家利益至上、建设现代化强国、实施爱国主义教育；守法：学法懂法守法、依法执教。"
+    }
+   ],
+   "compare": {
+    "title": "权利/规范分项",
+    "headers": [
+     "类别",
+     "包含",
+     "不含"
+    ],
+    "rows": [
+     [
+      "指导评价权",
+      "指导学生学习发展、评定品行学业",
+      "科学研究、民主管理"
+     ],
+     [
+      "心理健康原则",
+      "全面发展、健康第一、提升能力、系统治理",
+      "健康监测"
+     ],
+     [
+      "爱国",
+      "国家利益、现代化强国、爱国主义教育",
+      "学法守法、依法执教"
+     ]
+    ]
+   },
+   "mnemonic": "四原则：全面、健康、能力、系统；监测是措施。爱国三要：利益、强国、教育。",
+   "mnemonicExplain": "多选先把“原则/措施”“权利/其他权”分开，再逐项定性。",
+   "traps": [
+    "把健康监测当原则",
+    "把“科学研究”当指导评价权",
+    "把“学法守法”当爱国"
+   ],
+   "exam": "多选先找“必选项”，再处理“疑似项”，每个选项都写出归属。",
+   "qids": [
+    "z24-m-07",
+    "z24-m-08",
+    "z24-m-09"
+   ],
+   "sectionTitle": "2024真题"
+  },
+  {
+   "id": "t-z24-indef",
+   "sec": "z24-indef",
+   "title": "2024不定项错题：动机策略、班主任、班集体与学生权利",
+   "subtitle": "材料题失分：漏读材料限定，选项看似都对却有多选/漏选",
+   "tags": [
+    "真题",
+    "不定项"
+   ],
+   "oneLine": "学习策略要多元；班主任要面向全体、个别教育；班集体建设要抓干部与规范；学生伤害归责看过错。",
+   "core": [
+    {
+     "h": "学习动机与策略",
+     "p": "附属内驱力为了获得长辈赞许/同伴接纳；元认知策略用于计划、监控、调节；习得性无助是多次失败后放弃努力。"
+    },
+    {
+     "h": "班主任与班集体",
+     "p": "班主任个别教育面向全体学生；班集体建设要选拔培养班干部、形成集体核心，同时协调正式与非正式群体。"
+    },
+    {
+     "h": "学生权利与归责",
+     "p": "限制民事行为能力人（8周岁以上）在校受伤，学校未尽教育、管理职责的承担过错责任；教师应依法执教、不得体罚。"
+    }
+   ],
+   "compare": {
+    "title": "材料题选项定位",
+    "headers": [
+     "选项",
+     "定位",
+     "判断"
+    ],
+    "rows": [
+     [
+      "附属内驱力",
+      "获得表扬/接纳",
+      "材料中的“让父母高兴”"
+     ],
+     [
+      "元认知",
+      "计划、监控、调节",
+      "检查错题、调整复习"
+     ],
+     [
+      "个别教育",
+      "面向全体",
+      "不是只面向个别问题学生"
+     ]
+    ]
+   },
+   "mnemonic": "材料题：先看主体，再看行为，最后看法条/理论对应。",
+   "mnemonicExplain": "不定项不是“越多越对”，每个选项都要在材料或法条中找到落点。",
+   "traps": [
+    "把“附属内驱力”与“自我提高内驱力”混",
+    "把班主任个别教育理解成只管少数人",
+    "把学校责任一律当无过错/过错推定"
+   ],
+   "exam": "先读材料转折和评价词，再逐项标记“材料有依据/无法条依据”。",
+   "qids": [
+    "z24-i-03",
+    "z24-i-05",
+    "z24-i-06",
+    "z24-i-07",
+    "z24-i-08"
+   ],
+   "sectionTitle": "2024真题"
+  },
+  {
+   "title": "学习策略分类与判定",
+   "subtitle": "先判认知/元认知，再辨复述/精加工/组织",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "学习策略是程序性知识；认知策略管“怎么学”，元认知策略管“怎么管学习”。",
+   "core": [
+    {
+     "h": "学习策略的知识属性",
+     "p": "学习策略是一种程序性知识，由规则系统或技能构成，是学习技巧或学习技能的组合。程序性知识回答“如何做”，学习策略正是调节学习活动的程序性知识，而非陈述性知识。教材依据：学习策略的知识属性。"
+    },
+    {
+     "h": "迈克卡的三分框架",
+     "p": "迈克卡将学习策略分为认知策略、元认知策略和资源管理策略。认知策略包括复述、精加工、组织；元认知策略包括计划、监视（监控）、调节；资源管理包括时间、环境、努力和他人支持管理。判断题目时先定大类，再定小类。"
+    },
+    {
+     "h": "认知策略三类的核心区别",
+     "p": "复述策略是重复识记以保持信息，如反复诵读、划线；精加工策略是建立新旧知识意义联系、加深理解，如联想、谐音、歌诀、做笔记释义、教授他人；组织策略是整合知识内在联系、形成知识结构，如列提纲、划分段落、画示意图、归类。"
+    },
+    {
+     "h": "元认知策略三类的时间线",
+     "p": "计划策略在学习前进行，如设置目标、预测时间、浏览材料；监视策略在学习中进行，如领会监控、自我提问、监视速度和时间；调节策略在学习后或发现问题时进行，如调整答题顺序、重读难段、补救学习。领会监控是具体的监控策略，一般在阅读过程中使用。"
+    }
+   ],
+   "compare": {
+    "title": "三类认知策略对比",
+    "headers": [
+     "策略",
+     "核心功能",
+     "典型例子"
+    ],
+    "rows": [
+     [
+      "复述策略",
+      "重复识记、保持信息",
+      "反复诵读、划线、抄写"
+     ],
+     [
+      "精加工策略",
+      "建立意义联系、加深理解",
+      "形象联想、谐音、歌诀、做笔记释义、教授他人"
+     ],
+     [
+      "组织策略",
+      "整合知识结构、形成体系",
+      "列提纲、划分段落、画示意图、归类"
+     ]
+    ]
+   },
+   "mnemonic": "复述重复保信息，精加联想建意义，组织提纲成结构；计划在前、监控在中、调节在后。",
+   "mnemonicExplain": "复述靠重复保持；精加工靠联想、谐音、歌诀、讲解建立意义；组织靠提纲、图示、分段形成结构。元认知按时间分：计划在学习前，监控在学习中，调节在发现问题后。",
+   "traps": [
+    "误把学习策略当陈述性知识，实际是程序性知识。",
+    "把“划分段落、分段记忆再合成”误判为复述策略，实际是组织策略。",
+    "把“小老师讲解”误判为复述策略，实际是精加工策略中的教授他人。",
+    "把“笔记分两半记录不懂处”误判为精加工，实际是监视策略。",
+    "把“设置学习目标”与“监视速度时间”混淆，前者是计划，后者是监控。"
+   ],
+   "exam": "做题先问“这是管知识还是管学习过程”：管知识属认知策略，管过程属元认知策略。认知策略中再问“重复、建意义还是成结构”。元认知策略按时间定位：学习前计划、学习中监控、发现问题后调节。",
+   "qids": [
+    "p6-1-05",
+    "p6-1-07",
+    "p6-1-17",
+    "p6-1-21",
+    "p6-1-22",
+    "p6-1-24",
+    "p6-1-31",
+    "p6-1-38",
+    "p6-1-40",
+    "p6-1-42"
+   ],
+   "id": "t-p6-1-1",
+   "sec": "p6-1",
+   "sectionTitle": "学习策略"
+  },
+  {
+   "title": "迁移类型判定四维框架",
+   "subtitle": "方向、性质、水平、内容四维定位迁移类型",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "先定方向（顺/逆），再定性质（正/负），再看水平（横/纵），最后看内容（一般/具体/同化/顺应）",
+   "core": [
+    {
+     "h": "方向与性质：顺向/逆向、正/负迁移",
+     "p": "依据学习迁移分类理论，按方向分为顺向迁移（先前学习影响后继学习）和逆向迁移（后继学习影响先前学习）；按性质分为正迁移（一种学习对另一种学习起促进作用）和负迁移（起干扰或抑制作用）。判定时先看时间顺序定方向，再看影响效果定性质。如先学素描后学油画觉得容易，属顺向正迁移；先学分数乘法后学分数加减法却将乘法规则错误套用，属顺向负迁移。前摄抑制（先学干扰后学）和倒摄抑制（后学干扰先学）均属负迁移的表现形式。"
+    },
+    {
+     "h": "水平：横向迁移与纵向（垂直）迁移",
+     "p": "依据按抽象概括水平分类，横向迁移指处于同一概括水平的知识经验之间的相互影响，如平行四边形与菱形同属四边形，二者相互影响属水平迁移；纵向迁移（垂直迁移）指不同概括水平的知识经验之间的相互影响，包括自上而下（较高概括水平影响较低概括水平，如一般原理到具体事例）和自下而上（较低概括水平影响较高概括水平，如先学加减法再学乘除法，由易到难、由低到高）。判断关键看两概念是否构成上下位关系，并列概念不构成垂直迁移。"
+    },
+    {
+     "h": "内容：一般迁移、具体迁移、同化性迁移与顺应性迁移",
+     "p": "依据按迁移内容分类，一般迁移指原理、方法、态度等的迁移；具体迁移指将原有经验中的具体要素直接迁移到新学习中，或把已有经验重新组合以解决新问题，如学完加减乘除后将其重新组合用于四则混合运算。同化性迁移指不改变原有认知结构，直接将原有经验应用到同类新事物中，使原有概念得到充实，如由苹果、香橙、桃子等具体概念形成上位概念“水果”，或由basket学习basketball；顺应性迁移则需调整原有认知结构。"
+    },
+    {
+     "h": "知识类型维度：陈述性/程序性知识的迁移",
+     "p": "依据知识分类与迁移理论，陈述性知识是关于“是什么”的知识，程序性知识是关于“怎么做”的知识，表现为操作步骤和规则。程序性知识向程序性知识的迁移指前后均为操作步骤和规则的运用，如学会圆面积计算后，遇到已知半径或直径求面积的问题能直接运用公式解决。判定时看前后学习内容是否同属程序性知识，避免与陈述性知识迁移混淆。"
+    }
+   ],
+   "compare": {
+    "title": "迁移类型对比表",
+    "headers": [
+     "分类维度",
+     "类型",
+     "判定要点与典型例证"
+    ],
+    "rows": [
+     [
+      "方向",
+      "顺向迁移",
+      "先前学习影响后继学习，如先学素描后学油画"
+     ],
+     [
+      "方向",
+      "逆向迁移",
+      "后继学习影响先前学习，如后学内容改变先前理解"
+     ],
+     [
+      "性质",
+      "正迁移",
+      "一种学习促进另一种学习，如骑车经验促进学电动车"
+     ],
+     [
+      "性质",
+      "负迁移",
+      "一种学习干扰另一种学习，如分数乘法规则干扰分数加减法；前摄抑制、倒摄抑制"
+     ],
+     [
+      "水平",
+      "横向迁移",
+      "同一概括水平间相互影响，如平行四边形与菱形"
+     ],
+     [
+      "水平",
+      "纵向迁移",
+      "不同概括水平间相互影响，如加减法到乘除法（自下而上）、一般原理到具体事例（自上而下）"
+     ],
+     [
+      "内容",
+      "具体迁移",
+      "具体要素直接迁移或重新组合，如加减乘除经验重组用于四则混合运算"
+     ],
+     [
+      "内容",
+      "同化性迁移",
+      "不改变原有认知结构直接纳入同类新事物，如basket到basketball、具体水果概念到“水果”"
+     ],
+     [
+      "知识类型",
+      "程序性→程序性",
+      "前后均为操作步骤和规则运用，如圆面积公式直接运用"
+     ]
+    ]
+   },
+   "mnemonic": "方向看先后，性质看好坏，水平看高低，内容看要素",
+   "mnemonicExplain": "方向看时间先后定顺逆；性质看促进还是干扰定正负；水平看概括水平高低定横纵；内容看迁移的是具体要素、一般原理还是同化顺应。",
+   "traps": [
+    "把“逆向迁移”误判为“顺向迁移”：先学内容影响后学内容永远是顺向，不要因后学内容更难而误判方向。",
+    "把并列概念间的相互影响误判为垂直迁移：平行四边形与菱形同属四边形，属水平迁移，不构成上下位关系。",
+    "把具体迁移与一般迁移混淆：具体迁移强调具体要素的直接迁移或重新组合，一般迁移强调原理、方法、态度的迁移。",
+    "把同化性迁移与顺应性迁移混淆：同化不改变原有认知结构，顺应需调整原有认知结构。"
+   ],
+   "exam": "做类型判定题时，先圈出时间词定方向，再圈出“容易/促进”或“干扰/错误套用”定性质，再看两概念是否同属一个概括水平定横纵，最后看迁移内容是具体要素、一般原理还是认知结构变化定内容类型。多选题注意逐项排除“非学习迁移”的社会现象描述（如物以类聚）和纯能力描述（如聪明过人）。",
+   "qids": [
+    "p6-2-02",
+    "p6-2-05",
+    "p6-2-08",
+    "p6-2-10",
+    "p6-2-12",
+    "p6-2-15",
+    "p6-2-16",
+    "p6-2-22",
+    "p6-2-25",
+    "p6-2-29",
+    "p6-2-35"
+   ],
+   "id": "t-p6-2-1",
+   "sec": "p6-2",
+   "sectionTitle": "学习迁移"
+  },
+  {
+   "title": "迁移理论及教学促进策略",
+   "subtitle": "五大迁移理论主张与认知结构变量教学应用",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "形式训练说练官能，共同要素说看客观相同要素，概括化说重原理概括，关系说重关系顿悟，同化论重认知结构三变量",
+   "core": [
+    {
+     "h": "共同要素说与形式训练说的区分",
+     "p": "依据桑代克共同要素说，迁移取决于两种学习情境中客观存在的相同要素，完全从客观刺激情境出发，忽略学习者的主体因素（如概括、理解、关系把握），因此“完全忽略主体因素”的迁移理论是共同要素说。形式训练说主张通过训练官能（观察力、记忆力、想象力等）促进迁移，涉及主体官能训练，与共同要素说不同。做题时注意题干是否强调“客观相同要素”或“忽略主体因素”。"
+    },
+    {
+     "h": "概括化理论与关系顿悟说",
+     "p": "依据贾德概括化理论（经验类化说），迁移的关键在于学习者对一般原理的概括，强调主体对原理的概括；依据苛勒关系顿悟说，迁移取决于学习者对两种情境中关系的顿悟和把握。二者都强调主体因素，与共同要素说形成对比。案例题中若突出两题结构要素相同、据乘法原理迁移，更符合相同要素说；若突出概括出一般原理，则符合经验类化说。"
+    },
+    {
+     "h": "奥苏伯尔同化论与认知结构三变量",
+     "p": "依据奥苏伯尔认知结构迁移理论（同化论），迁移取决于原有认知结构的可利用性、可辨别性和稳定性。有效途径是加强认知结构、促进有意义学习，而非训练观察力、记忆力和想象力（那是形式训练说的主张）。教学中回顾旧知可增强可利用性，总结异同可增强可辨别性，先行组织者可增强可利用性，上位观念同化可增强稳定性。"
+    },
+    {
+     "h": "促进学习迁移的教材编排原则",
+     "p": "依据促进学习迁移的教学原则，教材呈现应遵循从一般到具体的原则，即先呈现一般原理、概念，再呈现具体事例，以利于学生形成概括化的认知结构，促进迁移。从具体到一般虽有助于归纳，但不利于原理的先行组织与迁移。此外，加强认知结构、促进有意义学习、训练概括能力均是促进迁移的有效途径。"
+    }
+   ],
+   "compare": {
+    "title": "迁移理论对比表",
+    "headers": [
+     "理论",
+     "代表人物",
+     "核心主张与教学启示"
+    ],
+    "rows": [
+     [
+      "形式训练说",
+      "官能心理学",
+      "迁移靠训练官能（观察力、记忆力、想象力），主张形式训练"
+     ],
+     [
+      "共同要素说",
+      "桑代克",
+      "迁移取决于两种情境中客观相同要素，完全忽略主体因素"
+     ],
+     [
+      "概括化理论（经验类化说）",
+      "贾德",
+      "迁移关键在于对一般原理的概括，强调主体概括"
+     ],
+     [
+      "关系顿悟说",
+      "苛勒",
+      "迁移取决于对两种情境中关系的顿悟和把握"
+     ],
+     [
+      "同化论（认知结构迁移理论）",
+      "奥苏伯尔",
+      "迁移取决于认知结构的可利用性、可辨别性、稳定性，主张加强认知结构、促进有意义学习"
+     ]
+    ]
+   },
+   "mnemonic": "形式练官能，要素看客观，概括抓原理，关系靠顿悟，同化三变量",
+   "mnemonicExplain": "形式训练说练官能；共同要素说看客观相同要素且忽略主体；概括化理论抓一般原理的概括；关系说靠对关系的顿悟；同化论看认知结构可利用性、可辨别性、稳定性三变量。",
+   "traps": [
+    "把同化论的有效途径误记为训练观察力、记忆力和想象力：那是形式训练说的主张，同化论强调加强认知结构、促进有意义学习。",
+    "把共同要素说与概括化理论混淆：共同要素说完全忽略主体因素，概括化理论强调主体对原理的概括。",
+    "把教材呈现原则误记为从具体到一般：促进迁移应遵循从一般到具体，先呈现一般原理再呈现具体事例。",
+    "把认知结构三变量与教学策略对应错：回顾旧知增强可利用性，总结异同增强可辨别性，先行组织者增强可利用性。"
+   ],
+   "exam": "理论匹配题先抓关键词：出现“客观相同要素”“忽略主体”选共同要素说；出现“训练官能”选形式训练说；出现“概括原理”选概括化理论；出现“关系顿悟”选关系说；出现“认知结构三变量”“先行组织者”选同化论。判断题注意“从具体到一般”是错误表述，正确为“从一般到具体”。多选题中凡有助于增强可利用性、可辨别性、稳定性的教学做法均可选。",
+   "qids": [
+    "p6-2-40",
+    "p6-2-42",
+    "p6-2-45",
+    "p6-2-49",
+    "p6-2-50",
+    "p6-2-53"
+   ],
+   "id": "t-p6-2-2",
+   "sec": "p6-2",
+   "sectionTitle": "学习迁移"
+  },
+  {
+   "title": "学习动机功能与分类辨析",
+   "subtitle": "定向激活调节强化，内外部动机并存不互斥",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "动机功能看指向目标，内外部动机相对独立可并存",
+   "core": [
+    {
+     "h": "学习动机的四大功能",
+     "p": "教材依据：学习动机具有激活、指向（定向）、维持（调节）和强化功能。激活功能指动机引发学习行为；定向功能指动机使行为指向一定目标；调节功能指动机调节学习行为的强度、时间与方向；强化功能指动机对学习行为的巩固作用。题干中李龙已有学习行为，关键是“确定考实验中学的目标”，体现定向功能。"
+    },
+    {
+     "h": "内部动机与外部动机的关系",
+     "p": "教材依据：内部动机由学习活动本身兴趣引起，外部动机由外部奖励、赞许、地位等引起。二者并非一个连续体的两端，而是相对独立的动机类型，可同时存在、相互转化。外部动机高不必然意味着内部动机低；但外部奖励使用不当（如过度奖励本已感兴趣的活动）会产生德西效应，削弱内部动机。"
+    },
+    {
+     "h": "奥苏贝尔成就动机分类",
+     "p": "教材依据：奥苏贝尔将成就动机分为认知内驱力、自我提高内驱力和附属内驱力。认知内驱力指求知欲、理解掌握知识本身的需要，属内部动机；自我提高内驱力指通过学业成就赢得地位与自尊的需要，属外部动机；附属内驱力指为获得长辈或权威赞许而学习的需要。小周为改变同学看法而学习，指向地位与自尊，属自我提高内驱力。"
+    },
+    {
+     "h": "情境动机与实验激发",
+     "p": "教材依据：情境动机是由具体教学情境、新奇刺激直接引发的暂时性动机。顾老师用鸡蛋沉浮实验引发学生“兴趣盎然、纷纷讨论”，既激发了对物体沉浮条件本身的求知欲（内部动机、认知内驱力），又由具体实验情境引发（情境动机）。附属内驱力指向长辈赞许，题干未涉及。"
+    }
+   ],
+   "compare": {
+    "title": "动机类型对比",
+    "headers": [
+     "类型",
+     "核心指向",
+     "归属"
+    ],
+    "rows": [
+     [
+      "认知内驱力",
+      "求知欲、理解掌握知识本身",
+      "内部动机"
+     ],
+     [
+      "自我提高内驱力",
+      "通过成就赢得地位与自尊",
+      "外部动机"
+     ],
+     [
+      "附属内驱力",
+      "获得长辈或权威赞许",
+      "外部动机"
+     ],
+     [
+      "情境动机",
+      "具体教学情境直接引发",
+      "暂时性动机"
+     ]
+    ]
+   },
+   "mnemonic": "定向看目标，激活看引发，调节看强度，强化看巩固；认知向内，提高向地位，附属向赞许",
+   "mnemonicExplain": "用功能关键词区分四功能；用指向对象区分奥苏贝尔三类内驱力，认知指向知识本身属内部，自我提高指向地位自尊属外部，附属指向长辈赞许属外部。",
+   "traps": [
+    "把“已有学习行为”误判为激活功能，忽略“确定目标”才是定向功能",
+    "认为外部动机高必然内部动机低，把二者当作连续体两端",
+    "把自我提高内驱力误判为内部动机或附属内驱力",
+    "把实验引发兴趣只归为内部动机，漏选情境动机"
+   ],
+   "exam": "做题策略：先抓题干关键词——“确定目标”选定向，“引发行为”选激活，“调节强度时间”选调节，“巩固行为”选强化；奥苏贝尔分类看指向对象，指向知识本身选认知，指向地位自尊选自我提高，指向长辈赞许选附属；内外部动机关系题警惕“此消彼长”表述。",
+   "qids": [
+    "p6-3-05",
+    "p6-3-15",
+    "p6-3-23",
+    "p6-3-28",
+    "p6-3-29"
+   ],
+   "id": "t-p6-3-1",
+   "sec": "p6-3",
+   "sectionTitle": "学习动机"
+  },
+  {
+   "title": "动机理论与归因效能",
+   "subtitle": "耶克斯倒U、阿特金森、韦纳归因、马斯洛与自我价值",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "任务越难最佳动机越低；努力归因可控不降效能",
+   "core": [
+    {
+     "h": "耶克斯-多德森定律",
+     "p": "教材依据：动机强度与学习效果呈倒U型曲线，最佳动机水平随任务难度变化：任务越容易，最佳动机水平越高；任务越困难，最佳动机水平越低。即随任务难度增加，最佳动机水平逐渐下降。100以内加减法对初中生属容易任务，应保持较高动机；难度大的几何题属困难任务，应保持较低动机。小考小耍、大考小耍符合定律，大考大耍动机过低、不考不耍无动机均不符。"
+    },
+    {
+     "h": "阿特金森成就动机理论",
+     "p": "教材依据：阿特金森将成就动机分为追求成功与避免失败两种倾向。追求成功者倾向选择成功率约50%的中等难度任务；避免失败者倾向选择极难或极易任务，以极难任务为失败找借口、以极易任务确保成功。故倾向选择难度很大任务者往往是避免失败者，而非成就动机高。"
+    },
+    {
+     "h": "韦纳成败归因理论",
+     "p": "教材依据：韦纳从内外、稳定、可控三维度归因。努力属内部、不稳定、可控；能力属内部、稳定、不可控；任务难度属外部、稳定、不可控；运气属外部、不稳定、不可控。将失败归因于努力不足（可控）不会降低自我效能感，反而增强后续努力动机；归因于能力不足（不可控）才会降低效能感。自卑学生取得好成绩应引导归因于努力，既增强自信又避免骄傲。"
+    },
+    {
+     "h": "马斯洛需要层次与自我价值理论",
+     "p": "教材依据：马斯洛认为低级需要基本满足后高级需要才出现，但并非“必须先完全满足”，存在例外与部分满足；层次越低力量越强，低级需要直接关系生存，高级需要对低级需要有调节控制作用。卡文顿自我价值理论将学生分为高驱高避、低驱低避（失败接受者）、高驱低避（成功定向者）、低驱高避（避免失败者）；低驱低避者学习时间少、焦虑低，对成功不自豪、对失败不羞耻。"
+    },
+    {
+     "h": "自我效能感与成就目标",
+     "p": "教材依据：班杜拉认为自我效能感主要来源为成功经验（最主要）、替代经验、言语说服、情绪唤醒。提升效能感可合理归因、创造成功经验、稳定情绪、提供相似者替代经验；布置过于简单作业缺乏挑战性，不能形成效能感。德韦克成就目标理论中，掌握目标关注自身进步、挑战任务与深层策略；表现目标关注高分与他人比较。"
+    }
+   ],
+   "compare": {
+    "title": "理论要点对比",
+    "headers": [
+     "理论",
+     "核心观点",
+     "易错点"
+    ],
+    "rows": [
+     [
+      "耶克斯-多德森",
+      "倒U曲线，任务越难最佳动机越低",
+      "把容易任务说成需低动机"
+     ],
+     [
+      "阿特金森",
+      "追求成功选中难度，避免失败选极难极易",
+      "把选极难任务当作高成就动机"
+     ],
+     [
+      "韦纳归因",
+      "努力=内部不稳定可控",
+      "把努力归因说成降低效能感"
+     ],
+     [
+      "马斯洛",
+      "低级需要基本满足后高级出现",
+      "说成必须先完全满足"
+     ],
+     [
+      "卡文顿自我价值",
+      "低驱低避=失败接受者",
+      "与低驱高避混淆"
+     ]
+    ]
+   },
+   "mnemonic": "难低易高倒U线，五十中等追求者；努力可控不降能，能力不可控才无助；低驱低避不羞耻，掌握目标看进步",
+   "mnemonicExplain": "耶克斯定律记“难低易高”；阿特金森记追求成功选50%中等；韦纳记努力可控不降效能、能力不可控才降；卡文顿记低驱低避对成败均不羞耻；德韦克记掌握目标关注自身进步。",
+   "traps": [
+    "把容易任务的最佳动机水平说成较低，或把困难任务说成较高",
+    "认为选择极难任务就是成就动机高，混淆追求成功与避免失败",
+    "把努力归因（可控）误判为会降低自我效能感",
+    "认为马斯洛低级需要必须先完全满足高级需要才出现",
+    "把低驱低避者与低驱高避者混淆，或把追求高分归为掌握目标",
+    "把“对学习结果的解释影响动机”误配为成就动机理论而非归因理论"
+   ],
+   "exam": "做题策略：耶克斯题先判任务难度再定动机高低；阿特金森题见“极难/极易”选避免失败，见“50%中等”选追求成功；韦纳题先定三维度再判效能感，努力可控不降效能；马斯洛题警惕“必须完全满足”绝对表述；卡文顿题抓“焦虑低、不自豪不羞耻”选低驱低避；德韦克题见“进步、挑战、深层策略”选掌握目标，见“高分、比他人”选表现目标。",
+   "qids": [
+    "p6-3-07",
+    "p6-3-09",
+    "p6-3-10",
+    "p6-3-38",
+    "p6-3-39",
+    "p6-3-42",
+    "p6-3-44",
+    "p6-3-53",
+    "p6-3-56",
+    "p6-3-60",
+    "p6-3-61",
+    "p6-3-65",
+    "p6-3-75"
+   ],
+   "id": "t-p6-3-2",
+   "sec": "p6-3",
+   "sectionTitle": "学习动机"
+  },
+  {
+   "title": "人格特征与气质理论辨析",
+   "subtitle": "人格特征、气质类型与特质理论的核心考点",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "人格特征看独特性与稳定性，气质看先天神经类型，特质理论分奥尔波特与弗洛伊德",
+   "core": [
+    {
+     "h": "人格的特征",
+     "p": "人格具有独特性、稳定性、整体性、社会性等特征。独特性指人与人之间人格存在差异，如题干中小军内向、沉默、害羞退缩，体现其区别于他人的独特人格特征；整体性指人格是多种成分构成的整体；稳定性指人格跨时间情境相对稳定；社会性指人格受社会文化影响。答题时要抓住题干强调的侧重点。"
+    },
+    {
+     "h": "奥尔波特特质理论",
+     "p": "奥尔波特将特质分为共同特质和个人特质。共同特质是同一文化群体共有的特质，如“军人严格自律、商人精明能干”体现群体共有特征；个人特质包括首要特质（支配全部行为的核心特质）、中心特质（构成人格的少数重要特质）和次要特质（特定情境下才表现的特质）。注意区分共同特质与个人特质的层次。"
+    },
+    {
+     "h": "弗洛伊德人格结构",
+     "p": "弗洛伊德将人格结构分为本我、自我和超我。本我遵循快乐原则，追求本能满足；自我遵循现实原则，调节本我与超我；超我代表道德规范和良心，产生内疚、自责等道德情感。小明考试没考好虽未被父母责怪却觉得对不起父母，正是超我中良心作用的表现。"
+    },
+    {
+     "h": "气质的基本特征与类型",
+     "p": "气质是心理活动表现在强度、速度、稳定性和灵活性等方面的动力特征，具有先天性、稳定性大、与神经活动类型有关、无绝对好坏等特点。托马斯和切斯将儿童气质分为容易型、困难型、迟缓型三种：容易型生活规律、情绪积极、适应快；困难型生活无规律、情绪消极、适应慢；迟缓型活动水平低、反应慢。题干描述混淆了类型。"
+    }
+   ],
+   "compare": {
+    "title": "人格与气质核心概念对比",
+    "headers": [
+     "概念",
+     "核心含义",
+     "典型表现/例子"
+    ],
+    "rows": [
+     [
+      "人格独特性",
+      "人与人之间人格存在差异",
+      "小军内向沉默、害羞退缩"
+     ],
+     [
+      "共同特质",
+      "同一文化群体共有的特质",
+      "军人严格自律、商人精明能干"
+     ],
+     [
+      "超我",
+      "代表道德规范和良心",
+      "未受责怪仍觉得对不起父母"
+     ],
+     [
+      "气质",
+      "先天神经活动类型决定的心理动力特征",
+      "多血质活泼好动、兴趣易变"
+     ],
+     [
+      "容易型气质",
+      "生活规律、情绪积极、适应快",
+      "乐于探究新事物、适应环境变化"
+     ]
+    ]
+   },
+   "mnemonic": "独稳整社看人格，共同群体个人特；本我快乐超我德，气质先天无好坏",
+   "mnemonicExplain": "人格四特征：独特性、稳定性、整体性、社会性；奥尔波特分共同特质与个人特质；弗洛伊德本我快乐原则、超我道德原则；气质先天稳定无好坏。",
+   "traps": [
+    "把人格独特性误判为稳定性：题干强调个体差异表现时应选独特性",
+    "把共同特质误判为首要特质：群体共有特征属于共同特质",
+    "把超我的内疚自责误判为本我或自我：道德情感来自超我",
+    "把专制型教养特点误判为忽视型：焦虑退缩依赖是专制型，忽视型多攻击冲动",
+    "把困难型气质描述误判为容易型：容易型生活规律情绪积极适应快"
+   ],
+   "exam": "做题时先抓题干关键词：强调个体差异选独特性，强调群体共有选共同特质，涉及内疚自责选超我；气质题注意先天性与无好坏；教养方式题区分专制型与忽视型；气质类型题对照托马斯和切斯三类特征逐项排除。",
+   "qids": [
+    "p7-1-01",
+    "p7-1-04",
+    "p7-1-08",
+    "p7-1-11",
+    "p7-1-21",
+    "p7-1-25",
+    "p7-1-32"
+   ],
+   "id": "t-p7-1-1",
+   "sec": "p7-1",
+   "sectionTitle": "人格差异"
+  },
+  {
+   "title": "场独立与场依存认知风格",
+   "subtitle": "场独立重内部参照、场依存重外部参照，无优劣之分",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "场独立型学生自主性强、对反馈需求相对较少；场依存型学生依赖外部参照、对教师反馈需求较强；两种风格无优劣之分。",
+   "core": [
+    {
+     "h": "威特金场认知方式理论",
+     "p": "威特金（Witkin）提出场独立型与场依存型两种认知风格，依据个体在知觉中依赖外部参照还是内部参照的程度划分。场独立型学生以内部参照为主，自主性强，较少受外界环境干扰；场依存型学生以外部参照为主，易受他人和环境影响，社会敏感性较强。教材强调认知风格是信息加工方式的差异，不是能力高低之分。"
+    },
+    {
+     "h": "两类学生对反馈的需求差异",
+     "p": "依据认知风格与教学研究，场依存型学生依赖外部参照，对教师反馈、评价和指导的需求较强，喜欢有人际互动的学习环境；场独立型学生依赖内部参照，自主性强，对学习反馈信息的需求相对较少，更倾向于独立学习和自我评价。因此“场独立型学生对反馈的需求并不比场依存型少”的说法与结论相反，是错误的。"
+    },
+    {
+     "h": "学科兴趣与教师教学风格",
+     "p": "场独立型学生对数学和自然科学更感兴趣、更擅长，场独立型教师更趋向任务定向教学，关注任务本身；场依存型学生更擅长社会学科和人际交往，场依存型教师更趋向人际定向教学，关注师生关系。两种认知风格各有特点，学习效率与能力不能简单比较，不存在优劣之分。"
+    }
+   ],
+   "compare": {
+    "title": "场独立型与场依存型对比",
+    "headers": [
+     "维度",
+     "场独立型",
+     "场依存型"
+    ],
+    "rows": [
+     [
+      "参照方式",
+      "以内部参照为主，自主性强",
+      "以外部参照为主，易受环境影响"
+     ],
+     [
+      "反馈需求",
+      "对学习反馈信息需求相对较少",
+      "对教师反馈、评价需求较强"
+     ],
+     [
+      "学科倾向",
+      "更擅长数学和自然科学",
+      "更擅长社会学科和人际交往"
+     ],
+     [
+      "教师教学风格",
+      "趋向任务定向教学",
+      "趋向人际定向教学"
+     ],
+     [
+      "风格优劣",
+      "无优劣之分，不能简单比较学习效率",
+      "无优劣之分，不能简单比较学习效率"
+     ]
+    ]
+   },
+   "mnemonic": "独立内参少反馈，依存外参多互动；数理独立社科依，任务人际两风格，无优无劣莫比较。",
+   "mnemonicExplain": "“独立内参少反馈”指场独立型以内部参照为主、对反馈需求相对较少；“依存外参多互动”指场依存型依赖外部参照、对教师反馈需求较强；“数理独立社科依”指学科兴趣倾向；“任务人际两风格”指两类教师的教学定向；“无优无劣莫比较”强调两种风格无优劣之分。",
+   "traps": [
+    "误认为场独立型学生对反馈的需求不比场依存型少，混淆两类学生的参照方式与反馈需求。",
+    "误认为场独立型优于场依存型，或简单比较两种风格的学习效率与能力。",
+    "混淆场独立型教师与场依存型教师的教学定向，把任务定向与人际定向对调。"
+   ],
+   "exam": "判断题先抓“反馈需求”方向：场依存多、场独立少；选择题逐项核对学科倾向、教师教学定向和“无优劣”结论，凡出现“优于”“效率更高”等比较性表述多为错误项。",
+   "qids": [
+    "p7-2-07",
+    "p7-2-13"
+   ],
+   "id": "t-p7-2-1",
+   "sec": "p7-2",
+   "sectionTitle": "认知风格"
+  },
+  {
+   "title": "能力分类与流体晶体辨析",
+   "subtitle": "一般与特殊、流体与晶体两对分类不可混用",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "一般/特殊按活动范围分，流体/晶体按来源与功能分，两套体系交叉不重合。",
+   "core": [
+    {
+     "h": "一般能力与特殊能力",
+     "p": "教材依据：按能力适用范围划分。一般能力是完成各种活动都必需的基本能力，如观察力、记忆力、思维力、想象力、创造力等；特殊能力是从事某种专业活动所必需的能力，如音乐能力中的乐感、节奏感，绘画能力中的色彩辨别力等。判断标准是“是否只服务于特定专业领域”，而非能力高低。"
+    },
+    {
+     "h": "流体能力与晶体能力",
+     "p": "教材依据：卡特尔智力形态论。流体能力是在信息加工和问题解决过程中表现出的能力，如知觉速度、记忆、运算速度、推理能力，受先天遗传影响大，随年龄增长先升后降；晶体能力是通过后天文化经验获得的能力，如词汇、语言理解、知识经验，受教育和文化影响大，一生中可保持稳定甚至增长。"
+    },
+    {
+     "h": "两套分类的关系",
+     "p": "教材依据：两套分类维度不同，不能互相替代。一般能力与特殊能力按“活动范围”划分；流体能力与晶体能力按“来源与功能”划分。同一能力可同时属于两套体系，如推理能力既是一般能力，又偏流体能力；乐感是特殊能力，但不等于晶体能力。做题须先判断题干问的是哪套分类。"
+    }
+   ],
+   "compare": {
+    "title": "四类能力对比表",
+    "headers": [
+     "类别",
+     "划分依据",
+     "典型例子"
+    ],
+    "rows": [
+     [
+      "一般能力",
+      "完成各种活动都必需",
+      "观察力、思维力、创造力"
+     ],
+     [
+      "特殊能力",
+      "从事某种专业活动所需",
+      "乐感、色彩辨别力、节奏感"
+     ],
+     [
+      "流体能力",
+      "信息加工与问题解决中表现，先天影响大",
+      "知觉速度、运算速度、推理能力"
+     ],
+     [
+      "晶体能力",
+      "后天文化经验获得，受教育影响大",
+      "词汇量、语言理解、知识经验"
+     ]
+    ]
+   },
+   "mnemonic": "一般特殊看范围，流体晶体看来源；乐感色彩属特殊，推理运算偏流体。",
+   "mnemonicExplain": "第一句区分两套分类的划分标准：一般/特殊按活动范围，流体/晶体按来源与功能。第二句给出典型例证：乐感、色彩辨别力是特殊能力；推理、运算速度是流体能力，帮助快速定位答案。",
+   "traps": [
+    "把乐感、色彩辨别力等专业能力误判为一般能力，忽视其只服务于特定专业活动。",
+    "把流体能力与一般能力混同，或把晶体能力等同于特殊能力，混淆两套分类维度。",
+    "看到“信息加工和问题解决”误选一般能力或特殊能力，未识别这是流体能力的定义性表述。"
+   ],
+   "exam": "做题策略：先圈定题干关键词——出现“各种活动都必需”选一般能力，出现“某种专业活动”选特殊能力；出现“信息加工、问题解决、先天、随年龄下降”选流体能力，出现“文化经验、后天获得、词汇知识”选晶体能力。两套分类不交叉替换，排除项常以另一套分类的概念作干扰。",
+   "qids": [
+    "p7-3-01",
+    "p7-3-03"
+   ],
+   "id": "t-p7-3-1",
+   "sec": "p7-3",
+   "sectionTitle": "能力差异"
+  },
+  {
+   "title": "学困生差异与适应性教学",
+   "subtitle": "尊重领域特异性，立足最近发展区，调整教法不降标准",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "学困生困难具领域特异性，转化应因材施教、指导策略、自我比较，教学起点须在最近发展区内可及水平。",
+   "core": [
+    {
+     "h": "学困生困难的领域特异性",
+     "p": "学困生并非各方面都落后，其学习困难常具有领域特异性，表现为个体内部能力发展的不平衡。某些学困生在阅读方面可能比较落后，但在数学方面可能高于平均水平。依据个别差异与因材施教原则，教师应全面评估学困生的优势与弱势领域，避免以单一标签概括其全部能力，善于发现并利用其优势领域带动弱势领域发展。"
+    },
+    {
+     "h": "学困生转化的基本策略",
+     "p": "学困生转化应坚持面向全体、保证基本要求，调整教法而非降低课程标准。具体包括：了解原因、分类施教，体现因材施教；加强学习策略指导与个别辅导，弥补方法缺失；强化自我比较而非同伴比较，保护自尊与自信；增加自我表现机会、延长有意注意，促进课堂参与。降低标准违背基本要求原则，强化同伴比较易加剧挫败感与自卑。"
+    },
+    {
+     "h": "适应性教学的起点与层次",
+     "p": "适应性教学应基于学生原有知识基础，把教学起点落在最近发展区内学生可及的水平，而非“须努力才能达到”的过高水平。课堂策略上，由易到难、由简到繁分解层次符合循序渐进原则；增加自我表现机会、延长有意注意有助于学困生参与。起点过高会超出学困生现有基础，违背适应性教学要求，是典型的不恰当策略。"
+    }
+   ],
+   "compare": {
+    "title": "学困生教学策略正误对比",
+    "headers": [
+     "策略",
+     "正误",
+     "依据"
+    ],
+    "rows": [
+     [
+      "降低课程标准以适应学困生",
+      "错误",
+      "违背面向全体、保证基本要求，应调整教法而非降标准"
+     ],
+     [
+      "学习策略指导与个别辅导",
+      "正确",
+      "针对学困生方法缺失与个体差异，体现因材施教"
+     ],
+     [
+      "强化同伴比较激励学困生",
+      "错误",
+      "易加剧挫败感与自卑，应重自我比较"
+     ],
+     [
+      "了解原因、分类施教",
+      "正确",
+      "体现因材施教与个别差异原则"
+     ],
+     [
+      "起点设在须努力才能达到的水平",
+      "错误",
+      "起点过高，超出原有基础，违背最近发展区可及要求"
+     ],
+     [
+      "由易到难、由简到繁分解层次",
+      "正确",
+      "符合循序渐进，适应学困生现有基础"
+     ]
+    ]
+   },
+   "mnemonic": "领域特异不全面，调法不降标准线；策略辅导分类教，自我比较起点近。",
+   "mnemonicExplain": "学困生困难具领域特异性而非全面落后；转化应调整教法不降低课程标准；加强学习策略指导与个别辅导、了解原因分类施教；强化自我比较而非同伴比较；教学起点落在最近发展区内可及水平。",
+   "traps": [
+    "误以为学困生各方面都落后，忽视其困难具有领域特异性、优势领域可能高于平均水平。",
+    "误选“降低课程标准”作为转化策略，混淆调整教法与降低标准。",
+    "误把教学起点设在“须努力才能达到”的水平，忽视最近发展区可及性。",
+    "误用同伴比较激励学困生，忽视其挫败感与自卑风险。"
+   ],
+   "exam": "判断题抓限定词“某些”，体现部分情况而非全部；多选题排除“降低标准”“强化同伴比较”等违背原则项；单选题抓“不恰当”，优先排除起点过高、超出原有基础的选项。",
+   "qids": [
+    "p7-4-02",
+    "p7-4-05",
+    "p7-4-06"
+   ],
+   "id": "t-p7-4-1",
+   "sec": "p7-4",
+   "sectionTitle": "学困生"
+  },
+  {
+   "title": "心理健康概述与心理问题判断",
+   "subtitle": "相对标准、综合评估、避免标签化",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "心理健康是相对动态概念，心理问题须结合持续性、严重程度与社会功能综合判断。",
+   "core": [
+    {
+     "h": "心理健康是相对概念",
+     "p": "教材指出心理健康并非绝对、静止的状态，而是个体在适应环境中保持的一种相对良好、动态平衡的状态。判断心理健康不能以“有无消极情绪”作绝对化标准，而应看个体能否适度体验并调节情绪、保持基本的人际信任与社会适应。因此“心理健康的人不会有畏惧、猜疑”一类绝对化表述均错误。"
+    },
+    {
+     "h": "心理问题的判断依据",
+     "p": "判断学生是否存在心理问题，需综合考察症状的持续性、严重程度、出现频率以及社会功能受损情况（学习、交往、生活是否明显受影响），并排除发展阶段的正常波动。仅凭情绪波动大、与同学发生摩擦等单一表现，不能直接断定存在心理问题，应避免随意贴标签。"
+    },
+    {
+     "h": "心理问题按程度的三类划分",
+     "p": "按程度不同，个体心理问题可划分为发展性心理问题、适应性心理问题与障碍性心理问题。发展性心理问题主要指个体自身不能树立正确的自我认知，如自我评价偏差、自我意识不清；适应性心理问题指个体与环境交互中的适应不良；障碍性心理问题指较严重的心理障碍。"
+    }
+   ],
+   "compare": {
+    "title": "三类心理问题对比",
+    "headers": [
+     "类型",
+     "核心表现",
+     "判断要点"
+    ],
+    "rows": [
+     [
+      "发展性心理问题",
+      "自我认知偏差、自我意识不清",
+      "自身发展任务未完成，程度较轻"
+     ],
+     [
+      "适应性心理问题",
+      "环境适应不良、人际或学习适应困难",
+      "与具体环境交互中出现，随环境改善可缓解"
+     ],
+     [
+      "障碍性心理问题",
+      "较严重的心理障碍",
+      "症状明显、功能受损重，需专业干预"
+     ]
+    ]
+   },
+   "mnemonic": "发展看自我，适应看环境，障碍看严重",
+   "mnemonicExplain": "发展性心理问题核心在自我认知；适应性心理问题核心在人与环境交互；障碍性心理问题程度最重。",
+   "traps": [
+    "把情绪波动、人际摩擦等单一表现直接等同于心理问题",
+    "认为心理健康的人完全不会有畏惧、猜疑等消极态度",
+    "混淆发展性心理问题与适应性心理问题的核心指向"
+   ],
+   "exam": "判断题见“一定”“不会有”等绝对化词多为错；选择题抓“自我认知”对应发展性、“环境适应”对应适应性、“严重障碍”对应障碍性。",
+   "qids": [
+    "p8-1-05",
+    "p8-1-06",
+    "p8-1-08"
+   ],
+   "id": "t-p8-1-1",
+   "sec": "p8-1",
+   "sectionTitle": "心理健康概述"
+  },
+  {
+   "title": "常见心理障碍的识别与辅导",
+   "subtitle": "抓核心症状，区分多动、学习困难、抑郁、强迫与考试焦虑",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "多动症看注意缺陷与冲动，学习困难看智力正常而特定技能受损，抑郁看情绪低落与疲乏，强迫看明知不必要却无法控制。",
+   "core": [
+    {
+     "h": "儿童多动症的特点",
+     "p": "儿童多动症主要特征为活动过度、注意力不集中和冲动，行为常先于思维，可在医生指导下用药治疗。其高峰发病年龄一般为6～9岁（学龄初期），而非8～13岁。判断“不正确”说法时，凡把高峰年龄说成8～13岁或否认药物治疗的选项均错误。"
+    },
+    {
+     "h": "学习困难综合征",
+     "p": "学习困难综合征指智力正常但存在阅读、书写、计算等特定学习技能障碍。若儿童智力正常，却在阅读时凭空增减文字、无法正确理解字面含义，属阅读障碍，符合学习困难综合征；应与多动症（注意缺陷、多动冲动为核心）、焦虑症（紧张不安、躯体症状）等区分。"
+    },
+    {
+     "h": "抑郁障碍与强迫症",
+     "p": "抑郁障碍以情绪低落、兴趣减退、疲乏、注意力难以集中、睡眠紊乱及躯体不适为核心表现，即使坚持上学但感到难受、效率低也需考虑。强迫症包括强迫观念与强迫行为，患者明知不必要却无法控制，不做则焦虑不安，如反复踩井盖、未踩则退回重做。"
+    },
+    {
+     "h": "考试焦虑的辅导",
+     "p": "考试焦虑辅导可采用掌握应试技巧、放松训练、积极暗示调控情绪等针对性方法。开班会让同学现身说法，可能使学生在集体中暴露焦虑、增加比较压力，且缺乏个体针对性，属不恰当做法。辅导应遵循个别化、科学化原则。"
+    }
+   ],
+   "compare": {
+    "title": "常见心理障碍鉴别",
+    "headers": [
+     "障碍类型",
+     "核心症状",
+     "关键鉴别点"
+    ],
+    "rows": [
+     [
+      "儿童多动症",
+      "活动过度、注意不集中、冲动",
+      "高峰发病6～9岁，行为先于思维"
+     ],
+     [
+      "学习困难综合征",
+      "智力正常但阅读/书写/计算等特定技能障碍",
+      "智力正常是前提，障碍具特异性"
+     ],
+     [
+      "抑郁障碍",
+      "情绪低落、疲乏、注意难集中、躯体不适",
+      "以情绪低落与兴趣减退为核心"
+     ],
+     [
+      "强迫症",
+      "强迫观念或强迫行为，明知不必要却无法控制",
+      "不做则焦虑，反复重复动作"
+     ],
+     [
+      "考试焦虑",
+      "考试情境下紧张担忧",
+      "辅导宜个别化、放松与积极暗示"
+     ]
+    ]
+   },
+   "mnemonic": "多动看注意冲动，学困看智力正常技能损，抑郁看低落疲乏，强迫看明知不必却难控",
+   "mnemonicExplain": "按核心症状快速定位障碍类型，再排除干扰项。",
+   "traps": [
+    "把多动症高峰发病年龄误记为8～13岁",
+    "把智力正常但阅读障碍误判为多动症或焦虑症",
+    "把反复踩井盖等强迫行为误判为焦虑症或恐怖症",
+    "认为班会让同学现身说法是恰当的考试焦虑辅导"
+   ],
+   "exam": "选择题先抓题干核心症状词定位障碍类型，再逐项核对；问“不恰当”“不正确”时注意反向设问，警惕年龄、治疗方式等细节陷阱。",
+   "qids": [
+    "p8-1-10",
+    "p8-1-12",
+    "p8-1-14",
+    "p8-1-15",
+    "p8-1-18"
+   ],
+   "id": "t-p8-1-2",
+   "sec": "p8-1",
+   "sectionTitle": "心理健康概述"
+  },
+  {
+   "title": "学校心理健康教育内容与原则",
+   "subtitle": "内容有边界，原则贯全程，转介守底线",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "内容不含咨询技巧，原则面向全体、以学生为主体、用发展眼光，超范围须转介。",
+   "core": [
+    {
+     "h": "主要内容",
+     "p": "依据《中小学心理健康教育指导纲要》，主要内容包括：普及心理健康基本知识，树立心理健康意识，了解简单的心理调节方法，认识心理异常现象，以及初步掌握心理保健常识。不包括“掌握心理咨询技巧”，那是心理咨询师的专业训练内容。"
+    },
+    {
+     "h": "基本原则",
+     "p": "学校心理健康教育应坚持面向全体学生、以学生为主体、以发展的眼光看待学生、形式多样化等原则。发展性原则强调顺应学生身心发展特点和规律，促进全体学生获得最大程度的发展；全体性原则强调面向全体而非只面向问题学生。"
+    },
+    {
+     "h": "转介与保密",
+     "p": "学校心理辅导以发展性、预防性为主，发现学生可能患有中度及以上抑郁等超出学校辅导范围的心理障碍时，应及时转介到专业医疗机构。保密原则有例外：涉及学生安全与健康时，应告知家长并转介，不能以保密为由隐瞒。"
+    },
+    {
+     "h": "意义与定位",
+     "p": "对学生进行心理健康教育的意义在于预防精神疾病、保障学生心理健康，提高心理素质、促进人格健全发展。心理健康教育是学校教育教学工作的重要组成部分，不是配合与补充；其目的不是建立新观念并获得正向情绪结果。"
+    }
+   ],
+   "compare": {
+    "title": "易混原则与概念对比",
+    "headers": [
+     "概念",
+     "核心指向",
+     "典型表述"
+    ],
+    "rows": [
+     [
+      "发展性原则",
+      "顺应身心发展规律，促进最大发展",
+      "顺应学生身心发展的特点和规律"
+     ],
+     [
+      "全体性原则",
+      "面向全体学生",
+      "面向全体而非少数问题学生"
+     ],
+     [
+      "主体性原则",
+      "以学生为主体，发挥主动性",
+      "以学生为主体"
+     ],
+     [
+      "教育性原则",
+      "渗透育人导向",
+      "以育人为导向"
+     ],
+     [
+      "转介",
+      "超出学校辅导范围",
+      "中度抑郁应转介专业医疗机构"
+     ]
+    ]
+   },
+   "mnemonic": "内容四知不含技，原则全体主发展，超界转介不保密",
+   "mnemonicExplain": "内容记“知识、意识、方法、异常”四方面，不含咨询技巧；原则抓全体性、主体性、发展性；超出学校范围要转介，安全健康优先于保密。",
+   "traps": [
+    "把“掌握心理咨询技巧”误当心理健康教育内容",
+    "把发展性原则与全体性原则、主体性原则混淆",
+    "认为保密原则绝对化，忽视安全健康例外",
+    "把心理健康教育定位为学校工作的配合与补充"
+   ],
+   "exam": "多选题先排除“咨询技巧”“心理治疗”等专业越界项；原则题抓题干关键词：顺应规律选发展性，面向全体选全体性，学生主动选主体性；转介题看是否超出学校辅导范围。",
+   "qids": [
+    "p8-2-03",
+    "p8-2-05",
+    "p8-2-25",
+    "p8-2-31",
+    "p8-2-32",
+    "p8-2-35"
+   ],
+   "id": "t-p8-2-1",
+   "sec": "p8-2",
+   "sectionTitle": "学校心理健康教育"
+  },
+  {
+   "title": "行为改变方法与团体辅导",
+   "subtitle": "强化看后效，脱敏建等级，团体促自我",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "强化法强调行为后给强化物，系统脱敏按焦虑等级逐级脱敏，团体辅导促自我认知。",
+   "core": [
+    {
+     "h": "强化法",
+     "p": "强化法是在个体出现某一行为后及时给予强化物，使该行为频率增加、逐渐巩固的方法。关键限定词是“行为之后给予强化”。题干若说“提供行为训练机会”，属于行为训练/行为练习的表述，不是强化法的定义。"
+    },
+    {
+     "h": "系统脱敏法",
+     "p": "系统脱敏法通过建立焦虑等级，按由易到难的梯度逐级接触引发焦虑的情境，逐步降低恐惧焦虑。如先坐着向同组同学读材料，再小组内站起来读，再报告重点，最后走到讲台，符合“建立焦虑等级、逐级脱敏”的特征。"
+    },
+    {
+     "h": "行为塑造与肯定性训练",
+     "p": "行为塑造法是通过逐步强化接近目标行为来形成新行为；肯定性训练是训练表达正当要求与拒绝的技巧。二者与系统脱敏的区别在于：系统脱敏重在消除恐惧焦虑，行为塑造重在形成新行为。"
+    },
+    {
+     "h": "团体心理辅导",
+     "p": "团体心理辅导通过团体互动、自我探索、成员反馈与分享，帮助学生加深自我理解与自我接纳，促进自我认知发展。系统脱敏用于缓解焦虑恐惧，认知行为矫正用于改变不良认知与行为，行为塑造用于建立新行为，均不最直接指向自我认知发展。"
+    }
+   ],
+   "compare": {
+    "title": "四种方法对比",
+    "headers": [
+     "方法",
+     "核心机制",
+     "典型适用"
+    ],
+    "rows": [
+     [
+      "强化法",
+      "行为后及时给强化物，增加行为频率",
+      "巩固良好行为"
+     ],
+     [
+      "系统脱敏法",
+      "建立焦虑等级，逐级脱敏",
+      "缓解恐惧焦虑"
+     ],
+     [
+      "行为塑造法",
+      "逐步强化接近目标行为",
+      "形成新行为"
+     ],
+     [
+      "团体心理辅导",
+      "团体互动、自我探索与反馈",
+      "促进自我认知与接纳"
+     ]
+    ]
+   },
+   "mnemonic": "强化在后，脱敏分级，塑造渐进，团体促自知",
+   "mnemonicExplain": "强化法抓“行为之后给强化”；系统脱敏抓“焦虑等级逐级降”；行为塑造抓“逐步接近目标”；团体辅导抓“互动反馈促自我认知”。",
+   "traps": [
+    "把“提供行为训练机会”误认为强化法定义",
+    "把系统脱敏与行为塑造混淆，忽视消除恐惧与形成新行为的区别",
+    "把团体辅导与认知行为矫正、行为塑造混用",
+    "忽视系统脱敏“建立焦虑等级、由易到难”的关键特征"
+   ],
+   "exam": "定义判断题抓关键词：行为后给强化物是强化法，提供训练机会是行为训练；案例题看是否按焦虑等级逐级脱敏；问促进自我认知发展优先选团体心理辅导。",
+   "qids": [
+    "p8-2-06",
+    "p8-2-09",
+    "p8-2-28"
+   ],
+   "id": "t-p8-2-2",
+   "sec": "p8-2",
+   "sectionTitle": "学校心理健康教育"
+  },
+  {
+   "title": "不合理信念与学科渗透",
+   "subtitle": "概括化以偏概全，学科教学可渗透辅导",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "因失败认为自己一无是处属过分概括化；学科教学是渗透心理辅导的重要渠道。",
+   "core": [
+    {
+     "h": "不合理信念三大特征",
+     "p": "依据艾利斯合理情绪疗法，不合理信念三大特征是绝对化要求、过分概括化、糟糕至极。绝对化要求表现为“必须”“应该”类信念；过分概括化是以偏概全、以一概十；糟糕至极是认为后果极其可怕。敌对化不属于三大特征。"
+    },
+    {
+     "h": "过分概括化的识别",
+     "p": "学生面对失败认为自己“一无是处”“毫无价值”，是因一次失败就全盘否定自己，属于以偏概全的过分概括化，而非糟糕至极或绝对化要求。判断时看是否由个别事件推及整体自我评价。"
+    },
+    {
+     "h": "学科教学渗透",
+     "p": "学校心理健康教育的基本途径包括课程与活动、学科教学渗透、个别辅导、团体辅导、心理测评等。学科教学是渗透心理健康教育的重要渠道，教师可在语文、数学等课堂中通过创设安全氛围、鼓励表达等方式进行心理辅导，并非无法进行。"
+    },
+    {
+     "h": "基本途径的边界",
+     "p": "学校心理健康教育基本途径包括心理辅导、课程与活动、心理测评与评估等；心理治疗不属于学校心理健康教育的基本途径。心理治疗针对心理障碍患者，由具备资质的专业人员实施，学校心理健康教育以发展性、预防性为主。"
+    }
+   ],
+   "compare": {
+    "title": "不合理信念与途径对比",
+    "headers": [
+     "概念",
+     "核心表现",
+     "判断要点"
+    ],
+    "rows": [
+     [
+      "绝对化要求",
+      "“必须”“应该”类信念",
+      "出现必须、应该等绝对词"
+     ],
+     [
+      "过分概括化",
+      "以偏概全、以一概十",
+      "由个别失败否定整体自我"
+     ],
+     [
+      "糟糕至极",
+      "认为后果极其可怕",
+      "夸大后果严重性"
+     ],
+     [
+      "学科教学渗透",
+      "课堂中创设氛围、鼓励表达",
+      "学科教学可进行心理辅导"
+     ],
+     [
+      "心理治疗",
+      "针对心理障碍患者",
+      "不属于学校心理健康教育基本途径"
+     ]
+    ]
+   },
+   "mnemonic": "绝对必须，概括以偏，糟糕极恐；学科可渗透，治疗不属校",
+   "mnemonicExplain": "三大不合理信念记“绝对化、概括化、糟糕至极”；学科教学是渗透渠道；心理治疗不属于学校心理健康教育基本途径。",
+   "traps": [
+    "把“一无是处”误判为糟糕至极或绝对化要求",
+    "把敌对化误当不合理信念三大特征之一",
+    "认为学科教学中无法进行心理辅导",
+    "把心理治疗误当学校心理健康教育基本途径"
+   ],
+   "exam": "不合理信念题抓关键词：必须/应该是绝对化，以偏概全是概括化，极其可怕是糟糕至极；途径题注意“不包括”问法，心理治疗是典型越界项；判断题见“无法进行”多为错误。",
+   "qids": [
+    "p8-2-17",
+    "p8-2-22",
+    "p8-2-25"
+   ],
+   "id": "t-p8-2-3",
+   "sec": "p8-2",
+   "sectionTitle": "学校心理健康教育"
+  },
+  {
+   "title": "布卢姆认知目标六层次",
+   "subtitle": "修订版由低到高：记忆理解应用分析评价创造",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "修订版最高是创造，旧版最高是评价；领会重比较辨别，评价重价值判断。",
+   "core": [
+    {
+     "h": "修订版六层次",
+     "p": "依据修订版布卢姆认知目标分类学，认知过程由低到高依次为记忆、理解、应用、分析、评价、创造。记忆是再认回忆；理解是解释、举例、比较、辨别；应用是在新情境中执行；分析是分解要素理清关系；评价是依据标准作价值判断；创造是整合要素形成新方案或作品。最高水平为创造。"
+    },
+    {
+     "h": "领会与知识、运用的区分",
+     "p": "布卢姆旧版认知领域分知识、领会、应用、分析、综合、评价。领会指理解材料意义，包括解释、比较、辨别异同，如辨别现实主义与自然主义特征属领会；知识仅指记忆回忆，不涉及比较辨别；运用指把所学概念规则用于新情境，如用方法解题。题干有比较区分而无新情境运用，应选领会。"
+    },
+    {
+     "h": "评价与综合的提问判断",
+     "p": "旧版中综合要求整合要素形成新方案，如写评论、提出计划；评价要求依据标准对材料作价值判断，如“你怎样看待这篇散文”属评价。修订版中评价低于创造，创造才是最高。判断时看题干是要求拆解结构（分析）、形成新作品（综合/创造），还是作出价值评判（评价）。"
+    }
+   ],
+   "compare": {
+    "title": "认知目标层次辨析",
+    "headers": [
+     "层次",
+     "核心行为",
+     "典型题干"
+    ],
+    "rows": [
+     [
+      "记忆",
+      "再认、回忆事实",
+      "说出概念定义"
+     ],
+     [
+      "领会",
+      "解释、比较、辨别异同",
+      "辨别两种主义特征"
+     ],
+     [
+      "应用",
+      "在新情境中执行",
+      "用该方法解题"
+     ],
+     [
+      "分析",
+      "分解要素、理清关系",
+      "分析文章结构"
+     ],
+     [
+      "评价",
+      "依据标准作价值判断",
+      "你怎样看待这篇散文"
+     ],
+     [
+      "创造",
+      "整合形成新方案",
+      "设计实验方案"
+     ]
+    ]
+   },
+   "mnemonic": "记理应分评创，旧版评价顶；领会靠比较，评价作判断。",
+   "mnemonicExplain": "修订版六层次口诀“记理应分评创”，最高为创造；旧版最高为评价。领会关键词是比较辨别，评价关键词是价值判断，创造关键词是形成新方案。",
+   "traps": [
+    "把旧版最高水平“评价”当作修订版最高，误选评价而漏掉创造。",
+    "把“辨别、比较异同”误判为知识或运用，实际属领会。",
+    "把“你怎样看待”误判为综合或分析，实际是依据标准作价值判断，属评价。"
+   ],
+   "exam": "先判断用修订版还是旧版：修订版最高选创造，旧版最高选评价。看到“比较、辨别、解释”优先领会；看到“新情境中做题”选应用；看到“拆解结构”选分析；看到“形成新方案、写评论”选综合或创造；看到“看待、评判”选评价。",
+   "qids": [
+    "p9-1-02",
+    "p9-1-06",
+    "p9-1-11"
+   ],
+   "id": "t-p9-1-1",
+   "sec": "p9-1",
+   "sectionTitle": "教学设计"
+  },
+  {
+   "title": "情感与动作技能目标",
+   "subtitle": "克拉斯沃尔五级情感、辛普森七级动作技能",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "情感看价值内化程度，动作技能看示范依赖与协调自动化程度。",
+   "core": [
+    {
+     "h": "克拉斯沃尔情感目标五级",
+     "p": "依据克拉斯沃尔情感领域分类，由低到高为接受、反应、形成价值观念、组织价值观念、价值体系个性化。接受是注意；反应是主动参与并作出反应；形成价值观念是对某价值接受、偏好并表现于行为；组织价值观念是整合价值形成体系；价值体系个性化是价值成为稳定人格。学生受指引后每周坚持阅读，已超出反应，属形成价值观念。"
+    },
+    {
+     "h": "情感目标的题干判断",
+     "p": "备课时设置“讨论小煤窑瓦斯爆炸时学生能积极表达关注生命的观点”，含明确价值倾向并愿表现，属形成价值观念，而非仅接受或反应；若要求价值成为稳定人格、一贯行为，才属价值体系个性化。判断关键是看是否已含价值偏好并外显于行为，而非仅注意或参与。"
+    },
+    {
+     "h": "辛普森动作技能七级",
+     "p": "依据辛普森动作技能分类，由低到高为知觉、定向、模仿、操作、准确、连贯、习惯化。模仿是观察示范后按示范做出动作；操作是按指导独立完成动作；准确是在模仿基础上减少错误提高精确度；连贯是连续协调完成动作序列；习惯化是动作自动化。观看录像后以一定精确度演示属模仿；系统学习后准确有节奏演奏属操作。"
+    }
+   ],
+   "compare": {
+    "title": "情感与动作技能层次辨析",
+    "headers": [
+     "领域",
+     "层次",
+     "典型表现"
+    ],
+    "rows": [
+     [
+      "情感",
+      "反应",
+      "认真听课、主动参与"
+     ],
+     [
+      "情感",
+      "形成价值观念",
+      "产生兴趣并持续投入行为"
+     ],
+     [
+      "情感",
+      "价值体系个性化",
+      "价值成为稳定人格"
+     ],
+     [
+      "动作技能",
+      "模仿",
+      "观看录像后按示范演示"
+     ],
+     [
+      "动作技能",
+      "操作",
+      "按指导独立准确完成"
+     ],
+     [
+      "动作技能",
+      "连贯",
+      "连续协调完成动作序列"
+     ]
+    ]
+   },
+   "mnemonic": "情感接反价组个，动作知定模操准连习。",
+   "mnemonicExplain": "情感五级口诀“接反价组个”：接受、反应、形成价值观念、组织价值观念、价值体系个性化。动作技能七级口诀“知定模操准连习”：知觉、定向、模仿、操作、准确、连贯、习惯化。",
+   "traps": [
+    "把“认真听课”直接判为形成价值观念，实际只是反应。",
+    "把“观看录像后演示”判为准确或操作，实际强调示范依赖，属模仿。",
+    "把“能准确演奏”判为模仿或连贯，实际是独立完成动作，属操作。"
+   ],
+   "exam": "情感题找“是否含价值偏好并外显于行为”：仅注意参与选反应，有兴趣并持续投入选形成价值观念，成为稳定人格选个性化。动作技能题找“是否依赖示范”：看后照做选模仿，独立按指导完成选操作，减少错误提高精度选准确，连续协调选连贯。",
+   "qids": [
+    "p9-1-12",
+    "p9-1-13",
+    "p9-1-15",
+    "p9-1-16"
+   ],
+   "id": "t-p9-1-2",
+   "sec": "p9-1",
+   "sectionTitle": "教学设计"
+  },
+  {
+   "title": "课堂导入方式辨析",
+   "subtitle": "问题、悬念、情境、故事导入的题干特征",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "以提问思考为核心是问题导入，以反差疑问求知欲为核心是悬念导入。",
+   "core": [
+    {
+     "h": "问题导入法",
+     "p": "问题导入是教师以问题为核心，引导学生思考并回答，从而引入新课。题干先讲生态失衡现象及影响，再引导学生思考并回答问题，重心在提问与思考，属问题导入。悬念导入是设置悬念让学生急于知道结果；情境导入是创设具体情境；直接导入是开门见山讲课题。判断看题干是否以问题链推动思考。"
+    },
+    {
+     "h": "悬念导入与激疑导入",
+     "p": "悬念导入通过出人意料的结果制造心理反差，激起求知欲，如折纸对折23次厚度超过珠穆朗玛峰。激疑导入通过设置疑问引发认知冲突，如纸盒装水在酒精灯上不燃烧引发议论。二者常与情境导入结合，但故事导入须以讲述故事为手段；题干是实验演示而非讲故事，故未用故事导入。"
+    },
+    {
+     "h": "导入方式的综合判断",
+     "p": "同一题干可能同时体现多种导入：纸盒装水实验既有悬念（结果出人意料）、又有激疑（引发疑问）、又有情境（实验情境），但无故事讲述，故不选故事导入。折纸题有折纸情境但核心是反差悬念，选悬念导入而非直接导入或审题导入。判断应抓题干主要手段与核心心理机制。"
+    }
+   ],
+   "compare": {
+    "title": "导入方式辨析",
+    "headers": [
+     "导入方式",
+     "核心手段",
+     "典型题干"
+    ],
+    "rows": [
+     [
+      "问题导入",
+      "提问引导思考回答",
+      "讲现象后引导学生思考回答"
+     ],
+     [
+      "悬念导入",
+      "制造反差、急于知结果",
+      "折纸厚度超过珠峰"
+     ],
+     [
+      "激疑导入",
+      "设置疑问引发认知冲突",
+      "纸盒装水不燃烧引发议论"
+     ],
+     [
+      "情境导入",
+      "创设具体情境",
+      "实验演示情境"
+     ],
+     [
+      "故事导入",
+      "讲述故事引入",
+      "讲一个故事引出课题"
+     ]
+    ]
+   },
+   "mnemonic": "问题靠问，悬念靠反差，激疑靠冲突，情境靠场景，故事靠讲述。",
+   "mnemonicExplain": "问题导入以提问思考为核心；悬念导入以出人意料的反差激起求知欲；激疑导入以疑问引发认知冲突；情境导入以具体场景烘托；故事导入必须以讲述故事为手段。",
+   "traps": [
+    "把“引导学生思考并回答问题”误判为悬念导入，实际是问题导入。",
+    "把折纸反差题误判为直接导入或审题导入，实际是悬念导入。",
+    "把实验演示题误判为故事导入，题干无故事讲述，实际是悬念、激疑、情境导入。"
+   ],
+   "exam": "先找题干主要手段：有提问思考选问题导入；有出人意料结果和求知欲选悬念导入；有疑问冲突选激疑导入；有场景烘托选情境导入；有故事讲述才选故事导入。注意一题可含多种导入，问“没有运用”时逐一排除。",
+   "qids": [
+    "p9-1-20",
+    "p9-1-21",
+    "p9-1-22"
+   ],
+   "id": "t-p9-1-3",
+   "sec": "p9-1",
+   "sectionTitle": "教学设计"
+  },
+  {
+   "title": "课堂问题行为归因与秩序管理",
+   "subtitle": "辨清认知超前型问题行为，掌握课堂秩序管理四项内容",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "课堂问题行为多因学生认知特点与教学节奏不匹配；课堂秩序管理含气氛、时序、规则、矫正四方面，不含呈现学习情境。",
+   "core": [
+    {
+     "h": "课堂问题行为的认知特点归因",
+     "p": "教材将课堂问题行为原因分为学生因素、教师因素、环境因素等。学生因素包括认知能力发展水平、情感需要、性格特征等。若学生认知发展超前于教学节奏，教师重复讲解会使其失去兴趣而分心，属于认知特点导致的问题行为，而非故意违纪或情感缺失。判断时应抓住“听一遍就懂、重复后不想听”等认知匹配线索。"
+    },
+    {
+     "h": "课堂秩序管理的内容",
+     "p": "课堂秩序管理是课堂管理的重要组成部分，主要包括：营造良好课堂气氛、设定课堂时序（时间管理）、明确课堂规则、矫正违纪行为。其核心是维持课堂活动的有序进行。呈现学习情境属于教学实施或教学设计环节，是教学内容呈现方式，不属于课堂秩序管理范畴，多选题中常作为干扰项出现。"
+    },
+    {
+     "h": "问题行为与教学节奏的匹配",
+     "p": "教师教学节奏应与学生认知水平相适应。对认知超前学生，可通过分层任务、拓展提问、自主探究等方式保持其参与度；对认知滞后学生则需放慢节奏、增加支架。课堂问题行为矫正应先分析原因再选择策略，避免把认知不匹配简单归为态度或纪律问题。"
+    }
+   ],
+   "compare": {
+    "title": "课堂问题行为归因与管理内容对比",
+    "headers": [
+     "类别",
+     "典型表现",
+     "判断要点"
+    ],
+    "rows": [
+     [
+      "认知特点（超前）",
+      "听一遍即懂，重复讲解后心不在焉",
+      "认知水平高于教学节奏，非故意违纪"
+     ],
+     [
+      "情感缺失",
+      "缺乏关爱、归属感，退缩或寻求关注",
+      "题干出现情感、关系、归属线索"
+     ],
+     [
+      "挑战纪律底线",
+      "故意对抗、屡次违纪",
+      "有明确对抗意图和违纪行为"
+     ],
+     [
+      "课堂秩序管理内容",
+      "气氛、时序、规则、矫正违纪",
+      "四项均属秩序管理"
+     ],
+     [
+      "呈现学习情境",
+      "教学实施/教学设计环节",
+      "不属于课堂秩序管理，常作干扰项"
+     ]
+    ]
+   },
+   "mnemonic": "认知超前会走神，气氛时序规则正；情境呈现非秩序，多选排除要记清。",
+   "mnemonicExplain": "前句记认知超前型问题行为；后句记课堂秩序管理四内容（气氛、时序、规则、矫正），并提示“呈现学习情境”不属于秩序管理。",
+   "traps": [
+    "把认知超前导致的分心误判为情感缺失或故意挑战纪律。",
+    "多选题中误选“呈现学习情境”，把它当作课堂秩序管理内容。",
+    "只记“规则、矫正”而漏选“课堂气氛、课堂时序”。"
+   ],
+   "exam": "单选题先找题干中的认知匹配线索（如“听一遍就懂”“重复后不想听”），排除情感缺失和故意违纪；多选题牢记秩序管理四内容，凡属教学实施/设计环节的选项一律排除。",
+   "qids": [
+    "p9-2-06",
+    "p9-2-10"
+   ],
+   "id": "t-p9-2-1",
+   "sec": "p9-2",
+   "sectionTitle": "课堂管理"
+  },
+  {
+   "title": "教学任务与首要任务辨析",
+   "subtitle": "教学任务多元，知识技能是首要而非唯一",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "教学最基本的任务是引导学生掌握系统的文化科学基础知识和基本技能，但教学任务不止于此。",
+   "core": [
+    {
+     "h": "教学任务的多维构成",
+     "p": "依据教材，教学任务包括：引导学生掌握系统的文化科学基础知识和基本技能；发展学生智力、体力和创造才能；培养学生良好的思想品德和审美情趣；促进学生个性健康发展。四方面相互联系、不可偏废，知识技能是基础性、首要性任务。"
+    },
+    {
+     "h": "首要任务与最主要任务的表述",
+     "p": "教材表述为“教学最基本的任务是引导学生掌握系统的文化科学基础知识和基本技能”，这是实现智育目的的主要途径。判断此类题须抓住“最基本”“首要”等限定词，不能把“首要”偷换为“唯一”，也不能因存在其他任务而否定知识技能的首要地位。"
+    },
+    {
+     "h": "教学与智育的关系",
+     "p": "教学是学校实现教育目的的基本途径，智育是全面发展教育的重要组成部分。教学与智育既有联系又有区别：教学是智育的主要途径，但教学还承担德育、美育、体育等任务；智育也并非只通过教学实现。二者不能简单等同。"
+    }
+   ],
+   "compare": {
+    "title": "教学任务层次对比",
+    "headers": [
+     "任务类型",
+     "地位",
+     "教材依据"
+    ],
+    "rows": [
+     [
+      "掌握基础知识与基本技能",
+      "最基本、首要任务",
+      "教学首要任务是传授知识技能"
+     ],
+     [
+      "发展智力、体力与创造才能",
+      "重要任务",
+      "教学要促进学生全面发展"
+     ],
+     [
+      "培养思想品德与审美情趣",
+      "重要任务",
+      "教学具有教育性"
+     ],
+     [
+      "促进个性健康发展",
+      "重要任务",
+      "教学要因材施教、发展个性"
+     ]
+    ]
+   },
+   "mnemonic": "知识技能打头阵，能力品德齐跟进；首要不是唯一，教学不等智育。",
+   "mnemonicExplain": "前两句记教学任务以知识技能为首要但多元并存；后两句提醒“最基本”不等于“唯一”，教学与智育不能画等号。",
+   "traps": [
+    "把“最基本任务”误读为“唯一任务”，认为教学只传授知识。",
+    "看到题干说“实现智育目的”就判对，忽视教学还承担德育、美育等任务。",
+    "混淆“教学”与“智育”，认为教学就是智育。"
+   ],
+   "exam": "判断题先圈限定词“最基本”“首要”“唯一”；若题干把首要任务说成唯一任务，或把教学等同于智育，判错；若表述为“最基本的任务是掌握知识技能”，判对。",
+   "qids": [
+    "7-1-12"
+   ],
+   "id": "t-7-1-1",
+   "sec": "7-1",
+   "sectionTitle": "教学概述"
+  },
+  {
+   "title": "教学过程四大规律辨析",
+   "subtitle": "间接直接、知识能力、主导主体、智力非智力",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "教学过程四对关系须统一，知识能力不同步，主导看主体",
+   "core": [
+    {
+     "h": "间接经验与直接经验相统一",
+     "p": "教材依据：教学过程以传授间接经验为主，但必须以直接经验为基础。学生通过观察、操作、活动获得感性认识，再学习书本知识，二者相互依存、相互促进。案例中玩纸飞机获得直接体验，再读课本、观察图片，正是直接经验支撑间接经验学习的体现，不能把活动简单视为游戏而否定其教学价值。"
+    },
+    {
+     "h": "掌握知识与发展智力相统一",
+     "p": "教材依据：掌握知识是发展智力的基础，智力发展又促进知识掌握，但二者并非同步、必然一致，可能出现知识多而能力弱或能力强而知识少的“剪刀差”。形式教育论重能力训练轻知识，实质教育论重实用知识轻能力，二者争论焦点正是知识与能力关系，均割裂了统一性。"
+    },
+    {
+     "h": "教师主导与学生主体相统一",
+     "p": "教材依据：教师主导作用与学生主体地位相互联系、相互促进。教师主导发挥好坏，根本标志是学生主体性是否被充分调动、学生是否主动发展。教师讲得多而学生被动，主导作用并未真正实现；只有学生主动参与、积极思考，教师主导才落到实处。"
+    },
+    {
+     "h": "智力因素与非智力因素相统一",
+     "p": "教材依据：教学过程既要发展观察、记忆、思维等智力因素，也要培养情感、意志、兴趣、信任等非智力因素。非智力因素对智力活动具有动力、调节和维持作用。材料中教师通过亲近、信任、帮助克服困难，使学生产生信赖与兴趣，体现非智力因素对算学学习的促进作用。"
+    }
+   ],
+   "compare": {
+    "title": "四对关系对比表",
+    "headers": [
+     "规律",
+     "核心主张",
+     "典型误区"
+    ],
+    "rows": [
+     [
+      "间接经验与直接经验",
+      "以间接经验为主，直接经验为基础",
+      "把活动当游戏，忽视直接经验价值"
+     ],
+     [
+      "掌握知识与发展智力",
+      "知识是基础，能力不同步发展",
+      "认为知识多能力必然强，忽视剪刀差"
+     ],
+     [
+      "教师主导与学生主体",
+      "主导效果看学生主体性发挥",
+      "教师讲得多就是主导好，学生被动"
+     ],
+     [
+      "智力与非智力因素",
+      "二者相互促进，非智力因素有动力作用",
+      "只重认知训练，忽视情感信任意志"
+     ]
+    ]
+   },
+   "mnemonic": "间直知识能力，主导主体，智力非智力，四对统一记",
+   "mnemonicExplain": "四对关系：间接与直接、知识与能力、教师主导与学生主体、智力与非智力，均须统一，不可割裂。",
+   "traps": [
+    "误认为玩纸飞机只是游戏，否定直接经验的教学价值",
+    "误认为知识增长必然带来能力同步增长，忽视剪刀差",
+    "误认为教师讲得多就是主导作用发挥好，忽视学生主体性",
+    "混淆形式教育论与实质教育论的争论焦点，误选其他规律"
+   ],
+   "exam": "判断题抓“统一”“基础”“标志”等关键词；选择题先定位两派或材料指向哪对关系，排除无关规律；剪刀差、主体性标志为高频判断点，须记准结论。",
+   "qids": [
+    "7-2-12",
+    "7-2-13",
+    "7-2-16",
+    "7-2-22",
+    "7-2-29"
+   ],
+   "id": "t-7-2-1",
+   "sec": "7-2",
+   "sectionTitle": "教学过程"
+  },
+  {
+   "title": "教学原则辨析与应用",
+   "subtitle": "理论联系实际、循序渐进、启发性等原则的判定与依据",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "理论联系实际依据间接经验与直接经验统一规律；循序渐进强调知识逻辑与学生认识顺序；启发性强调引导思考。",
+   "core": [
+    {
+     "h": "理论联系实际原则",
+     "p": "依据间接经验与直接经验相统一的规律及学生年龄特征提出。要求教学从实际出发，引导学生运用知识解决实际问题。如学完面积公式后回家测量客厅、卧室面积，把公式用于生活实际，体现该原则。"
+    },
+    {
+     "h": "循序渐进原则",
+     "p": "要求按学科知识内在逻辑和学生认识发展顺序进行教学。如教“单位”时先复习“子弹”“站立”，借“弹”的一半“单”、“立”加“人”成“位”，由旧知到新知、由字到词逐步引导，体现循序渐进。"
+    },
+    {
+     "h": "启发性原则与直观性结合",
+     "p": "启发性原则依据学生认识规律，强调调动学生主动性、引导独立思考。直观性与抽象性结合原则要求感性直观与抽象概括相结合。学生问窗外之雨属哪种雨，教师搪塞未回应，既违背理论联系实际，也违背直观性与抽象性结合原则。"
+    }
+   ],
+   "compare": {
+    "title": "易混教学原则对比",
+    "headers": [
+     "原则",
+     "核心要求",
+     "典型表现"
+    ],
+    "rows": [
+     [
+      "理论联系实际",
+      "运用知识解决实际问题",
+      "学面积公式后回家测量房间面积"
+     ],
+     [
+      "循序渐进",
+      "按知识逻辑和认识顺序教学",
+      "由旧字拆解引出新词“单位”"
+     ],
+     [
+      "启发性",
+      "引导思考、调动主动性",
+      "讲课留有余地、耐人寻味"
+     ],
+     [
+      "直观性与抽象性结合",
+      "感性直观与抽象概括结合",
+      "借窗外实景讲解三种雨"
+     ]
+    ]
+   },
+   "mnemonic": "理论联系实际用知识，循序渐进按顺序，启发引导留余地，直观抽象要结合。",
+   "mnemonicExplain": "理论联系实际强调用知识解决实际问题；循序渐进强调按知识逻辑和认识顺序；启发性强调引导思考、留有余地；直观性与抽象性结合强调感性直观与抽象概括结合。",
+   "traps": [
+    "把“复习旧知引出新知”误判为巩固性原则，实际体现循序渐进。",
+    "把“专业人员进教室讲解”误判为现场教学法，现场教学须到生产或生活现场。",
+    "把“学生答非所问被粗暴打断”仅判为违背启发性，忽视理论联系实际和直观性结合。"
+   ],
+   "exam": "先抓题干关键词：用知识解决实际问题→理论联系实际；由旧到新逐步引导→循序渐进；留余地、引导思考→启发性；实景实物辅助理解→直观性。多选题注意原则可同时违背。",
+   "qids": [
+    "7-3-07",
+    "7-3-25",
+    "7-3-37",
+    "7-3-48",
+    "7-3-97",
+    "7-3-99"
+   ],
+   "id": "t-7-3-1",
+   "sec": "7-3",
+   "sectionTitle": "教学原则与方法"
+  },
+  {
+   "title": "教学方法辨析与运用",
+   "subtitle": "讲授、演示、实验、练习、读书指导、程序教学等方法的区分",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "演示法是教师展示供学生观察；实验法是学生独立操作；练习法是反复操作形成技能；程序教学以个别学习为主，理论基础是操作性条件作用。",
+   "core": [
+    {
+     "h": "讲授法的方式",
+     "p": "讲述侧重描述事实、叙述过程，帮助学生形成表象并受情绪感染；讲解侧重对概念、原理、公式的解释论证；讲演要求系统全面描述事实，并通过分析、推理、论证归纳概括科学概念或结论，多用于中学高年级。"
+    },
+    {
+     "h": "演示法、实验法与练习法",
+     "p": "演示法是教师展示实物、直观教具或示范性实验，学生观察获得感性认识；实验法是学生在教师指导下独立操作仪器获取或验证知识；练习法是学生反复操作以巩固知识、形成技能技巧。教师示范后学生独立操作，同时体现演示法和实验法。"
+    },
+    {
+     "h": "程序教学与读书指导法",
+     "p": "程序教学以学生个别学习为主，借助程序教材或教学机器，按小步子、积极反应、及时反馈、自定步调进行，理论基础是斯金纳操作性条件作用学习理论。读书指导法是教师指导学生阅读教科书和参考书以获得知识、培养阅读能力。"
+    }
+   ],
+   "compare": {
+    "title": "常用教学方法对比",
+    "headers": [
+     "方法",
+     "活动主体",
+     "核心特征"
+    ],
+    "rows": [
+     [
+      "演示法",
+      "教师展示、学生观察",
+      "展示实物、教具或示范实验，获得感性认识"
+     ],
+     [
+      "实验法",
+      "学生独立操作",
+      "在教师指导下使用仪器获取或验证知识"
+     ],
+     [
+      "练习法",
+      "学生反复操作",
+      "巩固知识、形成技能技巧"
+     ],
+     [
+      "读书指导法",
+      "学生阅读、教师指导",
+      "指导阅读教科书和参考书，培养阅读能力"
+     ],
+     [
+      "程序教学",
+      "学生个别学习",
+      "小步子、及时反馈、自定步调，理论基础为操作性条件作用"
+     ]
+    ]
+   },
+   "mnemonic": "演示看老师，实验自己做，练习反复练，读书靠指导，程序个别学。",
+   "mnemonicExplain": "演示法是教师展示学生观察；实验法是学生独立操作；练习法是反复操作形成技能；读书指导法是教师指导学生阅读；程序教学以学生个别学习为主。",
+   "traps": [
+    "把“教师示范实验后学生独立操作”只选实验法，漏选演示法。",
+    "把程序教学的理论基础误认为认知结构学习理论，实际是操作性条件作用学习理论。",
+    "把“请工程师到教室用模具讲解”误判为现场教学法，现场教学须到现场。",
+    "把“讲述”误认为侧重说理，实际讲述侧重讲事，讲解才侧重说理。"
+   ],
+   "exam": "先判断活动主体：教师展示→演示法；学生操作→实验法；反复操作→练习法；学生阅读→读书指导法。程序教学判断题牢记“个别学习为主”正确、“认知结构理论”错误。多选题注意同一活动可同时体现多种方法。",
+   "qids": [
+    "7-3-49",
+    "7-3-50",
+    "7-3-60",
+    "7-3-63",
+    "7-3-66",
+    "7-3-69",
+    "7-3-71",
+    "7-3-72",
+    "7-3-73",
+    "7-3-79",
+    "7-3-84",
+    "7-3-86",
+    "7-3-95",
+    "7-3-96",
+    "7-3-106"
+   ],
+   "id": "t-7-3-2",
+   "sec": "7-3",
+   "sectionTitle": "教学原则与方法"
+  },
+  {
+   "title": "教学环节与教案设计",
+   "subtitle": "组织教学贯穿全课，教学过程设计不等于教案",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "组织教学贯穿全课始终；设计教学过程只是教案编写的核心部分，二者是部分与整体关系。",
+   "core": [
+    {
+     "h": "组织教学贯穿全课",
+     "p": "组织教学是教学工作的基本环节之一，不仅在上课前进行，而且贯穿于一节课的始终。课前要使学生做好上课准备，课中要维持秩序、集中注意、激发兴趣，课末要小结、布置作业。题干把组织教学限定为“课前进行”，缩小了其时间范围，故错误。"
+    },
+    {
+     "h": "教学过程设计与教案的关系",
+     "p": "教案是课时教学计划，包含教学目标、重难点、教学方法、教学过程、板书设计、作业布置等要素。设计教学过程只是教案编写中的核心部分，二者是部分与整体关系，不能等同。题干把“设计教学过程”等同于“设计教案”，缩小了教案的外延，故错误。"
+    },
+    {
+     "h": "上好课的基本要求",
+     "p": "上好课的基本要求包括：目标明确（前提）、内容正确（保证科学性与思想性）、方法得当、组织严密、积极性高（内在动力）、板书有序、态度从容等。“注重纠错”不是上好课的基本质量要求，属于干扰项。调动学生积极性是内在动力，组织好教学活动是保障。"
+    },
+    {
+     "h": "教学水平分类",
+     "p": "教学水平一般分为记忆水平、理解水平、探索水平。记忆水平表现为重教不重学、重教师主导不重学生主动、忽视独立思考与探索；理解水平强调学生理解知识、师生互动；探索水平强调引导学生主动探究、培养独立思考能力。张老师重教不重学、忽视学生主动性，处于记忆水平。"
+    },
+    {
+     "h": "教学时间分配与教学水平",
+     "p": "教学时间分配应围绕教学目标和重难点合理展开。万老师前25分钟介绍作者、后15分钟读讲，时间分配不合理，停留在记忆水平，主要采用讲授法而非读书指导法。判断教学水平不能简单以“关注怎么教”一概而论，需结合是否重学、是否培养探索能力综合判断。"
+    }
+   ],
+   "compare": {
+    "title": "教学环节与教案要素对比",
+    "headers": [
+     "项目",
+     "内涵",
+     "常见误区"
+    ],
+    "rows": [
+     [
+      "组织教学",
+      "贯穿课前、课中、课末全过程",
+      "误认为只在课前进行"
+     ],
+     [
+      "设计教学过程",
+      "教案编写的核心部分",
+      "误等同于设计教案"
+     ],
+     [
+      "教案",
+      "课时教学计划，含目标、重难点、方法、过程、板书、作业等",
+      "误缩小为仅教学过程"
+     ],
+     [
+      "上好课基本要求",
+      "目标明确、内容正确、方法得当、组织严密、积极性高",
+      "误把“注重纠错”当基本要求"
+     ],
+     [
+      "教学水平",
+      "记忆水平、理解水平、探索水平",
+      "误把重教不重学判为理解水平"
+     ]
+    ]
+   },
+   "mnemonic": "组织贯穿全课，过程只是教案一部分；目标内容方法组织积极性，纠错不是基本要求。",
+   "mnemonicExplain": "组织教学从课前到课末贯穿始终；设计教学过程只是教案的核心部分而非全部；上好课基本要求记“目标、内容、方法、组织、积极性”，纠错不属于基本质量要求。",
+   "traps": [
+    "把组织教学误认为只在课前进行",
+    "把设计教学过程等同于设计教案",
+    "把“注重纠错”误认为上好课的基本要求",
+    "把重教不重学、忽视学生主动性的教学误判为理解水平"
+   ],
+   "exam": "判断题见“只”“仅”“就是”等限定词要警惕外延缩小；单选题先锁定教材原文表述，排除非基本要求的干扰项；多选题注意教学水平与时间分配的综合判断，不凭感觉多选。",
+   "qids": [
+    "7-4-05",
+    "7-4-06",
+    "7-4-10",
+    "7-4-14",
+    "7-4-15"
+   ],
+   "id": "t-7-4-1",
+   "sec": "7-4",
+   "sectionTitle": "教学工作环节"
+  },
+  {
+   "title": "测验指标信度效度难度",
+   "subtitle": "信度是效度的必要非充分条件，难度适中区分度最大",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "信度低则效度一定低，效度低信度未必低；难度接近0.5时区分度最大。",
+   "core": [
+    {
+     "h": "信度与效度的关系",
+     "p": "信度是效度的必要非充分条件。信度指测验结果的可靠性与一致程度，效度指准确测出所测事物的程度。信度低则效度一定低，因为结果不稳定就无法准确测量；但效度低时信度未必低，效度低可能因测量目标偏离，而结果仍可稳定一致。故“效度低则信度低”错误。"
+    },
+    {
+     "h": "难度与区分度的关系",
+     "p": "难度P与区分度D不是简单正比关系。题目过难或过易时区分度都低；难度值接近0或1时，题目过难或过易，区分度反而小；难度值接近0.5时，题目中等难度，能最大程度区分不同水平的学生，区分度最大。二者有关联但非线性正比。"
+    },
+    {
+     "h": "效度与信度的定义辨析",
+     "p": "效度即准确测出所测事物的程度，信度即结果的可靠性与一致程度。效度回答“测得准不准”，信度回答“测得稳不稳”。信度高是效度高的必要前提，但信度高不一定效度高，如测量目标偏离时结果稳定却不准确。"
+    }
+   ],
+   "compare": {
+    "title": "测验指标关系对比",
+    "headers": [
+     "指标",
+     "含义",
+     "关键关系"
+    ],
+    "rows": [
+     [
+      "信度",
+      "结果的可靠性与一致程度",
+      "信度低则效度一定低"
+     ],
+     [
+      "效度",
+      "准确测出所测事物的程度",
+      "效度低信度未必低"
+     ],
+     [
+      "难度",
+      "题目难易程度，P接近0.5为中等",
+      "过难过易区分度都低"
+     ],
+     [
+      "区分度",
+      "区分不同水平学生的能力",
+      "难度接近0.5时区分度最大"
+     ],
+     [
+      "信度与效度",
+      "必要非充分条件",
+      "信度高不一定效度高"
+     ]
+    ]
+   },
+   "mnemonic": "信低效必低，效低信未必低；难度零点五，区分度最大。",
+   "mnemonicExplain": "信度是效度的必要非充分条件：信度低则效度一定低，效度低信度未必低；难度值接近0.5时题目中等难度，区分度最大，过难过易区分度都低。",
+   "traps": [
+    "误认为效度低则信度一定低",
+    "误认为难度与区分度成正比",
+    "误认为难度接近0或1时区分度大",
+    "混淆信度（稳不稳）与效度（准不准）的定义"
+   ],
+   "exam": "单选题先判断选项表述是否绝对化，“一定”“正比”等词要警惕；关系类题目牢记“信度是效度的必要非充分条件”和“难度0.5区分度最大”两条结论，再逐项排除。",
+   "qids": [
+    "7-4-23",
+    "7-4-25"
+   ],
+   "id": "t-7-4-2",
+   "sec": "7-4",
+   "sectionTitle": "教学工作环节"
+  },
+  {
+   "title": "教学组织形式历史与个别化",
+   "subtitle": "从个别教学到道尔顿制、设计教学法、翻转课堂的演变与辨析",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "个别教学制历史悠久，道尔顿制重契约自学，设计教学法重活动单元，翻转课堂重课前视频与课中内化。",
+   "core": [
+    {
+     "h": "个别教学制与班级授课制的历史",
+     "p": "个别教学制是古代学校主要组织形式，教师逐个施教，学生年龄程度不一，如孔子讲学、三味书屋寿镜吾先生教学。班级授课制由夸美纽斯系统论述，按年龄编班统一授课，我国最早采用是1862年京师同文馆。二者区别在于是否按年龄编班集体教学。"
+    },
+    {
+     "h": "道尔顿制与设计教学法的区别",
+     "p": "道尔顿制由柏克赫斯特创立，教师指定自学参考书、布置作业，学生独立完成并向教师汇报接受考查，以公约和作业室代替课堂讲授。设计教学法主张打破学科界限、废除教科书，以学生兴趣和生活经验确定学习单元开展活动。题干若出现“指定参考书、布置作业、自学汇报”应判为道尔顿制而非设计教学法。"
+    },
+    {
+     "h": "翻转课堂的实质与课前内容",
+     "p": "翻转课堂是教师制作或指定教学视频，学生在家或课外观看视频讲解，回到课堂面对面交流、内化知识。课前学习内容由课程目标和教师预先设计决定，并非学生根据自己的兴趣爱好自由选择。其特点包括视频短小精悍、学习过程分信息传递与吸收内化两阶段且顺序颠倒、视频后附检测题等。"
+    },
+    {
+     "h": "具有个别教学特征的组织形式",
+     "p": "文纳特卡制课程分学科与活动两部分，学科部分由学生个人自学，具有个别教学特征；道尔顿制以契约式作业、学生到实验室个别学习为特征。复式教学是同一教师在同一教室对两个以上年级学生同时教学，属特殊班级授课形式，不具个别教学特征。"
+    }
+   ],
+   "compare": {
+    "title": "个别化教学组织形式对比",
+    "headers": [
+     "组织形式",
+     "核心特征",
+     "易混点"
+    ],
+    "rows": [
+     [
+      "个别教学制",
+      "教师逐个施教，学生年龄程度不一",
+      "古代主要形式，如三味书屋"
+     ],
+     [
+      "道尔顿制",
+      "指定参考书、布置作业、学生自学后汇报考查",
+      "易误判为设计教学法"
+     ],
+     [
+      "设计教学法",
+      "打破学科界限，以兴趣和生活经验定活动单元",
+      "不指定系统参考书自学"
+     ],
+     [
+      "文纳特卡制",
+      "课程分学科与活动，学科部分个人自学",
+      "具有个别教学特征"
+     ],
+     [
+      "翻转课堂",
+      "课前看教师指定视频，课中面对面交流内化",
+      "课前内容非学生按兴趣自选"
+     ]
+    ]
+   },
+   "mnemonic": "道指设活翻视频",
+   "mnemonicExplain": "道尔顿制指定参考书自学，设计教学法以活动单元为中心，翻转课堂课前看教师指定视频。",
+   "traps": [
+    "把道尔顿制的“指定参考书、布置作业、自学汇报”误判为设计教学法",
+    "认为翻转课堂课前学习内容由学生根据兴趣爱好自由选择",
+    "把复式教学误认为具有个别教学特征"
+   ],
+   "exam": "遇到历史实例先判断是否按年龄编班；遇到“指定参考书自学汇报”锁定道尔顿制；翻转课堂课前内容强调教师预设而非学生兴趣自选。",
+   "qids": [
+    "7-5-02",
+    "7-5-37",
+    "7-5-38",
+    "7-5-50",
+    "7-5-53",
+    "7-5-57"
+   ],
+   "id": "t-7-5-1",
+   "sec": "7-5",
+   "sectionTitle": "教学组织形式"
+  },
+  {
+   "title": "班级授课制及其变式",
+   "subtitle": "班级授课制优点、分组教学、复式教学、现场教学、协同教学与走班制辨析",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "班级授课制利于集体教育和大面积培养，分组教学分内外，复式教学同堂异科，现场教学受条件限制，协同教学弹性灵活，走班制按需选课。",
+   "core": [
+    {
+     "h": "班级授课制的优点与局限",
+     "p": "班级授课制以班集体为单位组织教学，有利于发挥学生集体的教育作用，促进学生多方面发展，经济有效地大面积培养人才。其缺点之一是理论与实际容易脱节。小班化教学有利于因材施教，但我国义务教育阶段学生人数众多，推进小班化教学是改革方向而非已全面实现。"
+    },
+    {
+     "h": "分组教学的内部分组与外部分组",
+     "p": "外部分组是打乱传统按年龄编班，按学生能力或学习成绩重新编班；内部分组是在按年龄编班前提下，班内再按能力或成绩分组。题干“打乱按年龄编班”应选外部分组。发达国家小班教学通常采取教师包班方式，即一位教师负责一个班多门课程教学，便于全面了解学生、实施因材施教。"
+    },
+    {
+     "h": "复式教学与现场教学的特点",
+     "p": "复式教学主要特点是直接教学与学生自学或做作业交替进行；备课时对教学过程组织、时间分配和教学秩序处理有更复杂要求；复式班编制以尽可能减少各年级间相互干扰为一般原则；日课表编制以“同堂异科”为原则。现场教学能让学生接触真实情境、扩大信息来源、激发兴趣，但受场地、时间、安全等条件限制，学生往往只能观察局部环节，难以了解全部情况。"
+    },
+    {
+     "h": "协同教学与走班制",
+     "p": "协同教学是弹性教学组织形式，用灵活时间单位代替固定划一上课时间，按学习内容不同将学生编为大组或小组，能发挥教师专长并激发学习动机。“大班上课、小班讨论、个人独立研究结合”是特朗普制而非协同教学。走班制下学生除在既定班级学习必修课程外，可根据喜好选择选修课程和教师，体现班级教学与走班制结合。"
+    }
+   ],
+   "compare": {
+    "title": "班级授课制变式对比",
+    "headers": [
+     "组织形式",
+     "关键特征",
+     "易错辨析"
+    ],
+    "rows": [
+     [
+      "班级授课制",
+      "按年龄编班集体教学，利于集体教育和大面积培养",
+      "缺点含理论与实际易脱节"
+     ],
+     [
+      "外部分组",
+      "打乱按年龄编班，按能力或成绩重新编班",
+      "区别于班内再分组的内部分组"
+     ],
+     [
+      "复式教学",
+      "同一教师同堂对两个以上年级教学，直接教学与自学交替",
+      "日课表以同堂异科为原则"
+     ],
+     [
+      "现场教学",
+      "到真实生产现场教学，扩大信息来源但受条件限制",
+      "难以了解全部情况，表述不可绝对化"
+     ],
+     [
+      "协同教学",
+      "弹性时间单位，按内容编大组或小组，发挥教师专长",
+      "特朗普制是大班上课、小班讨论、个人研究"
+     ],
+     [
+      "走班制",
+      "按喜好选择选修学科方向和教师",
+      "与既定班级必修课程并行"
+     ]
+    ]
+   },
+   "mnemonic": "班集大面，外打内班，复同堂异，现限局部，协弹专长，走选必修",
+   "mnemonicExplain": "班级授课制利于集体和大面积；外部分组打乱年龄编班，内部分组班内再分；复式同堂异科；现场教学受条件限制只能看局部；协同教学弹性发挥专长；走班制选课与必修并行。",
+   "traps": [
+    "把外部分组与内部分组混淆，看到“打乱按年龄编班”仍选内部分组",
+    "认为现场教学能让学生了解生产现场全部情况",
+    "把特朗普制“大班上课、小班讨论、个人独立研究”误归为协同教学",
+    "认为复式教学日课表以同堂同科为原则"
+   ],
+   "exam": "先抓题干关键词：“打乱年龄编班”选外部分组；“同堂异科”属复式教学；“大班上课小班讨论个人研究”是特朗普制；现场教学表述含“全部”多为错误；走班制与班级必修并行不矛盾。",
+   "qids": [
+    "7-5-08",
+    "7-5-09",
+    "7-5-14",
+    "7-5-16",
+    "7-5-21",
+    "7-5-23",
+    "7-5-28",
+    "7-5-42"
+   ],
+   "id": "t-7-5-2",
+   "sec": "7-5",
+   "sectionTitle": "教学组织形式"
+  },
+  {
+   "title": "课堂教学策略类型辨析",
+   "subtitle": "对话、讲授、指导、讨论策略的区分",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "师生问答追问链是对话策略，小组讨论是方法不是策略",
+   "core": [
+    {
+     "h": "教学策略的内涵",
+     "p": "教学策略是教师为达成教学目标，对教学活动整体进行谋划与调控的方案，具有指向性、整合性、可操作性、调控性。它不是某一具体手段，而是统领教学过程的整体设计，包含策略选择、实施与调控等环节，教材强调其“整体谋划”属性。"
+    },
+    {
+     "h": "对话策略的特征",
+     "p": "对话策略强调师生通过提问、追问、应答展开交流，教师以问题链引导学生思考并得出结论。如《枫桥夜泊》中教师问“愁眠是什么”，学生答“无眠、未眠、不眠、难眠”，教师再追问“为什么”，学生齐答“愁”，体现问答追问的对话过程。"
+    },
+    {
+     "h": "讲授与指导策略",
+     "p": "讲授策略以教师系统讲解、传递知识为主，学生以接受为主；指导策略侧重教师指导学生自主学习、探究，教师起引导与支持作用。二者与对话策略的区别在于师生互动方式与教师主导程度不同，需依据课堂实际互动形态判断。"
+    },
+    {
+     "h": "策略与方法的区别",
+     "p": "教学策略是对教学活动整体的谋划与调控，教学方法只是策略实施中的具体手段或组织形式。小组讨论属于具体的教学方法或教学组织形式，不能等同于教学策略；判断时应看其是否具有整体谋划与调控属性。"
+    }
+   ],
+   "compare": {
+    "title": "四类策略对比",
+    "headers": [
+     "类型",
+     "核心特征",
+     "典型表现"
+    ],
+    "rows": [
+     [
+      "对话策略",
+      "师生问答追问、交流互动",
+      "教师提问—学生应答—教师追问—得出结论"
+     ],
+     [
+      "讲授策略",
+      "教师系统讲解、传递知识",
+      "教师连续讲解，学生以听记为主"
+     ],
+     [
+      "指导策略",
+      "教师指导学生自主学习",
+      "教师布置任务、点拨引导，学生自主探究"
+     ],
+     [
+      "讨论方法",
+      "具体教学方法或组织形式",
+      "小组讨论、合作交流，属方法而非策略"
+     ]
+    ]
+   },
+   "mnemonic": "问答追问是对话，系统讲解是讲授，点拨自主是指导，小组讨论是方法",
+   "mnemonicExplain": "用互动形态判断策略类型：有问答追问链即对话；教师主讲即讲授；教师引导自主即指导；小组讨论只是具体方法，不构成策略。",
+   "traps": [
+    "把小组讨论误判为教学策略，忽视策略的整体谋划属性",
+    "把教师提问后学生齐答简单归为讲授，忽视追问引导的对话特征",
+    "混淆指导策略与对话策略，未看教师是否以问题链引导"
+   ],
+   "exam": "先看师生互动形态：有提问—应答—追问链选对话；教师连续讲解选讲授；教师点拨学生自主选指导；出现“小组讨论”先判断是方法而非策略，判断题常设此陷阱。",
+   "qids": [
+    "7-6-06",
+    "7-6-07"
+   ],
+   "id": "t-7-6-1",
+   "sec": "7-6",
+   "sectionTitle": "课堂教学策略"
+  },
+  {
+   "title": "教学评价类型与功能辨析",
+   "subtitle": "按功能区分配置性、诊断性与形成性评价",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "教学前摸底安置选配置性评价，教学后查因选诊断性评价",
+   "core": [
+    {
+     "h": "配置性评价（安置性评价）",
+     "p": "依据教学评价按功能分类，配置性评价一般在教学开始前进行，旨在摸清学生现有知识水平、能力基础及个别差异，以便合理安排教学、编班分组或确定教学起点。题干中“教学开始前”“摸清现有水平及个别差异”“以便安排教学”三个关键词同时指向配置性评价，而非诊断性评价。"
+    },
+    {
+     "h": "诊断性评价",
+     "p": "诊断性评价侧重查明学生学习困难或问题的原因，常在教学过程中或单元教学后针对学习障碍进行深入分析，为补救教学提供依据。它与配置性评价虽都可在教学前使用，但核心目的不同：配置性评价重在“安置”，诊断性评价重在“查因”。"
+    },
+    {
+     "h": "形成性与总结性评价",
+     "p": "形成性评价在教学过程中进行，目的在于及时反馈、调整教学；总结性评价在教学结束后进行，目的在于评定学习结果、判断教学目标达成度。按评价的规范化程度还可分为正式评价与非正式评价，二者与按功能分类是不同维度，不能混用。"
+    }
+   ],
+   "compare": {
+    "title": "三类功能性评价对比",
+    "headers": [
+     "评价类型",
+     "主要时机",
+     "核心目的"
+    ],
+    "rows": [
+     [
+      "配置性评价",
+      "教学开始前",
+      "摸底安置、编班分组、确定起点"
+     ],
+     [
+      "诊断性评价",
+      "教学前或教学中",
+      "查明学习困难的原因，便于补救"
+     ],
+     [
+      "形成性评价",
+      "教学过程中",
+      "及时反馈、调整教学"
+     ],
+     [
+      "总结性评价",
+      "教学结束后",
+      "评定结果、判断目标达成"
+     ]
+    ]
+   },
+   "mnemonic": "前配中形后总结，查因诊断莫混淆",
+   "mnemonicExplain": "教学前摸底安置是配置性评价，教学中反馈是形成性评价，教学后评定是总结性评价；诊断性评价的关键词是“查原因”，不要与配置性评价的“摸水平”混淆。",
+   "traps": [
+    "把“教学前摸底、安排教学”误选为诊断性评价，忽视配置性评价的安置功能",
+    "混淆正式/非正式评价与按功能分类，把规范化程度维度当作功能维度",
+    "看到“教学前”就一律选诊断性评价，未区分“摸水平安置”与“查困难原因”"
+   ],
+   "exam": "做题先抓时机词（教学前/中/后）和目的词（安置/查因/反馈/评定），再对应评价类型；题干出现“摸清现有水平、个别差异、安排教学”优先选配置性评价，出现“查明原因、学习困难”才选诊断性评价。",
+   "qids": [
+    "7-7-01"
+   ],
+   "id": "t-7-7-1",
+   "sec": "7-7",
+   "sectionTitle": "课堂教学评价"
+  },
+  {
+   "title": "德育功能与内容依据",
+   "subtitle": "个体功能三层次、社会功能四领域、内容依据四来源",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "个体功能分生存、发展、享用，享用是最高境界；社会功能含政治、经济、文化、生态；内容依据看形势、年龄、思想实际，方法不是依据。",
+   "core": [
+    {
+     "h": "德育的个体性功能",
+     "p": "教材依据：德育个体性功能包括生存性功能、发展性功能和享用性功能。生存性功能指德育帮助个体适应社会生活、获得生存能力；发展性功能指促进个体品德与人格发展；享用性功能指德育使个体获得精神满足与愉悦，是德育个体性功能的本质体现和最高境界。三者层层递进，享用性功能居于最高层次。"
+    },
+    {
+     "h": "德育的社会功能",
+     "p": "教材依据：德育社会功能包括政治功能、经济功能、文化功能和生态功能。政治功能指向政治方向与政治素养；经济功能指向劳动力素质与经济发展；文化功能指向文化传承、选择与创新；生态功能指向形成自然观、认识人与自然关系中的善恶、规范人与自然交往行为。题干出现“自然观”“人与自然”即锁定生态功能。"
+    },
+    {
+     "h": "德育内容的依据",
+     "p": "教材依据：确立德育内容的依据包括当前形势（社会形势）、学生年龄特征、学生思想实际等。当前形势影响内容选择，年龄特征决定内容深浅，思想实际决定内容针对性。德育方法是实施德育的手段，不是确立德育内容的依据，属于手段与依据的混淆。"
+    },
+    {
+     "h": "德育的构成与概念",
+     "p": "教材依据：德育包括政治教育、思想教育、道德教育、法制教育和心理教育等。“诚实守信”属公民基本道德规范，归道德教育；思想教育侧重世界观、人生观、价值观；法制教育侧重法律规范与法治意识；心理教育侧重心理健康与调适。德育是教育者培养受教育者品德的教育活动，广义涵盖政治、思想、道德、法制、心理等方面，不能窄化为政治立场或共产主义道德。"
+    }
+   ],
+   "compare": {
+    "title": "德育功能与构成对比表",
+    "headers": [
+     "类别",
+     "核心指向",
+     "典型例证"
+    ],
+    "rows": [
+     [
+      "生存性功能",
+      "帮助个体适应社会生活、获得生存能力",
+      "“勤能补拙”体现勤奋弥补不足"
+     ],
+     [
+      "发展性功能",
+      "促进个体品德与人格发展",
+      "促进学生道德认知与人格成长"
+     ],
+     [
+      "享用性功能",
+      "使个体获得精神满足与愉悦，最高境界",
+      "德育个体性功能的本质体现和最高境界"
+     ],
+     [
+      "生态功能",
+      "形成自然观、规范人与自然交往行为",
+      "认识人与自然关系中的善与恶"
+     ],
+     [
+      "文化功能",
+      "文化传承、选择与创新",
+      "班级开展传统节日文化体验活动"
+     ],
+     [
+      "道德教育",
+      "社会道德规范与个人品德",
+      "“诚实守信”属公民基本道德规范"
+     ]
+    ]
+   },
+   "mnemonic": "生发享，政经文生；形势年龄思想实，方法不是依据。",
+   "mnemonicExplain": "“生发享”记个体功能三层次（生存、发展、享用，享用最高）；“政经文生”记社会功能四领域（政治、经济、文化、生态）；“形势年龄思想实”记内容依据三来源；“方法不是依据”记方法属手段。",
+   "traps": [
+    "把“发展性功能”误认为个体性功能的最高境界，实际最高境界是享用性功能。",
+    "把“勤能补拙”误判为教育性功能或社会性功能，实际体现生存性功能。",
+    "把“人与自然关系中的善恶”误判为文化功能，实际属生态功能。",
+    "把“诚实守信”误判为思想教育，实际属道德教育。",
+    "把德育方法误当作确立德育内容的依据。"
+   ],
+   "exam": "做题时先圈定题干关键词：出现“自然观、人与自然”选生态功能；出现“精神满足、愉悦、最高境界”选享用性功能；出现“适应生活、弥补不足”选生存性功能；出现“传统节日、文化体验”选文化功能；出现“诚实守信”选道德教育；问“不包括”时优先排除方法类选项。",
+   "qids": [
+    "8-1-01",
+    "8-1-02",
+    "8-1-07",
+    "8-1-08",
+    "8-1-12",
+    "8-1-16",
+    "8-1-17"
+   ],
+   "id": "t-8-1-1",
+   "sec": "8-1",
+   "sectionTitle": "德育概述"
+  },
+  {
+   "title": "知情意行与德育过程规律",
+   "subtitle": "品德结构四要素、道德信念居顶端、德育过程多端性",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "品德由知、情、意、行构成，道德信念居顶端；德育过程具多端性，可从任一环节入手，并非必须从“知”开始。",
+   "core": [
+    {
+     "h": "品德的心理结构",
+     "p": "教材依据：品德由道德认识、道德情感、道德意志、道德行为构成。道德认识是基础，道德情感是伴随道德认识产生的爱憎体验，道德意志是自觉调节道德行为的精神力量，道德行为是最终环节。道德信念是道德认识的高级形式，是知、情、意的有机统一，处于品德结构的顶端，是品德形成的关键。"
+    },
+    {
+     "h": "知情意行统一规律与多端性",
+     "p": "教材依据：德育过程是培养学生知、情、意、行的过程。道德认知是品德形成的基础，但德育过程具有多端性，可根据学生实际从知、情、意、行任一环节入手，并非必须从“知”开始。把“基础性”等同于“起点唯一性”是典型错误。题干出现“应从‘知’开始”即为错误表述。"
+    },
+    {
+     "h": "德育过程与品德形成过程的关系",
+     "p": "教材依据：两过程结果都可能与社会要求一致，也可能不一致；品德形成过程并非单边活动，个体在环境与自身活动中主动建构品德；德育过程主要受有目的、有计划、有组织的教育影响，品德形成过程受家庭、社会等多种因素影响。二者既有联系又有区别，不能等同。"
+    },
+    {
+     "h": "德育过程规律与长期反复性",
+     "p": "教材依据：德育过程是长期、反复、逐步提高的过程，会出现倒退但整体趋势上升；品德高低不能仅凭一时行为衡量，需知情意行统一考察；学校德育受家庭、社会等多因素影响，不能保证“一定”塑造好孩子。表述绝对化（如“一定”）通常错误。"
+    }
+   ],
+   "compare": {
+    "title": "知情意行与德育过程对比表",
+    "headers": [
+     "要素/规律",
+     "地位与内涵",
+     "典型例证"
+    ],
+    "rows": [
+     [
+      "道德认识",
+      "品德形成的基础，对道德规范的理解",
+      "学生能回答“他又没受伤”"
+     ],
+     [
+      "道德情感",
+      "伴随道德认识产生的爱憎体验",
+      "“唯仁者能好人，能恶人”"
+     ],
+     [
+      "道德意志",
+      "自觉调节道德行为的精神力量",
+      "克服困难坚持道德行为"
+     ],
+     [
+      "道德行为",
+      "品德形成的最终环节，道德认识的外在表现",
+      "将道德认识付诸行动"
+     ],
+     [
+      "道德信念",
+      "道德认识的高级形式，居品德结构顶端",
+      "知、情、意的有机统一"
+     ],
+     [
+      "多端性",
+      "可从知、情、意、行任一环节入手",
+      "小强缺同情心，应从道德情感着手"
+     ]
+    ]
+   },
+   "mnemonic": "知基情伴意调行终，信念登顶；多端入手不唯知，长期反复莫绝对。",
+   "mnemonicExplain": "“知基情伴意调行终”记四要素地位：认识是基础、情感伴随、意志调节、行为最终；“信念登顶”记道德信念居顶端；“多端入手不唯知”记德育过程多端性；“长期反复莫绝对”记规律表述忌绝对化。",
+   "traps": [
+    "把道德认识误认为品德结构顶端，实际顶端是道德信念。",
+    "把“唯仁者能好人，能恶人”误判为道德认识，实际是道德情感。",
+    "认为德育必须从“知”开始，忽视德育过程的多端性。",
+    "小强案例中误选道德认知，忽视其“满不在乎”体现的道德情感缺失。",
+    "把品德形成过程误认为单边活动，忽视个体主动建构。",
+    "把德育规律表述绝对化（如“一定”塑造好孩子）误判为正确。"
+   ],
+   "exam": "判断题见“应从‘知’开始”“一定”等绝对化限定词，优先判错；选择题见“满不在乎、无所谓、缺乏同情”选道德情感；见“爱憎、好恶”选道德情感；见“顶端、关键”选道德信念；多选题注意“品德高低不能仅凭一时行为衡量”正确，绝对化表述错误。",
+   "qids": [
+    "8-1-18",
+    "8-1-24",
+    "8-1-27",
+    "8-1-35",
+    "8-1-36",
+    "8-1-37",
+    "8-1-38"
+   ],
+   "id": "t-8-1-2",
+   "sec": "8-1",
+   "sectionTitle": "德育概述"
+  },
+  {
+   "title": "德育原则辨析与长善救失",
+   "subtitle": "抓准题干核心行为，区分疏导、长善救失、尊重与严格要求",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "德育原则题先找题干“关键动作”，再对应原则内涵，避免被背景信息干扰。",
+   "core": [
+    {
+     "h": "疏导原则",
+     "p": "疏导原则指进行德育要循循善诱、以理服人，从提高学生认识入手，调动学生主动性，使他们积极向上。教材强调通过谈心、说理、因势利导等方式解决思想问题。题干中教师通过谈心、聊学生感兴趣的话题、肯定其积极性，进而了解内心并采取措施转变学生，核心是“以理服人、因势利导”，应选疏导原则。"
+    },
+    {
+     "h": "长善救失原则",
+     "p": "长善救失即发扬积极因素、克服消极因素。教材要求教育者用一分为二的观点看待学生，善于发现学生身上的闪光点，依靠积极因素去克服消极因素。题干中教师发现学生篮球打得好、绘画有天赋，并让其担任板报编辑，发挥特长改正缺点，均体现该原则。判断关键是“利用优点克服缺点”。"
+    },
+    {
+     "h": "尊重信任与严格要求相结合",
+     "p": "该原则要求教师既要尊重、信任、热爱学生，又要对学生提出严格要求，二者不可偏废。教材指出，只讲尊重而无要求会放任学生，只讲要求而无尊重会伤害学生。题干中教师与学生打成一片、有求必应、从不批评，只有尊重信任而无严格要求，违背该原则；当众讥讽学生则是不尊重学生，同样违背该原则。"
+    },
+    {
+     "h": "导向性原则与知行统一",
+     "p": "导向性原则指德育要有理想性和方向性，引导学生向正确方向发展，常表现为明确德育目标、方向引领。知行统一原则要求把道德认识与道德行为结合起来，做到言行一致、表里如一。升旗仪式中学生受教师榜样影响而认真行礼，主要体现榜样示范和情感陶冶，不能简单等同于导向性原则或知行统一原则。"
+    }
+   ],
+   "compare": {
+    "title": "易混德育原则对比",
+    "headers": [
+     "原则",
+     "核心内涵",
+     "题干关键词"
+    ],
+    "rows": [
+     [
+      "疏导原则",
+      "循循善诱、以理服人、因势利导",
+      "谈心、说理、肯定积极性、了解内心"
+     ],
+     [
+      "长善救失原则",
+      "发扬积极因素，克服消极因素",
+      "发现特长、利用优点改正缺点"
+     ],
+     [
+      "尊重信任与严格要求相结合",
+      "尊重信任与严格要求并重",
+      "有求必应、从不批评；或当众讽刺"
+     ],
+     [
+      "导向性原则",
+      "德育有理想性、方向性",
+      "明确方向、目标引领、树新风"
+     ],
+     [
+      "知行统一原则",
+      "道德认识与道德行为统一",
+      "认识落实到行动、言行一致"
+     ]
+    ]
+   },
+   "mnemonic": "疏导说理找谈心，长善救失用特长；尊重严格要并重，导向方向知行行。",
+   "mnemonicExplain": "疏导原则抓“谈心说理”，长善救失抓“特长优点”，尊重与严格要求抓“二者并重”，导向性抓“方向目标”，知行统一抓“认识与行为统一”。",
+   "traps": [
+    "把“教师肯定学生兴趣、谈心了解内心”误选为理论与生活相结合或集体教育原则。",
+    "把“教师与学生打成一片、有求必应”误判为尊重学生原则，忽视其缺乏严格要求。",
+    "把“教师发现学生绘画天赋并委以任务”误选为疏导原则，忽视其核心是发扬积极因素。",
+    "把升旗仪式中教师榜样影响误判为导向性原则或知行统一原则。"
+   ],
+   "exam": "先圈出题干中教师的关键动作：谈心说理→疏导；用特长改缺点→长善救失；只尊重不要求或讽刺学生→尊重与严格要求；明确方向目标→导向性；认识落到行动→知行统一。多选题注意排除题干未涉及的集体教育、平行教育等干扰项。",
+   "qids": [
+    "8-2-01",
+    "8-2-07",
+    "8-2-09",
+    "8-2-14",
+    "8-2-15",
+    "8-2-20",
+    "8-2-25",
+    "8-2-26",
+    "8-2-28"
+   ],
+   "id": "t-8-2-1",
+   "sec": "8-2",
+   "sectionTitle": "德育原则"
+  },
+  {
+   "title": "德育方法辨析：陶冶·榜样·修养",
+   "subtitle": "情境熏陶、人物示范与自我教育的区分",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "陶冶靠情境感染，榜样靠人物示范，修养靠自我反省立志。",
+   "core": [
+    {
+     "h": "情感陶冶法",
+     "p": "情感陶冶法是通过创设良好情境，以人格感化、环境熏陶、艺术感染等方式，使学生在潜移默化中受到感化的方法。教材将其分为人格感化、环境陶冶和艺术陶冶三类。判断关键：无说理、无人物示范、无学生实践，而是借助情境、氛围、艺术等对学生产生感染。"
+    },
+    {
+     "h": "榜样示范法",
+     "p": "榜样示范法是以他人高尚思想、模范行为、卓越成就影响学生品德的方法。榜样包括伟人、英雄、教师、同伴等。判断关键：有具体人物或人物形象作为学习对象，学生通过观察、模仿、学习其品质。教师为人师表也属榜样示范。"
+    },
+    {
+     "h": "品德修养法（自我修养法）",
+     "p": "品德修养法是在教师引导下，学生自觉进行自我反省、自我立志、自我激励、自我监督、自我评价，实现思想转化和行为控制的方法。判断关键：行为主体是学生自己，强调自觉、自省、自律，如写座右铭、设计奋斗目标、对照人物自我鉴定等。"
+    },
+    {
+     "h": "易混辨析要点",
+     "p": "陶冶法侧重“境”的感染，榜样法侧重“人”的示范，修养法侧重“己”的自觉。同一材料中若既有教师引导又有学生自我立志，核心看最终落点：落在学生自我反省、自我激励上即修养法；落在学习具体人物品质上即榜样法；落在情境氛围感染上即陶冶法。"
+    }
+   ],
+   "compare": {
+    "title": "陶冶法·榜样法·修养法对比",
+    "headers": [
+     "维度",
+     "情感陶冶法",
+     "榜样示范法",
+     "品德修养法"
+    ],
+    "rows": [
+     [
+      "作用机制",
+      "情境氛围潜移默化感染",
+      "人物模范行为示范影响",
+      "学生自我反省立志激励"
+     ],
+     [
+      "典型材料",
+      "参观烈士陵园、贴卡通画、合唱团、托物言志",
+      "推荐名人传记、观看英雄电影、择善而从、教师为人师表",
+      "座右铭、奋斗目标、写日记自我鉴定、希望树"
+     ],
+     [
+      "行为主体",
+      "教师创设情境",
+      "教师提供榜样",
+      "学生自己"
+     ],
+     [
+      "易混点",
+      "误判为说服或实践",
+      "误判为陶冶或说服",
+      "误判为陶冶或品德评价"
+     ]
+    ]
+   },
+   "mnemonic": "境陶人榜己修养",
+   "mnemonicExplain": "情境感染是陶冶，人物示范是榜样，自己反省是修养。",
+   "traps": [
+    "参观烈士陵园、贴卡通画、合唱团、托物言志均属陶冶法，不是说服法或实践法。",
+    "推荐名人传记、观看英雄电影、择善而从属榜样法，不是陶冶法。",
+    "座右铭、奋斗目标、写日记自我鉴定属修养法，不是陶冶法或品德评价法。",
+    "皮格马利翁效应是教师期望效应，不是教师品德成为榜样。"
+   ],
+   "exam": "先找材料落点：落在情境氛围选陶冶，落在具体人物选榜样，落在学生自我反省立志选修养；注意“教师引导+学生自省”仍归修养法。",
+   "qids": [
+    "8-3-01",
+    "8-3-02",
+    "8-3-04",
+    "8-3-06",
+    "8-3-09",
+    "8-3-14",
+    "8-3-21",
+    "8-3-28",
+    "8-3-33",
+    "8-3-40",
+    "8-3-43",
+    "8-3-45",
+    "8-3-46",
+    "8-3-47",
+    "8-3-49"
+   ],
+   "id": "t-8-3-1",
+   "sec": "8-3",
+   "sectionTitle": "德育方法与途径"
+  },
+  {
+   "title": "说服·实践·评价与德育途径",
+   "subtitle": "说理讨论、躬行锻炼、奖惩评定及教学主渠道",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "说服靠说理讨论，实践靠躬行训练，评价靠奖惩评定，教学是最基本途径。",
+   "core": [
+    {
+     "h": "说服教育法",
+     "p": "说服教育法是通过摆事实、讲道理，使学生提高认识、形成正确观点的方法。方式包括讲解、谈话、讨论、辩论、参观访问等。判断关键：以语言说理为核心，通过讨论、辩论明确是非，提高道德认识，而非情境感染或行为训练。"
+    },
+    {
+     "h": "实际锻炼法",
+     "p": "实际锻炼法是组织学生参加各种实践活动，在行动中培养品德和行为习惯的方法。包括练习、制度、委托任务、组织活动等。判断关键：强调学生亲自参与、躬行实践，在反复行动中形成品德，如“躬行孝道”“服劳奉养”。"
+    },
+    {
+     "h": "品德评价法",
+     "p": "品德评价法是通过对学生品德进行肯定或否定的评价而予以激励或抑制的方法，包括表扬、奖励、批评、惩罚、操行评定等。判断关键：有明确的评价、奖惩、评定行为，指向对学生品德表现的判定。"
+    },
+    {
+     "h": "德育途径",
+     "p": "德育途径包括各科教学、班主任工作、共青团少先队活动、课外校外活动、社会实践活动等。其中各科教学是对学生进行德育最基本、最经常、最有效的途径，因为教学是学校中心工作，具有系统性、经常性和覆盖面广的特点。"
+    }
+   ],
+   "compare": {
+    "title": "说服法·实践法·评价法对比",
+    "headers": [
+     "维度",
+     "说服教育法",
+     "实际锻炼法",
+     "品德评价法"
+    ],
+    "rows": [
+     [
+      "核心手段",
+      "摆事实讲道理、讨论辩论",
+      "组织实践活动、躬行训练",
+      "表扬奖励批评惩罚、操行评定"
+     ],
+     [
+      "典型材料",
+      "围绕事件讨论明确原则",
+      "服劳奉养躬行孝道",
+      "评优奖惩、操行等第"
+     ],
+     [
+      "学生角色",
+      "接受说理提高认识",
+      "亲自参与形成习惯",
+      "接受评定受到激励或抑制"
+     ],
+     [
+      "易混点",
+      "误判为陶冶或修养",
+      "误判为说服",
+      "误判为修养或榜样"
+     ]
+    ]
+   },
+   "mnemonic": "说理讨论、躬行实践、奖惩评定、教学主渠",
+   "mnemonicExplain": "说服重说理，实践重躬行，评价重奖惩，教学是最基本最经常途径。",
+   "traps": [
+    "围绕事件讨论明确原则属说服教育法，不是道德修养法或陶冶法。",
+    "“躬行孝道”“服劳奉养”属实际锻炼法，不是说服教育法。",
+    "各科教学是德育最基本、最经常、最有效的途径，判断题勿误判为错。",
+    "品德评价法须有奖惩评定行为，学生自我鉴定不归品德评价而归修养法。"
+   ],
+   "exam": "抓关键词：讨论辩论→说服；躬行实践→锻炼；奖惩评定→评价；问“最基本最经常途径”→各科教学。",
+   "qids": [
+    "8-3-05",
+    "8-3-38",
+    "8-3-57"
+   ],
+   "id": "t-8-3-2",
+   "sec": "8-3",
+   "sectionTitle": "德育方法与途径"
+  },
+  {
+   "title": "德育模式三大流派辨析",
+   "subtitle": "认知、体谅、社会学习模式的核心主张与典型特征",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "认知重理性判断，体谅重情感人格，社会学习重观察模仿。",
+   "core": [
+    {
+     "h": "认知模式",
+     "p": "以皮亚杰、科尔伯格为代表，是当代德育理论中占主导地位的学说。主张人的本质是理性的，注重个体认知发展与社会客体的相互作用，强调按道德认知能力发展要求进行学校道德教育，通过道德两难问题促进道德判断发展。"
+    },
+    {
+     "h": "体谅模式",
+     "p": "由麦克费尔提出，坚持性善论，尊重儿童发展要求，坚持人具有天赋的自我实现趋向，倡导民主的德育观，把培养健全人格作为德育目标，以人际情感和体谅他人为核心。"
+    },
+    {
+     "h": "社会学习模式",
+     "p": "以班杜拉为代表，认为个体通过观察榜样行为及其结果进行学习。教师为学生提供可观察模仿的良好榜样，并引导同伴不歧视、耐心帮助，即体现观察学习理论。"
+    }
+   ],
+   "compare": {
+    "title": "三大德育模式对比",
+    "headers": [
+     "模式",
+     "代表人物",
+     "核心主张"
+    ],
+    "rows": [
+     [
+      "认知模式",
+      "皮亚杰、科尔伯格",
+      "人的本质是理性，重道德认知判断发展"
+     ],
+     [
+      "体谅模式",
+      "麦克费尔",
+      "性善论，重情感体验与健全人格培养"
+     ],
+     [
+      "社会学习模式",
+      "班杜拉",
+      "观察榜样行为及结果进行学习模仿"
+     ]
+    ]
+   },
+   "mnemonic": "认知理性两难判，体谅性善人格情，社会观察榜样行。",
+   "mnemonicExplain": "认知模式抓理性与道德两难判断；体谅模式抓性善论与健全人格情感；社会学习模式抓观察榜样行为。",
+   "traps": [
+    "把“注重个体道德认知能力发展过程”误归入体谅模式，实为认知模式特征。",
+    "误认为安排优秀同伴同桌帮助不属于社会观察学习，忽视榜样示范作用。",
+    "认知模式多选题漏选“个体认知发展与社会客体相互作用”等主张。",
+    "混淆体谅模式与认知模式的德育目标与理论基础。"
+   ],
+   "exam": "先抓代表人物定流派，再按“理性判断—情感人格—观察模仿”三线核对选项；多选逐项对照教材主张，排除跨流派特征。",
+   "qids": [
+    "8-4-03",
+    "8-4-05",
+    "8-4-06"
+   ],
+   "id": "t-8-4-1",
+   "sec": "8-4",
+   "sectionTitle": "德育模式"
+  },
+  {
+   "title": "班级群体结构与功能辨析",
+   "subtitle": "正式与非正式群体、班级组织功能一次理清",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "正式群体主导、非正式群体补充；班级功能看关键词：诊断、矫正、社会化、个性化。",
+   "core": [
+    {
+     "h": "正式群体与非正式群体的地位与关系",
+     "p": "班级中正式群体（班委会、小组等）是按学校规定建立的，在学校人际关系系统中起主导作用；非正式群体是学生自发形成的，规模小、情感联系紧密、有自然领袖和不成文规范，起补充作用。二者往往同时发生作用、相互影响。非正式群体具有满足个体归属需要、保护心理健康等重要作用，教师应正确认识、区别对待、加强沟通、争取核心人物、制造正确舆论，而非强行转化或重点防范。"
+    },
+    {
+     "h": "非正式群体的类型划分",
+     "p": "按与班级目标的关系可分为：积极型（与班级目标一致，起促进作用）、娱乐型（以消遣娱乐为目的）、消极型（自觉或不自觉地与班主任、班委会对立，如发牢骚、不参加集体活动、破坏纪律，但尚未构成严重破坏行为）、破坏型（有打架、偷窃、伤害他人等违法乱纪的严重行为）。判断关键看对立程度与是否造成严重破坏后果。"
+    },
+    {
+     "h": "班级组织的功能体系",
+     "p": "班级组织功能包括：诊断功能（通过活动表现和评价判断学生优势与不足）、矫正功能（纠正不良行为、促进自我矫正与自律）、社会化功能（传递科学文化知识、提供角色学习条件、形成生活基本技能，按社会需要培养人）、个性化功能（发展学生个性）、满足需求功能（满足学生各种需要）。做题时抓题干关键词对应功能名称。"
+    },
+    {
+     "h": "班级在学校行政体系中的地位",
+     "p": "班级是学校行政体系中最基层的教育和教学行政组织单位，是学校教育教学工作的基本单位。教研组是教学研究组织，年级组是年级管理组织，班级小组是班级内部的小组，均不是学校行政体系最基层单位。"
+    }
+   ],
+   "compare": {
+    "title": "正式群体与非正式群体对比表",
+    "headers": [
+     "比较维度",
+     "正式群体",
+     "非正式群体"
+    ],
+    "rows": [
+     [
+      "形成方式",
+      "按学校规定、教育目标建立",
+      "学生自发结合，多为三五人"
+     ],
+     [
+      "地位作用",
+      "在学校人际关系系统中起主导作用",
+      "起补充作用，满足归属需要、保护心理健康"
+     ],
+     [
+      "组织结构",
+      "有明确分工与制度规范",
+      "有自然形成的领袖和不成文约束力，凝聚力强"
+     ],
+     [
+      "管理策略",
+      "健全组织、发挥班干部作用",
+      "正确认识、区别对待、争取核心人物、加强沟通、制造正确舆论，不强行转化"
+     ]
+    ]
+   },
+   "mnemonic": "正式主导非正式补，积极娱乐消极破坏；诊断看优劣，矫正改行为，社会传文化，个性促发展。",
+   "mnemonicExplain": "前半句记两类群体地位与非正式群体四类型；后半句记班级组织四大功能的关键词对应。",
+   "traps": [
+    "误认为非正式群体在学校人际关系系统中起主导作用（实为正式群体主导）",
+    "把“与班主任对立但未严重破坏”误判为破坏型（应为消极型）",
+    "误认为非正式群体没有领袖、信息沟通效率低（实有自然领袖、沟通直接频繁）",
+    "把“判断优势与不足”误选为矫正功能（应为诊断功能）"
+   ],
+   "exam": "先抓题干关键词：出现“判断优势与不足”选诊断，“纠正不良行为、形成自律”选矫正，“传递知识、角色学习、生活技能”选社会化，“发展个性”选个性化；非正式群体题先看对立程度，未达违法乱纪选消极型；管理策略题排除“强行转化为正式群体”“重点防范”等表述。",
+   "qids": [
+    "9-1-03",
+    "9-1-04",
+    "9-1-05",
+    "9-1-06",
+    "9-1-07",
+    "9-1-12",
+    "9-1-13",
+    "9-1-14",
+    "9-1-15",
+    "9-1-17"
+   ],
+   "id": "t-9-1-1",
+   "sec": "9-1",
+   "sectionTitle": "班级管理"
+  },
+  {
+   "title": "班级管理模式与班集体建设",
+   "subtitle": "四种管理模式、课堂气氛三类型与班集体发展阶段",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "常规靠制度、平行靠集体与个人互影响、民主靠参与监督、目标靠目标体系；班集体先建秩序，成熟看舆论班风。",
+   "core": [
+    {
+     "h": "班级管理的四种模式",
+     "p": "常规管理以规章制度和日常秩序为核心（宣布制度、值日制度等）；平行管理强调通过集体影响个人、通过个人影响集体（相互监督）；民主管理强调学生参与、监督与自主管理（干部轮换制度、定期评议制度、值日生制度）；目标管理强调形成总体、小组、个人目标体系并自我控制（提前公布荣誉信息、明确标准、引导学生自我设定目标与自我激励）。班级教学管理的核心是教学质量管理。"
+    },
+    {
+     "h": "课堂气氛的三种类型",
+     "p": "课堂气氛一般分为积极、消极、对抗三类：积极气氛表现为学生精神饱满、主动参与；消极气氛表现为精神欠佳、反应迟钝、被动回答问题、压抑无精打采；对抗气氛表现为气氛失控、学生过度兴奋、各行其是、随便插嘴、与教师要求相对立。“懒惰的”“放任的”“竞争的”课堂气氛均非标准分类，属干扰项。"
+    },
+    {
+     "h": "班集体建设的基本阶段与首要工作",
+     "p": "班集体发展一般经历组建阶段（松散群体，依赖班主任）、核心初步形成阶段（班干部队伍建立并发挥作用，班主任由直接领导逐步过渡到提出建议、由班干部组织活动）、集体自主活动阶段（积极分子队伍壮大，形成正确舆论和良好班风，学生自主管理成熟）。接手教育基础较差的班级，首要工作是建立班集体的正常秩序，为教育教学提供稳定基础，然后再建核心队伍、组织活动、确立目标。"
+    },
+    {
+     "h": "班集体形成的主要标志",
+     "p": "班集体形成的主要标志是形成了正确的集体舆论和良好班风，表明集体价值取向一致、成员有集体荣誉感与凝聚力。建立班委会只是组织建设，开展班级工作、制定工作计划都是形成过程中的工作，不能标志班集体已经形成。"
+    }
+   ],
+   "compare": {
+    "title": "班级管理模式与课堂气氛对比表",
+    "headers": [
+     "类别",
+     "核心特征",
+     "典型表现/关键词"
+    ],
+    "rows": [
+     [
+      "常规管理",
+      "以规章制度和日常秩序为核心",
+      "宣布班级管理制度、值日制度、日常规范"
+     ],
+     [
+      "平行管理",
+      "集体与个人相互影响",
+      "相互监督、通过集体影响个人"
+     ],
+     [
+      "民主管理",
+      "学生参与、监督与自主管理",
+      "干部轮换制度、定期评议制度、轮流参与管理"
+     ],
+     [
+      "目标管理",
+      "形成总体、小组、个人目标体系并自我控制",
+      "提前公布荣誉信息、明确标准、自我设定目标"
+     ],
+     [
+      "课堂气氛三类型",
+      "积极/消极/对抗",
+      "精神饱满主动参与/反应迟钝被动/失控插嘴各行其是"
+     ]
+    ]
+   },
+   "mnemonic": "常规制度、平行互影、民主参与、目标体系；气氛积极消极对抗；班集体先秩序、再核心、后自主，成熟看舆论班风。",
+   "mnemonicExplain": "前四句记四种管理模式关键词，中间记课堂气氛三分类，最后记班集体建设顺序与形成标志。",
+   "traps": [
+    "把干部轮换、定期评议、值日生制度误选为目标管理或常规管理（应为民主管理）",
+    "把“相互监督”漏选平行管理，或把无目标体系的案例误选目标管理",
+    "把“反应迟钝、被动回答”误判为对抗气氛（应为消极气氛）",
+    "把“建立班委会”当作班集体形成的主要标志（应为正确舆论和良好班风）",
+    "接手差班首先选“建立核心队伍”或“确立目标”（应为建立正常秩序）"
+   ],
+   "exam": "管理模式题逐句找关键词：制度→常规，相互监督/集体影响个人→平行，轮换评议参与→民主，目标体系/自我控制→目标；课堂气氛题看学生状态：主动→积极，被动迟钝→消极，失控插嘴→对抗，排除非标准分类项；班集体题记“差班先秩序、成熟看舆论班风、自主阶段看积极分子壮大与自主管理”。",
+   "qids": [
+    "9-1-22",
+    "9-1-23",
+    "9-1-26",
+    "9-1-29",
+    "9-1-32",
+    "9-1-33",
+    "9-1-39",
+    "9-1-41",
+    "9-1-44",
+    "9-1-45"
+   ],
+   "id": "t-9-1-2",
+   "sec": "9-1",
+   "sectionTitle": "班级管理"
+  },
+  {
+   "title": "班主任工作定位与核心任务",
+   "subtitle": "厘清前提、首要、核心、重点与中心任务",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "了解学生是前提，建班集体是首要，品德教育是重点，全面发展是中心。",
+   "core": [
+    {
+     "h": "班主任工作的基本定位",
+     "p": "教材依据：班主任工作的前提和基础是了解和研究学生；首要任务是组织建立良好的班集体；中心环节是组织和培养班集体；重点和经常性工作是品德教育；中心任务和最终目的是促进全体学生全面发展。这些定位词常被命题人互换设陷，必须按“前提—首要—核心/中心环节—重点—中心任务”的顺序精准对应。"
+    },
+    {
+     "h": "班集体建设的地位",
+     "p": "教材依据：班集体是班级管理的核心，是学生成长的重要阵地和育人的重要载体，但“第一课堂”通常指课堂教学，是学生系统学习科学文化知识的主要渠道。组建班干部队伍只是班集体建设的具体措施之一，不能等同于班主任的核心工作，核心工作是组织和培养班集体。"
+    },
+    {
+     "h": "个别教育与集体教育的关系",
+     "p": "教材依据：班主任工作坚持集体教育与个别教育相结合原则。个别教育以集体为背景，通过集体影响个人，二者相互促进；个别教育虽直接面向个人，但不能割裂其与集体的联系，更不能否定其面向集体的重心。集体教育为个别教育提供环境和氛围，个别教育又反过来促进集体建设。"
+    }
+   ],
+   "compare": {
+    "title": "班主任工作定位对比表",
+    "headers": [
+     "定位词",
+     "对应工作",
+     "易错点"
+    ],
+    "rows": [
+     [
+      "前提和基础",
+      "了解和研究学生",
+      "误作首要任务或重点"
+     ],
+     [
+      "首要任务",
+      "组织建立良好班集体",
+      "误作了解学生"
+     ],
+     [
+      "核心/中心环节",
+      "组织和培养班集体",
+      "误作组建班干部队伍"
+     ],
+     [
+      "重点和经常性工作",
+      "对学生进行品德教育",
+      "误作了解学生或协调教育影响"
+     ],
+     [
+      "中心任务/最终目的",
+      "促进全体学生全面发展",
+      "误作品德教育"
+     ],
+     [
+      "重要阵地",
+      "班集体（非第一课堂）",
+      "误称班集体为第一课堂"
+     ]
+    ]
+   },
+   "mnemonic": "前提了解，首要建班，核心培养，重点品德，中心发展。",
+   "mnemonicExplain": "按工作流程记忆：先了解学生（前提），再建立班集体（首要），核心是培养班集体，重点是品德教育，最终促进全面发展。",
+   "traps": [
+    "把“了解和研究学生”当作首要任务或重点",
+    "把“组建班干部队伍”当作班主任核心工作",
+    "把班集体称为学生的“第一课堂”",
+    "认为个别教育重心不是面向集体而是直接面向个人"
+   ],
+   "exam": "做题时先圈出定位词（前提、首要、核心、重点、中心任务），再与教材固定表述一一对应；判断题注意“第一课堂”“核心工作”等限定词是否偷换概念。",
+   "qids": [
+    "9-2-13",
+    "9-2-14",
+    "9-2-15",
+    "9-2-27",
+    "9-2-34",
+    "9-2-28"
+   ],
+   "id": "t-9-2-1",
+   "sec": "9-2",
+   "sectionTitle": "班主任工作"
+  },
+  {
+   "title": "了解学生与家访及个别教育",
+   "subtitle": "掌握了解方法、家访规范与后进生特点",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "观察谈话析材料是了解学生常用法，家访要目的明确、多表扬、面对面。",
+   "core": [
+    {
+     "h": "了解和研究学生的常用方法",
+     "p": "教材依据：观察法是班主任了解学生最基本、最常用的方法，属直接了解；谈话法通过个别交谈深入了解学生内心，是深入了解的基本方法；分析书面材料（作业、档案、日记等）是重要方法；调查法通过问卷、访问等间接获取信息。讨论法主要用于教学或集体活动，行动研究属教育研究方法，二者不是班主任了解学生的常用方法。"
+    },
+    {
+     "h": "家访工作的基本要求",
+     "p": "教材依据：家访前要目的明确、做好准备；家访中态度热情诚恳，多表扬少批评，尊重家长，不批评家长；家访应面向全体学生，让学生和家长同时在场、当面沟通，形成教育合力；家访还要对家长进行教育方法指导，帮助家长改善学生在家学习生活条件。现代信息工具不能完全替代家访，面对面沟通有独特价值。"
+    },
+    {
+     "h": "后进生的特点与个别教育",
+     "p": "教材依据：后进生通常学习动机不强、自信心不足，常伴随自卑与自尊交织、意志薄弱等特点，但往往表现欲较强，甚至以违纪行为引起关注。将“表现欲不强”作为后进生主要特点与教育实际不符。个别教育要针对后进生特点，保护自尊、激发动机，并坚持集体教育与个别教育相结合。"
+    },
+    {
+     "h": "课外校外教育中的教师地位",
+     "p": "教材依据：在课外、校外教育中，学生是活动的主体，教师处于启发指导地位，负责启发引导、提供条件、保障安全，而非包办代替。教师不是领导地位，也不是主体地位；“主导地位”更多用于课堂教学中教师作用的表述，不能简单套用到课外校外教育。"
+    }
+   ],
+   "compare": {
+    "title": "了解方法与家访要求对比表",
+    "headers": [
+     "项目",
+     "正确表述",
+     "错误表述"
+    ],
+    "rows": [
+     [
+      "观察法",
+      "最基本、最常用的直接了解方法",
+      "误认为不是基本方法"
+     ],
+     [
+      "谈话法",
+      "深入了解学生内心的基本方法",
+      "误与讨论法混淆"
+     ],
+     [
+      "讨论法/行动研究",
+      "非了解学生常用方法",
+      "误列为常用方法"
+     ],
+     [
+      "家访沟通",
+      "多表扬少批评、尊重家长",
+      "家访即批评家长"
+     ],
+     [
+      "家访对象",
+      "面向全体学生",
+      "只访问题学生"
+     ],
+     [
+      "家访形式",
+      "面对面沟通，信息工具不能完全替代",
+      "用现代信息工具完全替代家访"
+     ],
+     [
+      "课外校外教师",
+      "启发指导地位，学生是主体",
+      "教师领导地位或主体地位"
+     ]
+    ]
+   },
+   "mnemonic": "观察最常用，谈话入内心，材料作分析，调查间接行；家访目的明，多赞少批评，面向全体生，当面成合力。",
+   "mnemonicExplain": "前四句记了解学生的四种常用方法及定位，后四句记家访的目的、态度、对象和形式要求。",
+   "traps": [
+    "把讨论法或行动研究当作了解学生的常用方法",
+    "认为现代信息工具可以完全替代家访",
+    "家访时批评家长或只访问题学生",
+    "把后进生特点说成“表现欲不强”",
+    "课外校外教育中把教师说成领导地位或主体地位"
+   ],
+   "exam": "多选题逐项对照教材固定表述，注意“最基本”“最常用”“间接”“常用方法”等限定词；家访题抓住“目的明确、多表扬、尊重家长、面向全体、当面沟通”五条；课外校外教育题牢记学生是主体、教师是启发指导。",
+   "qids": [
+    "9-2-04",
+    "9-2-06",
+    "9-2-10",
+    "9-2-11",
+    "9-2-25",
+    "9-2-33",
+    "9-2-38"
+   ],
+   "id": "t-9-2-2",
+   "sec": "9-2",
+   "sectionTitle": "班主任工作"
+  },
+  {
+   "title": "教师职业道德调节功能辨析",
+   "subtitle": "以“应当怎样”规范言行，纠正并指导教育行为",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "调节功能=用“应当/不应当”规范、纠正和指导教师言行与教育行为，既指向教育过程也指向教师自身。",
+   "core": [
+    {
+     "h": "调节功能的内涵",
+     "p": "教材依据：教师职业道德的调节功能，是指教师职业道德通过善恶评价、行为规范等方式，调节教师与他人、教师与集体、教师与社会之间的关系，规范教师言行，保证教育行为正常进行。其典型表述是“应当怎样”“不应当怎样”，强调对行为的约束、纠正与指导，而非单纯激发积极性或作善恶判断。"
+    },
+    {
+     "h": "调节功能的指向范围",
+     "p": "教材依据：教师职业道德的调节不仅指向教育过程，也指向教师本身。它既纠正和指导教师在教育教学活动中的行为，也调节教师自身的职业行为与道德修养。题干出现“纠正人的行为和指导实际活动”“既指向教育过程又指向教师本身”等表述时，应优先判断为调节功能。"
+    },
+    {
+     "h": "与相邻功能的区分",
+     "p": "教材依据：动力功能侧重激发教师工作积极性；评价功能侧重对教师行为作善恶判断；教育功能侧重对学生示范指导；认识功能侧重帮助教师认识职业规范与自身行为；社会功能侧重促进社会文明和职业形象。调节功能的关键词是“规范、约束、纠正、指导行为”，题干若强调“应当怎样/不应当怎样”规范言行，应选调节功能。"
+    }
+   ],
+   "compare": {
+    "title": "教师职业道德功能对比",
+    "headers": [
+     "功能",
+     "核心含义",
+     "典型题干关键词"
+    ],
+    "rows": [
+     [
+      "调节功能",
+      "以规范约束、纠正和指导教师言行与教育行为",
+      "应当怎样、不应当怎样、规范言行、纠正行为、指导实际活动"
+     ],
+     [
+      "动力功能",
+      "激发教师工作积极性和职业热情",
+      "激发积极性、增强动力、促进投入"
+     ],
+     [
+      "评价功能",
+      "对教师行为作善恶、是非判断",
+      "善恶判断、评价行为、衡量优劣"
+     ],
+     [
+      "教育功能",
+      "对学生起示范、引导和教育作用",
+      "示范、引导学生、教育学生"
+     ],
+     [
+      "认识功能",
+      "帮助教师认识职业规范与自身行为",
+      "认识规范、明确要求、提高认识"
+     ]
+    ]
+   },
+   "mnemonic": "调规纠指，应当不应当；动力激，评价判，教育示，认识知。",
+   "mnemonicExplain": "“调规纠指”即调节功能强调规范、纠正、指导行为；“应当不应当”是其标志性表述。动力功能是激发，评价功能是判断，教育功能是示范，认识功能是认知。",
+   "traps": [
+    "把“应当怎样/不应当怎样”规范言行误判为评价功能；评价功能重在善恶判断，调节功能重在规范约束。",
+    "把“纠正人的行为和指导实际活动”误判为教育功能；教育功能主要指向对学生的示范指导，调节功能既指向教育过程也指向教师自身。",
+    "看到“规范教师言行”就选动力功能；动力功能强调激发积极性，不强调行为纠正与约束。"
+   ],
+   "exam": "做题策略：先圈题干中的功能关键词。“应当/不应当、规范、纠正、指导行为”优先选调节功能；“激发积极性”选动力功能；“善恶判断”选评价功能；“示范引导学生”选教育功能；“认识规范”选认识功能。若题干出现“既指向教育过程又指向教师本身”，直接锁定调节功能。",
+   "qids": [
+    "10-1-07",
+    "10-1-08"
+   ],
+   "id": "t-10-1-1",
+   "sec": "10-1",
+   "sectionTitle": "师德概述"
+  },
+  {
+   "title": "教师职业道德范畴核心辨析",
+   "subtitle": "良心、仁慈、公正、威信与基本品质一网打尽",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "教师良心重内隐与教育性，仁慈重推己及人，公正重公平施教，威信含人格学识情感，基本品质为谦虚朴实仁爱乐观。",
+   "core": [
+    {
+     "h": "教师个体基本道德品质",
+     "p": "教材将教师个体基本道德品质概括为谦虚、朴实、仁爱、乐观四项。谦虚使人虚心好学、尊重他人；朴实体现踏实真诚、不浮夸；仁爱是关爱学生、与人为善；乐观表现为积极向上、对学生充满期待。四项共同构成教师个体道德品质的基础结构，不能随意用“自制”等替换。"
+    },
+    {
+     "h": "教师良心的特征与特点",
+     "p": "教师良心是道德原则规范在教师身上的内化，具有内隐性：深藏于内心、外人不易直接观察，但教师能自我体验并据此调节行为。与其他职业良心相比，教师良心具有层次性高和教育性强：层次性高指其建立在较高道德要求上，体现教书育人使命；教育性强指其直接服务于学生品德培养和人格塑造。"
+    },
+    {
+     "h": "教师仁慈与教学公正",
+     "p": "教师仁慈指教师以仁爱之心对待学生，尊重、理解、宽容学生，强调推己及人、体谅他人，“己所不欲，勿施于人”正是其体现。教学公正指教师公平对待每一位学生，依据学生实际困难因材施教、分层辅导，让每个学生获得发展。二者可统一于同一教育行为：针对学困生耐心辅导既显仁慈，又体现公正。"
+    },
+    {
+     "h": "教师威信的构成",
+     "p": "教师威信是教师在学生心目中的威望与信誉，主要包括人格威信、学识威信和情感威信。人格威信源于教师品德与人格魅力；学识威信源于专业素养与教学能力；情感威信源于对学生的关爱与情感投入。“教师威严”强调严厉威慑，属管理风格，不是威信的构成成分。"
+    }
+   ],
+   "compare": {
+    "title": "易混范畴对比表",
+    "headers": [
+     "范畴",
+     "核心含义",
+     "典型表现/关键词"
+    ],
+    "rows": [
+     [
+      "教师良心",
+      "道德原则规范内化于教师内心，具内隐性与教育性",
+      "发自肺腑、自我体验、层次性高、教育性强"
+     ],
+     [
+      "教师仁慈",
+      "以仁爱之心尊重、理解、宽容学生",
+      "己所不欲勿施于人、推己及人、体谅关爱"
+     ],
+     [
+      "教学公正",
+      "公平对待学生，因材施教促进每个学生发展",
+      "一视同仁、分层辅导、机会均等"
+     ],
+     [
+      "教师威信",
+      "教师在学生心目中的威望与信誉",
+      "人格威信、学识威信、情感威信"
+     ],
+     [
+      "教师威严",
+      "强调严厉与威慑的管理风格",
+      "严厉、威慑，非威信构成"
+     ]
+    ]
+   },
+   "mnemonic": "谦朴仁乐四品质，良心内隐教育强；仁慈推己公正平，威信人格学识情。",
+   "mnemonicExplain": "前句记个体基本道德品质为谦虚、朴实、仁爱、乐观；中句记良心具内隐性、层次性高与教育性强；后句记仁慈重推己及人、公正重公平，威信由人格、学识、情感三方面构成。",
+   "traps": [
+    "把“自制”混入教师个体基本道德品质，正确四项是谦虚、朴实、仁爱、乐观。",
+    "把教师良心的内隐性误判为公正性；题干强调“发自肺腑、内化体现”应选内隐性。",
+    "教师良心区别于其他职业良心的特点是层次性高和教育性强，不是理论性高或创新性强。",
+    "把“教师威严”当作教师威信构成；威信只含人格、学识、情感威信。",
+    "“己所不欲，勿施于人”体现仁慈而非良心或公正；因材施教辅导既体现仁慈也体现教学公正。"
+   ],
+   "exam": "做题时先抓题干关键词定位范畴：出现“发自肺腑、内化、自我体验”选良心内隐性；出现“推己及人、体谅宽容”选仁慈；出现“公平、因材施教、每个学生发展”选公正；出现“威望信誉”选威信并排除“威严”。多选题注意教材固定表述，基本品质四项齐全才选，威信三项不含威严。",
+   "qids": [
+    "10-2-11",
+    "10-2-13",
+    "10-2-15",
+    "10-2-16",
+    "10-2-18",
+    "10-2-22"
+   ],
+   "id": "t-10-2-1",
+   "sec": "10-2",
+   "sectionTitle": "师德范畴"
+  },
+  {
+   "title": "师德规范六条核心定位",
+   "subtitle": "六条规范各有定位，灵魂、天职、内在要求不可混",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "关爱学生是灵魂，教书育人是天职，为人师表是内在要求，终身学习是不竭动力",
+   "core": [
+    {
+     "h": "六条规范的整体框架",
+     "p": "依据2008年修订的《中小学教师职业道德规范》，六条为：爱国守法、爱岗敬业、关爱学生、教书育人、为人师表、终身学习。其中爱国守法是基本要求，爱岗敬业是本质要求，关爱学生是师德的灵魂，教书育人是教师的天职，为人师表是内在要求，终身学习是不竭动力。六条相互联系，不能把“一切内容都围绕教书育人展开”绝对化。"
+    },
+    {
+     "h": "关爱学生与保护学生安全",
+     "p": "“关爱学生”要求关心爱护全体学生，尊重学生人格，平等公正对待学生；对学生严慈相济，做学生良师益友；保护学生安全，关心学生健康，维护学生权益；不讽刺、挖苦、歧视学生，不体罚或变相体罚学生。2008年修订首次增加“保护学生安全”，写入关爱学生条目，这是该版规范的新增亮点。"
+    },
+    {
+     "h": "教书育人的具体要求",
+     "p": "“教书育人”要求遵循教育规律，实施素质教育；循循善诱，诲人不倦，因材施教；培养学生良好品行，激发学生创新精神，促进学生全面发展；不以分数作为评价学生的唯一标准。注意“崇尚科学精神、树立终身学习理念”属于终身学习，不属教书育人，这是常见混淆点。"
+    },
+    {
+     "h": "爱国守法的基本要求",
+     "p": "“爱国守法”要求热爱祖国，热爱人民，拥护中国共产党领导，拥护社会主义；全面贯彻国家教育方针，自觉遵守教育法律法规，依法履行教师职责权利；不得有违背党和国家方针政策的言行。选项中“自觉学法、懂法、守法”“依法履行教师职责”等属于爱国守法，而“公正对待学生”属关爱学生。"
+    }
+   ],
+   "compare": {
+    "title": "六条规范定位对比",
+    "headers": [
+     "规范条目",
+     "核心定位",
+     "典型关键词"
+    ],
+    "rows": [
+     [
+      "爱国守法",
+      "基本要求",
+      "拥护党的领导、遵守教育法律法规"
+     ],
+     [
+      "爱岗敬业",
+      "本质要求",
+      "忠诚教育事业、志存高远、认真备课"
+     ],
+     [
+      "关爱学生",
+      "师德的灵魂",
+      "保护学生安全、不体罚、平等公正"
+     ],
+     [
+      "教书育人",
+      "教师的天职",
+      "遵循教育规律、因材施教、不以分数为唯一标准"
+     ],
+     [
+      "为人师表",
+      "内在要求",
+      "廉洁从教、抵制有偿家教、以身作则"
+     ],
+     [
+      "终身学习",
+      "不竭动力",
+      "崇尚科学、更新知识、提升专业能力"
+     ]
+    ]
+   },
+   "mnemonic": "爱（爱国）岗（爱岗）关（关爱）教（教书）人（为人）终（终身）——灵魂在天职，内在靠终身",
+   "mnemonicExplain": "按六条顺序记忆：爱国守法、爱岗敬业、关爱学生、教书育人、为人师表、终身学习；再记定位：关爱是灵魂、教书是天职、为人师表是内在要求、终身学习是不竭动力。",
+   "traps": [
+    "把“教书育人”说成师德的一切内容都围绕它展开，表述绝对化，错误",
+    "把“崇尚科学精神、树立终身学习理念”误归入教书育人，实为终身学习",
+    "把“公正对待学生”误归入爱国守法，实为关爱学生",
+    "误以为关爱学生就不能实施教育惩戒，教师依法享有教育惩戒权"
+   ],
+   "exam": "定位题先抓“灵魂/天职/内在要求/不竭动力”四个关键词；多选题逐项对照规范原文，凡属其他条目的表述一律排除；判断题见“一切”“都”等绝对化词要警惕。",
+   "qids": [
+    "10-3-29",
+    "10-3-31",
+    "10-3-45",
+    "10-3-46",
+    "10-3-49"
+   ],
+   "id": "t-10-3-1",
+   "sec": "10-3",
+   "sectionTitle": "师德规范"
+  },
+  {
+   "title": "爱岗敬业与为人师表",
+   "subtitle": "爱岗敬业看态度投入，为人师表看廉洁示范",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "爱岗敬业重忠诚投入，为人师表重廉洁从教与以身作则",
+   "core": [
+    {
+     "h": "爱岗敬业的内涵",
+     "p": "“爱岗敬业”要求忠诚于人民教育事业，志存高远，勤恳敬业，甘为人梯，乐于奉献；对工作高度负责，认真备课上课，认真批改作业，认真辅导学生；不得敷衍塞责。做好职业生涯规划体现对职业的长远投入，对教育事业忠诚执着直接对应“忠诚于人民教育事业、志存高远”，均属爱岗敬业；而“取得多方认可的工作绩效”是结果或评价，不能直接等同于爱岗敬业的态度与行为。"
+    },
+    {
+     "h": "为人师表与廉洁从教",
+     "p": "“为人师表”要求坚守高尚情操，知荣明耻，严于律己，以身作则；衣着得体，语言规范，举止文明；关心集体，团结协作，尊重同事，尊重家长；作风正派，廉洁奉公；自觉抵制有偿家教，不利用职务之便谋取私利。班费属学生集体财产，教师无权指令用于购买指定练习册；利用家长攀比心态巧立名目办补习班、加重家长负担，均属利用职务之便谋私，违背为人师表。"
+    },
+    {
+     "h": "教师职业道德的特点与为人师表",
+     "p": "教师职业道德区别于其他职业道德的显著标志是“为人师表”，即教师以身作则、言传身教、身体力行，以自身人格和行为示范影响学生。“言传身教、身体力行”本身是为人师表的表现，但说它是“区别于其他职业道德的重要标志”时，规范表述应落在“为人师表”这一标志上，判断题需注意表述的准确性。"
+    },
+    {
+     "h": "新时代十项准则中的相关要求",
+     "p": "《新时代中小学教师职业行为十项准则》中，“潜心教书育人”要求落实立德树人根本任务，认真备课上课、提升专业能力；“坚持言行雅正”要求为人师表、以身作则、举止文明。教师调整情绪以饱满热情完成教学，体现潜心教书育人；向学生坦诚并以微笑面对，体现坚持言行雅正。判断行为归属时要抓题干的核心动作，不能泛化。",
+     "p2": ""
+    }
+   ],
+   "compare": {
+    "title": "爱岗敬业与为人师表对比",
+    "headers": [
+     "维度",
+     "爱岗敬业",
+     "为人师表"
+    ],
+    "rows": [
+     [
+      "定位",
+      "本质要求",
+      "内在要求"
+     ],
+     [
+      "核心指向",
+      "对职业的忠诚、投入与负责",
+      "对自身品行、廉洁与示范的要求"
+     ],
+     [
+      "典型表现",
+      "认真备课上课、甘为人梯、职业生涯规划",
+      "廉洁从教、抵制有偿家教、以身作则"
+     ],
+     [
+      "易错点",
+      "把工作绩效结果当作爱岗敬业",
+      "把利用班费、办补习班谋私误判为其他条目"
+     ]
+    ]
+   },
+   "mnemonic": "爱岗看“忠诚投入”，师表看“廉洁示范”；班费补课谋私利，一律归到为人师表",
+   "mnemonicExplain": "爱岗敬业抓态度与投入（忠诚、认真、奉献），为人师表抓品行与廉洁（以身作则、不谋私利）；凡利用职务之便、班费、有偿家教谋私的，均违背为人师表。",
+   "traps": [
+    "把“取得多方认可的工作绩效”当作爱岗敬业，实为结果评价",
+    "认为班费买练习册只是班级事务，不违反师德，实际违反为人师表",
+    "把巧立名目办补习班归为爱岗敬业或关爱学生，实为违背为人师表（廉洁从教）",
+    "把“言传身教、身体力行”直接等同于“区别于其他职业道德的标志”，表述不准确"
+   ],
+   "exam": "案例题先找行为核心：涉及谋私、班费、有偿家教、家长负担的，优先选为人师表；涉及备课、奉献、职业规划的，选爱岗敬业；判断题注意“标志”一词的规范表述。",
+   "qids": [
+    "10-3-28",
+    "10-3-33",
+    "10-3-35",
+    "10-3-54",
+    "10-3-58",
+    "10-3-59",
+    "10-3-60"
+   ],
+   "id": "t-10-3-2",
+   "sec": "10-3",
+   "sectionTitle": "师德规范"
+  },
+  {
+   "title": "师德自我养成的功能与属性",
+   "subtitle": "自我养成既促发展又受社会规范制约",
+   "tags": [
+    "高频",
+    "易混"
+   ],
+   "oneLine": "师德自我养成是教师将社会道德要求内化为个人品质的过程，功能上促进专业发展、体现主体性、服务学生成长，但不能直接等同于提高学生成绩。",
+   "core": [
+    {
+     "h": "师德自我养成的内涵",
+     "p": "教师职业道德自我养成是指教师依据社会对教师职业的道德要求，通过自我教育、自我锻炼、自我修养，将外在道德规范内化为个人道德品质并外化为道德行为的过程。教材强调其内容与标准来源于社会要求，而非纯粹个人私事，体现社会性与主体性的统一。"
+    },
+    {
+     "h": "师德自我养成的作用",
+     "p": "教材指出，师德自我养成有助于促进教师专业发展，提升教师职业素养；体现教师的主体性，使教师成为道德建设的主人；也是学生健康成长的需要，教师以良好师德潜移默化影响学生。其作用主要通过提升教师素养间接实现，不能表述为直接提高学生成绩。"
+    },
+    {
+     "h": "师德修养的社会要求属性",
+     "p": "教师职业道德修养虽表现为教师个人的自我教育、自我锻炼，但其内容和标准来源于社会对教师职业的道德要求。教师修养的过程就是把社会道德规范内化为个人品质的过程，因此“教师职业道德修养是社会对教师职业道德的要求”这一判断正确，不能理解为纯粹个人私事。"
+    }
+   ],
+   "compare": {
+    "title": "师德自我养成相关表述辨析",
+    "headers": [
+     "表述",
+     "正误",
+     "依据"
+    ],
+    "rows": [
+     [
+      "促进教师专业发展",
+      "正确",
+      "师德养成提升教师素养，助力专业成长"
+     ],
+     [
+      "体现教师主体性",
+      "正确",
+      "教师是自我修养的主体，主动内化规范"
+     ],
+     [
+      "是学生成长的需要",
+      "正确",
+      "良好师德潜移默化影响学生成长"
+     ],
+     [
+      "直接促进学生的成绩提高",
+      "错误",
+      "师德养成间接影响学生，表述绝对化"
+     ],
+     [
+      "师德修养是纯粹个人私事",
+      "错误",
+      "其内容标准来源于社会对教师的道德要求"
+     ],
+     [
+      "师德修养是社会对教师职业道德的要求",
+      "正确",
+      "修养是社会规范内化为个人品质的过程"
+     ]
+    ]
+   },
+   "mnemonic": "三促一体现，间接不直接；社会定标准，个人来内化",
+   "mnemonicExplain": "“三促”指促进专业发展、服务学生成长、促进教师素养提升；“一体现”指体现教师主体性；师德作用间接而非直接提高成绩；修养标准来自社会，由教师个人内化。",
+   "traps": [
+    "把师德自我养成的作用说成“直接促进学生的成绩提高”，属于绝对化错误。",
+    "把师德修养理解为纯粹个人私事，忽视其社会要求属性，导致判断题误判。",
+    "混淆“社会要求”与“个人修养”：二者是外在内化的关系，不是对立关系。"
+   ],
+   "exam": "做师德功能题时，先排除含“直接”“必然”“唯一”等绝对化表述的选项；判断题见“社会对教师职业道德的要求”一般判对，见“纯粹个人私事”判错。抓住“社会规范—个人内化—间接影响学生”这条主线。",
+   "qids": [
+    "10-4-64",
+    "10-4-69"
+   ],
+   "id": "t-10-4-1",
+   "sec": "10-4",
+   "sectionTitle": "师德养成"
   }
  ],
  "questions": [
@@ -15317,8 +27450,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "A（判断题应写√/×）",
    "answer": "√（正确）",
-   "analysis": "原始社会教育尚未从生产劳动和社会生活中独立出来，狩猎后的庆祝活动会传递生产经验、群体规范、宗教礼仪等，具有教育意义，因此可视为教育活动。",
-   "tip": "原始社会教育特征：融合性、生活性、平等性、无阶级性。",
+   "analysis": "题干核心限定词是“原始社会时期氏族部落狩猎之后的庆祝活动”。原始社会教育尚未从生产劳动和社会生活中独立出来，教育活动与生产生活融为一体。狩猎后的庆祝活动会传递生产经验、群体规范、宗教礼仪等，具有教育意义，因此可视为教育活动。依据：原始社会教育的基本特征——教育未从生产劳动和社会生活中分化出来。易错点在于误以为只有专门的教育活动才算教育，忽视原始社会教育的融合性。",
+   "tip": "原始社会教育融合于生产生活，庆祝活动传递经验规范，属教育活动。",
    "special": "作答规范：你写的是“A”。判断题应写“√/×”或“对/错”。按内容你判断为“正确”，语义是对的；但作答形式不规范，严格机器阅卷会失分。",
    "errorType": "作答规范",
    "importance": 2,
@@ -15338,8 +27471,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错（×）",
    "answer": "√（正确）",
-   "analysis": "家庭教育具有奠基性、感染性、针对性、长期性、灵活性、社会性。由于教育者与受教育者关系亲密、了解深入、影响持久，家庭教育能够对学校和社会教育的缺陷与负面影响起到弥补和消除作用。这是教材的正面表述。",
-   "tip": "本题“消除”看似绝对，但教材原话如此，按教材判对。你的“错”是把“消除”当成了绝对化错误。",
+   "analysis": "题干核心限定词是“弥补和消除”学校教育、社会教育所产生的缺陷与负面影响。家庭教育具有奠基性、感染性、针对性、长期性、灵活性、社会性等特点。由于教育者与受教育者关系亲密、了解深入、影响持久，家庭教育能够对学校和社会教育的缺陷与负面影响起到弥补和消除作用。这是教材的正面表述。依据：家庭教育的特点与作用。易错点在于绝对化理解“消除”，但教材明确肯定家庭教育的弥补和消除作用。",
+   "tip": "家庭教育因亲密性、针对性、长期性，能弥补消除学校社会教育缺陷。",
    "special": "",
    "errorType": "教材原话 vs 绝对化",
    "importance": 2,
@@ -15365,8 +27498,8 @@ window.JYX_DATA = {
    ],
    "mine": "ACDE",
    "answer": "ABCDE",
-   "analysis": "五项均正确。教育者要研究三个客体：学习者、教育内容、教育手段；学习者主要认识教育内容；教育者与学习者的关系是最基本的关系，表现为教与学；教与学的矛盾是教育活动的基本矛盾；教育者和学习者是影响成效的决定性因素。",
-   "tip": "你漏选B。B是“教育者研究的三个客体”，不是“教育者的三个要素”，注意区分。",
+   "analysis": "A正确：教育者和学习者是影响教育活动成效的决定性因素。B正确：教育者需认真分析和研究三个客体——学习者、教育内容、教育手段。C正确：学习者认识的客体主要是教育内容。D正确：教育者与学习者之间的关系是最基本的关系，主要表现为教与学的关系。E正确：教与学之间的矛盾是教育活动的基本矛盾。依据：教育基本要素及其关系理论。五项均正确，故答案为ABCDE。",
+   "tip": "教育者研究三客体，学习者认识教育内容，教与学矛盾是基本矛盾。",
    "special": "",
    "errorType": "多选漏选：三个客体",
    "importance": 3,
@@ -15391,8 +27524,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "B",
-   "analysis": "教育内容能否解决基本矛盾，关键在于其选编是否科学。科学性统领范围、逻辑性、难度等具体要求；范围广、有逻辑、难度适宜都只是科学选编的具体表现，不能替代“科学”这一总要求。",
-   "tip": "你选D“难度适宜”，属于以偏概全。遇到“关键在于”要选统领性、根本性的选项。",
+   "analysis": "题干问教育内容能否解决教育过程中的基本矛盾，关键在于什么。B正确：关键在于选编是否科学。科学性统领范围、逻辑性、难度等具体要求，是总要求。A错误：涉及范围广泛只是科学选编的一个方面，不能替代科学性。C错误：有逻辑性只是科学选编的具体表现之一。D错误：难度适宜也只是科学选编的具体要求，不能等同于科学性。依据：教育内容选编的科学性要求。",
+   "tip": "教育内容解决基本矛盾的关键在于选编是否科学，统领范围逻辑难度。",
    "special": "",
    "errorType": "以偏概全：关键在于科学性",
    "importance": 2,
@@ -15418,8 +27551,8 @@ window.JYX_DATA = {
    ],
    "mine": "ABCD",
    "answer": "ABCDE",
-   "analysis": "五项均正确。A强调对学习者个性的把握；B从内容与形式两方面界定教育影响；C、D说明教育内容/教材的媒介作用与教育工作的要旨；E说明要素变化会引起系统变化。",
-   "tip": "你漏选E。系统论视角：要素变化→结构/系统变化，这是整体与部分的关系。",
+   "analysis": "A正确：对学习者个性的把握程度决定教学有效性大小与教学艺术境界高低。B正确：教育影响从内容上主要是教育内容、教学材料或教科书，从形式上主要是教育手段、教学方法、教育组织形式。C正确：教育内容、教学材料或教科书是教育活动的媒介。D正确：教育工作要旨在于充分有效利用这些媒介直接促进学习者最大发展，间接满足社会最大发展需要。E正确：各要素本身的变化必然导致教育系统状况的改变。依据：教育要素与教育影响理论。五项均正确。",
+   "tip": "教育影响含内容与形式，教材是媒介，要素变化引起系统变化。",
    "special": "",
    "errorType": "多选漏选：系统论",
    "importance": 3,
@@ -15446,8 +27579,8 @@ window.JYX_DATA = {
    ],
    "mine": "BCE",
    "answer": "ABCE",
-   "analysis": "A、B、C、E正确。D错误：师生在生活中的经验见闻属于教育内容，不是教育手段。",
-   "tip": "你漏选A。教育者的角色包括领导者、设计者、实施者、组织者，这是教材原话。",
+   "analysis": "A正确：教育者是教育活动的领导者、设计者、实施者和组织者。B正确：受教育者既是教育活动的客体，又是学习的主体。C正确：教育影响是置于教育者和受教育者之间的一切中介的总和。D错误：师生在生活中的经验见闻属于教育内容，不是教育手段，混淆了内容与手段。E正确：教育内容是师生共同操作的对象，是师生共同传承的精神客体。依据：教育要素的表述辨析。故答案为ABCE。",
+   "tip": "经验见闻属教育内容非教育手段，教育者是领导者设计者实施者组织者。",
    "special": "",
    "errorType": "多选漏选：教育者角色",
    "importance": 3,
@@ -15473,8 +27606,8 @@ window.JYX_DATA = {
    ],
    "mine": "DE",
    "answer": "ADE",
-   "analysis": "A、D、E正确。教育内容既包括显性课程与教材，也包括教育环境等隐性内容，以及师生经验、教师的知识品行等。B复式教学是教学组织形式，C微课教学模式是教学模式/手段，均不属于教育内容。",
-   "tip": "你漏选A。教育环境作为隐性课程，属于广义教育内容。",
+   "analysis": "A正确：教育环境属于隐性教育内容。B错误：复式教学是教学组织形式，不属于教育内容。C错误：微课教学模式是教学模式/手段，不属于教育内容。D正确：学生的生活经验、生活见闻属于广义教育内容。E正确：教师的思想品行和知识经验也属于教育内容。依据：广义教育内容既包括显性课程与教材，也包括教育环境等隐性内容及师生经验、教师知识品行。故答案为ADE。",
+   "tip": "教育环境、学生经验、教师品行知识属教育内容；复式教学和微课是形式手段。",
    "special": "",
    "errorType": "多选漏选：隐性课程",
    "importance": 3,
@@ -15494,8 +27627,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对（√）",
    "answer": "×（错误）",
-   "analysis": "老年大学属于非正规教育，不是正规教育。终身教育时代强调正规教育、非正规教育、非正式教育协同发力，不能说正规教育单独发挥“核心作用”。",
-   "tip": "你写“对”，把老年大学误判为正规教育。老年大学、社区教育、校外培训通常属于非正规教育。",
+   "analysis": "题干核心限定词是“正规教育”和“核心作用”。老年大学属于非正规教育，不是正规教育。终身教育时代强调正规教育、非正规教育、非正式教育协同发力，不能说正规教育单独发挥“核心作用”。依据：正规、非正规与非正式教育的分类。易错点在于将老年大学误判为正规教育，并夸大正规教育的单一核心作用。故题干错误。",
+   "tip": "老年大学属非正规教育，终身教育强调三类教育协同而非正规教育独核心。",
    "special": "",
    "errorType": "概念归属：老年大学",
    "importance": 2,
@@ -15515,8 +27648,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错（×）",
    "answer": "√（正确）",
-   "analysis": "教育的本质属性是有目的地培养人的社会活动。题干省略了“有目的”，但核心判断正确，教材按正确处理。",
-   "tip": "你写“错”，可能是纠结“有目的”三个字。考试中“培养人的社会活动”就是本质属性的核心表述。",
+   "analysis": "题干核心判断是“教育的本质属性是培养人的社会活动”。教育的本质属性是有目的地培养人的社会活动。题干省略了“有目的”，但核心判断正确，教材按正确处理。依据：教育的本质属性定义。易错点在于纠结“有目的”三字的省略，但本质属性核心在于“培养人的社会活动”，题干表述方向正确，故判正确。",
+   "tip": "教育本质属性是有目的培养人的社会活动，题干核心正确判对。",
    "special": "",
    "errorType": "过度抠字眼：本质属性",
    "importance": 2,
@@ -15541,8 +27674,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "B",
-   "analysis": "B是有目的、有组织的社会宣传教育，属于社会教育现象。A是偶然学习，无目的、无组织；C、D是自然/动物现象。",
-   "tip": "你选A，把“偶然学会”当成了教育。教育的关键是有目的、有意识、培养人。",
+   "analysis": "B正确：宣传部门在地铁站悬挂社会主义核心价值观标语，是有目的、有组织的社会宣传教育，属于社会教育现象。A错误：偶然间学会珠心算，无目的、无组织，属于偶然学习而非教育。C错误：蜻蜓点水是自然现象，非教育。D错误：猩猩搬箱取食是动物行为，非人类教育。依据：教育现象的判断标准——有目的、有组织、培养人的社会活动。故答案为B。",
+   "tip": "有目的有组织的社会宣传属教育现象；偶然学习、自然动物行为不是。",
    "special": "",
    "errorType": "概念误判：偶然学习",
    "importance": 2,
@@ -15562,8 +27695,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对（√）",
    "answer": "×（错误）",
-   "analysis": "这是偶然的自然结果，不是有目的、有组织的教育活动。孩子获得的是直接经验/偶然学习，不是“教育”。",
-   "tip": "你写“对”，忽略了“偶然”二字。偶然、无目的、无组织→不是教育。",
+   "analysis": "题干核心限定词是“偶然”和“由此获得火的有关知识”。这是偶然的自然结果，不是有目的、有组织的教育活动。孩子获得的是直接经验/偶然学习，不是“教育”。依据：教育现象的判断标准——教育是有目的、有组织培养人的社会活动。易错点在于将偶然的直接经验获得等同于教育，忽视教育的目的性和组织性。故题干错误。",
+   "tip": "偶然灼伤获得知识是直接经验非教育，教育须有目的有组织。",
    "special": "",
    "errorType": "概念误判：偶然学习",
    "importance": 2,
@@ -15589,8 +27722,8 @@ window.JYX_DATA = {
    ],
    "mine": "BD",
    "answer": "ABE",
-   "analysis": "A、B、E正确。A是历史继承性；B是不平衡性；E是教育相对独立于政治经济制度的表现。C是“附庸论”，错误；D是生产力发展对教育手段的促进，不属于相对独立性。",
-   "tip": "你选B、D：B对，D错；漏选A、E。记住相对独立性的三个表现：历史继承性、不平衡性、相对独立性（对政治经济有能动作用）。",
+   "analysis": "A正确：教育具有自身发展的连续性、继承性和惯性，属历史继承性。B正确：教育可能出现“教育后行”“教育先行”两种发展模式，属不平衡性。C错误：教育是国家发展的工具、是政治经济附庸，这是“附庸论”，否认相对独立性。D错误：视听技术、电化教学出现是生产力发展对教育手段的促进，不属于相对独立性表现。E正确：旧政治经济制度消亡后，与其相适应的教育并不立即消亡，体现相对独立于政治经济制度。依据：教育的相对独立性。故答案为ABE。",
+   "tip": "相对独立性含继承性、不平衡性、不立即消亡；附庸论和手段进步不属。",
    "special": "",
    "errorType": "多选混选+漏选",
    "importance": 3,
@@ -15616,8 +27749,8 @@ window.JYX_DATA = {
    ],
    "mine": "CEB",
    "answer": "CDE",
-   "analysis": "C、D、E正确。C是历史继承性；D是相对独立性的核心表述；E是不平衡性（后行）。A是绝对独立，错误；B是生产力制约教育，属于社会制约性，不是相对独立性。",
-   "tip": "你选C、E、B：B错，D漏。看到“生产力决定教育”要归为“制约性”，不是“相对独立性”。",
+   "analysis": "本题考查教育相对独立性的表现。教育相对独立性指教育具有自身规律，对政治经济制度和生产力具有能动作用（D正确），并表现为历史继承性（C正确，教学相长、尊师爱生等思想未因时代变迁被丢弃）和不平衡性（E正确，教育可能“后行”于社会发展）。A错误，教育不能脱离其他一切条件而存在，这是绝对独立论，违背教育受社会制约的基本原理。B错误，生产力发展水平决定教育发展水平，属于社会对教育的制约性，不是相对独立性。依据：教育相对独立性的内涵包括质的规定性、历史继承性和不平衡性。",
+   "tip": "区分“相对独立”与“绝对独立”，B是社会制约性而非独立性。",
    "special": "",
    "errorType": "制约性 vs 相对独立性",
    "importance": 3,
@@ -15642,8 +27775,8 @@ window.JYX_DATA = {
    ],
    "mine": "AD",
    "answer": "AC",
-   "analysis": "A、C正确。原始社会教育水平低、与原始宗教紧密联系、没有阶级性；没有专门教育场所，教育与生产劳动结合。B、D是古代社会（奴隶/封建社会）的特征。",
-   "tip": "你选D“教育与生产劳动相脱离”，这是古代社会特征，不是原始社会。原始社会教育与生产劳动紧密结合。",
+   "analysis": "本题考查原始社会教育特征。A正确，原始社会教育水平低，与原始宗教、图腾崇拜紧密联系。C正确，原始社会没有阶级，教育没有阶级性，所有儿童接受大致相同的教育。B错误，原始社会没有专门的教育场所，专门教育场所（如学校）出现于奴隶社会。D错误，原始社会教育与生产劳动紧密结合，教育与生产劳动相脱离是古代社会（奴隶社会和封建社会）的特征。依据：原始社会教育具有自发性、广泛性、无阶级性、与生产劳动相结合等特点。",
+   "tip": "记住“专门场所”和“与劳动脱离”都是古代社会特征，不是原始社会。",
    "special": "",
    "errorType": "时代混淆：古代 vs 原始",
    "importance": 3,
@@ -15663,8 +27796,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错（×）",
    "answer": "√（正确）",
-   "analysis": "原始社会教育具有平等性、普及性，但会根据年龄和性别进行不同的生产生活技能教育：男孩以学习狩猎、农耕、渔牧为主，女孩以学习采集、家务、纺织为主。",
-   "tip": "你写“错”，可能把“性别差异”误当成“不平等”。原始社会的性别分工不等于阶级不平等。",
+   "analysis": "题干核心限定词是“所有儿童都接受同样的教育”“平等的、普及的”，并补充“根据年龄、性别不同进行不同的教育”。原始社会没有阶级分化，教育具有平等性和普及性，所有儿童都能接受教育，但会根据年龄和性别进行不同的生产生活技能教育：男孩学习狩猎、农耕、渔牧，女孩学习采集、家务、纺织等。因此题干表述正确。易错点：考生可能因“根据年龄、性别不同进行不同教育”而误判为不平等，但原始社会的性别分工是自然分工，不涉及阶级压迫，仍属平等普及范畴。依据：原始社会教育特征。",
+   "tip": "注意“年龄、性别差异”是自然分工，不等于阶级不平等。",
    "special": "",
    "errorType": "绝对化误判：性别分工",
    "importance": 3,
@@ -15684,8 +27817,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错（×）",
    "answer": "√（正确）",
-   "analysis": "原始社会晚期，教育目的、内容、形式都有所发展，但仍未从生产劳动和社会生活中独立出来。",
-   "tip": "你写“错”，可能是把“原始社会”整体等同于“教育极低水平”。晚期确有发展，但尚未独立。",
+   "analysis": "题干核心限定词是“原始社会晚期”，描述教育目的更明确、内容更丰富、形式更多样化，并通过谚语、歌谣、故事、神话等多种形式进行。原始社会晚期，随着生产发展和社会生活丰富，教育确实在目的、内容、形式上有所发展，但仍未从生产劳动和社会生活中独立出来，没有专门教育机构和专职教师。因此题干表述正确。易错点：考生可能认为原始社会教育始终简单原始，忽略其晚期的发展变化；也可能误以为“形式多样化”意味着教育已独立。依据：原始社会教育的发展阶段特征。",
+   "tip": "原始社会晚期教育有发展，但仍未独立于生产劳动和社会生活。",
    "special": "",
    "errorType": "低估发展：晚期三更",
    "importance": 3,
@@ -15705,8 +27838,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对（√）",
    "answer": "×（错误）",
-   "analysis": "1619年德意志魏玛邦的学校法令通常被视为西方义务教育的开端，而不是“初等教育的开端”。题干把“义务教育”偷换成了“初等教育”。",
-   "tip": "你写“对”，把“义务教育开端”误记成“初等教育开端”。这是典型的偷换概念题。",
+   "analysis": "题干核心限定词是“西方初等教育的开端”。1619年德意志魏玛邦颁布学校法令，规定父母送6~12岁男女儿童入学，这一法令通常被视为西方义务教育的开端，而非初等教育的开端。初等教育作为教育阶段早已存在，义务教育则是国家强制要求适龄儿童入学。题干将“义务教育”偷换为“初等教育”，概念错误。易错点：考生容易混淆“义务教育开端”与“初等教育开端”。依据：教育史通说，1619年魏玛邦学校法令是西方义务教育开端。",
+   "tip": "魏玛邦法令是“义务教育”开端，不是“初等教育”开端。",
    "special": "",
    "errorType": "偷换概念：义务教育→初等教育",
    "importance": 2,
@@ -15731,8 +27864,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "C",
-   "analysis": "C错误：现代教育民主化不是只重视“横向发展”，而是向纵深发展，既包括横向的普及，也包括纵向的深化。A、B、D都是现代教育的正确特征。",
-   "tip": "你选B，但B是正确特征。C的“只重视横向”表述片面，才是错误项。",
+   "analysis": "本题考查现代教育特征，要求选错误项。A正确，培养全面发展的人由理想走向实践是现代教育特征。B正确，教育与生产劳动相结合成为现代教育规律之一。C错误，现代教育民主化不仅重视横向普及，更向纵深发展，包括教育机会均等、教育过程民主化等，说“只重视横向发展”不准确。D正确，人文教育与科学教育携手并进是现代教育趋势。依据：现代教育特征包括全民化、民主化、多元化、现代化等，民主化是横向与纵向的统一。",
+   "tip": "教育民主化是横向普及与纵向深化的统一，不是只重横向。",
    "special": "",
    "errorType": "正误颠倒：B 本身正确",
    "importance": 2,
@@ -15757,8 +27890,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "A",
-   "analysis": "A不属于信息技术带来的挑战：PPT、电子白板可以通过动画、批注、演示等方式呈现解题思路。B教师培训、C数字鸿沟、D学生分心都是真实挑战。",
-   "tip": "你选D，但D是真实挑战；A才是对信息技术功能的误解。",
+   "analysis": "本题考查信息技术给教育带来的挑战，要求选“不属于”的。A不属于，PPT或电子白板可以通过动画、批注、演示等方式呈现解题思路，并非难以呈现。B属于，部分年龄较长教师面临技术培训问题，是真实挑战。C属于，家境贫寒学生使用电脑、互联网时出现数字鸿沟，是教育公平挑战。D属于，学生在课堂滥用手机、平板等通讯设备造成分心，是课堂管理挑战。依据：教育信息化挑战包括教师技术素养、数字鸿沟、学生注意力管理等。",
+   "tip": "PPT/电子白板能呈现解题思路，不是技术挑战。",
    "special": "",
    "errorType": "正误颠倒：D 是真实挑战",
    "importance": 2,
@@ -15783,8 +27916,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "C",
-   "analysis": "“长善救失”“教学相长”都出自《学记》。《学记》是我国也是世界上最早专门论述教育问题的著作。",
-   "tip": "你选A《论语》，把《学记》的思想误归给孔子。记住：教学相长、长善救失、藏息相辅、豫时孙摩、启发诱导——都出自《学记》。",
+   "analysis": "本题考查教育思想出处。“长善救失”和“教学相长”均出自《学记》。《学记》是我国也是世界上最早专门论述教育问题的著作，其中“长善救失”强调发扬学生优点、克服缺点；“教学相长”强调教与学相互促进。A《论语》是孔子及其弟子言行录，虽含教育思想但未提出这两个命题。B《孟子》主张性善论等。D《劝学篇》为荀子所作，强调学习重要性。依据：《学记》原文“教也者，长善而救其失者也”“学然后知不足，教然后知困……教学相长也”。",
+   "tip": "“长善救失”“教学相长”均出自《学记》，不是《论语》。",
    "special": "",
    "errorType": "归属混淆：《学记》→《论语》",
    "importance": 3,
@@ -15810,8 +27943,8 @@ window.JYX_DATA = {
    ],
    "mine": "BCD",
    "answer": "ABCD",
-   "analysis": "孔子强调“学而不厌，诲人不倦”，以身作则、身教重于言教；“教学相长”虽出自《学记》，但教材在本題中也将它列为孔子师德观的相关表述。四项均选。",
-   "tip": "你漏选A“学而不厌”。孔子的师德观常考“学而不厌、诲人不倦、以身作则、教学相长”。",
+   "analysis": "本题考查孔子的师德观。A“学而不厌”正确，孔子强调教师应不断学习。B“教学相长”虽出自《学记》，但教材本题将其列为孔子师德观的相关表述，故按原答案选。C“以身作则”正确，孔子主张身教重于言教，“其身正，不令而行”。D“诲人不倦”正确，孔子强调教师应耐心教导学生。四项均选。依据：孔子师德观包括学而不厌、诲人不倦、以身作则、教学相长等。",
+   "tip": "本题按教材口径四项全选，注意“教学相长”的归属争议。",
    "special": "",
    "errorType": "多选漏选：学而不厌",
    "importance": 3,
@@ -15836,8 +27969,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "C",
-   "analysis": "“师道尊严”不是孔子的教师观，而是后世（尤其荀子及封建社会）强调的师生关系。孔子主张学而不厌、温故知新、教学相长、以身作则、诲人不倦。",
-   "tip": "你选A“学而不厌”，它恰恰是孔子的教师观。看到“师道尊严”要想到它不是孔子的主张。",
+   "analysis": "本题考查孔子的教师观，要求选“不属于”的。A“学而不厌”属于孔子教师观，强调教师不断学习。B“温故知新”属于孔子教师观，出自《论语》“温故而知新，可以为师矣”。C“师道尊严”不属于孔子教师观，而是后世尤其荀子及封建社会强调的师生关系，孔子主张师生平等、教学相长。D“教学相长”按本题教材口径属于孔子教师观相关表述。依据：孔子教师观包括学而不厌、温故知新、教学相长、以身作则、诲人不倦。",
+   "tip": "“师道尊严”是后世强调的师生关系，不是孔子教师观。",
    "special": "",
    "errorType": "正误颠倒：学而不厌是孔子",
    "importance": 3,
@@ -15862,8 +27995,8 @@ window.JYX_DATA = {
    ],
    "mine": "ABCD",
    "answer": "AB",
-   "analysis": "A“不愤不启，不悱不发”、B“其身正，不令而行”出自《论语》，是孔子思想。C“教学相长”、D“长善救失”出自《学记》，不是《论语》。",
-   "tip": "你多选了C、D。教学相长、长善救失是《学记》的“专利”，不要归给孔子。",
+   "analysis": "本题考查《论语》中记录的孔子思想。A“不愤不启，不悱不发”出自《论语·述而》，是孔子启发式教学思想，正确。B“其身正，不令而行；其身不正，虽令不从”出自《论语·子路》，是孔子身教思想，正确。C“教学相长”出自《学记》，不是《论语》，错误。D“长善救失”出自《学记》，不是《论语》，错误。依据：《论语》记录孔子及其弟子言行，《学记》是专门教育论著。",
+   "tip": "“教学相长”“长善救失”出自《学记》，不在《论语》中。",
    "special": "",
    "errorType": "多选混入：《学记》观点",
    "importance": 3,
@@ -15889,8 +28022,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "D",
-   "analysis": "A“不愤不启”、B“学而不思则罔”、C“有教无类”都是孔子的主张；D“教学相长”出自《学记》，不是孔子的教学主张。",
-   "tip": "你选B，但B是孔子的原话。要选“不包括”的，应选D“教学相长”。",
+   "analysis": "本题考查孔子的教学主张，要求选“不包括”的。A“不愤不启，不悱不发”是孔子启发式教学主张，出自《论语》。B“学而不思则罔，思而不学则殆”是孔子关于学思结合的主张，出自《论语》。C“有教无类”是孔子教育对象主张，出自《论语》。D“教学相长”出自《学记》，不是孔子的教学主张。依据：《学记》“学然后知不足，教然后知困……教学相长也”。",
+   "tip": "“教学相长”出自《学记》，不是孔子的教学主张。",
    "special": "",
    "errorType": "正误颠倒：B 是孔子原话",
    "importance": 3,
@@ -15916,8 +28049,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "D",
-   "analysis": "D“‘六艺’教人”不符：孔子整理并教授的是《诗》《书》《礼》《乐》《易》《春秋》“六经”，不是礼、乐、射、御、书、数“六艺”。A学思结合、B有教无类、C举一反三都符合孔子。",
-   "tip": "你选C“举一反三”，但“举一隅不以三隅反，则不复也”正是孔子的话。六艺是周代官学内容，六经是孔子教学内容。",
+   "analysis": "本题考查孔子的教育实践。A“学思结合”出自孔子“学而不思则罔，思而不学则殆”，符合。B“有教无类”是孔子打破贵族垄断教育、扩大教育对象的主张，符合。C“举一反三”出自孔子“举一隅不以三隅反，则不复也”，体现启发式教学，符合。D“六艺”教人指礼、乐、射、御、书、数，是西周官学教育内容；孔子整理并教授的是《诗》《书》《礼》《乐》《易》《春秋》“六经”，二者概念不同，故D与孔子教育实践不符。依据：孔子“六经”与西周“六艺”之别。",
+   "tip": "区分“六经”与“六艺”，勿混淆孔子教材与西周课程。",
    "special": "",
    "errorType": "概念混淆：六艺 vs 六经",
    "importance": 3,
@@ -15942,8 +28075,8 @@ window.JYX_DATA = {
    ],
    "mine": "ACD",
    "answer": "ABC",
-   "analysis": "A因材施教、B学思结合、C启发诱导都是孔子的教育思想；D“教学相长”出自《学记》，不是孔子。",
-   "tip": "你选D、漏B。记住：教学相长—《学记》；学思结合—孔子。",
+   "analysis": "本题考查孔子的教育思想。A因材施教：孔子根据学生个性差异施教，如对子路、冉有问“闻斯行诸”的不同回答，正确。B学思结合：孔子主张“学而不思则罔，思而不学则殆”，正确。C启发诱导：孔子提出“不愤不启，不悱不发”，是世界最早启发式教学思想，正确。D教学相长：出自《学记》“学然后知不足，教然后知困……教学相长也”，并非孔子主张，错误。依据：《论语》与《学记》思想归属。",
+   "tip": "“教学相长”出自《学记》，勿误归孔子。",
    "special": "",
    "errorType": "多选混选：教学相长",
    "importance": 3,
@@ -15969,8 +28102,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "B",
-   "analysis": "柏拉图在《理想国》中最早提出“寓学习于游戏”，认为游戏是儿童学习的最好方式。",
-   "tip": "你选D昆体良。昆体良强调雄辩术、教学法；寓学习于游戏是柏拉图。",
+   "analysis": "本题考查“寓学习于游戏”的首倡者。A苏格拉底主张“精神助产术”，以问答法启发思考，未提出寓学习于游戏。B柏拉图在《理想国》中最早提出“寓学习于游戏”，认为游戏是儿童学习的最好方式，符合题意。C亚里士多德主张教育遵循自然、和谐发展，未首倡此说。D昆体良是古罗马教育家，著《雄辩术原理》，主张模仿、练习，非此观点。依据：柏拉图《理想国》。",
+   "tip": "记住“寓学习于游戏”首倡者为柏拉图。",
    "special": "",
    "errorType": "人物混淆：柏拉图 vs 昆体良",
    "importance": 2,
@@ -15990,8 +28123,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错",
    "answer": "√",
-   "analysis": "苏格拉底通过诘问、反问、归纳，引导对方自己得出答案，这种“精神助产术”是教学对话的范型。",
-   "tip": "你写“错”，把苏格拉底的对话法否定了。精神助产术—苏格拉底—启发式教学。",
+   "analysis": "本题考查苏格拉底“精神助产术”的地位。题干核心限定词是“教学对话的范型”。苏格拉底通过诘问、反问、归纳，引导对方自己发现答案，如同助产士接生，故称“精神助产术”。它开创了以对话、问答进行教学的范式，是教学对话的范型，题干表述正确。易错点：勿与柏拉图“寓学习于游戏”或《学记》“教学相长”混淆。依据：苏格拉底问答法。",
+   "tip": "“精神助产术”即问答法，是教学对话范型，判断为对。",
    "special": "",
    "errorType": "正误误判：产婆术",
    "importance": 2,
@@ -16016,8 +28149,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "C",
-   "analysis": "C不正确：“认为伦理学和心理学是教育学的学科理论基础”是赫尔巴特的主张。夸美纽斯提出普及教育、系统论述班级授课制、论证直观性/巩固性/循序渐进原则。",
-   "tip": "你选A，但“普及教育”正是夸美纽斯的贡献（泛智教育）。伦理学+心理学基础—赫尔巴特。",
+   "analysis": "本题考查夸美纽斯的贡献。A提出普及教育思想，主张“把一切知识教给一切人”，正确。B在《大教学论》中系统论述班级授课制，正确。C“认为伦理学和心理学是教育学的学科理论基础”是赫尔巴特的主张，不是夸美纽斯，故C描述不正确，符合题意。D论证直观性、巩固性、循序渐进等教学原则，正确。依据：夸美纽斯《大教学论》与赫尔巴特教育学理论基础之别。",
+   "tip": "伦理学、心理学作为教育学基础是赫尔巴特主张。",
    "special": "",
    "errorType": "贡献错位：赫尔巴特→夸美纽斯",
    "importance": 3,
@@ -16042,8 +28175,8 @@ window.JYX_DATA = {
    ],
    "mine": "AD",
    "answer": "ABCD",
-   "analysis": "《大教学论》确立的教学原理包括：教学以自然为鉴、兴趣与自发、活动、直观等。四项均选。",
-   "tip": "你只选A、D，漏B兴趣与自发、C活动。夸美纽斯的教学原理是一个整体。",
+   "analysis": "本题考查夸美纽斯《大教学论》确立的教学原理。A教学以自然为鉴（教育适应自然）是夸美纽斯核心原理，正确。B兴趣与自发原理，主张激发儿童学习意愿，正确。C活动原理，强调通过活动学习，正确。D直观原理，提出“一切知识都从感性知识开始”，正确。四项均为《大教学论》确立的教学原理，故全选。依据：夸美纽斯《大教学论》教学原理体系。",
+   "tip": "《大教学论》教学原理含自然、兴趣、活动、直观等，四项全选。",
    "special": "",
    "errorType": "多选漏选：教学原理",
    "importance": 3,
@@ -16068,8 +28201,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "C",
-   "analysis": "C“精心地划分阶段，使先行的为随后的铺平道路”体现循序渐进。A“一切知识都从感性知识开始”体现直观性；B体现巩固性；D体现兴趣/自觉性。",
-   "tip": "你选A，A是直观性原则。循序渐进—划分阶段、由易到难、由近及远。",
+   "analysis": "本题考查夸美纽斯教学原则的表述对应。A“一切知识都从感性知识开始”体现直观性原则，非循序渐进。B“必要的复习和练习会巩固所学知识”体现巩固性原则。C“精心地划分阶段，使先行的为随后的铺平道路”强调教学按阶段、顺序推进，体现循序渐进原则，符合题意。D“激发孩子想知道、想学习的意愿”体现兴趣与自觉性原则。依据：夸美纽斯《大教学论》教学原则。",
+   "tip": "“划分阶段、先行铺路”对应循序渐进原则。",
    "special": "",
    "errorType": "原则混淆：直观 vs 循序",
    "importance": 3,
@@ -16089,8 +28222,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "《大教学论》",
    "answer": "《普通教育学》",
-   "analysis": "赫尔巴特1806年出版《普通教育学》，标志着教育学作为一门规范、独立的学科正式诞生。",
-   "tip": "你写《大教学论》，但它是1632年的近代第一本教育学著作，不是“18世纪以后正式独立”的标志。",
+   "analysis": "本题考查教育学独立标志著作。题干限定“18世纪以后出现”“标志教育学科正式独立”。赫尔巴特1806年出版《普通教育学》，以伦理学和心理学为基础，标志教育学作为一门规范、独立的学科正式诞生，故填《普通教育学》。易错点：夸美纽斯《大教学论》（1632年）是近代最早教育学著作，但通常视为教育学萌芽/独立雏形，非“正式独立”标志。依据：赫尔巴特《普通教育学》。",
+   "tip": "教育学正式独立标志是赫尔巴特《普通教育学》。",
    "special": "",
    "errorType": "著作混淆：大教学论 vs 普通教育学",
    "importance": 3,
@@ -16115,8 +28248,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "D",
-   "analysis": "D错误：赫尔巴特在训育的具体实施方面提出的是四种基本方法，不是五种。A、B、C均正确。",
-   "tip": "你选B，但“管理应在知识和道德教育之前进行”是赫尔巴特的观点。错在D“五种方法”。",
+   "analysis": "本题考查赫尔巴特道德教育。A赫尔巴特道德教育包括训育和儿童管理，正确。B认为管理应在知识教学和道德教育之前进行，以维持秩序，正确。C训育由道德判断、道德热情、道德决定和道德自制构成，正确。D错误：赫尔巴特在训育具体实施方面提出的是四种基本方法（如保持、决定、调节、道德力量等），不是五种，故D表述错误，符合题意。依据：赫尔巴特训育理论。",
+   "tip": "赫尔巴特训育实施方法为四种，非五种。",
    "special": "",
    "errorType": "细节数字：四种 vs 五种",
    "importance": 2,
@@ -16141,8 +28274,8 @@ window.JYX_DATA = {
    ],
    "mine": "BC",
    "answer": "ABC",
-   "analysis": "A思辨兴趣—数学、文法；B本国语—同情兴趣；C经验兴趣—了解事物“是什么”，可通过化学等自然学科培养。D错误：审美属于“自然的兴趣”，不是“历史的兴趣”；历史的兴趣包括同情、社会、宗教。",
-   "tip": "你漏选A。两大类：自然兴趣（经验、思辨、审美）—历史兴趣（同情、社会、宗教）。",
+   "analysis": "本题考查赫尔巴特兴趣课程。A思辨兴趣对应数学、文法，正确。B本国语可培养同情兴趣，正确。C经验兴趣是了解事物“是什么”的兴趣，可通过化学等自然学科培养，正确。D错误：审美兴趣属于“自然的兴趣”，不是“历史的兴趣”；历史的兴趣包括同情、社会、宗教兴趣。故正确项为ABC。依据：赫尔巴特六种兴趣两大类课程设置。",
+   "tip": "审美属自然兴趣，历史兴趣含同情、社会、宗教。",
    "special": "",
    "errorType": "多选漏选：兴趣课程",
    "importance": 3,
@@ -16167,8 +28300,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "B",
-   "analysis": "B表述不准确：实用主义强调经验、活动、从做中学，但并非完全“忽视知识的传授”；它反对的是传统课堂的系统知识灌输。A、C、D都是实用主义的正确表述。",
-   "tip": "你选D，但D“教育即个体经验持续不断地增长”正是杜威的观点。B的“忽视知识传授”过于绝对。",
+   "analysis": "本题考查实用主义教育学。A“教育即生活”是杜威主张，正确。B表述不准确：实用主义强调经验、活动、从做中学，但并非完全“忽视知识的传授”，它反对的是传统课堂的系统知识灌输，故B错误，符合题意。C代表人物杜威、克伯屈，正确。D“教育即个体经验持续不断地增长”是实用主义观点，正确。依据：杜威实用主义教育思想。",
+   "tip": "实用主义并非完全忽视知识传授，B表述错误。",
    "special": "",
    "errorType": "绝对化：实用主义忽视知识",
    "importance": 3,
@@ -16194,8 +28327,8 @@ window.JYX_DATA = {
    ],
    "mine": "ABCDE",
    "answer": "CDE",
-   "analysis": "C、D、E正确。A“教育即生活”的根本原因不是简单“加强教育与社会的联系”，而是反对教育脱离生活，主张教育是生活的过程；B“教育即生长”与卢梭“教育即自然发展”并不完全一致，杜威强调经验改造和社会互动，不是自然展开。",
-   "tip": "你全选。A、B表述不准确：杜威的“生活/生长”都落在经验与社会互动上，不是卢梭式的自然发展。",
+   "analysis": "本题考查杜威教育思想。C杜威认为教育是社会进步及改革的基本方法，学校是最基本有效的工具，正确。D杜威主张教育无外在目的，追求教育过程内在目的，反对外在固定终极目的，正确。E课程应促进学生生长，内容不超出学生经验和生活范围，正确。A错误：“教育即生活”根本原因是反对教育脱离生活，主张教育是生活的过程，非简单“加强教育与社会的联系”。B错误：杜威“教育即生长”强调经验改造和社会互动，与卢梭“教育即自然发展”并不完全一致。依据：杜威教育思想。",
+   "tip": "A、B表述不准确，CDE为杜威正确主张。",
    "special": "",
    "errorType": "多选混选：杜威 vs 卢梭",
    "importance": 3,
@@ -16220,8 +28353,8 @@ window.JYX_DATA = {
    ],
    "mine": "ABC",
    "answer": "AB",
-   "analysis": "A“教材心理学化”、B“从做中学”是杜威基于教材与儿童经验联系提出的主张。C“教育即生长”、D“学校即社会”是杜威的其他命题，不是针对“教材与经验联系”直接提出的。",
-   "tip": "你多选C。题干限定“教材与儿童经验相联系”，对应教材心理学化、从做中学。",
+   "analysis": "杜威认为教材应与儿童充满活力的经验相联系，据此提出“教材心理学化”（A），即把学科知识转化为儿童经验可接受的形式；同时主张“从做中学”（B），让儿童在活动中获得经验。C“教育即生长”是杜威关于教育本质的命题，强调教育促进儿童生长，并非直接针对教材与经验联系提出；D“学校即社会”强调学校应成为简化、净化的社会生活，也不是教材观命题。故正确项为AB，C、D虽属杜威思想，但不符合题干限定。",
+   "tip": "注意题干限定“教材与经验联系”，勿把杜威其他命题混入。",
    "special": "",
    "errorType": "多选混选：题干限定",
    "importance": 3,
@@ -16246,8 +28379,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "A",
-   "analysis": "这是杜威的观点：学校生活应作为一个整体，通过儿童参与社会生活来训练，而不是由教师直接灌输。",
-   "tip": "你选B布鲁纳。布鲁纳—结构主义/发现学习；这句话是杜威的“学校即社会”。",
+   "analysis": "题干强调学校训练应把学校生活作为整体进行，而非由教师直接进行，这是杜威“学校即社会”“教育即生活”思想的体现，主张通过儿童参与整体社会生活来训练，故A正确。B布鲁纳主张结构主义课程与发现学习，强调学科结构，非此观点；C斯宾塞提出“什么知识最有价值”，主张科学教育；D赫尔巴特强调教师中心、教材中心、课堂中心，与题干“不是直接由教师来进行”相反。",
+   "tip": "抓住“整体生活”“非教师直接”两个关键词，指向杜威。",
    "special": "",
    "errorType": "人物混淆：杜威 vs 布鲁纳",
    "importance": 2,
@@ -16272,8 +28405,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "B",
-   "analysis": "B正确：赞可夫发展性教学以维果斯基“最近发展区”为理论基础，是对其学说的继承。A“一般发展”不只是知识与能力；C不等于智力发展；D高难度不是“越难越好”。",
-   "tip": "你选D，D把“高难度”极端化为“越难越好”，错误。",
+   "analysis": "赞可夫发展性教学以维果斯基“最近发展区”为理论基础，是对其学说的继承，B正确。A“一般发展”不仅指知识与能力，还包括情感、意志、个性等整体发展；C一般发展不等于智力发展，范围更广；D高难度原则强调教材有一定难度以促进发展，但并非“越难越好”，难度要适度且在学生最近发展区内。故A、C、D均表述错误。",
+   "tip": "“一般发展”是整体发展，高难度不等于越难越好。",
    "special": "",
    "errorType": "绝对化：高难度≠越难越好",
    "importance": 2,
@@ -16298,8 +28431,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "B",
-   "analysis": "与第65题同考点：B“忽视了知识的传授”表述过于绝对；实用主义并非完全忽视知识，而是强调经验、活动、从做中学。D是杜威的正确观点。",
-   "tip": "同一题重复出现，说明B是高频错项；你两次都选D。",
+   "analysis": "实用主义教育学代表人物有杜威、克伯屈等，C正确；主张“教育即生活”，A正确；杜威提出“教育即个体经验持续不断地增长”，D正确。B“忽视了知识的传授”表述过于绝对，实用主义并非完全忽视知识，而是反对脱离经验的知识灌输，强调在经验、活动中学习，故B为错误项。",
+   "tip": "“忽视知识”过于绝对，实用主义强调经验而非否定知识。",
    "special": "",
    "errorType": "同题重复：高频错项",
    "importance": 2,
@@ -16324,8 +28457,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "B",
-   "analysis": "B批判教育学强调学校教育再生产社会政治意识形态、文化关系和经济结构，揭示教育与社会不平等的关系。C马克思主义教育学强调经济基础与教育的辩证关系，但本题“再生产”话语更典型地属于批判教育学。",
-   "tip": "你选C。看到“再生产”“不平等/公正”“意识形态”优先选批判教育学。",
+   "analysis": "题干强调社会政治、经济和文化决定学校教育机构，属于教育与社会关系的再生产话语。批判教育学揭示学校教育再生产社会政治意识形态、文化关系和经济结构，B正确。A实验教育学主张用实验、统计研究教育；C马克思主义教育学强调经济基础与教育辩证关系，但题干“再生产”表述更典型属于批判教育学；D实用主义教育学强调教育即生活、从做中学。",
+   "tip": "“再生产”是批判教育学关键词，注意与马克思主义教育学区分。",
    "special": "",
    "errorType": "流派混淆：批判 vs 马克思",
    "importance": 3,
@@ -16350,8 +28483,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "A",
-   "analysis": "A文化教育学（精神科学教育学）主张用理解、解释的方法研究教育，反对纯粹思辨和唯科学主义。",
-   "tip": "你写B（批判教育学）。理解/解释—文化教育学；批判/解放—批判教育学。",
+   "analysis": "文化教育学（精神科学教育学）主张教育研究采用理解与解释的方法，反对赫尔巴特式纯粹概念思辨和唯科学主义的数据统计，A正确。B批判教育学强调揭示意识形态与不平等；C实用主义教育学强调经验与行动；D马克思主义教育学强调历史唯物主义与社会关系分析。题干“理解与解释”是文化教育学的典型方法论主张。",
+   "tip": "“理解与解释”对应文化教育学（精神科学教育学）。",
    "special": "",
    "errorType": "流派混淆：文化 vs 批判",
    "importance": 3,
@@ -16376,8 +28509,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "B",
-   "analysis": "B批判教育学反对唯科学主义，强调教育研究应揭示利益关系、意识形态和不平等。C马克思主义教育学强调历史唯物主义，不是本题的“反唯科学主义”表述。",
-   "tip": "你选C。反唯科学主义+批判—批判教育学。",
+   "analysis": "批判教育学反对唯科学主义态度和方法，强调教育研究应揭示利益关系、意识形态和社会不平等，B正确。A实验教育学恰恰主张科学实验与统计，属于唯科学主义倾向；C马克思主义教育学强调历史唯物主义分析，不是本题“反唯科学主义”的典型表述；D实用主义教育学强调经验与行动，也不以反唯科学主义为核心命题。",
+   "tip": "“反唯科学主义”指向批判教育学，实验教育学正相反。",
    "special": "",
    "errorType": "流派混淆：批判 vs 马克思",
    "importance": 3,
@@ -16402,8 +28535,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "B",
-   "analysis": "B精神科学教育学（文化教育学）认为教育是客观文化向个体主观文化转化的过程，目的是培养完整人格。",
-   "tip": "你选C实用主义。客观文化→主观文化—文化教育学/精神科学教育学。",
+   "analysis": "精神科学教育学（文化教育学）认为教育是客观文化向个体主观文化转化的过程，并将个体主观世界引导向博大的客观文化世界，目的是培养完整人格，B正确。A实验教育学主张实验与统计研究；C实用主义教育学强调教育即生活、从做中学；D批判教育学强调揭示社会不平等与意识形态。题干“客观文化—主观文化—完整人格”是文化教育学的典型表述。",
+   "tip": "“客观文化转主观文化、培养完整人格”是文化教育学。",
    "special": "",
    "errorType": "流派混淆：文化 vs 实用",
    "importance": 3,
@@ -16423,8 +28556,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错",
    "answer": "√",
-   "analysis": "这正是“间接作用”的教材定义：教育不直接生产物质财富，而是通过培养人再去影响社会。你判成“错”，属于把正确表述反向理解。",
-   "tip": "看到“通过培养人……满足社会需要”一律判对，这是间接作用的固定句式。",
+   "analysis": "题干表述正确。教育的间接作用指教育不直接生产物质财富，而是通过培养社会所需要的人，再由人参与社会实践来满足社会需要、促进社会发展与进步。核心限定词是“间接”，即通过培养人这一中介实现社会功能。易错点在于把“间接作用”误认为教育直接作用于社会生产，从而判错。依据：教育功能中直接作用与间接作用的区分。",
+   "tip": "“通过培养人再影响社会”正是间接作用，勿反向理解。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -16443,8 +28576,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "×",
-   "analysis": "功能存在≠必然实现。要真正促进发展，需满足：符合身心发展规律、符合社会要求、组织有效、教师引导得当；否则会出现负向功能（禁锢思想、扼杀个性）。",
-   "tip": "“所有……都”是典型绝对化陷阱；功能是可能性，实现有条件。",
+   "analysis": "题干错误。教育具有个体发展功能，但并非所有教育都能发挥正向功能。功能存在不等于必然实现，需符合身心发展规律、社会要求，组织有效、教师引导得当；否则可能出现负向功能，如禁锢思想、扼杀个性。核心限定词是“所有的教育都能够”，过于绝对。依据：教育负向功能与功能实现条件。",
+   "tip": "“所有教育都能”过于绝对，功能存在≠必然正向实现。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -16463,8 +28596,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "×",
-   "analysis": "题干描述的是“社会变迁功能”的定义。社会流动功能指个体通过教育在职业分工与社会层次之间流动。",
-   "tip": "两个定义互为镜像，命题人常互换——见第28题。",
+   "analysis": "题干错误。题干描述的是教育的社会变迁功能，即教育培育的社会实践主体在生产、科技、经济、政治和文化等领域发挥作用，推动社会变迁。社会流动功能则指个体通过教育在职业分工与社会层次之间流动。核心限定词是“各主要领域所发挥的作用”，指向社会变迁而非流动。依据：社会变迁功能与社会流动功能的区分。",
+   "tip": "“各领域发挥作用”是社会变迁，不是社会流动。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -16483,8 +28616,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "×",
-   "analysis": "这恰恰是“社会流动功能”的定义。与第27题正好对调，你两题都判对，说明是概念整体错位，不是笔误。",
-   "tip": "口诀：变迁改“社会”，流动改“位置”。",
+   "analysis": "题干错误。题干描述的是教育的社会流动功能，即个体经过能力与品行培养提高，在职业分工和社会层次之间实现流动。社会变迁功能则指教育培育的主体在社会各主要领域发挥作用、推动社会变化。本题与第27题正好对调，核心限定词是“职业分工和社会层次之间的流动”，指向社会流动。依据：社会流动功能定义。",
+   "tip": "“职业分工与社会层次间流动”是社会流动功能。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -16508,8 +28641,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "D",
-   "analysis": "“本应……实际上却”强调非预期的、伴随发生的副作用——这是隐性功能的标志。它同时是负向的，但本题选项把“负向/隐性”并列，考的是“呈现形式”维度，故选隐性。",
-   "tip": "题干出现“本应……却/实际上”——优先隐性功能。",
+   "analysis": "本题考查教育功能的分类。按作用方向分正向/负向，按呈现形式分显性/隐性。题干“本应……但实际上”表明教育复制社会关系、再现不平等是未被预期、伴随发生的后果，属于隐性功能，故选D。A项正向功能指促进个体和社会发展的积极作用，与“再现不平等”不符；B项负向功能指阻碍发展的消极作用，题干虽含消极结果，但本题选项将负向与隐性并列，考查的是“呈现形式”维度，故不选；C项显性功能指有目的、有计划且结果与预期一致的功能，题干强调非预期，故错。依据：教育功能按呈现形式分为显性功能与隐性功能。",
+   "tip": "“本应……实际却”是非预期副作用的标志，优先选隐性功能。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -16533,8 +28666,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "A",
-   "analysis": "有目的、有计划、有课程依据，且结果与预期一致——显性功能。你把“爱国情感提升”误当成潜移默化，其实它正是教学目标。",
-   "tip": "“按课程方案组织实施+目标达成”=显性。",
+   "analysis": "本题考查显性功能与隐性功能的区分。甄老师依据课程方案和课程标准组织教学，有明确目的和计划，且学生爱国情感提升与预期一致，属于显性功能，故选A。B项隐性功能指非预期、未被意识到的伴随结果，题干有课程依据且结果符合目标，故错；C项正向功能与D项负向功能是按作用方向划分，本题问“按功能呈现的形式划分”，应选显性/隐性维度，故C、D不选。依据：显性功能是有目的、有计划且结果与预期一致的功能。",
+   "tip": "有目的、有计划、结果符合预期即显性功能，勿把情感目标误当潜移默化。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -16558,8 +28691,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "D",
-   "analysis": "课业负担挤走家长的信任与孩子的创造力，是学校未曾预期的不良后果——负向隐性功能。你选“负向显性”，忽略了“负担过重”并非学校公开追求的目标。",
-   "tip": "非预期的不良后果=负向隐性。",
+   "analysis": "本题考查负向隐性功能。学校课业负担过重导致家长不信任、孩子创造性和批判思维受抑，这是学校未曾预期的不良后果，属于负向隐性功能，故选D。A项正向显性功能指有目的且积极的预期结果，与题干不良后果不符；B项负向显性功能指学校公开追求却产生消极作用，但“负担过重”并非学校公开追求的目标，故错；C项正向隐性功能指非预期的积极结果，题干为消极后果，故错。依据：负向功能指阻碍发展的作用，隐性功能指非预期结果。",
+   "tip": "“负担过重”非学校公开目标，属非预期不良后果，选负向隐性。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -16583,8 +28716,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "A",
-   "analysis": "这是结构功能主义公开主张、明确期待的社会作用——正向显性。你把“理论主张”误读为“隐藏的”，其实隐性指未被意识到、非预期的结果。",
-   "tip": "被明确主张、写进理论目标的=显性。",
+   "analysis": "本题考查正向显性功能。结构功能主义公开主张教育有助于社会流动、是实现社会公平的平衡器，学校是社会进步的工具，这是明确期待且积极的社会作用，属于正向显性功能，故选A。B项正向隐性功能指非预期的积极结果，题干是理论公开主张，故错；C项负向显性功能指预期的消极作用，与“社会公平的平衡器”相反；D项负向隐性功能指非预期的消极结果，题干为积极主张，故错。依据：显性功能是有目的、明确期待的功能，正向功能是积极促进作用。",
+   "tip": "理论公开主张的积极社会作用属正向显性，勿把“主张”误读为“隐藏”。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -16603,8 +28736,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "×",
-   "analysis": "身心发展包括生理与心理两方面，且不只是“成熟”，还有社会化、个性化、经验与能力的增长。把发展窄化为心理成熟是典型以偏概全。",
-   "tip": "“实际就是”出现，先找被漏掉的另一半（生理/社会化）。",
+   "analysis": "本题考查个体身心发展的概念。个体身心发展包括生理发展和心理发展两方面，且不仅是心理机能的成熟，还包括社会化、个性化、知识经验与能力的增长等。题干把身心发展窄化为“心理机能的不断成熟”，遗漏了生理发展，也把发展等同于成熟，以偏概全，故判断为错。易错点在于“实际就是”这一绝对化限定词，以及“成熟”与“发展”的概念混淆。依据：身心发展是生理与心理两方面持续变化的过程，成熟只是其中一部分。",
+   "tip": "身心发展含生理与心理两方面，且不等于成熟，“实际就是”过于绝对。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -16628,8 +28761,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "C（存疑）",
-   "analysis": "按本书答案选阶段性：不同月龄呈现不同能力，是阶段特征的体现。但本题与第50题（卧坐爬站，答案A顺序性）几乎同型，本书两题口径不一致，你的A在多数教材里也讲得通。建议：考场遇到“几个月会什么”，若选项同时有顺序性和阶段性，优先按“不同阶段有不同典型特征”选阶段性，与命题库保持一致。",
-   "tip": "此题答案存疑，已不计入错题统计；记住本书口径：按月龄列能力→阶段性。",
+   "analysis": "本题考查顺序性与阶段性。题干按月龄列出“三翻、六坐、八爬、十个月喊大大”，不同月龄呈现不同典型能力，按本书口径归为阶段性，故选C。A项顺序性强调发展按固定次序由低到高进行，题干虽含时间先后，但本书以“不同阶段有不同典型特征”为阶段性依据，故不选；B项不平衡性指发展速度不均、存在关键期，题干未体现速度差异；D项个别差异性指人与人之间的不同，题干为一般规律，故错。依据：阶段性指不同年龄阶段有不同典型特征。",
+   "tip": "“几个月会什么”按本书口径选阶段性；与顺序性易混，注意命题库口径。",
    "special": "本书答案存疑，已按语义标注；不计入错题统计。",
    "errorType": "答案存疑",
    "importance": 1,
@@ -16650,8 +28783,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错",
    "answer": "√",
-   "analysis": "顺序性要求教育遵循次序，但可以适度超前、走在发展前面（维果茨基最近发展区）。题干说“不意味着只能亦步亦趋”，是正确的。",
-   "tip": "顺序性≠消极等待成熟；教育可适度超前。",
+   "analysis": "本题考查顺序性与教育的关系。顺序性要求教育遵循身心发展的次序，循序渐进，但并不意味着教育只能等待身心成熟后亦步亦趋，教育可以适度超前、走在发展前面，如维果茨基最近发展区所主张。题干“并不意味着……亦步亦趋”表述正确，故判断为对。易错点在于把“遵循顺序”误解为“只能被动等待成熟”，忽略了教育的主观能动性和适度超前性。依据：顺序性要求循序渐进，但教育可适度超前。",
+   "tip": "顺序性要求循序渐进，但不等于只能等待成熟，教育可适度超前。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -16675,8 +28808,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "A",
-   "analysis": "成年人仍保留童年期的心理需要与行为方式，说明不同方面、不同时期的发展不同步，按本书口径归为不平衡性。你选“稳定性”，稳定性指同一年龄阶段特征相对稳定，与题干“成年仍儿童化”不符。",
-   "tip": "“该成熟的没成熟/不该保留的保留了”→不平衡。",
+   "analysis": "本题考查不平衡性。成年人仍保留童年期的心理需要与行为方式，如买儿童套餐庆祝儿童节，说明个体不同方面、不同时期的发展不同步，按本书口径归为不平衡性，故选A。B项互补性指机体某方面受损可由其他方面补偿，题干未体现；C项稳定性指同一年龄阶段特征相对稳定，与“成年仍儿童化”不符，故错；D项顺序性指发展按固定次序进行，题干未体现次序。依据：不平衡性指同一方面不同速、不同方面不同步。",
+   "tip": "成年仍保留童年行为，体现不同方面发展不同步，属不平衡性。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -16700,8 +28833,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "B",
-   "analysis": "生理与心理两条线不同步，是同一人内部的不平衡，不是人与人之间的差异。你选“个别差异性”，把“个体内部不同步”误当成“个体之间不同”。",
-   "tip": "一个人内部两条线不同步=不平衡；人与人不同=差异性。",
+   "analysis": "本题考查不平衡性。儿童生理成熟提前而心理年龄滞后，是同一个体内部生理与心理两条发展线不同步，属于不平衡性，故选B。A项阶段性指不同年龄阶段有不同典型特征，题干强调两条线速度不一致，故错；C项顺序性指发展按固定次序进行，题干未体现次序；D项个别差异性指人与人之间的不同，题干是同一人内部不同步，故错。依据：不平衡性包括同一方面不同速和不同方面不同步。",
+   "tip": "生理与心理不同步是“个体内部”的不平衡，勿误选个别差异性。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -16725,8 +28858,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "D",
-   "analysis": "关键期是不平衡性的直接推论——发展速度在时间上不均，存在最佳期。你选阶段性，只看到“时期”，没看到“效率差异”这一速度维度。",
-   "tip": "关键期、敏感期、发展高峰→不平衡性。",
+   "analysis": "本题考查关键期与不平衡性。关键期理论强调某一时期施加相应教育事半功倍，过了这一时期事倍功半，说明发展速度在时间上不均衡，存在最佳期，这是不平衡性的直接推论，故选D。A项阶段性指不同年龄阶段有不同典型特征，只看到“时期”未看到“效率差异”；B项顺序性指发展按固定次序进行，题干强调速度；C项差异性指个体之间不同，题干为一般规律，故错。依据：不平衡性表现为发展速度不均、存在关键期。",
+   "tip": "关键期强调“效率差异”，是发展速度不均的体现，属不平衡性。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -16750,8 +28883,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "D",
-   "analysis": "不同能力各有自己的快速发展窗口，是发展速度在时间上的不均衡。你选“连续性与阶段性”，只描述了量变质变，没有解释“不同能力不同时间”。",
-   "tip": "多个“最迅速期/最佳期”并列=不均衡性。",
+   "analysis": "本题考查不平衡性。3-4岁口语迅速发展、6岁前智力发展最迅速、10岁前运动技能最佳，表明不同能力各有自己的快速发展窗口，是发展速度在时间上的不均衡，故选D。A项个体差异性指人与人之间的不同，题干为一般规律；B项方向性与顺序性指发展按固定次序进行，题干强调不同能力不同时间；C项连续性与阶段性指量变质变过程，未解释“不同能力不同时间”，故错。依据：不平衡性指不同方面发展速度不同、存在关键期。",
+   "tip": "不同能力各有快速发展窗口，体现速度在时间上不均衡，选不均衡性。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -16770,8 +28903,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "阶段",
    "answer": "不平衡性",
-   "analysis": "不同能力有各自的敏感窗口，是发展速度在时间上的不均衡，不是“阶段划分”。你把“敏感期”直接读成了“阶段”。",
-   "tip": "敏感期/关键期一律归不平衡性。",
+   "analysis": "本题考查关键期与不平衡性。蒙台梭利提出语言敏感期0~6岁、秩序敏感期2~4岁、细微事物敏感期1.5~4岁，表明不同能力有各自的敏感窗口，是发展速度在时间上的不均衡，属于不平衡性，故填“不平衡性”。易错点在于把“敏感期”直接读成“阶段”，阶段强调不同年龄阶段的典型特征，而题干强调不同能力各有不同敏感时间，体现的是速度不均衡。依据：不平衡性表现为不同方面发展速度不同、存在关键期或敏感期。",
+   "tip": "敏感期是不同能力各有窗口，体现速度不均衡，填不平衡性而非阶段。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -16795,8 +28928,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "B",
-   "analysis": "题干强调每一学龄段都有稳定、典型的共同特征，按本书口径选“稳定性”。你选“不均衡性”，但题干没有比较速度或方面，只描述了各阶段的典型面貌。注意：若选项中有“阶段性”，本题应优先选阶段性——这是本题选项设置留下的坑。",
-   "tip": "有“阶段性”选阶段性；没有则选“稳定性”（同阶段特征稳定）。",
+   "analysis": "题干描述学龄初期、中期、晚期各自典型的、稳定的身心特征，强调各学龄段有共同面貌，符合稳定性。A顺序性指发展按固定顺序进行，题干未强调先后顺序；C不均衡性指发展速度或不同方面不同步，题干未比较速度；D个别差异性指个体间差异，题干描述的是群体共同特征。依据：学生身心发展规律中稳定性指一定年龄阶段学生具有共同本质特征。注意：若选项有“阶段性”应优先选阶段性，本题选项设置存在此坑，但按给定答案选B。",
+   "tip": "题干强调各学龄段典型共同特征，选稳定性；注意与阶段性区分。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -16820,8 +28953,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "D",
-   "analysis": "按本书口径：园丁只能提供阳光水分（外因），生长要靠花朵自身（内因），强调内外因交互作用。你选“环境决定论”，是多数人的第一反应——这正是本题的区分点。",
-   "tip": "塑造=外铄；园丁=内外因交互。两个隐喻要分开记。",
+   "analysis": "园丁只能提供阳光、水分等外部条件，花朵生长要靠自身内在生命力，隐喻强调内外因交互作用，选D。A遗传决定论强调遗传决定发展，与园丁隐喻不符；B成熟论强调生理成熟决定发展，忽视外部条件；C环境决定论只强调外部环境决定，忽略花朵自身生长内因，是常见误选。依据：内因与外因交互作用论认为个体发展是遗传、环境与个体活动共同作用的结果。",
+   "tip": "园丁提供外因，花朵自身生长是内因，体现内外因交互作用。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -16845,8 +28978,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "B",
-   "analysis": "题干后半段在比较“超常/弱智”，落点是遗传差异造成的发展差异；A只讲有无基础，覆盖不了“差异”。与第101题是配对题，注意区分。",
-   "tip": "出现“聪明/愚笨”对比→选“差异”；只出现“盲/聋不可能”→选“物质基础”。",
+   "analysis": "题干后半段比较神经灵敏、智力超常与天生弱智儿童，落点是遗传素质差异对发展有影响，选B。A只强调遗传提供物质基础的有无，未覆盖“差异”比较；C遗传素质具有可塑性强调遗传可随环境教育改变，题干未体现；D生理成熟程度制约身心发展强调成熟机制对发展顺序的制约，题干未涉及。依据：遗传素质的差异对人的发展有一定影响，但不起决定作用。",
+   "tip": "题干比较超常与弱智，落点在遗传差异的影响，选B。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -16865,8 +28998,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错",
    "answer": "√",
-   "analysis": "遗传提供可能，环境提供条件，个体活动（实践）把可能变为现实，是决定性因素。这是教材固定结论。",
-   "tip": "“可能→现实”的主语=个体活动/实践。",
+   "analysis": "题干核心限定词是“实践活动”和“决定性因素”。遗传提供发展的可能，环境提供条件，个体实践活动把可能转化为现实，是决定性因素。依据：影响个体身心发展的因素中，个体主观能动性及实践活动是促进个体发展的决定性因素。易错点：易将“环境”或“教育”误认为决定性因素，题干明确指向实践活动，故判断为正确。",
+   "tip": "实践活动使可能变现实，是决定性因素，题干正确。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -16890,8 +29023,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "D",
-   "analysis": "“有目的、有计划”对应方向性——教育替个体筛选、定向。你选“提升速度”，但题干对比的是“自发 vs 有目的”，落点在方向不在快慢。",
-   "tip": "自发VS有目的→方向；有组织VS放任→速度/系统。",
+   "analysis": "题干对比一般环境影响的“自发”与教育的“有目的有计划组织”，落点在教育对个体发展方向性的引导，选D。A开发特殊才能强调个性潜能，题干未涉及；B唤醒生命自觉强调主体意识觉醒，题干未体现；C提升发展速度强调快慢，题干对比的是自发与有目的，不在速度。依据：教育对个体发展的价值包括引导个体发展方向，有目的有计划的教育能筛选、定向。",
+   "tip": "有目的有计划对应方向引导，选D；注意与提升速度区分。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -16915,8 +29048,8 @@ window.JYX_DATA = {
    ],
    "mine": "A c D",
    "answer": "AD",
-   "analysis": "“机体的结构形态、感官、神经系统”=遗传；“身体发育水平、知识经验”=后天获得性素质。C主观能动性题干未涉及。你的卷面是 A、c、D，多选了 C。",
-   "tip": "不定向选择也要逐项回原文找依据，找不到就不选。",
+   "analysis": "题干“机体的结构形态、感官和神经系统类型”属于遗传素质，对应A；“身体生长发育水平、知识经验”是前期结果也是后期基础，属于后天获得性素质，对应D。B自我意识题干未涉及；C主观能动性强调个体主动作用，题干未体现。依据：影响个体发展的因素包括遗传与后天获得性素质。注意：本题为多选，正确答案AD，多选C错误。",
+   "tip": "机体结构感官神经系统属遗传，发育水平知识经验属后天获得性素质。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -16935,8 +29068,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错",
    "answer": "√",
-   "analysis": "与第116题同题重复，答案仍是√。你两题都判错，说明“个体活动是决定性因素”这一条没有记住。",
-   "tip": "背死一句：遗传前提、环境条件、教育主导、个体活动决定。",
+   "analysis": "题干与第116题重复，核心限定词仍是“实践活动”和“决定性因素”。遗传提供可能，环境提供条件，个体实践活动使可能转化为现实，是决定性因素。依据：个体主观能动性及实践活动是促进个体发展的决定性因素。易错点：易误判为环境或教育决定，题干明确指向实践活动，故判断为正确。",
+   "tip": "与116题同题重复，实践活动是决定性因素，判断正确。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -16960,8 +29093,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "D",
-   "analysis": "政治只决定与思想意识、价值方向有关的内容；与劳动能力、科学技术有关的内容由生产力决定。“一切”扩大了政治的作用范围。",
-   "tip": "政治管“意识形态”，生产力管“技术内容”——分工要清。",
+   "analysis": "政治经济制度决定教育目的、思想意识方向等内容，选D。A“一切教育内容”扩大了政治作用范围，与劳动能力、科学技术有关的内容由生产力决定；B政治决定与劳动能力有关的内容错误，劳动能力相关内容主要受生产力制约；C政治与教育内容无关错误，政治影响思想意识类内容。依据：政治经济制度决定教育的思想政治方向，生产力决定与劳动能力、科技有关的内容。",
+   "tip": "政治只决定思想意识类内容，不决定一切内容，选D。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -16985,8 +29118,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "D",
-   "analysis": "培养公民、形成政治认同是政治功能。你选文化功能，是把“公民”当成了文化素养——公民是政治角色。",
-   "tip": "公民、民主、法治、意识形态→政治功能。",
+   "analysis": "培养合格公民、形成政治认同属于教育的政治功能，选D。A经济功能指教育促进经济发展、提高劳动生产率；B文化功能指教育传承、选择、创新文化；C人口功能指教育影响人口数量与质量。题干“合格公民”是政治角色，不是文化素养。依据：教育通过培养合格公民、传播政治意识发挥政治功能。",
+   "tip": "培养合格公民是政治功能，选D；公民是政治角色非文化素养。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -17010,8 +29143,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "D",
-   "analysis": "“博士学位点空白/布局”是学科专业布点问题，属教育的专业结构，不是“规格”。规格指培养的人才层次与素质要求，结构指科类、专业、层次的配比。你选C，是把“缺博士”读成了“规格不够”。",
-   "tip": "布点、比例、门类=结构；层次要求、素质要求=规格。",
+   "analysis": "题干“博士学位点空白/布局”是学科专业布点问题，体现生产力发展水平制约教育的专业结构，选D。A课程设置和内容改革指课程内容，题干未涉及；B教育事业发展的速度指规模速度，题干未涉及；C人才培养的具体规格指人才层次与素质要求，题干“博士点空白”是专业布点而非规格。依据：生产力制约教育结构，包括专业结构。",
+   "tip": "博士点空白是专业布点问题，属专业结构，选D。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -17035,8 +29168,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "A",
-   "analysis": "教育把普通劳动力转化为熟练劳动力，直接提高劳动生产率——这是“劳动力再生产”。C是政治功能，与“生产率”无关。",
-   "tip": "出现“劳动生产率/产值/收益”→再生产劳动力。",
+   "analysis": "题干显示受教育程度提高劳动生产率，教育把普通劳动力转化为熟练劳动力，属于劳动力再生产，选A。B再生产科学知识指教育传递科学知识，题干未涉及；C培养合格社会公民属政治功能，与生产率无关；D促进社会民主化进程属政治功能，题干未涉及。依据：教育通过提高劳动者素质实现劳动力再生产，促进经济发展。",
+   "tip": "教育提高劳动生产率是劳动力再生产，选A；C是政治功能。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -17060,8 +29193,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "A",
-   "analysis": "人才支撑经济发展=教育提高劳动者素质（经济功能）。题干没有涉及政治文明或政治变革，C、D属于政治功能，跑题。",
-   "tip": "看到“人才支撑经济/创新”→劳动者素质。",
+   "analysis": "题干“人才支撑创新驱动发展、推进科技创新和文化繁荣”体现教育提高劳动者素质、促进经济发展，选A。B培养政治人才强调政治领域人才，题干未涉及；C提高社会政治文明水平属政治功能，题干未涉及；D促进社会政治变革属政治功能，题干未涉及。依据：教育通过提高劳动者素质发挥经济功能，为经济发展提供人才支撑。",
+   "tip": "人才支撑经济发展体现提高劳动者素质，选A；C、D属政治功能。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -17085,8 +29218,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "B（存疑）",
-   "analysis": "按语义，“留学中国、讲好中国故事、传播中国经验”是双向的文化交流，应选C。本书答案给B（文化选择），疑为答案排版错误。此题不计入错题统计；考场上遇到“走出去/引进来、国际传播”优先选文化交流。",
-   "tip": "答案存疑，按语义记住“国际传播=交流”。",
+   "analysis": "题干“留学中国、讲好中国故事、传播中国经验、发出中国声音”强调中外双向互动与教育国际影响力，按语义应属文化交流功能（C）。A文化传递功能侧重纵向代际传承；B文化选择功能侧重对文化内容取舍筛选，题干未体现筛选标准；D文化创新功能侧重生成新文化，题干未强调创新。原书答案B存疑，可能是排版错误，但按要求不改原答案，仅作解释。依据：教育文化功能分类（传递保存、选择、交流融合、创造）。",
+   "tip": "“走出去/引进来、国际传播”优先选文化交流，原答案存疑。",
    "special": "本书答案存疑，已按语义标注；不计入错题统计。",
    "errorType": "答案存疑",
    "importance": 1,
@@ -17112,8 +29245,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "C",
-   "analysis": "“中体西用”是把中西文化要素嫁接、整合成新体系——文化融合。你选“选择”，只看到“取西学”，没看到“与中学合体”。",
-   "tip": "“结合/整合/嫁接两种文化”=融合。",
+   "analysis": "“中学为体，西学为用”是把中国传统纲常伦理与西方科技知识嫁接、整合成新体系，体现文化融合功能（C）。A文化传承侧重纵向传递原有文化，未体现中西整合；B文化选择只看到“取西学”的取舍，忽略“与中学合体”的整合；D文化创造强调生成全新文化，题干是中西要素结合而非全新创造。依据：教育文化功能中的交流融合。",
+   "tip": "“中体西用”关键在“合体”，是融合不是单纯选择。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -17137,8 +29270,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "D",
-   "analysis": "题干落点在“整合成新的文化”，是融合；选择只是前置动作。你选了过程的前半段。",
-   "tip": "读到最后一句再选：整合=融合，从无到有=创造。",
+   "analysis": "题干落点在“整合成新的文化”，对应文化融合功能（D）。A文化保存侧重原有文化的传递保存；B文化选择只是对异域文化判断取舍的前置动作，未体现整合；C文化创造强调生成新文化，题干强调中西文化整合而非全新创造。依据：教育文化功能中“交流融合”的界定。",
+   "tip": "抓落点“整合成新文化”，选择只是过程前半段。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -17162,8 +29295,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "C",
-   "analysis": "“改善人口质量”是人口功能，不属于文化功能。文化功能包括传递保存、选择（含批判）、交流融合、创造。你选A，但“文化批判”是选择功能的组成部分，属于文化功能。",
-   "tip": "文化功能四件套：传递保存、选择批判、交流融合、创造。",
+   "analysis": "本题选“不包含”，应选C。改善人口质量属于教育的人口功能，不属于文化功能。A文化批判是文化选择功能的组成部分，属于文化功能；B文化选择、D文化传递和保存均为文化功能的基本内容。文化功能一般包括传递保存、选择（含批判）、交流融合、创造。依据：教育文化功能与人口功能的区分。",
+   "tip": "“改善人口质量”是人口功能，别与“文化批判”混淆。",
    "errorType": "知识性错误",
    "importance": 2,
    "topicIds": [
@@ -17182,8 +29315,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错",
    "answer": "对",
-   "analysis": "教育目的属于观念性存在，是教育者在观念上预先建立的关于未来新人的主观形象；但它的内容来自客观社会关系，不是凭空随意。题干只强调“观念性/主观形象”，表述正确。你判错，可能是把“主观”误当成“主观唯心”。",
-   "tip": "观念性≠随意性；教育目的是客观内容的主观反映。",
+   "analysis": "题干核心限定词是“观念性”“主观形象”，教育目的确实是教育者在观念上预先建立的关于未来新人的主观形象，属观念性存在，表述正确。易错点是把“主观”误读为“主观唯心、凭空随意”；教育目的的内容来自客观社会关系，但题干只强调观念性，未否定客观来源。依据：教育目的的观念性特征。",
+   "tip": "“主观形象”不等于主观唯心，题干只强调观念性。",
    "special": "",
    "errorType": "概念误判",
    "importance": 3,
@@ -17209,8 +29342,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "AC",
-   "analysis": "“社会主义”规定人才培养的社会性质（A）；“德智体美劳全面发展”规定人才培养的素质结构（C）。B“发展需求”、D“社会角色”、E“实现路径”都不是这句话直接对应的维度。你只选了C，漏了A。",
-   "tip": "拆句：定语“社会主义”→社会性质；中心语“全面发展”→素质结构。",
+   "analysis": "“社会主义”规定人才培养的社会性质，对应A；“德智体美劳全面发展”规定人才培养的素质结构，对应C。B发展需求、D社会角色、E实现路径均非该句直接对应的维度。依据：教育目的内容结构（社会性质与素质结构）。",
+   "tip": "“社会主义”定性质，“全面发展”定素质结构。",
    "special": "",
    "errorType": "多选漏选",
    "importance": 3,
@@ -17236,8 +29369,8 @@ window.JYX_DATA = {
    ],
    "mine": "ACD",
    "answer": "ACE",
-   "analysis": "A错：教育目的才是目的体系中的最高层次；B错：教育目的不规定“实现方针要求的途径”；C对：教育目的是国家对培养人的总要求；D错：教育方针比教育目的更现实，更具手段性；E对：教育方针从根本上规定人才发展的内容和质量要求。你选ACD，A、D错，漏E。",
-   "tip": "目的—最高层次；方针—更现实、手段性、管方向与途径。",
+   "analysis": "A错：教育目的才是目的体系中的最高层次，教育方针不是；B错：教育目的不规定“实现方针要求的途径”；C对：教育目的是国家对培养人的总要求；D错：教育方针比教育目的更现实、更具手段性，而非教育目的；E对：教育方针从根本上规定人才发展的内容和质量要求。依据：教育目的与教育方针的层次与内涵区分。",
+   "tip": "目的最高层次，方针更现实、具手段性。",
    "special": "",
    "errorType": "多选混选+漏选",
    "importance": 3,
@@ -17257,8 +29390,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "培养目标",
    "answer": "教育目的",
-   "analysis": "题干关键词是“各级各类教育”“总的质量标准和总的规格要求”，对应教育目的；培养目标是“各级各类学校或各专业”的具体质量规格。你写“培养目标”，是把“总”看成了“具体”。",
-   "tip": "“教育”对“教育目的”，“学校/专业”对“培养目标”；“总”对目的，“具体”对目标。",
+   "analysis": "题干关键词“各级各类教育”“总的质量标准和总的规格要求”，对应教育目的。培养目标是各级各类学校或各专业的具体质量规格，属下一层次。易错点是把“总”误读为“具体”。依据：教育目的层次结构（教育目的→培养目标→课程目标→教学目标）。",
+   "tip": "“各级各类+总规格”是教育目的，不是培养目标。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -17278,8 +29411,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "错",
-   "analysis": "按层次结构，教育目的→培养目标→课程目标→教学目标是由抽象到具体的关系，题干表述成立；但本书答案标“×”，属于答案存疑，不计分。考场遇到以教材原文为准。",
-   "tip": "层次越往下越具体；本题按语义判对，本书答案存疑。",
+   "analysis": "按层次结构，教育目的→培养目标→课程目标→教学目标是由抽象到具体的关系，题干“抽象与具体”表述成立。但本书答案标“错”，属答案存疑，按要求不改原答案，仅作解释。易错点：注意题干比较的是“课程目标与教育目的、培养目标”，层次关系确为抽象到具体。依据：教育目的层次结构。",
+   "tip": "层次由抽象到具体，本题答案存疑，以教材原文为准。",
    "special": "",
    "errorType": "答案存疑",
    "importance": 3,
@@ -17299,8 +29432,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错",
    "answer": "对",
-   "analysis": "教育目的和培养目标都是培养人的要求，性质相同；区别在概括程度：教育目的更一般，培养目标更具体，是一般与具体的关系。题干表述正确。你判错，可能是把“性质相同”理解成了“内容相同”。",
-   "tip": "性质相同≠内容相同；目的与目标是一般与具体。",
+   "analysis": "教育目的和培养目标都是培养人的要求，性质相同；区别在概括程度：教育目的更一般，培养目标更具体，二者是一般与具体的关系，题干表述正确。易错点是把“性质相同”误解为“内容相同”。依据：教育目的与培养目标的层次关系。",
+   "tip": "“性质相同”指都是培养要求，非内容相同。",
    "special": "",
    "errorType": "概念误判",
    "importance": 3,
@@ -17325,8 +29458,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "D",
-   "analysis": "“决定哪些内容能进入教育”是选择功能；定向/导向是规定方向，不具体决定内容取舍。你选A定向，混淆了“定方向”和“选内容”。",
-   "tip": "内容取舍＝选择；方向道路＝导向；纠偏调整＝调控；衡量得失＝评价；激发动力＝激励。",
+   "analysis": "“决定教育内容”指对哪些内容能进入教育进行取舍，体现教育目的的选择功能（D）。A定向功能是规定教育方向与培养目标，不具体决定内容取舍；B调控功能是调节教育过程；C评价功能是以目的为标准衡量教育效果。依据：教育目的功能中的选择功能。",
+   "tip": "“定方向”是定向，“选内容”是选择，别混淆。",
    "special": "",
    "errorType": "功能混淆",
    "importance": 3,
@@ -17346,8 +29479,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "导向",
    "answer": "选择功能",
-   "analysis": "对教育内容进行取舍、筛选——哪些文化现象能进、哪些要抵制——是选择功能。导向功能是规定教育方向和培养目标，不直接决定具体内容进出。",
-   "tip": "选内容＝选择；定方向＝导向。",
+   "analysis": "依据教育目的决定哪些社会文化现象可进入教育内容、哪些应抵制，是对内容的取舍筛选，体现选择功能。导向功能是规定教育方向和培养目标，不直接决定具体内容进出。依据：教育目的的选择功能。",
+   "tip": "内容取舍筛选是选择功能，导向只管方向。",
    "special": "",
    "errorType": "功能混淆",
    "importance": 3,
@@ -17367,8 +29500,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "导向",
    "answer": "选择功能",
-   "analysis": "教师根据教育目的决定哪些研究成果和社会文化进入教育内容、哪些批判抵制，仍然是对内容的取舍，属于选择功能。你写“导向”，和Q65是同一个混淆。",
-   "tip": "看到“进入/抵制、取舍、筛选”选选择功能。",
+   "analysis": "本题考查教育目的的功能。教育目的的选择功能是指教育目的对教育内容、教育方法等的取舍作用。题干中“决定哪些研究成果和社会文化可以进入教育内容，哪些则应该受到批判和抵制”，正是对教育内容进行筛选和取舍，属于选择功能。导向功能侧重为教育活动指明方向、规定培养人的质量规格，不强调对具体内容的取舍。依据：教育目的的选择功能。",
+   "tip": "抓“取舍内容”关键词，区分选择功能与导向功能。",
    "special": "",
    "errorType": "功能混淆",
    "importance": 3,
@@ -17393,8 +29526,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "A",
-   "analysis": "老师根据两名学生的不同要求和实际教学情况，调整进度、练习量和内容，强调“过程中纠偏”，体现调控功能；导向是事前定方向。你选C导向，忽略了“调整/纠正”。",
-   "tip": "过程中纠偏＝调控；事前定方向＝导向。",
+   "analysis": "本题考查教育目的的功能。A调控功能正确：教师面对小丽和小明不同的要求，根据教学大纲调整进度、练习量和内容，体现教育目的对教育过程的调节和控制。B评价功能错误：评价功能指以教育目的为标准衡量教育质量，题干未涉及评价。C导向功能错误：导向功能是事前规定方向，题干强调过程中的调整纠偏。D激励功能错误：激励功能指激发师生积极性，题干未体现。依据：教育目的的调控功能。",
+   "tip": "“调整、纠偏”是调控，“定方向”是导向。",
    "special": "",
    "errorType": "功能混淆",
    "importance": 3,
@@ -17414,8 +29547,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错",
    "answer": "对",
-   "analysis": "教育与生产劳动相结合是促进人的全面发展的重要条件，但不是充分条件；还需要合理组织、教育与自我教育等。题干“并不必然”表述正确。你判错，是把“重要条件”当成了“充分条件”。",
-   "tip": "结合是重要条件/必要途径，不是充分条件；“并不必然”通常判对。",
+   "analysis": "本题考查人的全面发展与教劳结合的关系。教育与生产劳动相结合是促进人的全面发展的重要条件，但重要条件不等于充分条件，还需合理组织、教育与自我教育等配合，因此“并不必然促进”表述正确。题干核心限定词是“并不必然”，易错点是把“重要条件”误当成“充分条件”而判错。依据：马克思主义关于人的全面发展学说。",
+   "tip": "“重要条件”非“充分条件”，注意“并不必然”限定。",
    "special": "",
    "errorType": "绝对化误判",
    "importance": 3,
@@ -17435,8 +29568,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "活动性",
    "answer": "差异性原则",
-   "analysis": "题干强调让学生自由命题、自由参观、自由参加演出、自由发展个性与才能，体现差异性（自由）原则；活动性原则强调“通过活动完成美育”，不强调自由选择。你写“活动性”，抓错了关键词。",
-   "tip": "自由选择、因材施教＝差异性；动手参与＝活动性。",
+   "analysis": "本题考查美育原则。题干强调让学生自由命题作画、自由参观展览、自由参加演出、自由发展个性与才能，突出尊重学生个体差异和自由选择，体现差异性原则。活动性原则强调通过活动完成美育，不强调自由选择；题干虽含活动，但核心是“自由”与“个性”。依据：美育的差异性原则。",
+   "tip": "抓“自由、个性”关键词，区分差异性与活动性。",
    "special": "",
    "errorType": "原则混淆",
    "importance": 3,
@@ -17456,8 +29589,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "课堂教学",
    "answer": "科学文化知识教学",
-   "analysis": "这是通过科学文化知识教学进行美育：数学的数形结合、化学的分子结构、物理的电磁场、生物的细胞分裂，都是科学文化知识中的美。“课堂教学”太笼统，没有点出这一途径。",
-   "tip": "美育途径五分：科学文化知识教学、艺术学科教学和课外文艺活动、大自然、日常生活、学校环境。",
+   "analysis": "本题考查美育的途径。题干列举数学数形结合、化学分子结构、物理电磁场、生物细胞分裂等，均是通过科学文化知识教学引导学生发现科学美，属于科学文化知识教学这一美育途径。“课堂教学”过于笼统，未点出科学文化知识这一具体途径。依据：美育途径中的科学文化知识教学。",
+   "tip": "科学知识中的美，对应“科学文化知识教学”途径。",
    "special": "",
    "errorType": "途径混淆",
    "importance": 3,
@@ -17477,8 +29610,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "日常生活",
    "answer": "艺术学科教学和课外文艺活动",
-   "analysis": "戏剧、电影、电视等综合艺术形式，属于艺术学科教学和课外文艺活动途径；日常生活途径指生活用品、起居习惯、环境美化等。你写“日常生活”，把艺术活动混进了生活途径。",
-   "tip": "影视戏剧＝艺术途径；整理物品/起居＝日常生活。",
+   "analysis": "本题考查美育的途径。戏剧、电影、电视等综合艺术形声并茂，属于艺术学科教学和课外文艺活动这一美育途径。日常生活途径指生活用品、起居习惯、环境美化等，题干对象是综合艺术形式，不属于日常生活。依据：美育途径中的艺术学科教学和课外文艺活动。",
+   "tip": "综合艺术属艺术活动途径，非日常生活途径。",
    "special": "",
    "errorType": "途径混淆",
    "importance": 3,
@@ -17503,8 +29636,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "D",
-   "analysis": "D错：“比德”“畅神”是中国古代对自然美的审美观，属于通过大自然进行美育，不是日常生活。C“课堂教学是学校美育的主要途径”本身成立。你选C，把正确项当成了错误项。",
-   "tip": "比德、畅神＝大自然；艺术教育＝最主要途径。",
+   "analysis": "本题考查美育内涵与途径。A正确：艺术教育是美育最主要的内容与手段。B正确：学校美育内容主要包括形式教育、理想教育、艺术教育。C正确：课堂教学是学校美育的主要途径。D错误：“比德”“畅神”是中国古代自然审美观，属于通过大自然进行美育，不是日常生活。依据：美育的途径与内容。",
+   "tip": "“比德”“畅神”属自然美育，非日常生活。",
    "special": "",
    "errorType": "正误颠倒",
    "importance": 3,
@@ -17530,8 +29663,8 @@ window.JYX_DATA = {
    ],
    "mine": "ABCDE",
    "answer": "ABC",
-   "analysis": "“兴于诗、成于乐、游于艺”属于美育范畴；“立于礼”偏德育/规范，“依于仁”偏德育/伦理，不属于美育。你全选ABCDE，多选了D、E。",
-   "tip": "诗、乐、艺＝美育；礼、仁＝德育。",
+   "analysis": "本题考查孔子美育思想范畴。A“兴于诗”正确：以诗激发情志，属美育。B“成于乐”正确：以乐完成人格修养，属美育。C“游于艺”正确：在六艺中自由涵泳，含审美意蕴，属美育。D“立于礼”错误：偏德育与行为规范。E“依于仁”错误：偏德育与伦理。依据：孔子“兴于诗，立于礼，成于乐”“游于艺”的教育主张。",
+   "tip": "诗、乐、艺属美育；礼、仁偏德育。",
    "special": "",
    "errorType": "多选多选",
    "importance": 3,
@@ -17556,8 +29689,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "A",
-   "analysis": "“较完善的基本素质”对应全面发展，“充分展其所长、形成丰富而独特的个性”对应因材施教，故选A。D“创新精神和实践精神”是素质教育的重点，不是这组“基本素质+个性”的对应。",
-   "tip": "基本素质+个性特长＝全面发展+因材施教。",
+   "analysis": "本题考查素质教育。题干“较完善的基本素质”对应全面发展，“充分展其所长、形成丰富而独特的个性”对应因材施教，故选A。B责任和义务与题干无关。C德育和智育只是全面发展的一部分，不能对应“个性”。D创新精神和实践精神是素质教育重点，但不对应“基本素质+个性”的结构。依据：素质教育中全面发展与因材施教相结合。",
+   "tip": "“基本素质”对全面发展，“展其所长”对因材施教。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -17577,8 +29710,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "×（错误）",
-   "analysis": "冯特 1879 年在德国莱比锡大学建立世界上第一个心理学实验室，标志科学心理学诞生，也标志心理学从哲学中独立。题干写成“英国”，国别错误，故判断为错。你答“对”，是被“莱比锡”这个熟悉地名带过，漏看了前面的国家限定词。",
-   "tip": "冯特—德国—莱比锡—1879—《生理心理学原理》。铁钦纳是冯特的学生，把心理学带到美国康奈尔。",
+   "analysis": "本题考查科学心理学的诞生。冯特于1879年在德国莱比锡大学建立世界上第一个心理学实验室，标志科学心理学诞生，也标志心理学从哲学中独立。题干写成“英国莱比锡大学”，国别错误，故判断为错。核心限定词是“英国”，易错点是只看到“莱比锡”熟悉地名而忽略国别。依据：冯特1879年德国莱比锡大学建立第一个心理学实验室。",
+   "tip": "莱比锡在德国，非英国，注意国别限定词。",
    "special": "",
    "errorType": "审题漏限定词",
    "importance": 3,
@@ -17599,8 +29732,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "×（错误）",
-   "analysis": "“获得信息、做出计划、解决问题”描述的是认知过程（感知、记忆、思维等），不是意志过程。意志过程是自觉确定目的、调节行动、克服困难的心理过程。题干把认知过程的定义安在意志过程上，故为错。你答“对”，说明认知/情感/意志三个过程的定义边界还没分开。",
-   "tip": "知＝获取加工信息；情＝态度体验；意＝定目标、克困难。",
+   "analysis": "本题考查心理过程的分类。题干“获得信息、做出计划和解决问题”描述的是认知过程（感知、记忆、思维等），不是意志过程。意志过程是自觉确定目的、调节行动、克服困难的心理过程。题干把认知过程的定义安在意志过程上，故为错。易错点是认知、情感、意志三个过程的定义边界不清。依据：心理过程分为认知过程、情感过程、意志过程。",
+   "tip": "获信息、做计划属认知过程，非意志过程。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -17621,8 +29754,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错",
    "answer": "√（正确）",
-   "analysis": "“如入芝兰之室，久而自芳”与“久而不闻其香”同理：同一种气味持续作用，嗅觉感受性下降，属于感觉适应（嗅觉适应）。题干判断正确，应选“对”。你答“错”，大概是把这句话当成教育学里“环境育人”的典故了——同一个句子，在心理学里考的是感觉适应。",
-   "tip": "闻到后来闻不到＝适应；离开后仍有余味＝后效；一种感觉引起另一种感觉＝联觉。",
+   "analysis": "本题考查感觉适应。“与善人居，如入芝兰之室，久而自芳”与“久而不闻其香”同理：同一种气味持续作用，嗅觉感受性下降，属于感觉适应（嗅觉适应）。题干判断正确，应选“对”。易错点是把这句话当成教育学中“环境育人”的典故，忽略心理学中感觉适应的考查角度。依据：感觉适应中嗅觉适应的表现。",
+   "tip": "久闻不觉其香是嗅觉适应，非环境育人。",
    "special": "",
    "errorType": "古文情境转译",
    "importance": 3,
@@ -17648,8 +29781,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "B",
-   "analysis": "“漫无目的”是关键：没有目的、没有意志努力，也没有对信息进行注意和加工，看到的内容只在感觉登记中短暂停留，随即被新刺激覆盖，这就是感觉记忆。短时记忆必须有注意参与、信息被进一步加工。你答“短时记忆”，是把“看到了”直接等同于“记住了”。",
-   "tip": "无意注意＋未加工→感觉记忆；注意＋复述→短时记忆；充分加工→长时记忆。",
+   "analysis": "依据：感觉记忆（瞬时记忆）的编码与保持特点。题干中“漫无目的地闲逛”表明没有预定目的、没有意志努力，也未对信息进行注意和加工，看到的内容只在感觉登记中短暂停留，随即被新刺激覆盖，属于感觉记忆，故B正确。A程序记忆指对“如何做”的动作技能的记忆，需通过练习形成，与闲逛无关。C短时记忆必须有注意参与、信息被进一步加工，题干无此条件。D长时记忆需经充分加工并长期保持，题干信息未进入长时记忆。",
+   "tip": "抓住“漫无目的、无注意加工”这一关键限定，区分感觉记忆与短时记忆。",
    "special": "",
    "errorType": "记忆系统边界",
    "importance": 3,
@@ -17675,8 +29808,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "C",
-   "analysis": "“始终烙印在大脑中”说明信息经过充分加工、长期保持，是长时记忆。题干里的“周末闲逛、回家后”只是发生情境，不决定记忆系统；判断系统只看保持时间和加工程度。你答“短时记忆”，被情境词带偏了。",
-   "tip": "判断三系统只抓两条线：保持多久 / 有没有经过加工复述。",
+   "analysis": "依据：长时记忆的保持特点。题干“始终烙印在大脑中”说明信息经过充分加工、长期保持，属于长时记忆，故C正确。A短时记忆保持时间短（约1分钟以内），与“始终烙印”矛盾。B工作记忆是短时记忆的扩展，强调当前加工，同样不能长期保持。D感觉记忆仅短暂登记，随即消退。题干中“周末闲逛、回家后”只是发生情境，不决定记忆系统，判断依据是保持时间和加工程度。",
+   "tip": "“始终烙印”指向长期保持；不要被“闲逛、回家后”等情境词带偏。",
    "special": "",
    "errorType": "记忆系统边界",
    "importance": 3,
@@ -17697,8 +29830,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "×（错误）",
-   "analysis": "复述不能增加短时记忆的容量（7±2 个组块），只能延长信息在短时记忆中的保持时间，并把信息送入长时记忆。题干说“增加容量”，属概念偷换，故为错。你答“对”，是把“复述有用”直接推成“复述能扩容”。",
-   "tip": "容量靠“组块”扩，保持靠“复述”延。复述≠扩容。",
+   "analysis": "依据：短时记忆容量与复述功能。短时记忆容量有限，约为7±2个组块，复述不能增加容量，只能延长信息在短时记忆中的保持时间，并促进信息进入长时记忆。题干说“复述能增加短时记忆的容量”，属概念偷换，故为错。易错点在于把“复述有用”直接推成“复述能扩容”，混淆了保持时间与容量两个概念。",
+   "tip": "复述延长保持时间、促进转入长时记忆，但不扩大7±2的容量。",
    "special": "",
    "errorType": "概念偷换",
    "importance": 3,
@@ -17719,8 +29852,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错",
    "answer": "×（错误）",
-   "analysis": "",
-   "tip": "",
+   "analysis": "依据：记忆三系统的关系。瞬时记忆、短时记忆和长时记忆并非相互独立，而是信息加工的三个阶段，彼此联系、可以转化：瞬时记忆经注意进入短时记忆，短时记忆经复述和加工进入长时记忆。题干说“相互独立”，割裂了三者的联系，故为错。易错点在于只看到三者保持时间不同，就误以为彼此无关。",
+   "tip": "三系统是信息加工的不同阶段，相互联系并可转化，不是彼此独立。",
    "special": "本题答案存在版本争议，已标注\"存疑\"，不计入正确率。",
    "errorType": "知识错误",
    "importance": 2,
@@ -17747,8 +29880,8 @@ window.JYX_DATA = {
    ],
    "mine": "CE",
    "answer": "BD",
-   "analysis": "“查看资料、了解动作要领和步骤”，是用语言文字掌握“是什么、怎么做”的知识，属于陈述性记忆（B）；这类以语词、概念、规律为内容的记忆就是逻辑记忆（D）。程序性记忆（C）和动作记忆（E）都必须通过实际练习形成，停留在“看资料”阶段还没有产生。你选 CE，是把“游泳”这个技能标签直接套到了“看资料”这个动作上。",
-   "tip": "看资料＝陈述性；下水练＝程序性。“知道怎么做”和“会做”是两回事。",
+   "analysis": "依据：陈述性记忆与逻辑记忆的划分。题干“查看资料、了解动作要领和步骤”，是用语言文字掌握“是什么、怎么做”的知识，属于陈述性记忆，B正确；这类以语词、概念、规律为内容的记忆即逻辑记忆，D正确。A情绪记忆指对情绪体验的记忆，与题干无关。C程序性记忆和E动作记忆都必须通过实际练习形成，停留在“看资料”阶段尚未产生。易错点是把“游泳”这一技能标签直接套到“看资料”这一动作上。",
+   "tip": "看资料学“要领步骤”属陈述性、逻辑记忆；程序性、动作记忆需实际练习。",
    "special": "",
    "errorType": "多选概念边界",
    "importance": 3,
@@ -17774,8 +29907,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "D",
-   "analysis": "晨读时读课文、背单词，是把材料第一次记下来的过程，属于识记。保持是把识记内容巩固储存，回忆和再认是提取。四环节顺序：识记→保持→再认/回忆。你答“保持”，把“读”当成了“巩固”。",
-   "tip": "看到“读、背、记、初学”选识记；看到“巩固、储存、不遗忘”选保持。",
+   "analysis": "依据：记忆过程的四个环节。晨读时读课文、背单词，是把材料第一次记下来的过程，属于识记，故D正确。A再认和B回忆都是提取环节，发生在识记、保持之后。C保持是把识记内容巩固储存，题干“阅读”是初次记的过程，不是巩固。四环节顺序为识记→保持→再认或回忆。易错点是把“读”当成“巩固”，误选保持。",
+   "tip": "晨读背记是初次记下材料，属识记；保持是巩固，回忆再认是提取。",
    "special": "",
    "errorType": "记忆过程环节",
    "importance": 3,
@@ -17796,8 +29929,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "×（错误）",
-   "analysis": "遗忘的完整定义是：对识记过的材料不能再认或重现，或者发生错误的再认和重现。所以“错误的再认和回忆”本身就属于遗忘，题干说“不属于”，故为错。你答“对”，说明定义只记了前半句（想不起来），漏了后半句（记错了）。",
-   "tip": "遗忘＝想不起来＋想错了，两种都算。",
+   "analysis": "依据：遗忘的完整定义。遗忘指对识记过的材料不能再认或重现，或者发生错误的再认和重现。因此“错误的再认和回忆”本身就属于遗忘，题干说“不属于遗忘”，故为错。易错点在于只记住定义前半句（想不起来），漏掉后半句（记错了），从而误判为对。",
+   "tip": "遗忘包括“想不起来”和“记错了”两种情形，错误再认回忆也属遗忘。",
    "special": "",
    "errorType": "定义记忆不全",
    "importance": 3,
@@ -17819,8 +29952,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "×（错误）",
-   "analysis": "过度学习以 150% 为最佳，即刚能背诵之后再追加 50% 的学习量；超过这个点，边际收益下降、容易疲劳和厌倦，并非“越多越好”。题干绝对化，故为错。你答“对”，是被“过度学习有效”这个结论推到了极端。",
-   "tip": "150% 是“最佳点”，不是“越多越好”；判断题见“越多越好、越久越好”先怀疑。",
+   "analysis": "依据：过度学习的最佳量。过度学习以150%为最佳，即刚能背诵之后再追加50%的学习量；超过这个点，边际收益下降，容易疲劳和厌倦，并非“越多越好”。题干“复习次数越多越好”绝对化，故为错。易错点是被“过度学习有效”这一结论推到极端，忽略其有最佳限度。",
+   "tip": "过度学习以150%为最佳，追加50%即可，并非越多越好。",
    "special": "",
    "errorType": "绝对化表述",
    "importance": 3,
@@ -17846,8 +29979,8 @@ window.JYX_DATA = {
    ],
    "mine": "（未作答）",
    "answer": "C",
-   "analysis": "10 分钟刚好能背诵，再读 5 分钟，追加量正好是原学习量的 50%，总学习程度 150%，属于适当过度学习，选 C。本题你没有作答（括号内空白），按未作答处理。这类计算题只有一条公式：追加量＝原量×50%。",
-   "tip": "过度学习量＝追加时间÷原时间；最佳为 50%。10 分钟背完→再读 5 分钟。",
+   "analysis": "依据：过度学习量的计算。10分钟刚好能背诵，再读5分钟，追加量正好是原学习量的50%，总学习程度达150%，属于适当过度学习，故C正确。A分散注意学习指分散注意条件下的学习，与题干无关。B滞后学习和D超前学习均非记忆保持的规范概念，题干无对应依据。本题未作答，按未作答处理。计算题公式：追加量＝原量×50%。",
+   "tip": "刚能背诵后再追加原量50%，总程度150%，即适当过度学习。",
    "special": "本题未作答，按 0 分计；过度学习计算只有一条公式：追加量＝原量×50%。",
    "errorType": "未作答",
    "importance": 2,
@@ -17874,8 +30007,8 @@ window.JYX_DATA = {
    ],
    "mine": "BD",
    "answer": "BCD",
-   "analysis": "B 中间材料受前摄抑制和倒摄抑制双向夹击，遗忘最多，正确；C 艾宾浩斯曲线先快后慢，正确；D 学习程度相同时，识记数量越多遗忘越快，正确。A 过度学习的材料更抗遗忘；E 感兴趣的内容忘得慢。你选 BD、漏了 C——这是最基础的一条，属于“难题会做、送分题丢分”。",
-   "tip": "遗忘曲线三句话：先快后慢、负加速、数量越多忘得越快。",
+   "analysis": "依据：遗忘规律与系列位置效应。B中间材料受前摄抑制和倒摄抑制双向夹击，遗忘最多，正确；C艾宾浩斯遗忘曲线先快后慢，正确；D学习程度相同时，识记数量越多遗忘越快，正确。A过度学习的材料更抗遗忘，说法相反；E感兴趣的内容忘得慢，说法相反。故正确项为BCD。易错点是漏选C这一最基础的规律。",
+   "tip": "中间材料遗忘最多、遗忘先快后慢、识记越多遗忘越快，均正确。",
    "special": "",
    "errorType": "多选漏选",
    "importance": 3,
@@ -17902,8 +30035,8 @@ window.JYX_DATA = {
    ],
    "mine": "BCE",
    "answer": "BD",
-   "analysis": "本题选“错误”的说法。B 错在方向：早晨不受前摄抑制影响（前面没有材料），但受倒摄抑制影响；C 和 E 的表述本身正确（艾宾浩斯“保持和遗忘是时间的函数”；熟练程度 150% 效果最好），不应选；D 错在数字：“恰能背诵之后多学 150%”意味着总程度 250%，正确说法是多学 50%、总程度 150%。你选 BCE，把两个正确项当成错误项，真正的错误项 D 反而漏了。",
-   "tip": "过度学习两套说法必须对齐：学习程度 150%＝追加 50%。“多学 150%”是常见陷阱。",
+   "analysis": "依据：系列位置效应与过度学习。本题选错误说法。B错在方向：早晨学习不受前摄抑制影响（前面无材料），但受倒摄抑制影响，故B错误。D错在数字：“恰能背诵之后多学150%”意味着总程度250%，正确说法是多学50%、总程度150%，故D错误。A系列位置效应表述正确；C艾宾浩斯“保持和遗忘是时间的函数”正确；E熟练程度150%效果最好正确。故错误项为BD。易错点是把正确项C、E误当错误项。",
+   "tip": "早晨不受前摄抑制但受倒摄抑制；过度学习是追加50%而非150%。",
    "special": "",
    "errorType": "多选反向选择＋细节",
    "importance": 3,
@@ -17930,8 +30063,8 @@ window.JYX_DATA = {
    ],
    "mine": "ABCDE",
    "answer": "BCDE",
-   "analysis": "B 多媒体直观、C 思维导图（组块＋结构化）、D 编故事（精细加工）、E 及时复习＋逐步拉长间隔，都是有效的记忆策略。A “课堂上一次性重复背诵”是集中复习＋机械重复，效果最差，不能选。你全选 ABCDE，属于“看起来都挺对”的惯性多选。",
-   "tip": "多选题见到“一次性、集中、突击、临时抱佛脚、越多越好”，先怀疑它是错的。",
+   "analysis": "依据：提高记忆效果的策略。B多媒体直观有助于形成形象记忆；C思维导图实现组块与结构化；D编故事属精细加工；E及时复习并逐步拉长间隔符合遗忘先快后慢规律，均为有效措施。A“课堂上一次性重复背诵”属集中复习加机械重复，效果最差，不能选。故正确项为BCDE。易错点是“看起来都挺对”的惯性全选。",
+   "tip": "直观、组块、精细加工、及时分散复习有效；一次性机械重复效果差。",
    "special": "",
    "errorType": "多选多选",
    "importance": 3,
@@ -17957,8 +30090,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "C",
-   "analysis": "“一场秋雨一场寒，十场秋雨穿上棉”是从多次“秋雨—降温”的经验中归纳出一类现象的规律，属于概括性。间接性强调借助媒介由此及彼地推断（如“月晕而风”）。题干在“总结规律”，不是“推断未知”。你答间接性，两个特征的方向搞反了。",
-   "tip": "概括性＝归纳共同点、总结规律；间接性＝借助知识经验推断未直接感知的事物。",
+   "analysis": "题干谚语从多次“秋雨—降温”的经验中归纳出一类现象的规律，属于思维的概括性。A间接性强调借助媒介由此及彼地推断未知，如“月晕而风”，题干是在总结规律而非推断未知；B组织性不是思维的基本特征；C概括性正确，指把一类事物共同本质特征抽取出来；D抽象性不是思维的基本特征分类术语。依据：思维概括性定义。你答A，把概括性与间接性方向搞反了。",
+   "tip": "概括性=总结规律；间接性=借助媒介推断未知。",
    "special": "",
    "errorType": "思维两特征混淆",
    "importance": 3,
@@ -17984,8 +30117,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "B",
-   "analysis": "“根据宇宙中存在的种种现象以及相关的知识经验来推测它的形成”，是借助已有知识经验间接推知无法直接感知的对象，属于间接性。概括性是把一类事物的共同本质抽出来。你答概括性，同样是两个特征互换。",
-   "tip": "关键词“推测、推断、根据……判断、见……知……”→间接性；“归纳、共同、一类、总结” →概括性。",
+   "analysis": "题干“根据宇宙中存在的种种现象以及相关的知识经验来推测它的形成”，是借助已有知识经验间接推知无法直接感知的对象，属于思维的间接性。A概括性是把一类事物的共同本质抽取出来，题干不是归纳共同本质；C系统性、D分析性不是思维的基本特征分类。依据：思维间接性定义。你答A，同样是概括性与间接性互换。",
+   "tip": "间接性=借助知识经验推知不能直接感知的事物。",
    "special": "",
    "errorType": "思维两特征混淆",
    "importance": 3,
@@ -18011,8 +30144,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "D",
-   "analysis": "题干明确限定“根据思维的内容分类”，选项里只有具体形象思维、直观动作思维、抽象逻辑思维属于这个维度；由“鹦鹉、鸽子卵生”推出“鸟类卵生”，是以概念、判断、推理为内容，属抽象逻辑思维（D）。C 聚合思维是按“思维方向”分类的干扰项。你选 C，被熟悉的“聚合/发散”带走了，忽略了题干的分类标准。",
-   "tip": "先看分类标准：内容/凭借物→动作·形象·抽象；方向→聚合·发散；创新程度→常规·创造。",
+   "analysis": "题干限定“根据思维的内容分类”，选项里具体形象思维、直观动作思维、抽象逻辑思维属于该维度。由“鹦鹉、鸽子卵生”推出“鸟类卵生”，是以概念、判断、推理为内容，属抽象逻辑思维，D正确。A具体形象思维靠表象；B直观动作思维靠动作；C聚合思维是按“思维方向”分类的干扰项，不符合题干分类标准。依据：思维按内容分类。你选C，被“聚合/发散”带走了。",
+   "tip": "按内容分：直观动作、具体形象、抽象逻辑。",
    "special": "",
    "errorType": "分类维度错位",
    "importance": 3,
@@ -18038,8 +30171,8 @@ window.JYX_DATA = {
    ],
    "mine": "字迹无法辨认（写作\"月\"）",
    "answer": "B",
-   "analysis": "按说明书组装书橱，是套用现成方案、不需要创新的思维，属于常规思维（再造思维），答案 B。你的作答字迹无法辨认（括号内写作“月”），按未作答处理，建议重做时把答案写清楚。",
-   "tip": "有现成方案照做＝常规；多个方案择优＝聚合；方案全新独创＝创造。",
+   "analysis": "按说明书组装书橱，是套用现成方案、不需要创新的思维，属于常规思维（再造思维），B正确。A聚合思维是按思维方向分类，指把多种信息集中到一个答案，与“按说明书操作”不是同一分类维度；C发散思维指从一点向多方向扩散，与套用方案相反；D直觉思维指未经逐步分析迅速得出结论，题干是照步骤操作。依据：常规思维定义。你的作答字迹无法辨认，按未作答处理。",
+   "tip": "常规思维=套用现成方案，不需创新。",
    "special": "本题字迹无法辨认（括号内写作\"月\"），按未作答处理，建议重做时写清楚。",
    "errorType": "作答不清",
    "importance": 2,
@@ -18065,8 +30198,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "B",
-   "analysis": "学龄儿童已有一定认知结构，主要靠“概念同化”获得概念——直接给出定义、揭示关键特征，再与已有概念建立联系；学前儿童则以“概念形成”为主（从大量具体例子中归纳）。你答概念形成，把两个阶段的典型方式弄反了。",
-   "tip": "学前＝形成（举例归纳）；学龄＝同化（给定义、接旧知）。",
+   "analysis": "学龄儿童已有一定认知结构，主要靠概念同化获得概念——直接给出定义、揭示关键特征，再与已有概念建立联系，B正确。A概念形成是从大量具体例子中归纳出概念，是学前儿童的典型方式；C概念分辨、D概念运用不是获得概念的典型方式。依据：概念同化与概念形成的阶段差异。你答A，把两个阶段的典型方式弄反了。",
+   "tip": "学龄儿童靠概念同化；学前儿童靠概念形成。",
    "special": "",
    "errorType": "概念获得方式",
    "importance": 3,
@@ -18093,8 +30226,8 @@ window.JYX_DATA = {
    ],
    "mine": "BE",
    "answer": "E",
-   "analysis": "教师举固体、液体、气体的惯性实例，帮助学生归纳“一切物体均有惯性”，属于概念形成；三者之间是并列关系，属于并列结合学习（E）。A 演示法需要实物、教具或实验演示，单纯举例不算；B 发现式教学强调学生自主发现，本题是教师主讲；C 学生获得的是科学概念；D 不是概念同化。本题答案存在版本争议（部分资料给 BE），已按“存疑”处理，不计入正确率。",
-   "tip": "举例归纳＝概念形成；给定义＝概念同化；地位并列的知识之间＝并列结合学习。",
+   "analysis": "教师举固体、液体、气体的惯性实例，帮助学生归纳“一切物体均有惯性”，三者之间是并列关系，属于并列结合学习，E正确。A演示法需实物、教具或实验演示，单纯举例不算；B发现式教学强调学生自主发现，本题是教师主讲；C学生获得的是科学概念而非日常概念；D不是概念同化而是概念形成。依据：概念形成与并列结合学习。本题答案存在版本争议（部分资料给BE），已按存疑处理。",
+   "tip": "并列结合学习=新旧知识间是并列关系。",
    "special": "本题答案存在版本争议，已标注\"存疑\"，不计入正确率。",
    "errorType": "存疑",
    "importance": 2,
@@ -18121,8 +30254,8 @@ window.JYX_DATA = {
    ],
    "mine": "ABE",
    "answer": "AC",
-   "analysis": "A 看图纸浮现建筑雏形、C 听朗读想象岳阳楼，都是依据现成描述或图样“还原”形象，属再造想象。B 小说家创造全新角色是创造想象；D 想成为物理学家是指向未来的幻想；E 看冰霜“不自觉地”想象是无意想象。你选 ABE，把“创造”和“无意”都混进了再造。",
-   "tip": "再造＝照描述还原；创造＝独立造新；幻想＝指向未来；无意＝不由自主。",
+   "analysis": "A看图纸浮现建筑雏形、C听朗读想象岳阳楼，都是依据现成描述或图样“还原”形象，属再造想象。B小说家创造全新角色是创造想象；D想成为物理学家是指向未来的幻想；E看冰霜“不自觉地”想象是无意想象。依据：再造想象定义。你选ABE，把“创造”和“无意”都混进了再造。",
+   "tip": "再造想象=依据现成描述或图样还原形象。",
    "special": "",
    "errorType": "多选概念混淆",
    "importance": 3,
@@ -18143,8 +30276,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "×（错误）",
-   "analysis": "注意不是独立的心理过程，也不是一种认知过程，它是伴随感知、记忆、思维、想象等过程的一种共同心理状态（意识倾向）。题干说“注意是一种很重要的认知过程”，故为错。你答“对”，是把“注意很重要”当成了“注意是认知过程”。",
-   "tip": "注意三不：不是独立过程、不是认知过程、不能脱离其他心理过程单独存在。",
+   "analysis": "题干核心限定词是“注意是一种很重要的认知过程”。注意不是独立的心理过程，也不是一种认知过程，它是伴随感知、记忆、思维、想象等过程的一种共同心理状态（意识倾向）。题干说“注意是一种很重要的认知过程”，故为错。你答“对”，是把“注意很重要”当成了“注意是认知过程”。依据：注意的性质。",
+   "tip": "注意是心理状态，不是独立的认知过程。",
    "special": "",
    "errorType": "注意的性质",
    "importance": 3,
@@ -18170,8 +30303,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "B",
-   "analysis": "视频、成语、音乐导入，靠刺激的新异性、趣味性自动吸引学生，属于不随意注意（无意注意）。A “随意注意”就是有意注意，需要目的和意志努力，术语正好相反。你选 A，是术语对应没背牢。",
-   "tip": "随意＝有意（要努力）；不随意＝无意（被吸引）；随意后＝有意后（有兴趣、少费力）。",
+   "analysis": "视频、成语、音乐导入，靠刺激的新异性、趣味性自动吸引学生，属于不随意注意（无意注意），B正确。A“随意注意”就是有意注意，需要目的和意志努力，术语正好相反；C随意后注意指有目的但无需意志努力；D随意前注意不是标准术语。依据：不随意注意定义。你选A，是术语对应没背牢。",
+   "tip": "不随意注意=无意注意，靠刺激新异性自动吸引。",
    "special": "",
    "errorType": "术语对应",
    "importance": 3,
@@ -18197,8 +30330,8 @@ window.JYX_DATA = {
    ],
    "mine": "字迹无法辨认（写作\"月\"）",
    "answer": "A",
-   "analysis": "“快速读短文”要求在单位时间内把握更多字词，考察的是同一时间内能清楚把握的对象数量，即注意的广度（范围），答案 A。你的作答字迹无法辨认（括号内写作“月”），按未作答处理。",
-   "tip": "广度＝一次看多少（一目十行）；分配＝同时做几件事；转移＝主动换任务；稳定＝同一任务坚持多久。",
+   "analysis": "“快速读短文”要求在单位时间内把握更多字词，考察的是同一时间内能清楚把握的对象数量，即注意的广度（范围），A正确。B注意的稳定指注意在同一对象上保持的时间；C注意的分配指同时把注意指向两种以上活动；D注意的转移指主动从一对象转到另一对象。依据：注意广度定义。你的作答字迹无法辨认，按未作答处理。",
+   "tip": "注意广度=同一时间内清楚把握的对象数量。",
    "special": "本题字迹无法辨认（括号内写作\"月\"），按未作答处理，建议重做时写清楚。",
    "errorType": "作答不清",
    "importance": 2,
@@ -18224,8 +30357,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "B",
-   "analysis": "单轨制（美国为代表）自下而上一个系列、多种分段，633、534、444等都是其典型分段形式，有利于教育普及。分支型学制是“前期共同、后期分流”（苏联、我国），不是“一个系列、多种分段”。",
-   "tip": "",
+   "analysis": "单轨制（美国为代表）自下而上一个系列、多种分段，633、534、444等都是其典型分段形式，有利于教育普及，B正确。A分支型学制是“前期共同、后期分流”（苏联、我国），不是“一个系列、多种分段”；C多轨制是不同轨道并行；D混合型学制不是标准学制类型术语。依据：现代学制类型。你选A，把单轨制与分支型学制混淆了。",
+   "tip": "单轨制=一个系列多种分段，美国为代表。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18248,8 +30381,8 @@ window.JYX_DATA = {
    ],
    "mine": "AD",
    "answer": "ABD",
-   "analysis": "终身教育贯穿人的一生，包括正式、非正式和非正规教育，覆盖儿童、青少年、成人各阶段，目的是学会生存、完善人格、建设学习化社会。A把它窄化为成人教育、B窄化为职业能力、D窄化为毕业后教育，均错误；C是正确表述，题干问“错误”，故选ABD。",
-   "tip": "",
+   "analysis": "终身教育贯穿人的一生，包括正式、非正式和非正规教育，覆盖儿童、青少年、成人各阶段，目的是学会生存、完善人格、建设学习化社会。A把它窄化为成人教育、B窄化为职业能力、D窄化为毕业后教育，均错误；C“终身教育是学习化社会的基本特征”是正确表述。题干问“错误”，故选ABD。依据：终身教育内涵。你选AD，漏了B。",
+   "tip": "终身教育贯穿一生，不限于成人、职业或毕业后。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18272,8 +30405,8 @@ window.JYX_DATA = {
    ],
    "mine": "ABCD",
    "answer": "ACD",
-   "analysis": "A、C、D都是终身教育的基本特征；B把目的缩小为“职业能力和素质”，与“完善人性、学会生存、提高精神教养”的终极目标不符，故错误。",
-   "tip": "",
+   "analysis": "本题考查终身教育的基本特征。A项正确，终身教育是学习化社会的基本特征，强调教育贯穿人的一生并与社会生活整合。B项错误，终身教育的目的不局限于发展职业能力和素质，更在于完善人性、学会生存、提高精神教养，促进人的全面发展。C项正确，终身教育涵盖人的一生，不限于儿童和青少年，体现时间上的全程性。D项正确，终身教育包括正式教育与非正式教育，体现形式上的多样性。依据：保罗·朗格朗终身教育理论及《教育法》关于终身教育体系的规定。",
+   "tip": "注意终身教育目的不限于职业能力，强调人的全面发展。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18296,8 +30429,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "B",
-   "analysis": "正确答案：B。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "本题考查教师的社会地位。“家有三斗粮，不当孩子王”反映传统社会中教师职业收入微薄、生活清贫，经济待遇低，故B项正确。A项错误，题干未直接体现教师政治权利或政治参与地位低。C项错误，法律地位指教师依法享有的权利与义务地位，题干俗语并非法律层面表述。D项错误，专业地位指教师职业的专业化程度和社会认可度，题干侧重经济待遇而非专业水平。依据：教师社会地位包括政治、经济、法律、专业地位，该俗语典型反映经济地位低。",
+   "tip": "俗语“三斗粮”指向经济待遇，勿误选政治地位。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18320,8 +30453,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "C",
-   "analysis": "正确答案：C。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "本题考查教师的法律地位。题干“通过各种合法途径参与学校建设和管理的权利”属于教师依法享有的民主管理权，体现教师的法律地位，故C项正确。A项错误，政治地位侧重教师的政治权利与社会政治身份，题干强调“合法途径”和“权利”，属法律范畴。B项错误，经济地位指教师工资待遇等经济保障。D项错误，专业地位指教师职业的专业化水平与社会认可。依据：《教师法》第七条规定教师享有对学校教育教学、管理工作提出意见和建议，通过教职工代表大会等参与民主管理的权利。",
+   "tip": "“合法途径参与管理”是法定权利，对应法律地位。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18339,8 +30472,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "B",
    "answer": "A",
-   "analysis": "正确答案：A。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "本题考查教师角色。题干中廖老师思考教学目标、教学策略方法及测验手段，属于对教学活动的设计与决策，体现教师作为“教学设计者”的角色，故A项正确。B项错误，题干未体现教师组织课堂活动、协调学生等组织者行为。C项错误，题干未涉及课堂纪律管理、学生行为管理等管理者角色。D项错误，题干未体现教师直接传授知识的过程。依据：教师角色理论中，教学设计者负责教学目标设定、策略选择与评价设计。",
+   "tip": "思考目标、策略、测验属于教学设计者角色。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18364,8 +30497,8 @@ window.JYX_DATA = {
    ],
    "mine": "ABCD",
    "answer": "ABC",
-   "analysis": "正确答案：ABC。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "本题考查教师角色与教育机智。A项正确，王老师面对学生违规戴手套，临时调整活动，体现灵活运用教育机智。B项正确，教师临时设计小游戏并引导全班参与，体现教学活动的组织者角色。C项正确，教师通过活动巧妙管理学生行为，体现管理者角色。D项错误，案例重点不在知识传授，而是行为引导与活动组织。E项错误，案例发生在课堂，体现的是课堂管理而非学校层面管理。依据：教师角色理论及教育机智的灵活性、情境性特征。",
+   "tip": "案例体现教育机智、组织者和管理者，非知识传授或学校管理。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18383,8 +30516,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "×",
-   "analysis": "正确答案：×。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "本题考查教师在教学争论中的角色。题干核心限定词是“应该扮演裁判者角色，采用即时评价”，易错点在于将教师角色绝对化为裁判。学生争论时，教师应扮演引导者、促进者，鼓励学生自主探究、合作交流，而非立即以裁判者身份给出即时评价，否则可能抑制学生思维和讨论积极性。依据：新课改强调教师是学生学习的引导者和促进者，评价应发挥激励与诊断功能，而非简单裁判。故题干说法错误。",
+   "tip": "教师是引导者而非裁判者，争论时不宜即时评判。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18402,8 +30535,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "A",
    "answer": "B",
-   "analysis": "正确答案：B。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "本题考查教师劳动的特点。题干强调教师既要面对全体学生实施统一的课程计划、课程标准，又要根据每个学生实际情况因材施教，体现教师劳动在对象和方式上的复杂性与创造性统一。依据：教师劳动特点包括复杂性、创造性、示范性、长期性、间接性等；统一要求与因材施教相结合体现复杂性，因材施教体现创造性。题干核心限定词是“统一课程计划”与“因材施教”并存，易错点是只看到因材施教而忽略统一要求。",
+   "tip": "统一要求与因材施教并存，体现复杂性与创造性。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18426,8 +30559,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "C",
-   "analysis": "正确答案：C。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "本题考查处理偶发事件的方法。题干中班主任没有硬拖学生进教室，而是利用学生乐于助人的优点，请他帮忙拿小黑板，将“不进教室”的冲突转化为“帮老师做事”的行为，并当众肯定其顾全大局，属于移花接木法，故C项正确。A项错误，降温处理法指暂时搁置、冷处理，题干有主动转化行为。B项错误，变退为进法指暂时退让、以退为进，题干是转移注意与行为。D项错误，幽默化解法指用幽默语言化解尴尬，题干未体现幽默。依据：偶发事件处理策略中的移花接木法。",
+   "tip": "利用优点转移行为、化解冲突，属移花接木法。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18452,8 +30585,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "B",
-   "analysis": "正确答案：B。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "本题考查处理偶发事件的方法。题干中教师面对学生砸碎玻璃，没有停下球赛立即处理，而是说“球赛继续，问题下课处理”，暂时退让、延后处理，促使学生自我反省并主动赔偿，体现变退为进法，故B项正确。A项错误，降温处理法侧重冷处理、降低情绪温度，题干强调“变退为进”的策略。C项错误，移花接木法指转移行为或利用其他事物化解冲突，题干未体现。D项错误，幽默化解法指用幽默语言化解，题干未体现。依据：偶发事件处理策略中的变退为进法。",
+   "tip": "暂时退让、延后处理促自省，属变退为进法。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18476,8 +30609,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "D",
-   "analysis": "正确答案：D。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "本题考查教师劳动的特点。题干“教师的劳动是以学生为中介而实现自身劳动价值的”强调教师不直接生产物质产品，而是通过培养学生间接实现劳动价值，体现教师劳动的间接性，故D项正确。A项错误，长期性指人才培养周期长、效果滞后。B项错误，主体性指教师自身是劳动手段和工具。C项错误，示范性指教师言行对学生具有榜样作用。依据：教师劳动特点中，间接性指教师劳动价值通过学生体现。",
+   "tip": "以学生为中介实现价值，体现教师劳动间接性。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18495,8 +30628,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错",
    "answer": "√",
-   "analysis": "正确答案：√。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "本题考查教师劳动的形式特点。题干核心限定词是“从形式上看”和“集体协作基础上的个体脑力劳动”。教师劳动在形式上表现为个体脑力劳动，但教师的劳动成果是集体协作的产物，学生成长受多位教师和集体影响。题干表述准确揭示了教师劳动个体性与集体性的统一，故正确。易错点在于误认为教师劳动完全是个体劳动而忽视集体协作基础。依据：教师劳动特点中个体性与集体性相统一。",
+   "tip": "形式是个体脑力劳动，基础是集体协作，表述正确。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18519,8 +30652,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "B",
-   "analysis": "正确答案：B。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "本题考查教师职业形象。题干将教师比作“春蚕”“蜡炬”“铺路石”“孺子牛”，强调教师无私奉献、甘为人梯的道德品质，体现教师职业的道德形象，故B项正确。A项错误，权威形象强调教师权威地位与服从关系，题干未体现。C项错误，文化形象强调教师作为文化传承者与知识分子的形象，题干侧重奉献精神。D项错误，人格形象强调教师人格魅力与榜样作用，题干比喻更直接指向道德奉献。依据：教师职业形象分类中的道德形象。",
+   "tip": "春蚕蜡炬孺子牛强调奉献，体现道德形象。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18543,8 +30676,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "C",
-   "analysis": "正确答案：C。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "马卡连柯这句话强调教师不能“不学无术”，即教师必须具有扎实的学识和较高的文化修养。依据教师职业形象分类：道德形象侧重师德，人格形象侧重人格魅力，文化形象侧重教师的文化素养与学识，专业形象侧重专业能力。题干中“不学无术”直接指向学识与文化修养，故C正确。A道德形象强调品德，与“不学无术”无关；B人格形象强调个性魅力，非学识；D专业形象虽涉及专业，但题干更强调文化学识层面，且马卡连柯原意指向教师的文化修养。",
+   "tip": "抓住“不学无术”指向学识文化，对应文化形象。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18567,8 +30700,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "A",
-   "analysis": "正确答案：A。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "“吐辞为经、举足为法”意为教师说出的话被当作经典，一举一动被当作法则，强调教师言行对学生的示范和道德引领作用。依据教师职业形象分类，这体现的是道德形象，即教师以高尚品德和言行示范影响学生，故A正确。B文化形象侧重学识文化素养，题干未强调知识；C人格形象侧重个性魅力，题干强调言行示范的规范性；D权威形象不是教师职业形象的标准分类。",
+   "tip": "“吐辞为经、举足为法”强调言行示范，属道德形象。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18591,8 +30724,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "A",
-   "analysis": "正确答案：A。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "教师知识结构通常分为本体性知识、条件性知识、实践性知识和文化知识。本体性知识指教师所具有的特定学科专业知识，数学教师掌握数学基础知识并了解学科发展趋势，正属于本体性知识，故A正确。B条件性知识指教育学、心理学等教育理论知识；C实践性知识指教学经验积累；D技巧性知识不是教师知识结构的标准分类。题干强调数学学科本身的知识与发展趋势，应选本体性知识。",
+   "tip": "学科专业知识及发展趋势属本体性知识。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18615,8 +30748,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "C",
-   "analysis": "正确答案：C。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "了解学生的气质和性格特点属于对学生心理特征的把握，是教师运用心理学知识进行教育的能力，属于教育专业素养。依据教师素养分类：职业道德素养侧重师德规范，人格魅力素养侧重个性品质，教育专业素养侧重教育理论、心理知识与教育能力，学科专业素养侧重所教学科知识。题干强调了解学生气质性格，属教育专业素养，故C正确。A、B、D均不直接对应了解学生心理特点这一要求。",
+   "tip": "了解学生气质性格属教育专业素养，非师德或学科知识。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18639,8 +30772,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "C",
-   "analysis": "正确答案：C。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "“工欲善其事，必先利其器”意为要做好工作必须先准备好工具，比喻教师教好书、育好人必须具备高超的教学能力这一“利器”。依据教师素养结构，A高尚师德是前提，B精深的专业知识是基础，C高超的教学能力是教书育人的关键工具，D专业情意是动力。题干强调“利其器”即具备做好工作的能力手段，故C正确。B专业知识只是基础之一，不能涵盖“善其事”所需的教学能力。",
+   "tip": "“利其器”喻具备教学能力这一工具，选高超教学能力。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18663,8 +30796,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "D",
-   "analysis": "正确答案：D。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "教师专业素养通常包括专业知识、专业技能和专业情意三方面。专业情意指教师对教育工作的情感、态度、信念和价值观等，故D正确。A专业信念、B专业精神、C专业理想均属于专业情意的具体内容或相近表述，但不是与专业知识、专业技能并列的完整维度名称。依据教师专业素养结构，三者并列应为专业知识、专业技能、专业情意，因此选D。",
+   "tip": "专业知识、技能与专业情意并列，选专业情意。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18687,8 +30820,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "D",
-   "analysis": "正确答案：D。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "李老师自觉对自己的讲课过程进行分析、归纳与总结，以改善教学行为、提高教学水平，这是教师对自身教学实践进行审视与改进，属于教学反思。依据教师专业发展方式分类：教学实施指实际开展教学，教学研究指开展课题研究，自我教育指教师自主学习提升，教学反思指对自身教学实践进行回顾分析与改进。题干关键词“对自己的讲课过程进行分析、归纳与总结”正是教学反思，故D正确。",
+   "tip": "分析总结自己讲课过程以改进教学，属教学反思。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18711,8 +30844,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "B",
-   "analysis": "正确答案：B。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "吴老师刚考入中学，即将参加学校组织的短期培训，属于新教师入职阶段的培训。依据教师专业发展途径：师范教育指职前培养，新教师入职培训指新教师上岗前后的适应性培训，在职培训指已任职教师的继续教育，自我教育指教师自主提升。题干“刚考入”“短期培训”表明是新教师入职培训，故B正确。C在职培训针对已任职教师，A师范教育是职前学历培养，D自我教育是自主行为。",
+   "tip": "刚入职参加短期培训，属新教师入职培训。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18736,8 +30869,8 @@ window.JYX_DATA = {
    ],
    "mine": "BCDE",
    "answer": "DE",
-   "analysis": "正确答案：DE。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "“师生同考”让教师与学生同考一份试卷，有助于教师发现自身知识不足并改进教学（D正确），也有助于教师了解学情、把握学生难点，促进教学质量提高（E正确）。A错误：师生同考可能削弱而非维护教师权威尊严；B错误：教师考试成绩不能有效预测学生学习效果，二者不能简单等同；C错误：教师考试成绩好不等于就是好教师，好教师还需师德、教学能力等。故正确答案为DE。",
+   "tip": "师生同考利在发现不足、了解学情；不能预测学生成绩或等同好教师。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18760,8 +30893,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "B",
-   "analysis": "正确答案：B。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "小张老师花费大量时间与学生搞好个人关系，并很在意同事、领导对自己的看法，表明其关注的是自己能否在岗位上生存、被接纳，属于关注生存阶段。依据富勒的教师关注阶段理论：关注生存阶段关注人际关系与自身生存；关注情境阶段关注教学任务与课堂情境；关注学生阶段关注学生个体发展。题干强调搞好关系、在意他人看法，符合关注生存，故B正确。A关注情感不是该理论标准阶段，C、D不符。",
+   "tip": "在意人际关系与他人看法，属关注生存阶段。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18787,8 +30920,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "B",
-   "analysis": "正确答案：B。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "王老师感到已在岗位上站稳脚跟，开始更多考虑班集体建设，说明其已度过关注生存阶段，转向关注教学任务与情境，属于关注情境阶段。依据富勒与布朗的教师关注阶段理论：关注生存阶段关注自身适应与人际关系；关注情境阶段关注教学任务、课堂情境与班集体建设；关注学生阶段关注学生个体发展。题干“站稳脚跟”“考虑班集体建设”符合关注情境，故B正确。A生存关注、C自我更新关注属其他理论表述，D关注自我非该理论阶段。",
+   "tip": "站稳脚跟后关注班集体建设，属关注情境阶段。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18806,8 +30939,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "C",
    "answer": "√",
-   "analysis": "正确答案：√。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "题干描述李老师能有意识地进行自我规划，谋求最大程度的自我发展，并关注学生整体发展，这体现教师专业发展进入自我更新关注阶段。依据叶澜等的教师专业发展阶段理论，自我更新关注阶段的教师能自觉规划专业发展、追求自我更新并关注学生整体发展。题干核心限定词“自我规划”“自我发展”“关注学生整体发展”均指向该阶段，故判断为正确（√）。易错点在于与关注学生阶段混淆，后者侧重关注学生个体差异而非自我规划与自我更新。",
+   "tip": "自我规划、自我发展并关注学生整体发展，属自我更新关注阶段。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18825,8 +30958,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "（未作答）",
    "answer": "A",
-   "analysis": "正确答案：A。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "本题考查教师专业发展阶段。题干中李老师从“初为人师有信心、感到快乐、专注教学”到因课堂纪律、学生认同等问题“感到力不从心”，体现了从关注生存到关注情境的过渡与挫折。依据教师专业发展阶段理论（如福勒的“关注生存—关注情境—关注学生”），新教师初期关注生存，常因课堂管理和人际关系问题感到压力，故处于关注生存阶段。A项正确。B项关注情境阶段侧重教学效果与成绩，与题干“力不从心”不符；C项关注学生阶段强调因材施教，题干未体现；D项专家阶段更不符合。易错点：将“力不从心”误判为关注情境。",
+   "tip": "抓住“初为人师”“力不从心”等关键词，对应关注生存阶段。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18844,8 +30977,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "C",
    "answer": "B",
-   "analysis": "正确答案：B。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "本题考查教师专业发展阶段。题干强调教师不再仅仅“灌输”，而是使教学内容适应学生水平和需要、使学生理解教学内容，表明教师从关注自身生存转向关注教学情境与学生理解，进入关注情境阶段。依据福勒教师关注阶段理论，关注情境阶段教师关心如何教好每一堂课、如何使学生理解内容。B项正确。A项关注生存阶段主要关心人际关系与自身适应，与题干不符；C项关注学生阶段强调关注学生个别差异与因材施教，题干未突出个别差异；D项专家阶段不符合。易错点：将“适应学生水平”误判为关注学生阶段，但题干核心是教学内容的组织与理解，属关注情境。",
+   "tip": "区分关注情境与关注学生：前者重教学组织与理解，后者重个别差异。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18868,8 +31001,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "B",
-   "analysis": "正确答案：B。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "本题考查教师领导方式。题干情境为班集体涣散、课堂秩序混乱、人际关系紧张，需要迅速有效控制局面使课堂回到正常运行轨道，这要求教师具有较高的权威和果断控制力，专制式领导方式在混乱局面中能快速建立秩序。B项正确。A项民主式强调共同参与，在混乱局面中决策较慢，难以迅速控制；C项放任式缺乏控制，会加剧混乱；D项温和式非典型领导方式分类，且控制力不足。依据勒温领导方式分类，专制式在紧急和混乱情境中控制效果最直接。易错点：误选民主式，忽视题干“有效控制局面”的紧迫性。",
+   "tip": "混乱局面需快速控制，对应专制式；民主式重参与但效率较低。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18892,8 +31025,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "A",
-   "analysis": "正确答案：A。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "本题考查师生关系类型。题干中“视徒如己，反己以教”体现教师尊重学生、将心比心；“学生主动支持和协助老师，虚心接受指导”体现学生尊师、配合教师，二者共同反映“尊师爱生，相互配合”的师生关系。A项正确。B项“共享共创，教学相长”强调师生共同创造、相互促进，题干未突出共创与相互学习；C项“民主平等，和谐亲密”强调平等与情感亲密，题干更突出尊师与配合；D项“突出权威，强调服从”与“视徒如己”不符。依据《学记》“学之经，莫速乎好其人”强调尊师，题干双向互动体现尊师爱生。易错点：误选教学相长，忽视“尊师”与“配合”的双向性。",
+   "tip": "抓住“视徒如己”与“虚心接受指导”，对应尊师爱生、相互配合。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18916,8 +31049,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "C",
-   "analysis": "正确答案：C。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "本题考查师生关系。题干中教师和蔼询问学生不用原话的原因，尊重学生意见并高兴地同意学生用自己的话表演，体现了教师尊重学生主体性、平等对待学生，学生敢于表达不同意见，最集中反映民主平等的师生关系。C项正确。A项心理相容指师生情感融洽、心理协调，题干虽体现和蔼但核心是尊重学生意见；B项教学相长强调师生相互促进、共同提高，题干未突出教师从学生处获得成长；D项尊师爱生强调学生尊师与教师爱生，题干更突出平等协商。依据新课改师生关系理念，民主平等要求教师尊重学生人格与意见。易错点：误选心理相容，忽视“征求意见并采纳”的平等性。",
+   "tip": "教师征求并采纳学生意见，体现民主平等；心理相容侧重情感融洽。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18940,8 +31073,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "B",
-   "analysis": "正确答案：B。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "本题考查影响师生关系的因素。题干表明学生与教师关系好就喜欢上该教师的课、主动亲近；学生自认为教师瞧不起自己就主动疏远。这突出的是学生对教师的认识和评价（如是否被尊重）影响其与教师的关系，故主要因素是学生对教师的认识。B项正确。A项教师领导方式影响师生关系，但题干落脚于学生的“自认为”；C项教师人格因素影响学生，但题干强调学生的认知判断；D项学校人际关系环境是外部环境，题干聚焦学生个体认知。依据师生关系影响因素理论，学生对教师的认知是重要主观因素。易错点：误选教师人格因素，忽视题干“自认为”这一学生认知线索。",
+   "tip": "题干“自认为教师瞧不起自己”指向学生对教师的认识，选B。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18964,8 +31097,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "D",
-   "analysis": "正确答案：D。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "本题考查良好师生关系的建立策略。题干指出师生交往初期常出现不和谐状态，要求教师有与学生相处的技巧与策略，强调通过沟通交流化解不和谐，故需要掌握与学生沟通和交流的方法。D项正确。A项提高自我修养是基础，但题干强调交往中的技巧策略；B项了解研究学生是前提，题干未突出了解；C项树立正确教学观是观念层面，题干强调交往技巧。依据良好师生关系构建策略，主动沟通、善于交往是化解初期不和谐的关键。易错点：误选了解学生，忽视题干“相处的技巧与策略”指向沟通方法。",
+   "tip": "题干强调交往技巧与策略，对应掌握沟通交流方法，选D。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -18989,8 +31122,8 @@ window.JYX_DATA = {
    ],
    "mine": "ABCD",
    "answer": "ABCDE",
-   "analysis": "正确答案：ABCDE。这题在“全题库”同节可重做，先对照正确答案把表述记准。",
-   "tip": "",
+   "analysis": "本题考查构建良好师生关系的策略。王老师被称为“王妈妈”，喜欢和孩子们交朋友，聊学习、理想、美食、明星，体现：了解和研究学生（聊学习理想等，A）；尊重欣赏学生（交朋友、平等相待，B）；树立正确学生观（把学生当朋友，C）；提高自我修养、健全人格（老顽童心态、亲和力，D）；主动与学生沟通、善于交往（主动拉学生聊天，E）。五项均体现，故全选ABCDE。依据新课改师生关系构建策略，了解学生、尊重欣赏、正确学生观、自我修养、主动沟通均为有效策略。易错点：漏选D，忽视“老顽童”体现的人格修养与亲和力。",
+   "tip": "五项策略均有体现，注意“老顽童”也反映自我修养与人格健全。",
    "special": "",
    "errorType": "知识错误",
    "importance": 2,
@@ -19013,8 +31146,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "C",
-   "analysis": "答案C。斯宾塞在《什么知识最有价值》中首次把“课程”作为教育科学的专门术语，并解释为“教学内容的系统组织”，主张以科学知识充实的课程。A杜威把课程看作经验与活动，主张“从做中学”；B布鲁纳是结构主义代表，主张教学科基本结构；D赫尔巴特系统论述教学阶段与“教学的教育性”，但未作此界定。本题陷阱是把“系统组织”误接到布鲁纳的“学科结构”上：二者都讲结构，但斯宾塞指知识体系本身，布鲁纳指学科的基本概念与原理。\n【纠正思路】把三个人物各配一个标签再选：斯宾塞=术语+知识，布鲁纳=结构，杜威=经验。题干出现“系统组织”时先问“谁给课程下定义”，不要被“结构”二字带向布鲁纳。",
-   "tip": "抓“最早+专门术语”直接锁斯宾塞，口诀“斯宾塞—《什么知识最有价值》—课程术语”。见“基本结构”才选布鲁纳，见“从做中学”选杜威。",
+   "analysis": "本题考查课程词源与概念。斯宾塞在《什么知识最有价值》中首次把“课程”作为教育科学的专门术语，并解释为“教学内容的系统组织”，主张以科学知识充实课程，故C项正确。A项杜威把课程看作经验与活动，主张“从做中学”；B项布鲁纳是结构主义代表，主张教学科基本结构，虽讲结构但未作此界定；D项赫尔巴特系统论述教学阶段与“教学的教育性”，未将课程界定为“教学内容的系统组织”。依据课程词源，斯宾塞的界定强调系统组织的教学内容。易错点：把“系统组织”误接到布鲁纳的“学科结构”上，二者都讲结构但人物与内涵不同。",
+   "tip": "斯宾塞《什么知识最有价值》首次将课程界定为教学内容的系统组织。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 2,
@@ -19037,8 +31170,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "D",
-   "analysis": "答案D。课程（curriculum）由拉丁语currere派生，原意为“跑道”，强调奔跑、经历的过程，因此斯宾塞在此语境下更倾向“课程即过程”，即把课程视为学生经历与体验的历程。A“课程是知识”是把跑道静态化为待传递的内容，恰是题干要排除的理解；B“课程是经验”以杜威为代表，强调个体经验的改造；C“课程是活动”强调以活动为中心组织课程。陷阱是：斯宾塞在别处确被视为“课程即知识”的代表，但本题限定“由currere跑道推出”，只能按过程理解。\n【纠正思路】把词源与观点分开记：currere=跑道=过程；系统组织=知识。做题时先圈出题干给的是词源还是定义，再对应观点，不要凭“斯宾塞=知识”的旧印象直接选A。",
-   "tip": "看到“currere/跑道/奔跑经历”就选“过程”；看到“教学内容的系统组织”才选“知识”。同一个人物在不同题干里答案可不同，务必按引文作答。",
+   "analysis": "本题考查课程本质的多元理解。课程（curriculum）由拉丁语currere派生，原意为“跑道”，强调奔跑、经历的过程，斯宾塞在此语境下更倾向“课程是过程”，即把课程视为学生经历与体验的历程，故D项正确。A项“课程是知识”把跑道静态化为待传递内容，恰是题干要排除的理解；B项“课程是经验”以杜威为代表，强调个体经验改造；C项“课程是活动”强调以活动为中心组织课程。依据课程词源，currere强调过程性。易错点：斯宾塞在别处确强调知识价值，但本题限定在词源“跑道”语境，应选过程。",
+   "tip": "“跑道”强调奔跑经历的过程，选D；勿与斯宾塞知识观混淆。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 2,
@@ -19061,8 +31194,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "C",
-   "analysis": "答案C。题干说“以学习者的兴趣、需要、能力、经验为依据来设计课程”，落脚点在“依据兴趣需要组织课程”，这是“课程即活动”的主张，故选C。B“经验”的典型表述是课程与学习者已有经验相结合、从学习者角度出发（见第7题），侧重经验本身而非兴趣需要的活动设计；A“知识”以学科逻辑组织内容；D“学科”属分科课程观。易混点：题干同时出现“经验”一词，但它是“设计依据”之一，不是课程的本质定位，不能见“经验”就选B。\n【纠正思路】题干里“经验”只是设计依据之一，落脚点是“依据兴趣需要组织课程”，应归活动课程。经验课程的标准表述是“课程与学习者已有经验相结合”，下次先找落点动词再定选项。",
-   "tip": "看动词：以兴趣需要“设计、组织”课程→活动；课程“结合、改造”个人经验→经验。前者重设计依据，后者重课程本质。",
+   "analysis": "本题考查课程本质的多元理解。题干强调以学习者的兴趣、需要、能力、经验为依据来设计课程，落脚点在依据兴趣需要组织课程活动，这是“课程即活动”的主张，故C项正确。A项“知识”以学科逻辑组织内容；B项“经验”的典型表述是课程与学习者已有经验相结合、从学习者角度出发，侧重经验本身而非兴趣需要的活动设计；D项“学科”属分科课程观。依据活动课程理论，课程应以学生兴趣和需要为中心组织活动。易错点：题干同时出现“经验”一词，但它是设计依据而非课程本质，易误选B。",
+   "tip": "以兴趣需要为依据设计课程，属活动课程观，选C；勿因“经验”误选B。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 2,
@@ -19085,8 +31218,8 @@ window.JYX_DATA = {
    ],
    "mine": "ABD",
    "answer": "ABCD",
-   "analysis": "答案ABCD。学科课程按学科逻辑分门别类组织知识，其局限包括：重知识传授轻学生主动探究，导致被动学习（A）；内容与进度固定，学习过程僵化（B）；分科过细割裂了学生完整的生活经验（C）；知识脱离真实情境，使学生脱离社会生活（D）。四项均为教材所列学科课程弊端，故全选。易混点：有人只选A、B，漏掉C、D，其实“肢解完整生活”“脱离社会生活”正是分科课程最受批评之处。\n【纠正思路】把学科课程弊端背成四联：被动学习、过程僵化、生活被肢解、脱离社会。多选时逐项对照这四联，尤其别漏“生活完整性”和“社会联系”这两条。",
-   "tip": "学科课程缺点口诀“被动、僵化、肢解、脱离”。四项常整套出现，多选题见这四层意思就全选。",
+   "analysis": "本题考查学科课程的缺点。学科课程按学科逻辑分门别类组织知识，其局限包括：重知识传授轻学生主动探究，导致被动学习（A）；内容与进度固定，学习过程僵化（B）；分科过细割裂学生完整的生活经验（C）；知识脱离真实情境，使学生脱离社会生活（D）。四项均为教材所列学科课程弊端，故全选ABCD。依据学科课程与活动课程比较，学科课程强调知识逻辑但易忽视学生主动性与生活联系。易错点：只选A、B，漏掉C、D，其实“肢解完整生活”“脱离社会生活”正是分科课程最受批评之处。",
+   "tip": "学科课程四弊端全选：被动学习、过程僵化、肢解生活、脱离社会。",
    "special": "",
    "errorType": "多选漏选",
    "importance": 2,
@@ -19110,8 +31243,8 @@ window.JYX_DATA = {
    ],
    "mine": "AD",
    "answer": "ADE",
-   "analysis": "答案ADE。活动课程相对学科课程的特点：以问题为中心，强调解决问题的动态活动过程（A）；重直接经验，通过经验的获得与重构来学习（D）；以学生主体性为出发点与目标（E）。B“社会本位”是学科中心/社会中心课程的价值取向，活动课程是儿童本位；C“备课难度小、容易实施”说反了，活动课程开放生成、现场变量多，备课与实施难度更大。陷阱是C听上去像优点，实则与活动课程的实际相反。\n【纠正思路】活动课程选优题按“过程、经验、主体”三条筛，E 讲主体性要选。同时记住它的软肋是难备难控，凡夸它“容易落实”的都是干扰项。",
-   "tip": "活动课程三正标签：动态过程、经验重构、学生主体。见“社会本位”“容易实施”直接排除——一个错在取向，一个错在难度。",
+   "analysis": "活动课程以儿童兴趣和直接经验为中心。A正确：以问题为中心，强调解决问题的动态活动过程。D正确：重直接经验，通过经验的获得与重构来学习。E正确：尊重学生主体性，并以此作为教学的出发点与目标。B错误：社会本位是学科中心/社会中心课程的价值取向，活动课程属儿童本位。C错误：活动课程开放生成、现场变量多，备课与实施难度更大，并非“难度小、容易落实”。",
+   "tip": "记活动课程三特点：问题中心、直接经验、儿童本位；C说反了。",
    "special": "",
    "errorType": "多选漏选",
    "importance": 2,
@@ -19134,8 +31267,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "AD",
-   "analysis": "答案AD。A正确：学科本位的综合课程按综合程度分为相关课程、融合课程、广域课程三种形态。D正确：广域课程范围大于融合课程，融合主要限于相关学科领域，广域可整合人类几乎所有知识领域。B错：既保持各学科相对独立、又在主题上相互联系的是“相关课程”，不是融合课程。C错：合并为新学科、原有界限不复存在的是“融合课程”，不是相关课程。B、C恰好把两个定义对调，是本题最大陷阱。\n【纠正思路】背三形态定义链：相关（松散联系、各科独立）→融合（合并成新学科）→广域（更大领域整合）。A 是总述句容易被忽略，凡是“分类/分为”的总结项要单独验证再决定选不选。",
-   "tip": "定义互换是命题人惯用手法：相关=联系但独立，融合=合并成新学科。读选项先给定义贴标签，再判断对错。",
+   "analysis": "A正确：学科本位综合课程按综合程度分为相关课程、融合课程、广域课程三种形态。D正确：广域课程范围大于融合课程，融合主要限于相关学科领域，广域可整合人类几乎所有知识领域。B错误：既保持各学科相对独立、又在主题上相互联系的是相关课程，不是融合课程。C错误：合并为新学科、原有界限不复存在的是融合课程，不是相关课程。B、C把两个定义对调，是本题主要陷阱。",
+   "tip": "相关课程“联而不合”，融合课程“合而为一”，广域范围最大。",
    "special": "",
    "errorType": "多选漏选",
    "importance": 2,
@@ -19160,8 +31293,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "D",
-   "analysis": "答案D。历史与地理围绕“丝绸之路”这一主题开展跨学科研究，分别从历史背景、地理特征、文化交流、贸易往来切入，两科视角与体系仍然保留，属于相关课程。A“广域课程”是把相邻学科合并为一个更大的学科领域，如把历史、地理合并为“社会研究”一门课；C“核心课程”以社会问题为中心、打破学科界限重组内容，通常围绕当代重大议题。陷阱是“跨学科”一词容易让人直接选融合或广域，但跨学科合作不等于合并学科。\n【纠正思路】把“跨学科主题学习”与“合并学科”分开：前者各科仍在，是相关课程；后者界限消失，才是融合或广域。本题历史、地理两科并列出现且未合并，应选相关课程而非核心课程。",
-   "tip": "见“跨学科、共同探讨、各自视角”选相关；只有明确“合并为一门/一个领域”才选融合或广域。",
+   "analysis": "D正确：历史与地理围绕“丝绸之路”主题开展跨学科研究，两科视角与体系仍保留，属相关课程。A错误：广域课程是把相邻学科合并为更大的学科领域，如历史、地理合并为“社会研究”一门课。B错误：学科课程分科独立设置，与跨学科主题研究不符。C错误：核心课程以社会问题为中心、打破学科界限重组内容，通常围绕当代重大议题。陷阱是“跨学科”一词易误选融合或广域。",
+   "tip": "各科仍独立、围绕主题相互联系＝相关课程。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 2,
@@ -19186,8 +31319,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "A",
-   "analysis": "答案A。《历史与社会》把地理、历史等内容纳入同一门课程，按七年级地理、八年级历史、九年级综合分析分阶段组织，属于把相邻学科整合为更大领域的广域课程（社会研究类）。B“融合课程”要求合并成逻辑全新的单一学科，如生物学；本题仍是史、地两大块内容并列呈现，未融合为新学科体系。C“核心课程”以社会问题为中心；D“相关课程”各科仍独立设课。陷阱是分年级分段易被当作“拼盘”，但拼盘式领域整合正是广域课程的特征。\n【纠正思路】记住广域的典型代表就是“社会研究（历史+地理）”“综合自然科学（物理+化学+生物）”。凡史地合并为一门课而非独立设课，优先广域；融合要看是否形成新学科逻辑。",
-   "tip": "“分科内容装进一门课、按板块/年级呈现”=广域；“合并后分不出原学科”=融合。见《历史与社会》《科学》选广域。",
+   "analysis": "A正确：《历史与社会》把地理、历史等内容纳入同一门课程，按七年级地理、八年级历史、九年级综合分析分阶段组织，属把相邻学科整合为更大领域的广域课程。B错误：融合课程要求合并成逻辑全新的单一学科，如生物学；本题仍是史、地两大块并列呈现，未融合为新学科体系。C错误：核心课程以社会问题为中心。D错误：相关课程各科仍独立设课。陷阱是分年级分段易被当作“拼盘”而误选融合。",
+   "tip": "多科并入一门、范围扩大但未成新学科体系＝广域课程。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 2,
@@ -19212,8 +31345,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "B",
-   "analysis": "答案B。小学《科学》把自然科学各学科（物理、化学、生物、地理等）整合为一个范围更广的学科领域，属于广域课程。A“融合课程”的典型是生物学——植物学、动物学、解剖学、生理学合并为逻辑严密的新学科；本题是多个自然科学领域的整体整合，范围更大、边界更宽，故为广域。C“核心课程”以社会问题为中心；D“合并课程”不是课程论规范术语。陷阱是“整合”二字，融合与广域都整合，区别在范围与是否形成单一新学科。\n【纠正思路】用“范围+产物”判断：产物是一个更大的学习领域（科学），选广域；产物是一门新学科（生物学），选融合。小学科学涵盖物理化学生物地学，属领域整合。",
-   "tip": "《科学》《社会》这类覆盖多领域的综合课选广域；生物学、地理学这类由分支合并成的单一学科选融合。",
+   "analysis": "B正确：小学《科学》把自然科学各学科（物理、化学、生物、地理等）整合为一个范围更广的学科领域，属广域课程。A错误：融合课程的典型是生物学——植物学、动物学、解剖学、生理学合并为逻辑严密的新学科；本题是多个自然科学领域的整体整合，范围更大、边界更宽。C错误：核心课程以社会问题为中心。D错误：“合并课程”不是课程论规范术语。陷阱是“整合”二字，融合与广域都整合，需看范围与逻辑。",
+   "tip": "多领域整体整合、范围更宽＝广域；合并成逻辑新学科＝融合。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 2,
@@ -19238,8 +31371,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "D",
-   "analysis": "答案D。校本课程以学校为基地、基于本校及所在社区的特殊需要开发，开发主体是校长、教师、学生、学生家长，强调学校共同体共同参与。A含“政府”，B含“专家、社区人员”，C含“专家”，都不是主体构成：政府是国家课程主体，专家可指导但不决策，社区人员可参与但不属法定主体表述。陷阱是把“参与指导者”与“开发主体”混同，校外专家、社区人员可以介入，但不改变主体是校长、教师、学生、家长。\n【纠正思路】把“主体”和“参与者”分开：主体固定为校长、教师、学生、家长四人；专家指导、社区支持都属参与。C 多了一个“专家”，正是命题人设的套。",
-   "tip": "校本主体口诀“校长、教师、学生、家长”。见“政府”“专家”出现在主体名单里就排除该项。",
+   "analysis": "D正确：校本课程以学校为基地、基于本校及所在社区的特殊需要开发，开发主体是校长、教师、学生、学生家长，强调学校共同体共同参与。A错误：含“政府”，政府是国家课程主体。B错误：含“专家、社区人员”，专家可指导但不决策。C错误：含“专家”，专家不属开发主体。陷阱是把“参与指导者”与“开发主体”混同，校外专家、社区人员可介入，但不改变主体构成。",
+   "tip": "校本开发主体：校长、教师、学生、家长；专家只指导。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 2,
@@ -19261,8 +31394,8 @@ window.JYX_DATA = {
    ],
    "mine": "AB",
    "answer": "ABCD",
-   "analysis": "答案ABCD。校本课程的开发者与决策者包括教师（A）、学生（B）、学生家长（C）、社区代表（D），体现学校共同体的多方参与。四项均属教材所列校本课程开发主体范围，故全选。易混点：有人只选教师和学生，漏掉家长与社区代表；校本课程的价值恰在于把校内外的利益相关者纳入课程决策，社区代表反映本地资源与需求。\n【纠正思路】记“校本四主体：师、生、家长、社区”。多选题出现这四方就全选；只选教师、学生是把“共同体”窄化成了“课堂”。",
-   "tip": "校本课程主体是“共同体”而非“教师个体”：教师、学生、家长、社区代表四项齐全时全选。",
+   "analysis": "ABCD全选。校本课程的开发者与决策者包括教师（A）、学生（B）、学生家长（C）、社区代表（D），体现学校共同体的多方参与。四项均属教材所列校本课程开发主体范围。易混点：有人只选教师和学生，漏掉家长与社区代表；校本课程的价值恰在于把校内外的利益相关者纳入课程决策，社区代表反映本地资源与需求。",
+   "tip": "记“校本四主体：师、生、家长、社区”，多选常全选。",
    "special": "",
    "errorType": "多选漏选",
    "importance": 2,
@@ -19286,8 +31419,8 @@ window.JYX_DATA = {
    ],
    "mine": "AD",
    "answer": "ADE",
-   "analysis": "答案ADE。地方课程与校本课程的共性：都需要当地教师充分参与调研编写（A），教材大纲的确定要充分听取当地教师意见（D），参与课程决策的人员多元，包括教育行政人员、课程专家、一线教师、家长、学生等（E）。B“自上而下”是国家课程的管理方式；C“指令性、必修”也不符合地方课程特别是校本课程的灵活性。陷阱是B、C描述的是国家课程特征，被拿来冒充共性。\n【纠正思路】先定共性方向：地方、校本都属于“分权、灵活、参与”。E 讲参与主体多元，正符合这一方向，应选；B、C 是国家课程的集权特征，必须排除。",
-   "tip": "地方与校本都是“自下而上、因地制宜、多方参与”。见“自上而下”“指令性必修”就排除，这是国家课程的标签。",
+   "analysis": "A正确：地方课程与校本课程都需当地教师充分参与调研编写。D正确：教材大纲的确定要充分听取当地教师意见。E正确：参与课程决策的人员多元，包括教育行政人员、课程专家、一线教师、家长、学生等。B错误：“自上而下”是国家课程的管理方式。C错误：“指令性、必修”不符合地方课程特别是校本课程的灵活性。陷阱是B、C描述的是国家课程特征，被拿来冒充共性。",
+   "tip": "地方与校本共性：教师参与、听取意见、决策主体多元。",
    "special": "",
    "errorType": "多选漏选",
    "importance": 2,
@@ -19305,8 +31438,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "错",
-   "analysis": "答案×。前半句正确，校本课程的形式可以是改编已有课程；后半句错误，校本课程可以采用必修、选修、活动等多种形式呈现，并非“必须以必修的形式呈现”。题干用“必须”把可选形式锁死，属绝对化错误。易混点：校本课程中确有必修成分（如学校特色课程），但更多是选修与活动，命题人用“必须”制造陷阱。\n【纠正思路】把“可以”和“必须”分开读：前半句“可以改编”对，后半句“必须必修”错，整句仍为错。今后遇到“必须、只能、一定”先标红，再逐半句验证。",
-   "tip": "见“必须以必修形式”判错。校本课程形式灵活：必修、选修、活动皆可，改编、新编皆可。",
+   "analysis": "答案×。前半句正确，校本课程的形式可以是改编已有课程；后半句错误，校本课程可采用必修、选修、活动等多种形式呈现，并非“必须以必修的形式呈现”。题干用“必须”把可选形式锁死，属绝对化错误。易混点：校本课程中确有必修成分（如学校特色课程），但更多是选修与活动，命题人用“必须”制造陷阱。",
+   "tip": "“可以”对，“必须”错；校本课程形式多样，非一律必修。",
    "special": "",
    "errorType": "判断绝对化",
    "importance": 2,
@@ -19324,8 +31457,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "错",
-   "analysis": "答案×。隐性课程是课程的一种重要类型，具有明确的课程属性：它有特定的影响源（校园文化、制度、人际关系等）、有对学生经验的实际作用、也可被有意识地设计与评价，绝非“只是一种比喻”。题干否认其课程地位，故错（本题答案键标注√，与教材不符，应以×为准）。易混点：隐性课程“隐性”指呈现方式隐蔽、影响方式潜移默化，不指其不存在或不是课程；正因隐蔽才更需要研究。\n【纠正思路】以教材为准：隐性课程是真正的课程，只是呈现方式隐蔽、影响潜移默化；“只是比喻、不是课程”是错误表述。遇到本题型不要被原卷答案键带偏，按课程属性判断。",
-   "tip": "见“隐性课程只是比喻/不是真正的课程”一律判错。记住“隐性≠虚假，隐蔽≠不存在”。",
+   "analysis": "答案×。隐性课程是课程的一种重要类型，具有明确的课程属性：有特定影响源（校园文化、制度、人际关系等）、对学生经验有实际作用、也可被有意识地设计与评价，绝非“只是一种比喻”。题干否认其课程地位，故错。易混点：隐性课程“隐性”指呈现方式隐蔽、影响方式潜移默化，不指其不存在或不是课程；正因隐蔽才更需研究。",
+   "tip": "“隐性”指呈现隐蔽，不是比喻；隐性课程是真正的课程。",
    "special": "",
    "errorType": "答案键争议",
    "importance": 2,
@@ -19349,8 +31482,8 @@ window.JYX_DATA = {
    ],
    "mine": "ABCD",
    "answer": "ABCDE",
-   "analysis": "答案ABCDE。隐性课程形态广泛：班级管理方式（A）属制度性；学校人际关系状况（B）属人际性；学校管理体制与组织机构（C）属制度性；师生特有的心态与行为方式（D）属观念—人际性；学校建筑、教室设置、校园环境（E）属物质性。五项均属教材所列隐性课程范围，故全选。易混点：E最易被漏，物质环境正是隐性课程的基础形态，校园的一草一木都在“说话”。\n【纠正思路】把隐性课程按“人—制度—观念—物质”四轴铺开检查：A制度、B人际、C制度、D观念人际、E物质，五轴齐全即全选。漏选多因只想到“文化”而忽略物质环境。",
-   "tip": "隐性课程五类全选口诀“制度、人际、观念、物质、心态”。见校园环境、建筑一定选，别漏E。",
+   "analysis": "ABCDE全选。隐性课程形态广泛：班级管理方式（A）属制度性；学校人际关系状况（B）属人际性；学校管理体制与组织机构（C）属制度性；师生特有的心态与行为方式（D）属观念—人际性；学校建筑、教室设置、校园环境（E）属物质性。五项均属教材所列隐性课程范围。易混点：E最易被漏，物质环境正是隐性课程的基础形态，校园的一草一木都在“说话”。",
+   "tip": "隐性课程含物质、制度、人际、观念四类形态，五项全选。",
    "special": "",
    "errorType": "多选漏选",
    "importance": 2,
@@ -19373,8 +31506,8 @@ window.JYX_DATA = {
    ],
    "mine": "CD",
    "answer": "ACD",
-   "analysis": "答案ACD。A正确，两派都是对当时美国盛行的进步教育思潮的批判与反思；C正确，永恒主义主张通过阅读古典名著引出人类天性中的共同要素；D正确，两派都反对课业上的分心与多样化，主张专心于特定学科的学习。B错误，要素主义代表是巴格莱（及科南特），赫钦斯是永恒主义代表，且“新三艺”是要素主义主张的数学、自然科学、外语，与赫钦斯搭配错误。\n【纠正思路】先抓B的硬伤（赫钦斯属永恒主义）排除，再逐项验证A、C、D。漏选A多因只记两派区别、忽略其共同背景——二者同属对进步主义的批判。",
-   "tip": "人物配对：巴格莱—要素主义，赫钦斯—永恒主义。B项把赫钦斯塞给要素主义，是标准错项。",
+   "analysis": "A正确：两派都是对当时美国盛行的进步教育思潮的批判与反思。C正确：永恒主义主张通过阅读古典名著引出人类天性中的共同要素。D正确：两派都反对课业上的分心与多样化，主张专心于特定学科的学习。B错误：要素主义代表是巴格莱（及科南特），赫钦斯是永恒主义代表，且“新三艺”是要素主义主张的数学、自然科学、外语，与赫钦斯搭配错误。",
+   "tip": "要素主义＝巴格莱、新三艺；永恒主义＝赫钦斯、读名著。",
    "special": "",
    "errorType": "多选漏选",
    "importance": 2,
@@ -19399,8 +31532,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "D",
-   "analysis": "答案D。要素主义主张：课程目的在于促进学生的理智发展（A），以人类共同文化要素为课程内容（B），强调学科课程与教材的逻辑组织（C），并由教师主导、实行严格的学业成绩标准。D“制定宽松的学业成绩评价标准”与要素主义强调严格标准、勤奋努力的主张正相反，故D是错误表述，本题选D。陷阱是C看似“传统”，却恰是要素主义的正确主张，不能误选。\n【纠正思路】本题问“错误的是”，C 是要素主义的正确主张，不能选；D 与“严格标准”正相反才是答案。做题时先把题干“错误/不属于”圈死，再逐项判真伪，别把正确项当错项。",
-   "tip": "要素主义四主张：理智发展、共同要素、学科逻辑、严格标准。见“宽松评价”即错；问“错误”选它。",
+   "analysis": "本题选D。要素主义课程理论（巴格莱）主张：课程目的在于促进学生理智发展（A正确）；以“人类共同文化要素”为课程内容（B正确）；强调学科课程和教材的逻辑组织（C正确）；由教师主导、实行严格的学业成绩评价标准。D“制定宽松的学业成绩评价标准”与要素主义强调严格标准、勤奋努力的主张正相反，故D是错误表述。易错点：C看似传统，却恰是要素主义的正确主张，不能误选。依据：要素主义课程理论的基本主张。",
+   "tip": "要素主义强调严格标准，D“宽松”与之相反，故选D。",
    "special": "",
    "errorType": "审题偏差",
    "importance": 2,
@@ -19420,8 +31553,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "错",
-   "analysis": "答案×。主张学校设置名著课程、把阅读经典名著作为实现教育目的重要途径的是永恒主义（赫钦斯），不是要素主义。要素主义主张以人类共同文化要素为课程内容，强调学科逻辑、教师主导与严格学业标准；永恒主义才以古典名著和永恒理性为核心。题干把两派主张对调，故错。易混点：两派同属学科中心、都反进步教育，但“名著课程”是永恒主义的专属标签。\n【纠正思路】做一张两列对照表：要素主义—巴格莱—共同文化要素—严格标准；永恒主义—赫钦斯—古典名著—永恒理性。凡是“名著”出现，先看主语是不是永恒主义，不是就判错。",
-   "tip": "名著课程=永恒主义（赫钦斯）。见“要素主义主张名著课程”判错，这是最常考的人物—主张错配。",
+   "analysis": "题干错误。主张学校设置名著课程、把阅读经典名著作为实现教育目的重要途径的是永恒主义（赫钦斯），不是要素主义。要素主义主张以人类共同文化要素为课程内容，强调学科逻辑、教师主导与严格学业标准；永恒主义才以古典名著和永恒理性为核心。题干把两派主张对调，故错。易混点：两派同属学科中心、都反进步教育，但“名著课程”是永恒主义的专属标签。依据：永恒主义课程理论。",
+   "tip": "“名著课程”是永恒主义标签，非要素主义，题干对调故错。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 2,
@@ -19446,8 +31579,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "ACD",
-   "analysis": "答案：ACD（卷面标“单选”，答案键为 ACD，按多选作答）。课程设计主要涉及三个层次：A 课程计划（课程方案）为宏观层，规定培养目标、课程设置与课时；D 学科课程标准为中观层，规定学科性质、目标与内容框架；C 教科书（教材）为微观层，是标准内容的物化载体。B 课后作业属教学环节中的作业布置，不是课程设计的层次。只选 A 说明只记住了“计划”一层，漏掉标准与教材。\n【纠正思路】把三层次按“宏观—中观—微观”串成一条线：课程计划管设置、课程标准管学科、教科书管内容；做题先默写三层再逐项对照，避免只盯第一项。",
-   "tip": "三层次＝计划、标准、教材；见“课后作业、教案、板书”一律排除。多选时先把三层写全，再与选项逐一配对。",
+   "analysis": "答案ACD（卷面标“单选”，答案键为ACD，按多选作答）。课程设计主要涉及三个层次：A课程计划（课程方案）为宏观层，规定培养目标、课程设置与课时；D学科课程标准为中观层，规定学科性质、目标与内容框架；C教科书（教材）为微观层，是标准内容的物化载体。B课后作业属教学环节中的作业布置，不是课程设计的层次。只选A说明只记住了“计划”一层，漏掉标准与教材。依据：课程设计的三个层次。",
+   "tip": "课程设计三层次：计划、标准、教科书；作业非设计层次。",
    "special": "",
    "errorType": "多选漏选",
    "importance": 2,
@@ -19470,8 +31603,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "A",
-   "analysis": "答案：A。课程目标设计有学科知识、学生身心发展、社会需求三大依据。本题按教材口径取“人类社会已整理好的知识科目”为首要依据：课程以传递人类文明成果为己任，学科知识是目标最直接、最稳定的来源。B 学生身心发展规律是重要依据，但属“如何教”的制约条件而非首要来源；C、D 均属社会依据，是社会需求的不同表述。易混：三大依据的地位排序因教材版本而异，本题锁定“知识科目优先”。\n【纠正思路】先辨清 B 属“学生依据”、C 和 D 同属“社会依据”，用排除法：两个选项同源，只剩 A 独成一类，正是“首要”。",
-   "tip": "三依据“学科—学生—社会”；题干出现“首要、第一位、最基本”，按本题教材口径选学科知识（知识科目）。",
+   "analysis": "答案A。课程目标设计有学科知识、学生身心发展、社会需求三大依据。本题按教材口径取“人类社会已整理好的知识科目”为首要依据：课程以传递人类文明成果为己任，学科知识是目标最直接、最稳定的来源。B学生身心发展规律是重要依据，但属“如何教”的制约条件而非首要来源；C、D均属社会依据，是社会需求的不同表述。易混：三大依据的地位排序因教材版本而异，本题锁定“知识科目”为首要。依据：课程目标设计依据。",
+   "tip": "本题按教材口径以学科知识为首要依据，选A。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 2,
@@ -19493,8 +31626,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "B",
-   "analysis": "答案：B。“编制一道连加的数学应用题”要求学生产出原创作品，答案不唯一，评价看首创性反应，属表现性目标（艾斯纳所列典型例证）。A 行为性目标强调可观察、可测量的具体行为，如“说出、写出、计算正确”，本题不是让学生按固定程式操作，而是创作。C 生成性目标强调目标在过程中生成，题干未涉及情境调整。易混：“编制、设计、创作”类动词是表现性的标志。\n【纠正思路】把“编制一道应用题”与“解一道应用题”对比：解有标准答案，属行为性；编制答案开放、可千人千面，属表现性。抓住“答案是否唯一”这一判据。",
-   "tip": "动词定取向：说出写出计算＝行为，编制设计创作＝表现，体验养成＝生成，培养完人＝普遍。",
+   "analysis": "答案B。“编制一道连加的数学应用题”要求学生产出原创作品，答案不唯一，评价看首创性反应，属表现性目标（艾斯纳所列典型例证）。A行为性目标强调可观察、可测量的具体行为，如“说出、写出、计算正确”，本题不是让学生按固定程式操作，而是创作。C生成性目标强调目标在过程中生成，题干未涉及情境调整。易混：“编制、设计、创作”类动词是表现性的标志。依据：艾斯纳表现性目标。",
+   "tip": "“编制”类创作任务答案不唯一，属表现性目标。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 2,
@@ -19518,8 +31651,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "B",
-   "analysis": "答案：B。“通过使用铁丝与木头发展三维形式”是艾斯纳表现性目标的经典例证：只提供活动情境与材料，学生以各自的方式表现，成果形式开放，关注首创性反应。A 行为性目标须写明可测量的行为标准，如“能用铁丝制作一个边长10厘米的立方体”；C 生成性目标强调目标在过程中生成、不可事先规定，而本题有明确的活动任务与产物。易混：材料＋开放性产出＝表现性目标。\n【纠正思路】记忆锚点：艾斯纳表现性目标＝给情境、给材料、不规定统一结果。题干既无行为标准又无生成过程，只能是表现性。",
-   "tip": "艾斯纳三例要背：“解释《失乐园》的意义”“用铁丝与木头发展三维形式”“参观动物园讨论趣事”，全是表现性。",
+   "analysis": "答案B。“通过使用铁丝与木头发展三维形式”是艾斯纳表现性目标的经典例证：只提供活动情境与材料，学生以各自的方式表现，成果形式开放，关注首创性反应。A行为性目标须写明可测量的行为标准，如“能用铁丝制作一个边长10厘米的立方体”；C生成性目标强调目标在过程中生成、不可事先规定，而本题有明确的活动任务与产物。易混：材料＋开放性产出＝表现性目标。依据：艾斯纳表现性目标。",
+   "tip": "材料加开放性产出，是表现性目标的经典例证。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 2,
@@ -19543,8 +31676,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "A",
-   "analysis": "答案A。题干给出明确实验条件（所给药品和装置）、具体行为（制备氧气）和可观察产物（氧气），符合行为性目标“具体、可观察、可测量”的要求。B表现性目标强调首创性、开放性产物；C生成性目标强调过程中自然生成、无预设结果。本题结果唯一、步骤明确，故选行为性。易混：看到“实验/操作”不要直接选生成性，关键看是否有明确结果标准。\n【纠正思路】先判断“结果是否唯一”：制氧气结果唯一→行为性；自由创作、答案开放→表现性；只给过程体验、无结果标准→生成性。",
-   "tip": "行为目标三要素：具体条件＋可观察行为＋明确结果；本题三者齐全，直接选行为性。",
+   "analysis": "答案A。题干给出明确实验条件（所给药品和装置）、具体行为（制备氧气）和可观察产物（氧气），符合行为性目标“具体、可观察、可测量”的要求。B表现性目标强调首创性、开放性产物；C生成性目标强调过程中自然生成、无预设结果。本题结果唯一、步骤明确，故选行为性。易混：看到“实验/操作”不要直接选生成性，关键看是否有明确结果标准。依据：行为性目标特征。",
+   "tip": "条件、行为、结果均明确可测，属行为性目标。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 2,
@@ -19568,8 +31701,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "B",
-   "analysis": "答案：B。“制作简单的彩塑及脸谱”是开放性创作任务，作品形态因人而异，评价关注学生首创性的表现，属表现性目标。A 行为性目标要求结果可统一测量，如“能捏出直径5厘米的圆球”；C 生成性目标强调目标在活动过程中自然生成，而本题的任务与产物事先已定。易混：制作、绘制、演奏等艺术创作类任务，只要不规定统一规格，均为表现性。\n【纠正思路】判据是“结果是否唯一、是否可统一测量”：彩塑脸谱千人千面，故为表现性；不要因为“有动手制作”就误判为生成性。",
-   "tip": "艺术创作类（彩塑、脸谱、绘画、演奏）＋无统一规格＝表现性；给了尺寸、步骤、评分点则转为行为性。",
+   "analysis": "答案B。“制作简单的彩塑及脸谱”是开放性创作任务，作品形态因人而异，评价关注学生首创性的表现，属表现性目标。A行为性目标要求结果可统一测量，如“能捏出直径5厘米的圆球”；C生成性目标强调目标在活动过程中自然生成，而本题的任务与产物事先已定。易混：制作、绘制、演奏等艺术创作类任务，只要不规定统一规格，均为表现性。依据：艾斯纳表现性目标。",
+   "tip": "艺术创作不规定统一规格，属表现性目标。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 2,
@@ -19594,8 +31727,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "B",
-   "analysis": "答案：B。“能流畅、有感情地朗读”“能默写本课15个词组”含行为动词（朗读、默写）、行为条件与数量标准（15个），结果可观察、可测量，属行为性目标。D 表现性目标不规定统一结果、强调首创性反应，与“默写15个词组”这种统一标准相矛盾；A 普遍性目标过于笼统；C 生成性目标强调过程生成。易混：“有感情地朗读”看似主观，但与可测的默写并列，整体仍按行为目标判定。\n【纠正思路】用“可测性”筛一遍：朗读、默写15个词组都能当场检测，属行为性；表现性目标不会给出统一数量和标准。",
-   "tip": "一题中出现“能……＋数量或标准”就按行为性；不要被“有感情”这类修饰语带偏。修饰语不改变目标的可测属性。",
+   "analysis": "答案B。“能流畅、有感情地朗读”“能默写本课15个词组”含行为动词（朗读、默写）、行为条件与数量标准（15个），结果可观察、可测量，属行为性目标。D表现性目标不规定统一结果、强调首创性反应，与“默写15个词组”这种统一标准相矛盾；A普遍性目标过于笼统；C生成性目标强调过程生成。易混：“有感情地朗读”看似主观，但与可测的默写并列，整体仍按行为目标判定。依据：行为性目标特征。",
+   "tip": "有行为动词和数量标准，可测，属行为性目标。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 2,
@@ -19620,8 +31753,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "B",
-   "analysis": "答案：B。“学习了加减法后，能到商店自行购物”描述的是学习之后可观察、可迁移的行为表现，行为明确、可现场检验，属行为性目标。A 表现性目标只给情境、不规定结果，强调首创性反应；C 生成性目标强调过程中生成；D 普遍性目标过于笼统。易混：题干中“自行购物”看似生活情境、像表现性，但它是单一可测的行为结果，不是开放创作。\n【纠正思路】把“能到商店购物”改写成“能正确计算找零并完成购物”，就看出它是可测的行为结果；生活情境只是外壳，行为标准才是内核。",
-   "tip": "情境化不等于表现性。判断标准只有一条：结果是否可观察、可测量、可统一评判。有行为标准就是行为性目标。",
+   "analysis": "答案B。“学习了加减法后，能到商店自行购物”描述的是学习之后可观察、可迁移的行为表现，行为明确、可现场检验，属行为性目标。A表现性目标只给情境、不规定结果，强调首创性反应；C生成性目标强调过程中生成；D普遍性目标过于笼统。易混：题干中“自行购物”看似生活情境、像表现性，但它是单一可测的行为结果，不是开放创作。依据：行为性目标特征。",
+   "tip": "“能到商店购物”是单一可测行为结果，属行为性目标。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 2,
@@ -19646,8 +31779,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "B",
-   "analysis": "答案：B。“养成探究事物的方法，培养处理信息的能力”指向在活动过程中逐步形成的方法与能力，不规定可测的行为标准，也不追求首创性作品，属生成性目标。D 普遍性目标是“培养全面发展的人”这类笼统原则，本题已落到具体能力，故不选；A 行为性目标须有“能说出、能列出”等可测行为；C 表现性目标关注首创性反应形式。易混：方法、能力、素养类表述多归生成性。\n【纠正思路】区分生成性与普遍性的界线是“具体程度”：落到探究方法、信息能力就是生成性；只讲“培养全面发展的人”才是普遍性。",
-   "tip": "“养成……方法、培养……能力、形成……素养”而无行为标准，按生成性处理；再笼统到“完人”才是普遍性。",
+   "analysis": "答案B。“养成探究事物的方法，培养处理信息的能力”指向在活动过程中逐步形成的方法与能力，不规定可测的行为标准，也不追求首创性作品，属生成性目标。D普遍性目标是“培养全面发展的人”这类笼统原则，本题已落到具体能力，故不选；A行为性目标须有“能说出、能列出”等可测行为；C表现性目标关注首创性反应形式。易混：方法、能力、素养类表述多归生成性。依据：生成性目标特征。",
+   "tip": "方法、能力类表述指向过程生成，属生成性目标。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 2,
@@ -19672,8 +31805,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "A",
-   "analysis": "答案A。题干用“使学生懂得……为树立……奠定基础”表达普遍性、原则性的教育宗旨，不指向具体可测行为，也没有规定过程或开放产物，属于普遍性目标。B行为性目标要求可观察行为；C生成性目标强调过程生成；D表现性目标强调首创性反应。易混：“懂得/体会”看似表现性，但本题落点是宏观思想方法宗旨，故选普遍性。\n【纠正思路】把“普遍性=宏观宗旨（培养完人/树立观念）”与“表现性=具体开放产物（编题、做脸谱）”分开，看到“为……奠定基础”归普遍性。",
-   "tip": "培养什么人、树立什么观、奠定什么基础——宏观宗旨选普遍性；具体活动产物才选表现性。",
+   "analysis": "答案A。题干用“使学生懂得……为树立……奠定基础”表达普遍性、原则性的教育宗旨，不指向具体可测行为，也没有规定过程或开放产物，属于普遍性目标。B行为性目标要求可观察行为；C生成性目标强调过程生成；D表现性目标强调首创性反应。易混：“懂得/体会”看似表现性，但本题落点是宏观思想方法宗旨，故选普遍性。依据：普遍性目标特征。",
+   "tip": "宏观宗旨性表述，不指向具体行为，属普遍性目标。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 2,
@@ -19698,8 +31831,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "D",
-   "analysis": "答案：D。题干“通过科学探究等方式……体验科学过程与方法，形成科学态度、情感与价值观”重视过程体验与素养的自然生成，不预设可测的行为结果，属生成性目标。A 表现性目标关注首创性反应形式与作品；B 行为性目标须有外显可测行为；C 普遍性目标是笼统的教育宗旨，本题已具体到科学探究过程。易混：凡“体验过程、形成态度价值观、培养创新意识”成串出现，优先考虑生成性。\n【纠正思路】先找有无行为标准：本题全是“体验、形成、培养”，无法量化检测，排除行为性与表现性，再在生成性与普遍性中选更具体的一类。",
-   "tip": "“体验过程与方法、形成情感态度价值观”是生成性目标的标志句式；“能说出、能操作”才是行为性。",
+   "analysis": "依据：课程目标取向分类（生成性目标强调过程体验与素养生成）。题干“通过科学探究等方式……体验科学过程与方法，形成科学态度、情感与价值观”重视过程体验与素养的自然生成，不预设可测行为结果，属生成性目标。A表现性目标关注首创性反应形式与作品，题干未强调作品；B行为性目标须有外显可测行为，题干未列具体行为指标；C普遍性目标是笼统教育宗旨，题干已具体到科学探究过程；D生成性目标正确。易混：凡“体验过程、形成态度价值观、培养创新意识”成串出现，优先考虑生成性。",
+   "tip": "抓住“体验过程、形成态度价值观”等过程性表述，排除行为性与表现性目标。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 2,
@@ -19719,8 +31852,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错",
    "answer": "对",
-   "analysis": "答案：√。王道俊《教育学》原文：课程方案也称教学计划，是指教育机构或学校为了实现教育目的而制定的有关课程设置的文件。名称虽有方案与计划之别，实质同一，均属课程设计的宏观层次，内容包括课程设置、学科顺序、课时分配、学年编制与学周安排。易混：2001 年课改后官方多用“课程方案”，“教学计划”为旧称，二者不能当作两个不同概念。\n【纠正思路】把三个名称串起来记：教学计划（旧）＝课程方案（新）＝课程计划；同一事物的不同称谓，判断题不能判错。",
-   "tip": "记死一句：“课程方案＝教学计划”，只是新旧称谓之别；见“也称、又称”多为正确表述。",
+   "analysis": "依据：王道俊《教育学》原文。课程方案也称教学计划，是指教育机构或学校为了实现教育目的而制定的有关课程设置的文件。名称虽有方案与计划之别，实质同一，均属课程设计的宏观层次，内容包括课程设置、学科顺序、课时分配、学年编制与学周安排。题干核心限定词“也称教学计划”“有关课程设置的文件”均与原文一致，故判对。易错点：2001年课改后官方多用“课程方案”，“教学计划”为旧称，二者不能当作两个不同概念；误判错多因把新旧名称当成不同事物。",
+   "tip": "记住“课程方案＝教学计划”为同一概念的旧称与新称，勿因名称不同判错。",
    "special": "",
    "errorType": "记忆模糊",
    "importance": 2,
@@ -19740,8 +31873,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错",
    "answer": "对",
-   "analysis": "答案：√。我国实行国家、地方、学校三级课程管理体制：国家制定课程方案并居于主体地位，省级教育行政部门可制定地方课程方案，学校可结合实际制定校本课程方案。题干既肯定国家的主体地位，又指出地方、学校可以制定相应方案，表述准确。错因在于把“国家是主体”读成“只有国家能制定”，属绝对化误读。易混：学校能制定的是课程方案与校本课程，不是课程标准。\n【纠正思路】读题时圈出“除了……外，地方、学校也可以”这一转折结构，它恰恰是正确表述的标志，不要按“只有国家”去理解。",
-   "tip": "三级管理＝国家为主、地方补充、学校开发；“可以”类表述多为正确，“只能、必须”才需警惕。",
+   "analysis": "依据：我国国家、地方、学校三级课程管理体制。国家制定课程方案并居于主体地位，省级教育行政部门可制定地方课程方案，学校可结合实际制定校本课程方案。题干既肯定国家的主体地位，又指出地方、学校可以制定相应方案，表述准确，故判对。核心限定词“除了作为主体的国家……外”“也可以”表明并非否定国家主体，而是补充地方与学校的权限。易错点：把“国家是主体”读成“只有国家能制定”，属绝对化误读；另注意学校能制定的是课程方案与校本课程，不是课程标准。",
+   "tip": "三级管理体制下国家为主体，地方、学校也可制定相应方案，勿绝对化理解。",
    "special": "",
    "errorType": "判断绝对化",
    "importance": 2,
@@ -19766,8 +31899,8 @@ window.JYX_DATA = {
    ],
    "mine": "BD",
    "answer": "BCD",
-   "analysis": "答案：BCD。B 由只关注教师教学转向关注课程实施过程，正确；C 课程价值从精英教育取向转向大众教育，正确；D 课程目标着眼于学生素质的全面提高，正确。A 错误：“课堂管理从弹性转为刚性”与课改精神相反，课改强调管理的弹性与选择性。你只选 BD，漏掉 C，说明记住了“关注学生与过程”，却漏了价值取向的转变。易混：课改多转变为精英到大众、知识到素质、教师到学生、结果到过程。\n【纠正思路】把“大纲改课标”的转变整理成四条对照记忆，尤其价值取向一条（精英教育转向大众教育），可避免只选“学生”“过程”两项。",
-   "tip": "课改转向四条：精英→大众、知识→素养、教师教→学生学与过程、刚性→弹性；反向表述即错。",
+   "analysis": "依据：新课程改革“教学大纲”改“课程标准”的解读。B由只关注教师教学转向关注课程实施过程，正确；C课程价值从精英教育取向转向大众教育，正确；D课程目标着眼于学生素质的全面提高，正确。A错误：“课堂管理从弹性转为刚性”与课改精神相反，课改强调管理的弹性与选择性，故排除。你只选BD，漏掉C，说明记住了“关注学生与过程”，却漏了价值取向的转变。易混：课改多转变为精英到大众、知识到素质、教师到学生。",
+   "tip": "课改三大转变：精英→大众、知识→素质、教师教学→课程实施过程，A与课改相反。",
    "special": "",
    "errorType": "多选漏选",
    "importance": 2,
@@ -19787,8 +31920,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错",
    "answer": "对",
-   "analysis": "正确答案√。课程设计是课程实施的蓝图和前提，设计越科学、越贴近学生与学校实际，实施中的阻力越小，效果越好。题干用“一般来说”作了限定，并未否认教师、资源、管理等因素的作用。错选“错”是把实施效果完全归因于教师执行，把教师这一因素绝对化。陷阱：见到“越……越……”就条件反射判错，忽略限定词与设计对实施的前提意义。\n【纠正思路】你把“教师执行”当成唯一变量。记住：设计是前提，好设计一般带来好实施；除非题干说“只取决于设计”，否则判对。",
-   "tip": "判断题先圈限定词：“一般来说”“从某种意义上说”常提示结论有前提，不能因还存在其他因素就判错；设计与实施是前提与落实的关系，方向一致即对。",
+   "analysis": "依据：课程设计与课程实施的关系。课程设计是课程实施的蓝图和前提，设计越科学、越贴近学生与学校实际，实施中的阻力越小，效果越好。题干用“一般来说”作了限定，并未否认教师、资源、管理等因素的作用，故判对。核心限定词“一般来说”表明这是总体趋势判断而非绝对结论。易错点：错选“错”是把实施效果完全归因于教师执行，把教师这一因素绝对化；见到“越……越……”就条件反射判错，忽略限定词与设计对实施的前提意义。",
+   "tip": "注意“一般来说”的限定，课程设计是实施的前提，勿把教师执行当唯一变量。",
    "special": "",
    "errorType": "判断绝对化",
    "importance": 2,
@@ -19806,8 +31939,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错",
    "answer": "对",
-   "analysis": "正确答案√。课程计划是国家层面的宏观方案，须经学校课程表、教师备课与教案、课堂教学逐层转化才能落地。题干说“最终通过教师的教案而得到实施”，正是强调教师在课程实施中的关键作用，且“从某种意义上说”已作限定，表述成立。错选“错”多因把课程计划与课程实施当成互不相干的两件事。陷阱：忽视“从某种意义上说”的限定。\n【纠正思路】课程计划与课程实施是同一链条的上下游：计划靠教案转化为课堂行为。不要把“计划由上级制定”误当成“与教师无关”。",
-   "tip": "记落地链条：课程计划→课程标准→教材→教案→课堂。凡强调“最终靠教师、靠教案落实”的表述均判对；层级不同不等于彼此无关。",
+   "analysis": "依据：课程实施的层级转化。课程计划是国家层面的宏观方案，须经学校课程表、教师备课与教案、课堂教学逐层转化才能落地。题干说“最终通过教师的教案而得到实施”，正是强调教师在课程实施中的关键作用，且“从某种意义上说”已作限定，表述成立，故判对。核心限定词“从某种意义上说”表明这是强调性表述而非严格定义。易错点：错选“错”多因把课程计划与课程实施当成互不相干的两件事，忽视教师作为转化中介的关键角色。",
+   "tip": "“从某种意义上说”是限定词，强调教师在课程计划落地中的关键中介作用。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 2,
@@ -19825,8 +31958,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "错",
-   "analysis": "正确答案×。把课程计划付诸实践、转化为实际教育效果的过程是“课程实施”；课堂教学只是课程实施的主要途径和核心环节，二者是整体与部分的关系，不能等同，课程实施还包括课外活动、综合实践、家校协同等。题干把课程实施的定义直接安在课堂教学上，属偷换概念。你答“对”，正是把两个概念混为一谈。\n【纠正思路】把定义句的主语与定义内容对齐：课程实施=把课程计划付诸实践；课堂教学=实施的主渠道。范围不等，不能画等号。",
-   "tip": "判断题见“是……的过程”要意识到这是在给概念下定义：定义只能给被定义项本身。课堂教学≠课程实施，它只是主渠道。",
+   "analysis": "依据：课程实施的含义。把课程计划付诸实践、转化为实际教育效果的过程是“课程实施”；课堂教学只是课程实施的主要途径和核心环节，二者是整体与部分的关系，不能等同，课程实施还包括课外活动、综合实践、家校协同等。题干把课程实施的定义直接安在课堂教学上，属偷换概念，故判错。核心限定词“是把课程计划付诸实践的过程”对应的是课程实施而非课堂教学。易错点：你答“对”，正是把两个概念混为一谈，需对齐定义句的主语与定义内容。",
+   "tip": "课程实施≠课堂教学，后者只是主要途径，注意整体与部分不能等同。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 2,
@@ -19849,8 +31982,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "C",
-   "analysis": "正确答案C。创生取向把课程实施视为课程开发的过程：教学不是传递预定内容，而是师生在情境中共同建构、生成新的经验与意义，教学过程本身就是课程创生的过程。题干“教学过程作为课程开发的过程”是其典型表述。A忠实取向只执行既定方案；B相互调适是对方案作适应性调整，仍以原方案为基准；D目标中心取向不是实施取向分类。你选A，把“教学即开发”误读成“教学即执行”。\n【纠正思路】记住三取向的课程观：忠实=课程是计划，调适=课程是方案与情境的协商，创生=课程是经验。“开发”二字只属创生。",
-   "tip": "把实施取向与课程观挂钩：课程即“计划文本”对应忠实；课程即“经验”对应创生。“教学即课程开发”只能对应创生。",
+   "analysis": "依据：课程实施取向分类（辛德等）。创生取向把课程实施视为课程开发的过程：教学不是传递预定内容，而是师生在情境中共同建构、生成新的经验与意义，教学过程本身就是课程创生的过程，题干“教学过程作为课程开发的过程”是其典型表述，故C正确。A忠实取向只执行既定方案，不涉及开发；B相互调适是对方案作适应性调整，仍以原方案为基准；D目标中心取向不是实施取向分类。你选A，把“教学即开发”误读成“教学即执行”。",
+   "tip": "“教学过程即课程开发”是创生取向的标志语，忠实取向只执行既定方案。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 2,
@@ -19875,8 +32008,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "A",
-   "analysis": "正确答案A。教师放弃原定“分类记录表”任务，改为测量光照、调查土壤、采访园丁等探究活动，是在原课程方案框架内依课堂实际调整活动方式与内容组织，属相互调适（调适）取向。C创生取向要求师生共同缔造、开发出新的课程经验，题干是教师单方改变既定任务，未与学生共创课程；B忠实取向要求按原计划执行；D综合取向不是规范分类。你选C，把“改动任务”当成“创生课程”。陷阱：改得再多，只要仍在落实原目标，就是调适。\n【纠正思路】区分标准是“谁生成、生成什么”：教师单方调整既定任务以贴合学情=调适；师生共同缔造新经验、开发新课程=创生。本题无共创，故选调适。",
-   "tip": "先问一句：新方案是师生共同生成的课程经验，还是教师为落实原目标而调整的活动设计？前者创生，后者调适。",
+   "analysis": "依据：课程实施取向分类。教师放弃原定“分类记录表”任务，改为测量光照、调查土壤、采访园丁等探究活动，是在原课程方案框架内依课堂实际调整活动方式与内容组织，属相互调适（调适）取向，故A正确。C创生取向要求师生共同缔造、开发出新的课程经验，题干是教师单方改变既定任务，未与学生共创课程；B忠实取向要求按原计划执行；D综合取向不是规范分类。你选C，把“改动任务”当成“创生课程”。陷阱：改动不等于创生，关键看是否师生共同建构新经验。",
+   "tip": "教师单方调整既定任务属调适取向；创生取向须师生共同建构新课程经验。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 2,
@@ -19901,8 +32034,8 @@ window.JYX_DATA = {
    ],
    "mine": "ACD",
    "answer": "AC",
-   "analysis": "正确答案AC。网络资源以数字化信息形态存在，按载体属信息化资源（A）；其内容由校外机构、网站提供，按空间属校外课程资源（C）。B错：它是虚拟的数字化形态，不是可触可摸的实物。D错：判校内/校外看资源“从哪来、存在哪”，网络资源非学校自有、也不存于校园之内，“能进入课堂使用”不等于“属于校内资源”。这正是本题陷阱：以使用场所替代资源归属。\n【纠正思路】网络资源＝信息化＋校外，两个维度各取一项。判空间只看“从哪来、存在哪”，不看“在哪用”；把使用场域当归属，是D项唯一错因。",
-   "tip": "先问在哪：网络资源由校外提供、存于网络，判校外；再问是什么：数字化信息＝信息化资源，非实物。“能上网调用”不等于“校内”，D一律删。",
+   "analysis": "依据：课程资源按载体与空间的分类。网络资源以数字化信息形态存在，按载体属信息化资源（A）；其内容由校外机构、网站提供，按空间属校外课程资源（C），故AC正确。B错：它是虚拟的数字化形态，不是可触可摸的实物资源。D错：判校内/校外看资源“从哪来、存在哪”，网络资源非学校自有、也不存于校园之内，“能进入课堂使用”不等于“属于校内资源”。陷阱：以使用场所替代资源归属。",
+   "tip": "网络资源按载体是信息化资源，按空间是校外资源，勿以使用场所判归属。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 2,
@@ -19925,8 +32058,8 @@ window.JYX_DATA = {
    ],
    "mine": "BCD",
    "answer": "BD",
-   "analysis": "正确答案BD。师生交往是人际互动的过程，按载体（存在方式）属活动资源（B）；它发生在课堂与校园之内，按空间属校内课程资源（D）。A错：交往不是数字化的信息载体。C错：校外资源指存在于学校之外的社会机构、自然资源与民俗文化，师生交往的主体与场域均在校内，不能因内容涉及社会经验就判为校外。陷阱：把“交往内容有社会性”误读为“资源在校外”，空间划分只看主体与场域。\n【纠正思路】师生交往＝活动＋校内，两项都有据，第三项C无据。多选只在“每个维度各选一项”时成立，同一维度出现两个相反选项，必有一个是干扰。",
-   "tip": "先问在哪：交往发生在课堂与校园，判校内；再问是什么：人际互动过程＝活动资源。内容涉及社会经验也不改空间归属，C一出现就用“发生在校内”否掉。",
+   "analysis": "依据：课程资源按载体与空间的分类。师生交往是人际互动的过程，按载体（存在方式）属活动资源（B）；它发生在课堂与校园之内，按空间属校内课程资源（D），故BD正确。A错：交往不是数字化的信息载体，不属信息化资源。C错：校外资源指存在于学校之外的社会机构、自然资源与民俗文化，师生交往的主体与场域均在校内，不能因内容涉及社会经验就判为校外。陷阱：把“交往内容有社会性”误读为“资源在校外”，空间划分只看主体与场域。",
+   "tip": "师生交往按载体是活动资源，按空间是校内资源，勿因内容社会性判为校外。",
    "special": "",
    "errorType": "多选多选",
    "importance": 2,
@@ -19949,8 +32082,8 @@ window.JYX_DATA = {
    ],
    "mine": "BCD",
    "answer": "BD",
-   "analysis": "正确答案BD。教材以文字符号承载知识，按载体属文字资源（B）；由国家或学校统一配备、在课堂内使用，按空间属校内课程资源（D）。A错：教材是纸质印刷文本，配套数字教材只是附属，教材本身不属信息化资源。C错：教材由学校订购、在课堂使用，归属在校内，不能因编写者在校外、内容取材于社会就判为校外。陷阱：把“内容来源”当成“空间归属”，两个维度混用。\n【纠正思路】题干问的是“教材可作为”，四个选项分属载体与空间两个维度，答案应是文字＋校内。C项只看内容来源就下判，属于没按维度审题。",
-   "tip": "先问在哪：教材由学校配备、课堂使用，判校内；再问是什么：文字符号承载＝文字资源。编写者在校外、内容源于社会，都不改变校内归属。",
+   "analysis": "依据：课程资源按载体与空间的分类。教材以文字符号承载知识，按载体属文字资源（B）；由国家或学校统一配备、在课堂内使用，按空间属校内课程资源（D），故BD正确。A错：教材是纸质印刷文本，配套数字教材只是附属，教材本身不属信息化资源。C错：教材由学校订购、在课堂使用，归属在校内，不能因编写者在校外、内容取材于社会就判为校外。陷阱：把“内容来源”当成“空间归属”，两个维度混用。",
+   "tip": "教材按载体是文字资源，按空间是校内资源，勿把内容来源当空间归属。",
    "special": "",
    "errorType": "审题偏差",
    "importance": 2,
@@ -19974,8 +32107,8 @@ window.JYX_DATA = {
    ],
    "mine": "BCD",
    "answer": "CD",
-   "analysis": "正确答案CD。隐性课程资源以潜在、非预期的方式影响学生，主要藏于关系、文化、风气、环境之中：师生关系（C）通过日常交往传递价值与期待，班级文化（D）通过氛围、规范、榜样熏陶学生。A多媒体课件、E教科书是显性、素材性的内容载体，目标明确、直接呈现。B教具是物化的显性教学手段，看得见、用得上、作用直接，故不选——这是本题最大陷阱：把“教具不起眼、只起辅助”误当成“隐性”。判隐性看作用方式，不看重要程度。\n【纠正思路】隐性＝关系、文化、风气、环境；教具、课件、教科书是显性素材。判隐性只看作用方式是否潜隐，不看它是否“次要、辅助”，B因此必删。",
-   "tip": "判隐性只问“是否潜移默化起作用”：关系、文化、风气、环境是；课件、教具、教科书否。不能因教具辅助、次要就归为隐性，这是最常见错因。",
+   "analysis": "正确答案CD。隐性课程资源以潜在、非预期方式影响学生，主要藏于关系、文化、风气、环境之中。C师生关系通过日常交往传递价值与期待，属隐性资源；D班级文化通过氛围、规范、榜样熏陶学生，属隐性资源。A多媒体课件、E教科书是显性、素材性内容载体，目标明确、直接呈现，不选。B教具是物化的显性教学手段，看得见、用得上、作用直接，虽不起眼但属显性资源，故不选。依据：隐性课程资源“潜在性、非预期性”特征。易错点：把“教具不起眼、只起辅助”误当成隐性。",
+   "tip": "隐性看关系与文化；教具虽小仍是显性，别被“辅助”迷惑。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 2,
@@ -20001,8 +32134,8 @@ window.JYX_DATA = {
    ],
    "mine": "AD",
    "answer": "ACDE",
-   "analysis": "正确答案ACDE。逐维度比对：师生关系发生在校园内、主体为校内师生，属校内资源（A）；它承载社会角色与社会规范等社会性经验，按内容属社会课程资源（C）；以潜在方式育人，属隐性资源（D）；良好关系是教学顺利开展的人际条件，属条件性资源（E）。B错：场域在校内，不属校外。本题考“同一资源兼具多重属性”，须按空间、内容、呈现、功能四个维度逐项过筛，只抓最显眼的两项就会漏选。\n【纠正思路】四维过筛：A校内、C社会、D隐性、E条件性，各有一句依据；B因场域在校内而排除。只选AD，就是把“多属性题”做成了“单属性题”。",
-   "tip": "多属性题逐维度过筛：空间（校内）、内容（社会）、呈现（隐性）、功能（条件性）。每个维度独立判断一次再落笔，漏选多发生在“只挑最明显的两项就交卷”。",
+   "analysis": "正确答案ACDE。师生关系发生在校园内、主体为校内师生，属校内课程资源（A）；它承载社会角色与社会规范等社会性经验，按内容属社会课程资源（C）；以潜在方式育人，属隐性课程资源（D）；良好关系是教学顺利开展的人际条件，属条件性资源（E）。B错：场域在校内，不属校外课程资源。依据：课程资源按空间、内容、呈现、功能多维度分类，同一资源可兼具多重属性。易错点：只抓最显眼的两项，漏掉社会性与条件性维度。",
+   "tip": "按空间、内容、呈现、功能四维逐项过筛，同一资源可多属性。",
    "special": "",
    "errorType": "多选漏选",
    "importance": 2,
@@ -20022,8 +32155,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "错",
-   "analysis": "正确答案×。第八次课改虽以基础教育为直接对象，却牵动高等教育：教师由高校培养，师范课程、培养规格要随课改调整；招生考试与人才选拔、高校教学内容也要相应衔接，课改理念还向高校课堂渗透。题干用“与高等教育无关”把范围绝对化，忽略了教育系统的整体联动。判断题见“无关”“完全”“都”一类绝对词，先找反例再下笔。\n【纠正思路】记住课改牵动师资培养与升学衔接：高校培养教师、招生考试衔接基础教育，故“与高等教育无关”必错。",
-   "tip": "绝对词“无关”“完全”“都”先判错；一条反例即可推翻——中小学教师正由高校培养，招生考试也要衔接，故课改不可能与高等教育无关。",
+   "analysis": "正确答案×。第八次课改虽以基础教育为直接对象，却牵动高等教育：教师由高校培养，师范课程与培养规格要随课改调整；招生考试与人才选拔、高校教学内容也要相应衔接，课改理念还向高校课堂渗透。题干用“与高等教育无关”把范围绝对化，忽略了教育系统的整体联动。依据：新课改是系统工程，涉及师资培养与升学衔接。易错点：判断题见“无关”“完全”“都”等绝对词，先找反例再下笔。",
+   "tip": "绝对词“无关”先找反例；课改牵动高校师资培养与升学衔接。",
    "special": "",
    "errorType": "判断绝对化",
    "importance": 2,
@@ -20047,8 +32180,8 @@ window.JYX_DATA = {
    ],
    "mine": "ABCDE",
    "answer": "ABE",
-   "analysis": "正确答案ABE。A发展性评价、B自主—合作—探究的学习方式、E加强课程内容与学生生活、现代社会和科技发展的联系，均为新课程基本理念。C错在“学科性”，课程结构强调均衡性、综合性、选择性；D错在三级课程管理是国家、地方、学校，不是国家、省（自治区）、县。你多选C、D，说明把“近似表述”当成了原话。\n【纠正思路】多选题逐项回原文核对：结构只说三性，管理只说三级；凡是“学科性”“省市县”这类改写，一律不选。",
-   "tip": "两处高频错点：结构三性=均衡、综合、选择（没有学科性）；三级管理=国家、地方、学校（不是省、县）。",
+   "analysis": "正确答案ABE。A发展性课程评价、B自主—合作—探究的学习方式、E加强课程内容与学生生活、现代社会和科技发展的联系，均为新课程基本理念。C错在“学科性”，课程结构强调均衡性、综合性、选择性；D错在三级课程管理是国家、地方、学校，不是国家、省（自治区）、县。依据：新课改目标与课程管理政策。易错点：把“近似表述”当成原话，多选C、D。",
+   "tip": "结构只说均衡、综合、选择三性；管理只说国家、地方、学校三级。",
    "special": "",
    "errorType": "多选多选",
    "importance": 2,
@@ -20074,8 +32207,8 @@ window.JYX_DATA = {
    ],
    "mine": "ABCD",
    "answer": "ABCDE",
-   "analysis": "正确答案ABCDE。A个性化知识生成、B积极主动的学习态度、C课程内容生活化综合化、D国家地方学校三级管理，都是新课改的明确主张；E同样正确，综合实践活动作为必修课从小学一年级起设置，贯穿小学至高中。你漏选E，是把“一年级起”误记为“三年级起”或“初中起”。\n【纠正思路】专门记一条时间线：综合实践活动自小学一年级起必修开设至高中；凡“三年级起、初中起”均错。",
-   "tip": "综合实践活动：一年级起、必修、贯穿小初高；年段起点记“一年级”，凡“三年级起、初中起”皆错。",
+   "analysis": "正确答案ABCDE。A个性化知识生成、B积极主动的学习态度、C课程内容生活化综合化、D国家地方学校三级管理，都是新课改的明确主张；E同样正确，综合实践活动作为必修课从小学一年级起设置，贯穿小学至高中。依据：新课改方案关于综合实践活动开设年级的规定。易错点：把“一年级起”误记为“三年级起”或“初中起”，漏选E。",
+   "tip": "综合实践活动自小学一年级起必修至高中；“三年级起”均错。",
    "special": "",
    "errorType": "多选漏选",
    "importance": 2,
@@ -20100,8 +32233,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "B",
-   "analysis": "正确答案B。《义务教育课程方案（2022年）》把劳动、信息科技各自设为独立的国家课程，已不再“纳入综合实践活动”，B错误。A定期开展校本研修、C按“六三”“五四”学制分别编写教材、D注重学习过程的观察记录与基于证据的评价，都是方案中的正确要求。你选C，是把正确表述当成错误项，属审题时未逐项核对原文。\n【纠正思路】做“选错误项”题先逐项标√×再选；2022方案中劳动、信息科技已独立设课，与综合实践活动并列。",
-   "tip": "2022方案新增独立课程：劳动、信息科技；先判“表述是否正确”，再选“错误项”。",
+   "analysis": "正确答案B。《义务教育课程方案（2022年）》把劳动、信息科技各自设为独立的国家课程，已不再“纳入综合实践活动”，B错误。A定期开展校本研修、C按“六三”“五四”学制分别编写教材、D注重学习过程的观察记录与基于证据的评价，都是方案中的正确要求。依据：《义务教育课程方案（2022年）》课程设置与评价要求。易错点：选“错误项”未逐项核对原文，把正确表述C当成错误项。",
+   "tip": "选错误项先逐项标√×；2022方案中劳动、信息科技为独立课程。",
    "special": "",
    "errorType": "审题偏差",
    "importance": 2,
@@ -20121,8 +32254,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "错",
-   "analysis": "正确答案×。综合实践活动强调学生是活动的主人，活动主题与活动计划由师生共同商定，教师只作指导与支持，不能包办制定。题干说“由教师制定”，把教师推到单方决定的位置，剥夺了学生的规划权与选择权，与“自主性、生成性”相悖。判断题见“由教师（单方）制定、决定”这类表述，多数要判错。\n【纠正思路】记主体：综合实践活动的计划由师生共同制定，教师是指导者不是包办者；单方主体表述一律错。",
-   "tip": "活动计划、活动主题由师生共同商定；出现“由教师制定、教师决定、教师包办”这类单方主体表述即判错。",
+   "analysis": "正确答案×。综合实践活动强调学生是活动的主人，活动主题与活动计划由师生共同商定，教师只作指导与支持，不能包办制定。题干说“由教师制定”，把教师推到单方决定的位置，剥夺了学生的规划权与选择权，与“自主性、生成性”相悖。依据：综合实践活动课程自主性、生成性理念。易错点：判断题见“由教师（单方）制定、决定”这类表述，多数要判错。",
+   "tip": "综合实践活动计划由师生共同制定，教师是指导者不是包办者。",
    "special": "",
    "errorType": "判断绝对化",
    "importance": 2,
@@ -20148,8 +32281,8 @@ window.JYX_DATA = {
    ],
    "mine": "AB",
    "answer": "ABC",
-   "analysis": "正确答案ABC。学生“自愿组织”兴趣小组，体现自主（A）；“对家乡河流水生态进行研究”，体现探究（B）；以“小组”形式分工完成研究，体现合作（C）。D被动学习、E接受学习与自愿研究的情境相反，直接排除。你漏选C，说明只盯“自愿”和“研究”，忽略了“小组”这一合作学习的载体。\n【纠正思路】做情境型多选时按“谁决定—怎么学—几人学”三问扫描：自愿=自主，研究=探究，小组=合作。",
-   "tip": "情境型多选按三问扫描：谁决定（自愿=自主）、怎么学（研究=探究）、几人学（小组=合作），三问三勾。",
+   "analysis": "正确答案ABC。学生“自愿组织”兴趣小组，体现自主（A）；“对家乡河流水生态进行研究”，体现探究（B）；以“小组”形式分工完成研究，体现合作（C）。D被动学习、E接受学习与自愿研究的情境相反，直接排除。依据：自主学习、探究学习、合作学习的内涵。易错点：只盯“自愿”和“研究”，忽略“小组”这一合作学习的载体，漏选C。",
+   "tip": "按“谁决定—怎么学—几人学”扫描：自愿=自主，研究=探究，小组=合作。",
    "special": "",
    "errorType": "多选漏选",
    "importance": 2,
@@ -20174,8 +32307,8 @@ window.JYX_DATA = {
    ],
    "mine": "ABC",
    "answer": "BC",
-   "analysis": "正确答案BC。小组合作学习的基本要素包括设立小组目标（B）、实施小组评价与奖励机制（C），以及异质分组、积极互赖、个体责任、面对面互动等。A表述颠倒，正确是“组内异质、组间同质”，这样才组内互补、组间可比；D“个人角色的确定和均等的责任分担”不是基本要素的标准表述，个体责任指人人有责而非责任均等。\n【纠正思路】把“组内异质、组间同质”当固定搭配背；另记要素只取“小组目标+评价奖励”这类教材原表述。",
-   "tip": "分组口诀：组内异质、组间同质；要素只记“小组目标+评价奖励机制”，另加互赖与个体责任，别把“责任均等”当要素。",
+   "analysis": "正确答案BC。小组合作学习的基本要素包括设立小组目标（B）、实施小组评价与奖励机制（C），以及异质分组、积极互赖、个体责任、面对面互动等。A表述颠倒，正确是“组内异质、组间同质”，这样才组内互补、组间可比；D“个人角色的确定和均等的责任分担”不是基本要素的标准表述，个体责任指人人有责而非责任均等。依据：合作学习基本要素理论。易错点：把“组内同质、组间异质”当正确搭配。",
+   "tip": "固定搭配“组内异质、组间同质”；个体责任是人人有责，非责任均等。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 2,
@@ -20201,8 +32334,8 @@ window.JYX_DATA = {
    ],
    "mine": "ABCD",
    "answer": "ABCDE",
-   "analysis": "正确答案ABCDE。教师要成为课程的建设者与开发者，需有强烈的课程意识与参与意识（A），了解掌握课程计划、课程标准、教材等各层次课程知识（B），提高课程建设与开发能力（C），培养课程评价能力（D），并在实施中采取创生取向，把课程视为师生共同建构的意义（E）。你漏选E，创生取向正是开发者角色在实施环节的表现。\n【纠正思路】把“创生取向”与“忠实取向、相互适应取向”并列记：开发者角色必然主张创生，E不可漏。",
-   "tip": "课程开发者五件套：课程意识、课程知识、建设能力、评价能力、创生取向；五项齐选，E最易漏。",
+   "analysis": "正确答案ABCDE。教师要成为课程的建设者与开发者，需有强烈的课程意识与参与意识（A），了解掌握课程计划、课程标准、教材等各层次课程知识（B），提高课程建设与开发能力（C），培养课程评价能力（D），并在实施中采取创生取向，把课程视为师生共同建构的意义（E）。依据：新课改教师角色转变与课程实施取向理论。易错点：漏选E，创生取向正是开发者角色在实施环节的表现。",
+   "tip": "创生取向是开发者角色在实施环节的体现，与忠实、相互适应取向并列。",
    "special": "",
    "errorType": "多选漏选",
    "importance": 2,
@@ -20227,8 +32360,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "D",
-   "analysis": "正确答案D。张老师带学生观察校园植物、讲解生长过程、把分类知识编成册子，是在开发校内外自然资源并转化为课程内容，体现课程资源的开发者。A教育教学的研究者指针对教学问题开展反思与课题研究，题干没有研究设计与结论提炼。B示范者、C专业引领者与情境无关。陷阱：见“编册子”就以为是研究，要看核心动作是“开发资源”。\n【纠正思路】区分两个角色的动词：开发者做“开发、整合、编写”，研究者做“反思、调查、实验、写论文”。",
-   "tip": "开发资源、编资料、开新课程→课程开发者；反思问题、做课题、写论文→研究者，看动词定角色。",
+   "analysis": "正确答案D。张老师带学生观察校园植物、讲解生长过程、把分类知识编成册子，是在开发校内外自然资源并转化为课程内容，体现课程资源的开发者。A教育教学的研究者指针对教学问题开展反思与课题研究，题干没有研究设计与结论提炼。B示范者、C专业引领者与情境无关。依据：新课改教师作为课程资源开发者的角色定位。易错点：见“编册子”就以为是研究，要看核心动作是“开发资源”。",
+   "tip": "区分角色动词：开发者做“开发、整合资源”，研究者做“反思、课题、结论”。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 2,
@@ -20254,8 +32387,8 @@ window.JYX_DATA = {
    ],
    "mine": "ADE",
    "answer": "ABCDE",
-   "analysis": "正确答案ABCDE。评语用描述性文字而非分数，属质性评价（A）；既看善良、服务、专注、发言等多方面表现，属多元评价（B）；比较“比上学期更专注”看进步幅度，属增值性评价（C）；以鼓励和期望促进学生发展，属发展性评价（D）；既有成绩这一结果，也有课堂表现的过程，属结果与过程结合（E）。你漏选B、C。\n【纠正思路】凡评语中出现“比上学期、进步、变化”就勾增值性；出现“善良、服务、专注”等多侧面就勾多元评价。",
-   "tip": "评语题五连判：描述性=质性；多方面=多元；看进步=增值；鼓励=发展性；成绩+表现=结果+过程。",
+   "analysis": "正确答案ABCDE。评语用描述性文字而非分数，属质性评价（A）；既看善良、服务、专注、发言等多方面表现，属多元评价（B）；比较“比上学期更专注”看进步幅度，属增值性评价（C）；以鼓励和期望促进学生发展，属发展性评价（D）；既有成绩这一结果，也有课堂表现的过程，属结果与过程结合（E）。依据：发展性评价理念与评价类型划分。易错点：漏选B、C，未识别多元维度与进步幅度。",
+   "tip": "评语出现“比上学期、进步、变化”就勾增值性；多维度表现即多元评价。",
    "special": "",
    "errorType": "多选漏选",
    "importance": 2,
@@ -20281,8 +32414,8 @@ window.JYX_DATA = {
    ],
    "mine": "BDE",
    "answer": "ABDE",
-   "analysis": "正确答案ABDE。发展性教师评价以促进教师专业发展为目的，是评价者与被评价者双向沟通的评价（A）、伴随教学过程的形成性评价（B）、着眼教师未来成长（D），能有效促进专业发展（E）。C末位淘汰属奖惩性评价，以甄别分等、施加压力为特征，与发展性评价理念相反。你漏选A，双向指双方平等对话、共同协商目标。\n【纠正思路】对比记忆：奖惩性=分等、排队、末位淘汰；发展性=双向、形成、看未来，四词一组背。",
-   "tip": "对比记：奖惩性=分等、排队、末位淘汰；发展性=双向、形成性、看未来、促发展，四词一组，A不可漏。",
+   "analysis": "发展性教师评价以促进教师专业发展为目的，强调评价者与被评价者平等对话、共同协商目标，是双向评价，A正确；它伴随教学过程进行，属形成性评价，B正确；它着眼教师未来成长，D正确；能有效促进专业发展，E正确。C错误，末位淘汰属奖惩性评价，以甄别分等、施加压力为特征，与发展性评价理念相反。依据：发展性评价理念。你漏选A，双向指双方平等对话、共同协商目标。",
+   "tip": "对比记忆：奖惩性=分等排队末位淘汰；发展性=双向、形成性、促发展。",
    "special": "",
    "errorType": "多选漏选",
    "importance": 2,
@@ -20302,8 +32435,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错",
    "answer": "√（正确）",
-   "analysis": "题干表述正确。桑代克从“人是一个生物的存在”角度构建教育心理学体系，1903年出版《教育心理学》专著，奠定了教育心理学发展的基础。学生判为错，混淆了桑代克著作的地位与其他人物的贡献。",
-   "tip": "桑代克从生物存在角度建体系，1903年专著是奠基之作。",
+   "analysis": "题干表述正确。桑代克从“人是一个生物的存在”角度构建教育心理学体系，1903年出版《教育心理学》专著，奠定了教育心理学发展的基础。依据：桑代克《教育心理学》的奠基地位。你判为错，混淆了桑代克著作的地位与其他人物的贡献。核心限定词是“人是一个生物的存在”和“1903年”，易错点在于把奠基者误记为其他人物。",
+   "tip": "桑代克1903年《教育心理学》是奠基之作，勿与其他人物混淆。",
    "special": "",
    "errorType": "记忆偏差",
    "importance": 3,
@@ -20330,8 +32463,8 @@ window.JYX_DATA = {
    ],
    "mine": "BDE",
    "answer": "ABDE",
-   "analysis": "A正确，教育心理学是心理学分支；B正确，是教育学与心理学交叉学科；C错误，教育心理学具有应用属性；D正确，体现自然科学与人文科学交叉；E正确，理论性与应用性并重。学生选BDE，漏选A。",
-   "tip": "教育心理学既是心理学分支，又是交叉学科，理论应用并重。",
+   "analysis": "A正确，教育心理学是心理学的一个分支学科；B正确，它是教育学与心理学的交叉学科；C错误，教育心理学具有应用属性，并非纯理论学科；D正确，它体现自然科学与人文科学的交叉；E正确，它是理论性与应用性并重的学科。依据：教育心理学的学科特点。你选BDE，漏选A，需明确其心理学分支属性。",
+   "tip": "教育心理学是心理学分支、交叉学科，理论性与应用性并重。",
    "special": "",
    "errorType": "漏选",
    "importance": 3,
@@ -20358,8 +32491,8 @@ window.JYX_DATA = {
    ],
    "mine": "ACDE",
    "answer": "ACD",
-   "analysis": "教育心理学独特研究课题是如何学、如何教以及学与教之间的相互作用，即A、C、D。如何管和如何评价不属于其独特研究课题。学生选ACDE，多选了E“如何评价”。",
-   "tip": "独特课题记“如何学、如何教、学教相互作用”。",
+   "analysis": "教育心理学独特的研究课题是如何学、如何教以及学与教之间的相互作用，即A、C、D。B“如何管”属课堂管理范畴，E“如何评价”属评价研究范畴，均不属于其独特研究课题。依据：教育心理学的研究对象。你选ACDE，多选了E“如何评价”，需区分独特研究课题与相关研究领域。",
+   "tip": "独特课题=如何学、如何教、学与教相互作用，不含如何管、如何评价。",
    "special": "",
    "errorType": "多选",
    "importance": 3,
@@ -20385,8 +32518,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "B",
-   "analysis": "教学环境既是课堂管理研究的主要范畴，又影响学习过程与教学设计，是学习过程研究和教学设计研究不可忽视的内容。学生误选D“教学过程”；题干中“课堂管理主要范畴”和“不可忽视的内容”均指向教学环境，而非教学过程。故正确答案为B。",
-   "tip": "教学环境关涉课堂管理与学习、教学设计，勿混教学过程。",
+   "analysis": "教学环境既是课堂管理研究的主要范畴，又影响学习过程与教学设计，是学习过程研究和教学设计研究不可忽视的内容，故B正确。A教学内容、C教学媒体、D教学过程均不符合题干中“课堂管理主要范畴”和“不可忽视的内容”的双重限定。依据：教学环境的地位。你误选D“教学过程”，题干指向的是环境而非过程。",
+   "tip": "“课堂管理主要范畴”+“不可忽视的内容”均指向教学环境。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -20413,8 +32546,8 @@ window.JYX_DATA = {
    ],
    "mine": "ABCDE",
    "answer": "BCD",
-   "analysis": "学与教过程中的评价与反思包括教学之前的预测和评判、教学过程中的监视和分析、教学之后的检验和反思，即B、C、D。A“学生学习的评价与反思”和E“学生学习的检验和评判”属于对学生学习的评价，不是该过程对教学的评价反思内容。学生多选了A、E，故正确答案为BCD。",
-   "tip": "评价反思分教学前、中、后三段，勿把学生学习评价混入。",
+   "analysis": "学与教过程中的评价与反思包括教学之前的预测和评判、教学过程中的监视和分析、教学之后的检验和反思，即B、C、D。A“学生学习的评价与反思”和E“学生学习的检验和评判”属于对学生学习的评价，不是该过程对教学的评价反思内容。依据：学与教过程的评价反思环节。你多选了A、E，需区分对教学的评价反思与对学生学习的评价。",
+   "tip": "评价反思=教学前预测、教学中监视、教学后检验，不含对学生学习的评价。",
    "special": "",
    "errorType": "多选",
    "importance": 3,
@@ -20440,8 +32573,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "C",
-   "analysis": "题干中教师运用教育心理学的理论和方法，对个别学生的阅读问题追根溯源并找到困难症结，体现“帮助教师准确地了解问题”，应选C。学生误选A，“提供科学理论指导”过于笼统，未体现诊断具体问题；B侧重预测干预，D侧重结合实际研究，均不合题意。",
-   "tip": "“追根溯源、找到症结”对应准确了解问题，不是泛泛指导。",
+   "analysis": "题干中教师运用教育心理学的理论和方法，对个别学生的阅读问题追根溯源并找到困难症结，体现“帮助教师准确地了解问题”，应选C。A“提供科学理论指导”过于笼统，未体现诊断具体问题；B侧重预测干预，D侧重结合实际研究，均不合题意。依据：教育心理学的作用。你误选A，需抓住“追根溯源、找到症结”的诊断性。",
+   "tip": "追根溯源找症结=帮助教师准确了解问题，选C。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -20468,8 +32601,8 @@ window.JYX_DATA = {
    ],
    "mine": "BD",
    "answer": "BCE",
-   "analysis": "顺序性指发展由低级到高级、由简单到复杂，不可逆、不可跳跃。B思维由动作到形象到抽象、C记忆由机械到意义、E兴趣由直接到间接均体现顺序。A道德应由他律到自律；D言语应由对话语到独白语。学生选BD，D方向颠倒，并漏选CE。",
-   "tip": "顺序看“由…到…”方向；自律在他律后，独白晚于对话，勿倒置。",
+   "analysis": "顺序性指发展由低级到高级、由简单到复杂，不可逆、不可跳跃。B思维由动作到形象到抽象、C记忆由机械到意义、E兴趣由直接到间接均体现顺序。A道德应由他律到自律，方向颠倒；D言语应由对话语到独白语，方向颠倒。依据：心理发展顺序性。你选BD，D方向颠倒，并漏选C、E。",
+   "tip": "顺序性看由低到高、由简到繁；注意A、D方向被颠倒。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -20495,8 +32628,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "C",
-   "analysis": "按年龄编班考虑阶段特征，但再按学习能力分组，是因学生能力水平存在个体差异，便于因材施教，突出的是差异性。学生选B只看到年龄段特征，忽略“学习能力分组”所指向的个体间差异，故C正确。",
-   "tip": "年龄分班看阶段性，能力分组看差异性；题干重心在“分组”。",
+   "analysis": "按年龄编班考虑阶段特征，但再按学习能力分组，是因学生能力水平存在个体差异，便于因材施教，突出的是差异性，故C正确。A顺序性强调发展顺序不可逆；B阶段性强调年龄段特征；D稳定性非心理发展基本特征。依据：个别差异性。你选B只看到年龄段特征，忽略“学习能力分组”所指向的个体间差异。",
+   "tip": "按能力分组=因材施教，突出个别差异性，选C。",
    "special": "",
    "errorType": "审题漏限定词",
    "importance": 3,
@@ -20522,8 +32655,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "C",
-   "analysis": "题干强调心理发展速度、到达时间和最终高度呈现多样化模式，是同一发展过程在不同方面或时期快慢不同，属不平衡性。连续性与阶段性强调量变到质变、年龄阶段划分。学生选A混淆了两者，故应选C。",
-   "tip": "速度、时间、高度各不相同＝不平衡性；连续又有阶段才选连续性阶段性。",
+   "analysis": "题干强调心理发展速度、到达时间和最终高度呈现多样化模式，是同一发展过程在不同方面或时期快慢不同，属不平衡性，故C正确。A连续性与阶段性强调量变到质变、年龄阶段划分；B定向性与顺序性强调方向不可逆；D差异性强调个体间不同。依据：心理发展不平衡性。你选A混淆了两者。",
+   "tip": "速度、时间、高度多样化=不平衡性，选C。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -20549,8 +32682,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "C",
-   "analysis": "王老师“从不用一刀切”，说明他根据学生个体特点区别施教，关注人与人之间的不同，体现个别差异性。阶段性针对不同年龄段不能混同，题干未强调年龄阶段差异，学生选A理解偏了，故C正确。",
-   "tip": "同一班级学生各有特点、因材施教看差异性；跨年龄要求不同看阶段性。",
+   "analysis": "王老师“从不用一刀切”，说明他根据学生个体特点区别施教，关注人与人之间的不同，体现个别差异性，故C正确。A阶段性针对不同年龄段不能混同，题干未强调年龄阶段差异；B连续性强调发展不间断；D顺序性强调发展顺序不可逆。依据：个别差异性。你选A理解偏了。",
+   "tip": "“不用一刀切”=区别施教，体现个别差异性，选C。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -20577,8 +32710,8 @@ window.JYX_DATA = {
    ],
    "mine": "ABCD",
    "answer": "ABC",
-   "analysis": "同化是用原有图式纳入新对象而不改变图式。A作业、B礼貌用语、C加法法则均是已有方法或规则的应用，属同化；D由自然数到有理数需扩展改造数概念，属顺应；E改变“会飞就是鸟”也属顺应。学生选ABCD，多选D；E本非正确项，未选不算漏选。故答案ABC。",
-   "tip": "旧图式直接套用＝同化；旧概念需扩充或改变＝顺应，D、E均属后者。",
+   "analysis": "同化是用原有图式纳入新对象而不改变图式。A作业、B礼貌用语、C加法法则均是已有方法或规则的应用，属同化；D由自然数到有理数需扩展改造数概念，属顺应；E改变“会飞就是鸟”也属顺应。依据：皮亚杰同化与顺应。你选ABCD，多选D；E本非正确项，未选不算漏选。故答案ABC。",
+   "tip": "同化=用旧图式纳入新对象；D、E需改造图式，属顺应。",
    "special": "",
    "errorType": "多选",
    "importance": 3,
@@ -20604,8 +32737,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "A",
-   "analysis": "新信息与原有认知经验建立逻辑联系后，利用背景知识推理、预期并超越给定信息，是原有认知结构主动吸收并生成新理解，属于同化。顺应需改变原有图式，平衡是调节状态，重组是结构改组。学生选B，误把生成理解当图式改变，故A正确。",
-   "tip": "用已有知识推出未给信息、生成理解＝同化；必须改旧图式才选顺应。",
+   "analysis": "本题考查皮亚杰知识建构机制。题干关键信息是“新信息与原有认知经验之间建立逻辑联系”“利用背景知识推理和预期”“超越给定信息”，说明原有认知结构主动吸收新信息并生成新理解，属于同化。A正确。B错误：顺应需改变原有图式以适应新信息，题干未体现图式改变。C错误：平衡是同化与顺应之间的调节状态，不是具体建构机制。D错误：重组是认知结构改组，题干强调利用原有经验吸收新信息。依据：皮亚杰同化理论。",
+   "tip": "抓住“利用原有经验吸收新信息”判同化，勿把生成理解误当图式改变。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -20631,8 +32764,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "C",
-   "analysis": "学生选A错误。小张只认牌子，是已有“品牌质量有保障”的认知结构在支配购买行为，属于图式；同化是运用图式解释新事物的过程。学生把行为所依据的图式误作同化过程，未区分结构与过程，正确答案为C。",
-   "tip": "图式是结构，同化是过程；只认牌子体现已有图式。",
+   "analysis": "本题考查图式与同化的区分。图式是认知结构，同化是运用图式解释新事物的过程。小张“只认牌子”是因为已有“品牌质量有保障”的认知结构支配其购买行为，属于图式，C正确。A错误：同化是过程，题干问行为所依据的结构。B错误：顺应需改变原有图式，题干未体现。D错误：平衡是调节状态。依据：皮亚杰图式理论。",
+   "tip": "图式是结构，同化是过程；题干问行为依据，应选图式。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -20659,8 +32792,8 @@ window.JYX_DATA = {
    ],
    "mine": "CD",
    "answer": "ACD",
-   "analysis": "学生选CD，漏选A，错误。20个月处于感知运动阶段末期，可出现延迟模仿、感觉与动作分化及客体永久性，故选ACD。B早期信号功能和E自我中心性更多属于前运算阶段。学生漏掉A，未把握延迟模仿出现的时间。",
-   "tip": "20月龄感知运动末期：延迟模仿、动作分化、客体永久。",
+   "analysis": "本题考查感知运动阶段末期特征。20个月处于感知运动阶段末期，可出现延迟模仿（A）、感觉和动作分化（C）及客体永久性（D），故ACD正确。B错误：早期信号功能更多出现在前运算阶段初期。E错误：自我中心性主要属于前运算阶段。依据：皮亚杰认知发展阶段理论。",
+   "tip": "20个月属感知运动末期，延迟模仿、客体永久性已出现，勿漏A。",
    "special": "",
    "errorType": "漏选",
    "importance": 3,
@@ -20686,8 +32819,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "B",
-   "analysis": "学生选C错误。丽丽用自己的经验推断奶奶吃了巧克力也会高兴，体现以己推人、不能真正采择他人观点，属于前运算阶段自我中心思维。具体运算阶段已能去自我中心并理解他人不同经验。学生误把简单安慰行为当作具体运算，正确答案为B。",
-   "tip": "以己推人是前运算自我中心；能换位是具体运算。",
+   "analysis": "本题考查前运算阶段自我中心思维。丽丽用自己的经验推断奶奶吃巧克力也会高兴，体现以己推人、不能真正采择他人观点，属于前运算阶段自我中心思维，B正确。A错误：感知运动阶段尚无此类符号推理。C错误：具体运算阶段已能去自我中心并理解他人不同经验。D错误：形式运算阶段具备抽象假设推理。依据：皮亚杰前运算阶段自我中心性。",
+   "tip": "以己推人、不能采择他人观点是前运算自我中心，勿误判具体运算。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -20714,8 +32847,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "B",
-   "analysis": "学生选C错误。丫丫扮演老师、妈妈扮演小朋友，以人代人并按模仿的规则行动，属于前运算阶段象征性游戏，思维仍带自我中心。具体运算阶段儿童能真正理解规则并进行合作游戏。学生误把角色扮演当作规则内化，正确答案为B。",
-   "tip": "角色扮演、以人代人是前运算象征性游戏。",
+   "analysis": "本题考查前运算阶段象征性游戏。丫丫扮演老师、妈妈扮演小朋友，以人代人并按模仿的规则行动，属于前运算阶段象征性游戏，思维仍带自我中心，B正确。A错误：感知运动阶段尚无象征性游戏。C错误：具体运算阶段儿童能真正理解规则并进行合作游戏。D错误：形式运算阶段具备抽象逻辑。依据：皮亚杰游戏理论。",
+   "tip": "角色扮演属前运算象征性游戏，勿把模仿规则当作规则内化。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -20742,8 +32875,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "B",
-   "analysis": "小北按小夏家小狗的样子作画，说明他能用头脑中的表象表征事物，并借助绘画表达，这是前运算阶段符号功能与表象思维的表现。具体运算阶段需出现守恒、可逆、去中心化等逻辑运算特征；仅凭形象模仿不能判为具体运算，学生选C是把具体形象思维等同于具体运算。",
-   "tip": "表象模仿绘画属前运算，别把具体形象当具体运算。",
+   "analysis": "本题考查前运算阶段表象思维。小北按小夏家小狗的样子作画，说明他能用头脑中的表象表征事物并借助绘画表达，这是前运算阶段符号功能与表象思维的表现，B正确。A错误：感知运动阶段尚无表象表征。C错误：具体运算阶段需出现守恒、可逆、去中心化等逻辑运算特征，仅凭形象模仿不能判为具体运算。D错误：形式运算阶段具备抽象假设推理。依据：皮亚杰前运算阶段表象思维。",
+   "tip": "形象模仿和表象表征属前运算，勿把具体形象思维等同于具体运算。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -20771,8 +32904,8 @@ window.JYX_DATA = {
    ],
    "mine": "ADE",
    "answer": "ABDE",
-   "analysis": "学生漏选B。前运算阶段儿童可通过主动探索和与他人互动学习，符合其表象思维和去自我中心需要，故B应选；A、D、E分别利用具体运算的分类、前运算的角色轮换与具体运算守恒活动，均适宜。C对形式运算阶段仍提供大量具体例子，易限制抽象推理，不选。",
-   "tip": "对照各阶段思维特点；前运算可通过探索和互动学习，别误排B。",
+   "analysis": "本题考查各阶段教学策略。A正确：具体运算阶段可练习分类概念。B正确：前运算阶段儿童可通过主动探索和互动学习。D正确：前运算阶段可轮流承担角色以促进去自我中心。E正确：具体运算阶段可参与守恒置换活动。C错误：形式运算阶段应发展抽象推理，仍提供大量具体例子易限制抽象思维。依据：皮亚杰阶段教学观。",
+   "tip": "前运算可主动探索与角色轮换，形式运算不宜只给大量具体例子。",
    "special": "",
    "errorType": "漏选",
    "importance": 3,
@@ -20798,8 +32931,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "D",
-   "analysis": "学生选B有误。题干强调尊重自主决定、仅对考虑不周提出建议，符合形式运算阶段抽象逻辑与假设推理发展后，教师宜引导其独立决策；前运算阶段儿童思维具体、中心化且自我调节弱，尚不宜过多自主决定。因此选D。",
-   "tip": "看到“自己决定并改进”指向形式运算阶段的自主反思，不是前运算。",
+   "analysis": "本题考查形式运算阶段判断。题干强调尊重自主决定、仅对考虑不周提出建议，符合形式运算阶段抽象逻辑与假设推理发展后，教师宜引导其独立决策，D正确。A错误：感知运动阶段尚无自主决策能力。B错误：前运算阶段思维具体、中心化且自我调节弱，尚不宜过多自主决定。C错误：具体运算阶段虽能逻辑运算，但独立决策与假设推理尚不充分。依据：皮亚杰形式运算阶段特征。",
+   "tip": "尊重自主决定、仅提建议符合形式运算阶段，勿误判前运算。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -20826,8 +32959,8 @@ window.JYX_DATA = {
    ],
    "mine": "ABCE",
    "answer": "ABCDE",
-   "analysis": "学生漏选D。维果茨基提出的由低级向高级发展的标志包括随意机能发展、抽象概括提高、高级心理结构形成、社会文化历史制约性以及个性化，A至E均正确。D不是背景条件，而是高级心理机能的重要标志，不能排除。",
-   "tip": "牢记五项标志：随意、概括、结构、社会制约、个性化，D不可漏。",
+   "analysis": "本题考查维果茨基心理机能发展标志。维果茨基提出由低级向高级发展的标志包括：随意机能发展（A）、抽象概括机能提高（B）、高级心理结构形成（C）、社会文化历史制约性（D）以及个性化（E），故ABCDE均正确。D不是背景条件，而是高级心理机能的重要标志，不能排除。依据：维果茨基文化历史发展理论。",
+   "tip": "社会文化历史制约性也是发展标志，勿漏选D。",
    "special": "",
    "errorType": "漏选",
    "importance": 3,
@@ -20853,8 +32986,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "C",
-   "analysis": "青少年核心冲突是同一性对角色混乱。你选D，设定目标并努力更贴近学龄期勤奋感对自卑感的培养，未直指身份与角色探索。C通过多样社团和职业体验促进探索、形成承诺，最有利于化解同一性危机，故应选C。",
-   "tip": "青春期先看同一性探索；社团与职业体验优于一般目标训练。",
+   "analysis": "本题考查埃里克森青少年同一性冲突。青少年核心冲突是同一性对角色混乱。C正确：提供多样社团与职业体验机会，促进身份与角色探索、形成承诺，最有利于化解同一性危机。A错误：强调考试成绩偏向学龄期勤奋感培养。B错误：模仿成功人士行为不等于自主探索同一性。D错误：设定目标并努力更贴近勤奋感对自卑感。依据：埃里克森心理社会发展理论。",
+   "tip": "青少年同一性危机需角色探索，社团与职业体验最直接。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -20880,8 +33013,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "D",
-   "analysis": "合理化又称文饰，是用看似合理的理由为行为或失败开脱。A酸葡萄、B塞翁失马、C阿Q精神胜利法均属文饰表现；D事后诸葛亮是后见之明偏差，不是该防御机制。学生误选C，混淆了阿Q精神与否认等机制，正确答案为D。",
-   "tip": "阿Q精神属合理化；事后诸葛亮属后见之明偏差。",
+   "analysis": "本题考查合理化机制辨析。合理化又称文饰，是用看似合理的理由为行为或失败开脱。A酸葡萄、B塞翁失马、C阿Q精神胜利法均属文饰表现。D错误：事后诸葛亮是后见之明偏差，不是合理化防御机制，故D为“不属于”的正确选项。依据：精神分析防御机制理论。",
+   "tip": "事后诸葛亮是后见之明偏差，不是合理化，勿误选阿Q精神。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -20902,8 +33035,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "×（错误）",
-   "analysis": "口误多属精神分析中的失误行为，是潜意识愿望或冲突的偶然流露，并非文饰作用。文饰是用看似合理的理由为失败或行为辩解，典型表现为酸葡萄、推诿等。题干把口误说成文饰的典型表现，判断错误。",
-   "tip": "口误是潜意识流露；文饰是找合理借口，不可混同。",
+   "analysis": "本题考查口误与文饰的区分。题干核心限定词是“文饰作用的典型表现”。口误多属精神分析中的失误行为，是潜意识愿望或冲突的偶然流露，并非文饰。文饰是用看似合理的理由为失败或行为辩解，典型表现为酸葡萄、推诿等。题干把口误说成文饰的典型表现，判断错误。依据：精神分析防御机制理论。",
+   "tip": "口误属失误行为，文饰是找合理理由辩解，二者勿混淆。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -20924,8 +33057,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错",
    "answer": "√（正确）",
-   "analysis": "躯体化是把心理冲突或压力转化为身体症状。晓君长期因成绩差受批评，一进校门即腹痛而生理检查无异常，说明腹痛与学校压力相关，可能是躯体化防御。题干用“可能”表述准确，故应判断正确；学生判错忽略了身心联系。",
-   "tip": "查无生理原因、与压力同步的躯体症状，提示躯体化。",
+   "analysis": "依据：躯体化防御指个体将心理冲突或压力转化为身体症状。晓君长期因成绩差受批评，一进校门即腹痛，而生理检查无异常，说明腹痛与学校压力相关，可能是躯体化自我心理防御。题干用“可能”表述，留有余地，符合防御机制推断的特点，故判断正确。学生判错，忽略了身心联系及“可能”这一限定，把心理防御机制误认为必须有明确意识或生理病变。",
+   "tip": "抓住“可能”与“生理无异常”，理解躯体化是心理压力转为身体症状。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -20951,8 +33084,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "B",
-   "analysis": "教师对成绩突然进步的学生仍持怀疑态度，甚至怀疑其通过不正常手段取得好成绩，说明教师原有期望固定不变、未随新信息调整，属于维持性期望效应。学生误选社会刻板效应；刻板效应是对某类群体的固定印象，题干针对具体学生原有期望的维持，故B成立。",
-   "tip": "维持性期望是旧期望不随新信息调整。",
+   "analysis": "依据：维持性期望效应指教师原有期望固定不变，不随学生新信息调整。教师对成绩突然进步的学生仍持怀疑，甚至怀疑其通过不正常手段取得好成绩，说明教师未根据新表现更新期望，属于维持性期望效应，B正确。A社会刻板效应是对某类群体的固定印象，题干针对具体学生原有期望的维持，不是群体刻板印象；C罗森塔尔效应是教师积极期望促进学生进步；D自我应验效应强调期望导致预期结果实现，均不符。",
+   "tip": "区分“维持原有期望”与“群体刻板印象”，题干针对具体学生。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -20978,8 +33111,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "C",
-   "analysis": "题干说个体与别人一起活动或有别人在场时行为效率提高，这是社会助长，也称社会促进。学生误选从众效应；从众是群体压力下态度行为与多数一致。社会惰化是群体中个体努力减少。故正确答案为C，学生的B项错在概念混淆。",
-   "tip": "他人在场提高效率是社会助长，降低效率是社会抑制。",
+   "analysis": "依据：社会助长（社会促进）指个体与别人一起活动或有别人在场时行为效率提高，C正确。A利他效应指帮助他人的行为倾向，与效率提高无关；B从众效应是群体压力下态度行为与多数人一致，题干未涉及多数压力；D社会惰化是群体中个体努力减少、效率下降，与题干效率提高相反。学生误选B，混淆了从众与社会助长。",
+   "tip": "记住：他人在场效率提高是社会助长，效率下降是社会惰化。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -21000,8 +33133,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "×（错误）",
-   "analysis": "题干关键限定词是“小学阶段”。小学儿童的主导活动是学习，游戏是幼儿期即学前期的主导活动，虽在小学仍有作用但不是主导活动。学生判断为“对”，混淆了幼儿期与小学阶段的主导活动，正确答案为“错”。",
-   "tip": "幼儿期游戏主导，小学阶段学习主导。",
+   "analysis": "依据：小学阶段儿童的主导活动是学习，游戏是幼儿期（学前期）的主导活动。题干关键限定词是“小学阶段”，把幼儿期的主导活动套到小学阶段，表述错误。游戏在小学仍有重要作用，但不是主导活动。学生判对，混淆了幼儿期与小学阶段的主导活动，忽略了“小学阶段”这一限定。",
+   "tip": "主导活动随年龄变化：幼儿期游戏，小学阶段学习。",
    "special": "",
    "errorType": "记忆偏差",
    "importance": 3,
@@ -21022,8 +33155,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错",
    "answer": "√（正确）",
-   "analysis": "题干关键限定词是“不需要成人引导”。游戏本质上是儿童自发、自愿、伴随愉悦体验的活动，不必依赖成人指令或强制引导；成人可以引导，但不是游戏成立的必要条件。学生判“错”把不需要引导理解为绝对禁止成人参与，属于过度推理，正确答案为“对”。",
-   "tip": "游戏自发自愿愉悦，不依赖成人指令，但可有引导。",
+   "analysis": "依据：游戏本质上是儿童自发、自愿、伴随愉悦体验的活动，不必依赖成人指令或强制引导。题干关键限定词是“不需要成人引导”，指游戏成立不以成人引导为必要条件，并非绝对禁止成人参与。成人可以引导，但不是游戏本质的必要条件。学生判错，把“不需要引导”过度理解为“禁止成人参与”，属于过度推理，故题干正确。",
+   "tip": "“不需要”指非必要条件，不等于“禁止”，注意避免过度推理。",
    "special": "",
    "errorType": "过度推理",
    "importance": 3,
@@ -21049,8 +33182,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "D",
-   "analysis": "孙老师明确提出背诵或复述任务并检查落实，主要针对小学低段儿童识记目的性较差，需要教师明确任务、督促完成。学生误选B；低段儿童较多机械记忆是记忆方式特点，但不能解释教师为何要明确识记任务并检查。A、C也不是该做法的主要依据，故正确答案为D。",
-   "tip": "明确任务并检查，针对低段儿童识记目的性差。",
+   "analysis": "依据：小学低段儿童识记目的性较差，需要教师明确提出识记任务并检查落实。孙老师明确要求背诵或复述并检查，主要针对的是识记目的性较差，D正确。A无意记忆占主导是记忆类型特点，不能解释为何要明确任务；B较多机械记忆是记忆方式特点，也不能解释明确任务与检查；C形象记忆为主是记忆内容特点，同样不是该做法的主要依据。学生误选B，混淆了记忆方式与识记目的性。",
+   "tip": "明确任务并检查，针对的是“识记目的性差”，不是记忆方式。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -21077,8 +33210,8 @@ window.JYX_DATA = {
    ],
    "mine": "ABCD",
    "answer": "ACD",
-   "analysis": "A正确，自我描述由具体外部特征向抽象内部特征发展；B错误，自我评价应由他律向自律发展，而非自律向他律；C正确，能用心理词汇描述但仍较具体；D正确，常提姓名、年龄、性别；E错误，小学生尚难用统一标准前后一致评价。学生选ABCD，多选了B，正确项未漏，正确答案为ACD。",
-   "tip": "自我评价从他律到自律，不是相反；B为反向错误。",
+   "analysis": "依据：小学生自我描述由具体外部特征向抽象内部特征发展，A正确；自我评价应由他律向自律发展，B说反了，错误；小学生能用心理词汇描述自己但仍以具体形式看待自己，C正确；回答“我是谁”常提姓名、年龄、性别，D正确；小学生尚难用统一标准前后一致评价自己，E错误。学生选ABCD，多选B，正确项未漏，正确答案为ACD。",
+   "tip": "自我评价方向是“他律→自律”，B项说反，注意方向词。",
    "special": "",
    "errorType": "多选",
    "importance": 3,
@@ -21099,8 +33232,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错",
    "answer": "√（正确）",
-   "analysis": "儿童自我意识与自我教育能力的发展一般遵循从自我中心到他律、再从他律到自律的规律，符合个体由外部规范逐渐转向内部自律的发展特点。题干表述正确，学生判错。关键限定词是“从自我中心到他律再到自律”，正确答案为对。",
-   "tip": "自我发展顺序：自我中心—他律—自律。",
+   "analysis": "依据：儿童自我意识与自我教育能力发展一般遵循从自我中心到他律、再从他律到自律的规律，体现由外部规范逐渐转向内部自律的发展特点。题干关键限定词是“从自我中心到他律再到自律”，表述正确。学生判错，可能混淆了自我评价发展中的“他律向自律”方向，或误以为顺序相反。",
+   "tip": "记住发展顺序：自我中心→他律→自律，方向不可颠倒。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -21127,8 +33260,8 @@ window.JYX_DATA = {
    ],
    "mine": "ABCE",
    "answer": "BD",
-   "analysis": "案例中小聪关注外貌、觉得同学评价一举一动、因失误闷闷不乐，体现青少年自我中心导致高估自身重要性，以及假想观众现象，故B、D成立。学生多选A、C、E：A、E是一般论述而非案例直接反映，C称无关错误；同时漏选D。正确答案BD。",
-   "tip": "假想观众不等于人人评价，解题要紧扣案例。",
+   "analysis": "依据：案例中小聪关注外貌、觉得同学评价其一举一动、因失误闷闷不乐，体现青少年自我中心导致高估自身重要性（B），以及“假想观众”现象、过度关注他人评价（D）。A、E是一般性论述，非案例直接反映；C称自我认同与埃里克森“自我同一性”无关，表述错误。学生选ABCE，多选A、C、E且漏选D，正确答案为BD。",
+   "tip": "案例题抓“假想观众”和“高估重要性”，无关的一般论述不选。",
    "special": "",
    "errorType": "多选",
    "importance": 3,
@@ -21149,8 +33282,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "×（错误）",
-   "analysis": "学习是因经验引起的相对持久变化，这种变化既可能是外显行为变化，也可能是行为潜能、能力或心理倾向变化。题干只说“行为变化”，表述不完整且易将学习等同于行为改变。学生判对忽略行为潜能等限定，正确答案为错。",
-   "tip": "学习不等于行为变化，还包括潜能和倾向。",
+   "analysis": "依据：学习是因经验引起的相对持久的变化，这种变化既可能是外显行为变化，也可能是行为潜能、能力或心理倾向变化。题干只说“行为变化”，表述不完整，易将学习等同于外显行为改变。学生判对，忽略了“相对持久”及行为潜能等限定，把学习定义窄化为行为变化，故题干错误。",
+   "tip": "学习变化包括行为潜能和心理倾向，不限于外显行为。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -21171,8 +33304,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "×（错误）",
-   "analysis": "学习是经验引起的相对持久变化，但学习结果未必立即或直接以行为变化形式表现出来，也可能表现为行为潜能、认知或心理倾向变化。题干“因此……将会以行为变化形式表现出来”过于绝对。学生判对忽略“将会”这一绝对限定，正确答案为错。",
-   "tip": "学习结果不等于外显行为，潜能也可体现。",
+   "analysis": "依据：学习是经验引起的相对持久变化，但学习结果未必立即或直接以行为变化形式表现出来，也可能表现为行为潜能、认知或心理倾向变化。题干“因此……将会以行为变化的形式表现出来”过于绝对，关键限定词“将会”把可能性说成必然性。学生判对，忽略了这一绝对化表述，故题干错误。",
+   "tip": "注意“将会”这类绝对词，学习结果不一定直接表现为行为。",
    "special": "",
    "errorType": "审题漏限定词",
    "importance": 3,
@@ -21193,8 +33326,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "×（错误）",
-   "analysis": "学习可由经验或练习解释，但并非只限于可观察的行为变化，还包括行为潜能、能力和心理倾向变化；且可观察行为变化未必都是学习。题干关键限定词“可观察的行为变化”过窄，表述错误。学生判对忽略该限定，正确答案为错。",
-   "tip": "学习不可只限定为可观察行为变化。",
+   "analysis": "依据：学习可由经验或练习解释，但并非只限于可观察的行为变化，还包括行为潜能、能力和心理倾向变化；同时，可观察的行为变化未必都是学习（如疲劳、药物引起的变化）。题干关键限定词“可观察的行为变化”过窄，表述错误。学生判对，忽略了学习结果的潜在性和行为变化的非学习性，故题干错误。",
+   "tip": "学习不等于可观察行为变化，还包括潜能变化，且行为变化未必是学习。",
    "special": "",
    "errorType": "审题漏限定词",
    "importance": 3,
@@ -21215,8 +33348,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "×（错误）",
-   "analysis": "每天做广播体操若已熟练，是技能自动化和习惯性重复，并未体现由经验引起新的相对持久变化；学习强调变化过程而非重复表现。题干关键限定词“每天做广播体操”不能直接判为学习。学生判对把重复行为当学习，正确答案为错。",
-   "tip": "重复表现不等于新学习，熟练非新变化。",
+   "analysis": "本题考查学习判定条件。学习是由经验引起的相对持久的行为或心理倾向变化，强调“变化过程”而非重复表现。题干关键限定词是“每天做广播体操”，若该行为已熟练，则属于技能自动化和习惯性重复，并未体现由经验引起新的相对持久变化，因此不能直接判为学习。依据：学习定义（经验引起、相对持久变化）。学生判对是把重复行为误当学习，正确答案为错。",
+   "tip": "关键看有无“经验引起的新变化”，重复熟练行为不等于学习。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -21242,8 +33375,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "D",
-   "analysis": "学习是经验引起的相对持久变化。“不怕见生人了”体现经验引起的心理倾向和行为改变，属于学习；每天跑步是重复行为，未体现新变化；视力下降属生理变化；装修房屋是环境改变而非学习。学生选A误把重复行为当学习，正确答案D。",
-   "tip": "看经验引起持久变化，不是看重复动作。",
+   "analysis": "本题考查学习现象判断。学习是经验引起的相对持久变化。A每天跑步是重复行为，未体现新变化，不是学习；B视力下降属生理变化，非经验引起，不是学习；C装修房屋是环境改变而非学习者自身变化，不是学习；D不怕见生人了体现经验引起的心理倾向和行为改变，属于学习。学生选A误把重复行为当学习，正确答案D。依据：学习定义（经验引起、相对持久变化）。",
+   "tip": "排除生理变化、环境改变和单纯重复，抓住经验引起的持久改变。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -21270,8 +33403,8 @@ window.JYX_DATA = {
    ],
    "mine": "ABD",
    "answer": "ABDE",
-   "analysis": "A见贤思齐属观察学习；B吃一堑长一智属经验总结；C含梅生津是先天反射，不是学习；D近朱者赤属环境经验影响；E守株待兔是偶然经验引起期待和行为变化，属学习。学生漏选E，其余判断正确，正确答案ABDE。",
-   "tip": "含梅生津非学习，守株待兔属经验学习。",
+   "analysis": "本题考查学习现象判断。A见贤思齐属观察学习；B吃一堑长一智属经验总结引起的行为改变；C含梅生津是先天反射，不是学习；D近朱者赤近墨者黑属环境经验影响；E守株待兔是偶然经验引起期待和行为变化，属学习。学生漏选E，其余判断正确，正确答案ABDE。依据：学习定义（经验引起相对持久变化）及经典条件反射、观察学习。",
+   "tip": "先天反射如含梅生津不算学习；偶然经验引起的期待变化也算学习。",
    "special": "",
    "errorType": "漏选",
    "importance": 3,
@@ -21298,8 +33431,8 @@ window.JYX_DATA = {
    ],
    "mine": "ABCD",
    "answer": "ACD",
-   "analysis": "A猴子模仿剥橘子属观察学习；B孩子每天叫爸爸多属成熟或重复习惯，未体现新经验变化；C被蛇咬后怕井绳属条件反射泛化；D批评后不迟到属经验引起持久行为改变；E鸠占鹊巢是本能。学生多选B，正确答案ACD。",
-   "tip": "模仿、条件反射、行为改变属学习；重复习惯非新学习。",
+   "analysis": "本题考查学习行为判断。A猴子模仿剥橘子属观察学习；B孩子每天叫爸爸多属成熟或重复习惯，未体现新经验变化，不是学习；C被蛇咬后怕井绳属条件反射泛化，是学习；D批评后不迟到属经验引起持久行为改变，是学习；E鸠占鹊巢是本能，不是学习。学生多选B，正确答案ACD。依据：学习定义（经验引起相对持久变化）及观察学习、条件反射泛化。",
+   "tip": "本能和单纯重复习惯要排除，观察模仿与经验引起的持久改变算学习。",
    "special": "",
    "errorType": "多选",
    "importance": 3,
@@ -21320,8 +33453,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错",
    "answer": "√（正确）",
-   "analysis": "学生选错，正确答案为对。与低等动物相比，高等动物出生时本能反应较少，神经系统可塑性和学习能力更强，后天习得行为在生活中所占作用更大。这体现了动物进化中本能作用下降、学习作用上升，题干表述正确。",
-   "tip": "高等动物：本能少、可塑性大、后天学习作用更大。",
+   "analysis": "本题考查本能与后天学习的关系。题干核心限定词是“与低等动物相比”“高等动物”“本能反应较小”“后天成分作用更大”。高等动物神经系统可塑性更强、学习能力更高，出生时本能反应相对较少，后天习得行为在生活中所占作用更大，体现动物进化中本能作用下降、学习作用上升。学生选错，正确答案为对。依据：动物进化中本能与学习此消彼长的规律。",
+   "tip": "高等动物本能少、学习强，后天行为作用更大，题干正确。",
    "special": "",
    "errorType": "记忆偏差",
    "importance": 3,
@@ -21348,8 +33481,8 @@ window.JYX_DATA = {
    ],
    "mine": "BCD",
    "answer": "BCDE",
-   "analysis": "学生选BCD，漏选E。学生学习以间接经验为主线，具计划性、组织性、目的性，并有一定程度的被动性，故应选BCDE。A错误，直接经验只是辅助，不是主线；E体现学生受教师指导、尚在发展中的受动特点，不能排除。",
-   "tip": "间接经验为主线；有目的计划组织；还有一定被动性。",
+   "analysis": "本题考查学生学习特点。学生学习以间接经验掌握为主线，具计划性、组织性、目的性，并有一定程度的被动性，故应选BCDE。A错误，直接经验只是辅助，不是主线；E体现学生受教师指导、尚在发展中的受动特点，不能排除。学生选BCD漏选E，正确答案BCDE。依据：学生学习特点（间接经验为主线、计划组织性、目的性、被动性）。",
+   "tip": "间接经验是主线，直接经验仅辅助；被动性是学生受指导的特点，不能漏。",
    "special": "",
    "errorType": "漏选",
    "importance": 3,
@@ -21375,8 +33508,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "D",
-   "analysis": "学生选C错误，正确答案为D。打排球本身含运动技能，但题干强调学会后“爱上了这项运动，经常课余练习”，落点是习得的行为倾向和情感态度，属于态度学习。运动技能只指协调完成排球动作本身，不能涵盖喜爱与坚持练习。",
-   "tip": "抓住“爱上、经常练习”：是态度改变，不是单纯动作技能。",
+   "analysis": "本题考查加涅学习结果分类中的态度学习。打排球本身含运动技能，但题干落点是学会后“爱上了这项运动，经常课余练习”，强调习得的行为倾向和情感态度，属于态度学习。A知识策略侧重认知调控；B智慧技能侧重运用符号规则；C运动技能只指协调完成排球动作本身，不能涵盖喜爱与坚持练习。学生选C错误，正确答案D。依据：加涅态度学习分类。",
+   "tip": "抓住“爱上、经常练习”的情感倾向，落点是态度而非动作本身。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -21402,8 +33535,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "D",
-   "analysis": "学生选A错误，正确答案为D。小林学会使用电子白板上课，核心是通过练习形成规范、协调、连贯的操作动作序列，属于动作技能学习。智力技能侧重运用符号、概念和规则进行认知判断与问题解决，不能涵盖白板按键、触控等身体操作。",
-   "tip": "使用仪器、设备、工具的操作能力，优先判为动作技能。",
+   "analysis": "本题考查加涅学习结果分类中的动作技能。小林学会使用电子白板上课，核心是通过练习形成规范、协调、连贯的操作动作序列，属于动作技能学习。A智力技能侧重运用符号、概念和规则进行认知判断与问题解决，不能涵盖白板按键、触控等身体操作；B认知策略侧重调控自身认知过程；C言语信息侧重陈述性知识记忆。学生选A错误，正确答案D。依据：加涅动作技能学习分类。",
+   "tip": "白板按键触控是身体操作序列，属动作技能，不是智力技能。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -21429,8 +33562,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "D",
-   "analysis": "学生选C错误，正确答案为D。拍手、挥手虽含动作，但儿童学到的是用约定手势传达“高兴欢迎”“再见”的符号意义，属于运用符号与环境交流的智慧技能；动作技能强调身体动作本身的协调熟练。若只训练动作幅度速度才是动作技能。",
-   "tip": "有约定含义的拍手挥手是符号交流；别被外在动作迷惑。",
+   "analysis": "本题考查加涅学习结果分类中智慧技能与动作技能的区分。拍手、挥手虽含动作，但儿童学到的是用约定手势传达“高兴欢迎”“再见”的符号意义，属于运用符号与环境交流的智慧技能。A言语信息侧重陈述性知识；B认知策略侧重调控认知过程；C动作技能强调身体动作本身的协调熟练，若只训练动作幅度速度才是动作技能。学生选C错误，正确答案D。依据：加涅智慧技能分类。",
+   "tip": "手势承载符号意义属智慧技能；只练动作协调熟练才是动作技能。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -21456,8 +33589,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "A",
-   "analysis": "规则学习是掌握概念间关系并形成原理，其直接先决条件是定义性概念，即先理解概念的本质定义。学生选知觉辨别，只是更低级的智慧技能，不能直接支撑规则学习，故错误。",
-   "tip": "规则之前须先掌握定义性概念，辨别只是低阶基础。",
+   "analysis": "本题考查规则学习的先决条件。规则学习是掌握概念间关系并形成原理，其直接先决条件是定义性概念，即先理解概念的本质定义，故正确答案A。B具体概念是更低层次的概念学习；C知觉辨别只是更低级的智慧技能，不能直接支撑规则学习；D操作程序属动作或程序性内容，非规则学习的直接前提。学生选C错误。依据：加涅智慧技能层次（辨别—具体概念—定义性概念—规则）。",
+   "tip": "规则学习直接前提是定义性概念，知觉辨别层次太低不能直接支撑。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -21483,8 +33616,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "A",
-   "analysis": "听到铃声就收拾书包，是先接受特定信号再作出反应，属于经典条件反射式的信号学习。学生选刺激—反应学习，但该层次强调行为后受强化而增加，不强调信号先行，故混淆。",
-   "tip": "先有信号后有反应是信号学习；反应后强化才S-R。",
+   "analysis": "本题考查加涅学习层次中的信号学习。听到铃声就收拾书包，是先接受特定信号再作出反应，属于经典条件反射式的信号学习，故正确答案A。B刺激—反应学习强调行为后受强化而增加，不强调信号先行；C连锁学习是多个动作序列的联结；D辨别学习是对不同刺激作出不同反应。学生选B混淆了信号先行与强化后行为增加。依据：加涅信号学习（经典条件反射）。",
+   "tip": "信号先行引发反应是信号学习；行为后受强化增加才是刺激—反应学习。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -21510,8 +33643,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "C",
-   "analysis": "学习G=mg后直接代入质量计算重力，是按已学公式进行运算，属于规则学习。学生选问题解决属过度推理；问题解决需综合运用规则处理新情境，不是简单套公式。",
-   "tip": "直接套用公式计算是规则学习，综合运用才是问题解决。",
+   "analysis": "本题考查加涅学习层次中的规则学习。学习G=mg后直接代入质量计算重力，是按已学公式进行运算，属于规则学习，故正确答案C。A辨别学习是对不同刺激作出不同反应；B概念学习是掌握一类事物的共同本质特征；D问题解决需综合运用多条规则处理新情境，不是简单套公式。学生选D属过度推理。依据：加涅规则学习与问题解决的区分。",
+   "tip": "直接套用已学公式是规则学习；综合多条规则处理新情境才是问题解决。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -21538,8 +33671,8 @@ window.JYX_DATA = {
    ],
    "mine": "BDE",
    "answer": "BCE",
-   "analysis": "B为试误式机械发现，C为解决现实问题式有意义发现，E为在引导下理解概念关系的有意义接受，均正确；A乘法口诀是机械接受而非有意义，D论文写作也不是机械发现。学生选BDE，漏C且误选D。",
-   "tip": "接受与发现看内容先否呈现，机械与意义看新旧知识有无实质联系，两维可交叉。",
+   "analysis": "依据奥苏贝尔两个维度分类：接受—发现、机械—有意义。A记乘法口诀是机械接受，非有意义，错；B试误解决问题属机械的发现学习，对；C研究现实问题需自主发现并建立实质联系，属有意义的发现学习，对；D论文写作有指导但需独立思考，非机械发现，错；E在教师引导下弄清概念关系，属有意义的接受学习，对。故答案为BCE。",
+   "tip": "区分两个维度：接受/发现看知识来源，机械/意义看是否建立实质联系。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -21560,8 +33693,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错",
    "answer": "√（正确）",
-   "analysis": "教师精心设计的教学并非机械灌输，若借助问题情境引导学生主动思考并建立新旧知识联系，既可成为有意义学习，也可含教师指导下的发现过程。学生判错是把“听教师教”一律等同接受学习，故错误。",
-   "tip": "“听讲”不等于机械接受，“精心设计”可包含启发探究，关键看学生是否主动建构。",
+   "analysis": "题干核心限定词是“精心设计的教学”和“有指导的发现”。教师精心设计并非机械灌输，若创设问题情境引导学生主动思考、建立新旧知识联系，既可属有意义学习，也可含教师指导下的发现过程，故题干正确。易错点是把“听教师教”一律等同于机械接受学习，忽视教学设计与学生主动建构。",
+   "tip": "“听教师教”不等于机械接受，关键看是否主动建立意义联系。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -21587,8 +33720,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "B",
-   "analysis": "学生运用公式解题并非直接接受现成答案，需在教师指导下尝试、操作并自行求通，属发现；若只套公式而未形成实质理解，属机械，故为有指导的发现式机械学习。D把发现误作接受、机械误作意义。",
-   "tip": "套公式不一定有意义：未理解关系只机械，过程需自行尝试则偏发现。",
+   "analysis": "依据奥苏贝尔两维度分类。学生运用公式解题需在教师指导下尝试操作、自行求通，属有指导的发现；若只套公式未形成实质理解，属机械，故为有指导的发现式机械学习，B对。A“独立发现”与“有指导”矛盾；C误判为有意义；D把发现误作接受、机械误作意义。",
+   "tip": "套公式未理解=机械；教师指导下尝试=有指导的发现。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -21615,8 +33748,8 @@ window.JYX_DATA = {
    ],
    "mine": "CE",
    "answer": "BCE",
-   "analysis": "我国教育心理学通常把学生学习分为知识学习、技能学习和行为规范学习三类。B行为规范、C知识、E技能正确；A审美和D解决问题不是该分类并列项。学生只选CE，漏掉B，属漏选。",
-   "tip": "记忆口诀“知、技、规”：知识、技能、行为规范三类，勿把解决问题单列。",
+   "analysis": "依据我国教育心理学对学生学习类型的划分，通常分为知识的学习、技能的学习和行为规范的学习三类。B行为规范、C知识、E技能均属并列项，正确；A审美学习、D解决问题的学习不是该分类的并列类别，排除。故答案为BCE，学生漏选B。",
+   "tip": "记住三类：知识、技能、行为规范，缺一不可。",
    "special": "",
    "errorType": "漏选",
    "importance": 3,
@@ -21642,8 +33775,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "A",
-   "analysis": "小辰已形成放学踢球的准备状态，因下雨计划突然受阻，需要未获满足而低落，正体现准备律。效果律讲反应后奖惩对联结的影响，本题并无实际行为结果强化；学生误把消极情绪当效果。",
-   "tip": "计划落空、准备受阻而烦恼，是准备律；行为后满意或烦恼才看效果律。",
+   "analysis": "依据桑代克准备律：个体形成某种准备状态后，若活动受阻、需要未获满足，会产生消极情绪。小辰已形成放学踢球的准备，因下雨取消而低落，正体现准备律，A对。B效果律讲反应后奖惩对联结的影响，本题无实际行为结果强化；C近因律、D消退律均不符。学生误把消极情绪当效果。",
+   "tip": "准备受阻生低落=准备律；有奖惩结果才谈效果律。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -21669,8 +33802,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "B",
-   "analysis": "桑代克练习律强调S—R联结因重复和应用而增强，包括应用律与失用律，题干“强调联结的应用”正指练习律。效果律强调伴随满意结果使联结加强，并非单指应用；学生选C混淆二者。",
-   "tip": "反复应用使联结强是练习律；结果满意使联结强是效果律，抓住“应用/满意”。",
+   "analysis": "依据桑代克练习律：S—R联结因重复和应用而增强，包括应用律与失用律，题干“强调联结的应用”正指练习律，B对。A准备律讲学习前的准备状态；C效果律强调伴随满意结果使联结加强，并非单指应用；D强化律非桑代克三律之一。学生选C混淆练习律与效果律。",
+   "tip": "联结因“应用/重复”增强=练习律；因“满意结果”增强=效果律。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -21691,8 +33824,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "×（错误）",
-   "analysis": "桑代克效果律强调反应后满意结果增强联结，后来演化为强化理论；练习律强调联结因练习增强、不用减弱，并非演化为强化理论。题干把两律的后继发展说反，故判断错误。学生答“对”混淆两律。",
-   "tip": "效果律演化为强化理论，练习律强调练习与不用，二者不可颠倒。",
+   "analysis": "题干核心是两律的后继发展对应关系。依据桑代克理论，效果律强调反应后满意结果增强联结，后来演化为强化理论；练习律强调联结因练习增强、不用减弱，并非演化为强化理论。题干把两律发展说反，故错误。易错点是混淆效果律与练习律的后续走向。",
+   "tip": "效果律→强化理论；练习律→用进废退，勿颠倒。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -21719,8 +33852,8 @@ window.JYX_DATA = {
    ],
    "mine": "ABDE",
    "answer": "AD",
-   "analysis": "第一信号系统由具体物理刺激引起：A铃声、D铃声均是具体声音信号，正确；B“禽流感”是语词，属第二信号系统；C“谈虎色变”由言语引起，属第二信号；E见风流泪是无条件反射。答案AD，学生多选B、E，未漏选。",
-   "tip": "动物听铃声可属第一信号；语词属第二信号，见风流泪非条件反射。",
+   "analysis": "第一信号系统由具体物理刺激引起。A狗听铃声分泌唾液、D学生听铃声进课堂，铃声均为具体声音信号，属第一信号系统，对；B“禽流感”是语词，属第二信号系统；C“谈虎色变”由言语引起，属第二信号系统；E见风流泪是无条件反射，非条件作用。故答案AD，学生多选B、E。",
+   "tip": "具体声光刺激=第一信号；语词=第二信号；见风流泪=无条件反射。",
    "special": "",
    "errorType": "多选",
    "importance": 3,
@@ -21746,8 +33879,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "A",
-   "analysis": "行为主义认为，利利被黑狗咬伤时，草垛与伤害体验结合形成刺激—反应联结，此后怕草垛、绕开走是后天习得的恐惧条件作用，A正确。学生选D把看到草垛的生理唤醒当作绕道行为原因，混淆情绪成分与行为习得，且行为主义强调联结。",
-   "tip": "行为主义看后天刺激—反应联结；生理唤醒不是绕道行为的根本原因。",
+   "analysis": "依据行为主义经典条件作用：利利被黑狗咬伤时，草垛与伤害体验结合形成刺激—反应联结，此后怕草垛、绕开走是后天习得的恐惧条件作用，A对。B“无意识控制”属精神分析视角；C“不合理认知”属认知学派；D把生理唤醒当作绕道行为原因，混淆情绪成分与行为习得。",
+   "tip": "行为主义看刺激—反应联结；怕草垛是后天习得。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -21774,8 +33907,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "A",
-   "analysis": "海狮对正确数字牌作出反应时得到投喂抚摸，对错误反应不予强化，从而学会只对特定正确刺激作出反应，这体现选择性强化下的刺激分化。获得是新条件反应建立过程，非此处重点。学生选D未抓住“正确强化、错误不强化”的区分作用。",
-   "tip": "只强化正确反应、不强化错误反应，是分化不是获得。",
+   "analysis": "依据巴甫洛夫经典条件作用规律：海狮对正确数字牌反应时得到投喂抚摸，对错误反应不予强化，从而学会只对特定正确刺激作出反应，体现选择性强化下的刺激分化，A对。B泛化是对相似刺激作相同反应；C消退是缺乏强化使反应减弱；D获得是新条件反应建立过程，非此处重点。学生选D未抓住“正确强化、错误不强化”的区分作用。",
+   "tip": "正确强化、错误不强化=分化；相似刺激同反应=泛化。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -21801,8 +33934,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "D",
-   "analysis": "测验失败先与批评结合产生焦虑，随后进考场、教师宣布考试等新线索又与已具信号作用的焦虑刺激结合，形成新的条件反应，属于高级条件作用。泛化是对相似刺激作相同反应。学生选A未看到“线索再作为条件刺激”的层级建立。",
-   "tip": "一个条件刺激再充当无条件刺激去建立新反应，是高级条件作用。",
+   "analysis": "依据巴甫洛夫高级条件作用：测验失败先与批评结合产生焦虑，随后进考场、教师宣布考试等新线索又与已具信号作用的焦虑刺激结合，形成新的条件反应，属高级条件作用，D对。A泛化是对相似刺激作相同反应；B分化是区分刺激；C消退是缺乏强化使反应减弱。学生选A未看到“线索再作为条件刺激”的层级建立。",
+   "tip": "新线索与已建立的条件刺激再结合=高级条件作用。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -21829,8 +33962,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "C",
-   "analysis": "建立条件反射时，中性刺激应先于或同时与无条件刺激呈现，使中性刺激获得信号意义；先呈现无条件刺激再呈现中性刺激不利于建立。C做法错误。学生选B，B是中性刺激在前，方向符合建立顺序；错在未审清“错误做法”及刺激先后。",
-   "tip": "建立条件反射要中性刺激在前或同时，不能先无条件后中性。",
+   "analysis": "依据条件反射建立规律：中性刺激应先于或同时与无条件刺激呈现，使中性刺激获得信号意义。A同时呈现可行；B先中性后条件刺激方向符合；D先中性紧接着无条件刺激是标准做法；C先呈现无条件刺激再呈现中性刺激，不利于建立条件反射，做法错误。故答案C，学生选B错在未审清“错误做法”及刺激先后。",
+   "tip": "中性刺激须在前或同时；先无条件后中性不利建立。",
    "special": "",
    "errorType": "审题漏限定词",
    "importance": 3,
@@ -21851,8 +33984,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错",
    "answer": "√（正确）",
-   "analysis": "判断为对。桑代克迷笼实验中的试误学习与斯金纳箱实验都以行为结果调节反应，属于操作性（工具性）条件作用传统；学生判错，误把桑代克的联结说排除在操作性条件反射之外，混淆了理论名称与实验范式。",
-   "tip": "桑代克试误、斯金纳操作，均重行为后果调节，二者同属操作性传统。",
+   "analysis": "题干核心限定词是“从性质上看”和“都属于操作性条件反射”。桑代克的迷笼实验属于试误学习，其联结说强调刺激与反应的联结，行为结果调节反应，属于操作性（工具性）条件作用传统；斯金纳箱实验更是典型的操作性条件反射。二者虽理论名称不同，但实验范式与行为结果调节反应的性质一致，故题干正确。易错点在于学生误把桑代克的“联结说”排除在操作性条件反射之外，混淆了理论名称与实验范式。依据：桑代克试误说与斯金纳操作性条件作用均强调行为后果对反应的调节。",
+   "tip": "区分理论名称与实验范式，桑代克试误亦属操作性传统。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -21880,8 +34013,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "C",
-   "analysis": "教师当众表扬本属正强化形式，但对小刚却造成耻辱，功能上成为厌恶刺激，并使其画画行为减少，故按行为后果判定为惩罚。学生选“以上都不是”错在只看刺激表面性质，忽视个体体验和行为频率变化，故应选C。",
-   "tip": "表扬若令个体难受并减少行为，功能上也是惩罚。",
+   "analysis": "题干关键是小刚因当众表扬感到耻辱，从此不再画画，行为频率下降。A正强化：表扬本属正强化形式，但此处未使画画行为增加，反而减少，故不符。B负强化：负强化是撤销厌恶刺激以增加行为，此处行为减少，不符。C惩罚：惩罚以厌恶刺激或撤销愉快刺激使行为减少；表扬对小刚构成厌恶体验，功能上成为惩罚，导致画画行为减少，故C正确。D以上都不是：错在只看刺激表面性质，忽视个体体验和行为频率变化。依据：惩罚的判定以行为后果和频率变化为准。",
+   "tip": "惩罚看行为是否减少，不看刺激表面是表扬还是批评。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -21907,8 +34040,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "C",
-   "analysis": "学生收好书本后教授停止授课，等于撤除了他们不喜欢的上课刺激，使提前收书行为增加，符合负强化。学生选“获得”并非该理论中的强化分类，且未看清“停止授课”是撤销厌恶刺激，不是给予奖励，故应选C。",
-   "tip": "收书换来停课或提前下课，撤厌恶增行为是负强化。",
+   "analysis": "题干关键：学生收书后教授停止授课，收书行为增加。A正强化：正强化是给予愉快刺激以增加行为，此处是“停止授课”即撤除上课刺激，不是给予奖励，不符。B获得：并非该理论中的强化分类，概念不成立。C负强化：撤除学生不喜欢的上课刺激（停止授课），使提前收书行为增加，符合负强化，故C正确。D分化：分化是对不同刺激作出不同反应，与题干无关。易错点在于未看清“停止授课”是撤销厌恶刺激而非给予奖励。依据：负强化即撤销厌恶刺激以增强行为。",
+   "tip": "停止授课是撤除厌恶刺激，属负强化而非正强化。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -21929,8 +34062,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错",
    "answer": "√（正确）",
-   "analysis": "按题设与斯金纳操作性条件作用理论，学习是刺激—反应—结果之间联结的形成，由外部强化安排行为，学生主要处于接受外部塑造的地位，因此该判断为对。学生判错，可能把它与强调主动建构的建构主义学生观相混淆。",
-   "tip": "斯金纳重外部强化塑造，别套用建构主义的主动建构观。",
+   "analysis": "题干核心限定词是“按照斯金纳的学习理论”。斯金纳操作性条件作用认为学习是刺激—反应—结果之间联结的形成，由外部强化安排和塑造行为，学生主要处于接受外部塑造的地位，故题干判断为正确。易错点在于学生可能把它与强调主动建构的建构主义学生观相混淆，误判为错。依据：斯金纳操作性条件作用理论强调外部强化对行为的塑造作用。",
+   "tip": "斯金纳强调外部强化塑造，学生观偏被动接受。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -21957,8 +34090,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "B",
-   "analysis": "逃避条件作用是厌恶刺激已经出现后作出反应以脱离；回避条件作用是预警信号出现时提前反应，防止厌恶刺激到来。小东预先不上街避开生人，小西闻喇叭声提前躲避，均发生在厌恶刺激真正出现前，故属回避，学生选A混淆二者。",
-   "tip": "刺激已出现再躲是逃避，见预警信号先避是回避，务必区分。",
+   "analysis": "题干关键：小东预先不上街避开生人，小西闻喇叭声提前躲避，二者均发生在厌恶刺激真正出现之前。A逃避条件作用：厌恶刺激已经出现后作出反应以脱离，与题干“预先”“提前”不符。B回避条件作用：预警信号出现时提前反应，防止厌恶刺激到来，小东避开生人、小西闻声躲避均属此类，故B正确。C正强化：与增加行为、给予愉快刺激有关，不符。D本能：题干行为是条件作用习得，非本能。易错点在于混淆逃避（刺激已出现）与回避（刺激未出现）。依据：回避条件作用在厌恶刺激出现前作出反应。",
+   "tip": "刺激未出现即反应是回避，已出现才反应是逃避。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -21985,8 +34118,8 @@ window.JYX_DATA = {
    ],
    "mine": "ACDE",
    "answer": "ABCDE",
-   "analysis": "A普雷马克原理用高频活动强化低频活动，属正强化；B惩罚须遵循负强化原理，引导替代行为并避免厌恶泛化，方能增效；C负惩罚减行为、负强化增行为，方向正确；D消退是无强化并减少不良行为；E过度惩罚易致对抗。故全选。",
-   "tip": "惩罚不是越严越好，须防对抗并配合替代行为强化。",
+   "analysis": "A正确：普雷马克原理用高频活动强化低频活动，属正强化。B正确：惩罚须遵循负强化原理，引导替代行为、避免厌恶泛化，方能产生最大教育价值。C正确：负惩罚撤销愉快刺激以降低行为概率，负强化撤销厌恶刺激以增强行为概率，方向正确。D正确：消退是无强化的过程，可减少不良行为、消除坏习惯。E正确：过度惩罚易使学生产生对抗心理，导致师生关系对立。故ABCDE全选。易错点在于B项表述易被误判，其实惩罚与负强化原理结合才能增效。依据：斯金纳强化与惩罚理论。",
+   "tip": "普雷马克属正强化，惩罚须结合负强化原理增效。",
    "special": "",
    "errorType": "漏选",
    "importance": 3,
@@ -22008,8 +34141,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "×（错误）",
-   "analysis": "程序教学由斯金纳提出，以操作性条件反射和行为主义强化理论为基础，强调小步子、及时反馈和强化；认知结构学习理论是布鲁纳的主张。学生判“对”把程序教学的理论基础误记为认知结构理论，故正确答案为错。",
-   "tip": "程序教学联斯金纳＝行为主义强化；认知结构联布鲁纳。",
+   "analysis": "题干核心限定词是“程序教学模式的理论基础”。程序教学由斯金纳提出，以操作性条件反射和行为主义强化理论为基础，强调小步子、及时反馈和强化，故题干判断为错误。易错点在于学生把程序教学的理论基础误记为认知结构学习理论；认知结构学习理论是布鲁纳的主张，与程序教学的行为主义基础不同。依据：斯金纳操作性条件作用理论是程序教学的理论基础。",
+   "tip": "程序教学基础是斯金纳行为主义，非布鲁纳认知结构。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -22036,8 +34169,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "D",
-   "analysis": "“言传不如身教”强调成人以身作则，儿童通过观察榜样习得行为，最能由班杜拉社会学习理论解释。学生选C联结学习理论过于强调刺激—反应联结，忽视榜样示范和观察模仿，故错误；正确答案为D。",
-   "tip": "身教榜样选社会学习；联结理论强调刺激—反应，忽视观察模仿。",
+   "analysis": "题干关键：“言传不如身教”强调成人以身作则，儿童通过观察榜样习得行为。A建构主义学习理论：强调主动建构知识，不直接解释榜样示范。B认知结构学习理论：布鲁纳强调认知结构形成，与榜样示范无关。C联结学习理论：过于强调刺激—反应联结，忽视榜样示范和观察模仿，不符。D社会学习理论：班杜拉强调观察学习、榜样示范和替代强化，最能解释“身教”作用，故D正确。易错点在于把“身教”简单归为刺激—反应联结。依据：班杜拉社会学习理论的观察学习。",
+   "tip": "身教靠榜样示范与观察模仿，属班杜拉社会学习理论。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -22064,8 +34197,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "B",
-   "analysis": "引发效应指榜样行为引发观察者已习得但原先未表现的相似行为。学生本知道答案却不主动回答，老师肯定示范者后陆续主动回答，说明示范引发了已有行为表现。去抑制强调原先因恐惧等受抑制的行为恢复；此处重在榜样带动表现，故B成立。学生选D混淆了引发与去抑制。",
-   "tip": "知道会而不做，榜样带动属引发；因害怕受抑后敢做属去抑制。",
+   "analysis": "题干关键：学生本知道答案却不主动回答，老师肯定示范者后陆续有学生主动回答。A习得效应：指通过观察获得新行为，此处学生已知道答案，非新习得。B引发效应：指榜样行为引发观察者已习得但原先未表现的相似行为，符合题干，故B正确。C抑制效应：指榜样行为使观察者原有行为受抑制，与题干行为增加相反。D去抑制效应：强调原先因恐惧等受抑制的行为恢复，此处重在榜样带动已有行为表现，非恐惧抑制的解除。易错点在于混淆引发与去抑制。依据：班杜拉观察学习的引发效应。",
+   "tip": "已习得未表现的行为被榜样带动，属引发效应。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -22091,8 +34224,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "D",
-   "analysis": "动机过程决定已习得的行为是否实际表现，受直接强化、替代强化和自我强化影响。李明已看到张红助人，说明注意发生；但未看到老师表扬，缺少替代强化，故日后不一定表现，属于动机过程。学生选A混淆了注意与表现条件。",
-   "tip": "看到但未必做，卡在动机；是否注意到示范才是注意。",
+   "analysis": "题干关键：李明已看到张红助人，说明注意过程已发生；但未看到老师表扬，缺少替代强化，故日后不一定表现。A注意：指对榜样行为的知觉，李明已看到，不符。B保持：指将示范信息编码储存，题干未强调记忆问题。C动作再现：指将符号表征转化为动作，题干未涉及。D动机：动机过程决定已习得行为是否实际表现，受直接强化、替代强化和自我强化影响，李明因未看到表扬而缺少替代强化，故属动机过程，D正确。易错点在于把“看到”误判为注意过程。依据：班杜拉观察学习四过程。",
+   "tip": "已习得是否表现取决于动机过程，替代强化是关键。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -22118,8 +34251,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "D",
-   "analysis": "班杜拉的动机过程又称强化与自我调节过程，涉及直接强化、替代强化和自我强化，决定习得行为是否表现，并贯穿观察学习。保持过程是将示范信息编码储存，不是强化调节过程。学生选B属概念记忆偏差，正确答案为D。",
-   "tip": "强化与自我调节对应动机过程，注意保持再现动机要记牢。",
+   "analysis": "题干关键：“又被称为强化与自我调节过程，始终贯穿于观察学习过程中”。A注意过程：指对榜样行为的知觉与选择，非强化调节。B保持过程：指将示范信息编码储存为表象或言语符号，不是强化与自我调节过程，学生选B属概念记忆偏差。C再现过程：指将符号表征转化为动作，非强化调节。D动机过程：又称强化与自我调节过程，涉及直接强化、替代强化和自我强化，决定习得行为是否表现，并贯穿观察学习，故D正确。依据：班杜拉观察学习四过程。",
+   "tip": "动机过程即强化与自我调节过程，贯穿观察学习。",
    "special": "",
    "errorType": "记忆偏差",
    "importance": 3,
@@ -22145,8 +34278,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "C",
-   "analysis": "自我强化是个体依据自定标准评价自己行为，达到目标后给予自我奖赏。小宇达到自己预期后看电影犒劳自己，属于自我强化。直接强化强调外部他人或环境给予奖惩，电影是自己安排的自我奖励，故C成立。学生选A混淆了自我奖赏与外部直接强化。",
-   "tip": "他人奖励是直接强化，自己达标奖励自己是自我强化。",
+   "analysis": "题干关键：小宇达到自己预期后看电影犒劳自己。A直接强化：强调外部他人或环境给予奖惩，此处电影是自己安排的自我奖励，不符。B替代强化：指观察他人受奖惩而增强或减弱行为，题干无榜样，不符。C自我强化：个体依据自定标准评价自己行为，达到目标后给予自我奖赏，小宇达到自己预期后看电影犒劳自己，符合自我强化，故C正确。D负强化：指撤销厌恶刺激以增强行为，题干是给予愉快刺激，不符。易错点在于混淆自我奖赏与外部直接强化。依据：班杜拉自我强化概念。",
+   "tip": "自定标准、自我奖赏属自我强化，非外部直接强化。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -22174,8 +34307,8 @@ window.JYX_DATA = {
    ],
    "mine": "AB",
    "answer": "ABCD",
-   "analysis": "布鲁纳所说的学科基本结构，包括学科的基本概念、基本原理、基本态度和基本方法。学生只选A、B，漏掉C基本态度、D基本方法，属于漏选；E“基本程序”不是其并列要素。正确答案为ABCD。",
-   "tip": "学科结构四要素：概念、原理、态度、方法；注意不是程序。",
+   "analysis": "布鲁纳在《教育过程》中提出，学科基本结构包括学科的基本概念、基本原理、基本态度和基本方法。A基本概念、B基本原理是结构的核心知识要素，C基本态度指学生对学科探究的态度，D基本方法指学科特有的探究方法，四者共同构成基本结构。E基本程序不属于布鲁纳并列提出的基本结构要素，属于干扰项。学生只选AB，漏选C、D，属于漏选。依据：布鲁纳结构主义教学理论。",
+   "tip": "记住基本结构四要素：概念、原理、态度、方法，不含程序。",
    "special": "",
    "errorType": "漏选",
    "importance": 3,
@@ -22201,8 +34334,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "C",
-   "analysis": "布鲁纳教学四原则为动机、结构、序列、强化。教师根据学生实际不断修正教学顺序，体现按最佳序列组织知识、由易到难且及时调整，符合序列原则。学生选结构原则，误把“调整顺序”当成组织学科结构，故错，选C。",
-   "tip": "改教学顺序选“序列”；呈现学科结构选“结构”，审清动作对象。",
+   "analysis": "布鲁纳提出教学四原则：动机原则、结构原则、序列原则、强化原则。序列原则指按最佳顺序呈现教学内容，且应根据学生实际和反馈及时调整教学顺序。题干中许老师发现效果不理想就修正、改变原有教学顺序，正是序列原则的体现。A动机原则强调激发内在动机；B结构原则强调呈现学科基本结构；D强化原则强调及时反馈与强化。学生选B，误把“调整顺序”理解为组织学科结构，故错。依据：布鲁纳教学四原则。",
+   "tip": "“调整教学顺序”对应序列原则，不是结构原则。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -22228,8 +34361,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "A",
-   "analysis": "布鲁纳提出动作、映象和符号三种表征方式，大致依次对应幼儿、学龄初期和学龄中后期。小学高年级学生已能用语言、符号和概念把握知识，最佳呈现形式是符号表征。学生选图像表征，停留在映象水平，故错，选A。",
-   "tip": "动作—图像—符号按年龄发展；高年级优先符号表征。",
+   "analysis": "布鲁纳提出三种表征形式：动作表征、映象（图像）表征、符号表征，大致依次对应幼儿期、学龄初期和学龄中后期。小学高年级学生处于学龄中后期，已能运用语言、符号和概念把握知识，最佳呈现形式是符号表征。A符号表征正确。B动作表征适合幼儿；C图像表征适合学龄初期；D情感表征不是布鲁纳提出的表征形式。学生选C，停留在映象水平，故错。依据：布鲁纳表征系统理论。",
+   "tip": "动作—幼儿，图像—学龄初期，符号—学龄中后期。",
    "special": "",
    "errorType": "记忆偏差",
    "importance": 3,
@@ -22255,8 +34388,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "B",
-   "analysis": "题干中“不指示学生如何做”“自己试着做”“采用跃进或捷径边做边想”，突出猜测、跳跃式思维，反映发现法强调直觉思维。学生选C内在动机，内在动机强调由内在兴趣驱动，与题干描述不符。正确答案B。",
-   "tip": "跃进、捷径、边做边想对应直觉思维；内在动机看兴趣驱动。",
+   "analysis": "发现法强调直觉思维，表现为教师不直接指示学生如何做，鼓励学生自己尝试，采用跃进、捷径、猜测等方式边做边想。题干中“不指示如何做”“自己试着做”“跃进或捷径边做边想”正突出直觉思维。A强调知识获得不是发现法特征；C内在动机强调由内在兴趣驱动，题干未体现；D环境因素与题干无关。学生选C，混淆了直觉思维与内在动机。依据：布鲁纳发现法特征。",
+   "tip": "“跃进、捷径、边做边想”是直觉思维的典型表现。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -22283,8 +34416,8 @@ window.JYX_DATA = {
    ],
    "mine": "ACD",
    "answer": "ABC",
-   "analysis": "布鲁纳强调学科内容的理论性和学术性、发展直觉思维、激发学生探求；A、B、C符合。D突出教师主导不是其核心，发现学习更重学生主动探究；E情意发展也非重点。学生漏选B、多选D。",
-   "tip": "布鲁纳重学科结构、直觉思维、探究；教师主导和情意非核心。",
+   "analysis": "布鲁纳教学理论强调：教学内容的理论性和学术性（A），鼓励发展直觉思维（B），注重激发学生对知识的探求（C），均符合。D突出教师主导作用不是布鲁纳的核心主张，发现学习更强调学生主动探究；E重视情意发展也不是其理论重点。学生漏选B、多选D。依据：布鲁纳结构主义教学理论。",
+   "tip": "布鲁纳重学科结构、直觉思维、主动探求，不突出教师主导。",
    "special": "",
    "errorType": "多选",
    "importance": 3,
@@ -22310,8 +34443,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "D",
-   "analysis": "A托尔曼主张S-O-R，B奥苏贝尔重视原有知识，C桑代克主张形成S-R联结，均正确。D错误在“必须”：维果斯基强调社会互动和最近发展区，但并非儿童学习都必须由成人指导，表述绝对化。学生误把C正确观点当错误。",
-   "tip": "维果斯基重社会互动，但“必须成人指导”绝对化；桑代克S-R正确。",
+   "analysis": "A托尔曼提出S-O-R，认为学习有中介变量，正确；B奥苏贝尔强调根据学生原有知识进行教学，正确；C桑代克认为学习实质是形成S-R联结，正确；D维果斯基强调社会互动和最近发展区，但“必须在成人指导下学习”表述绝对化，儿童也可在同伴互动中学习，故D错误。学生误把C正确观点当错误。依据：托尔曼、奥苏贝尔、桑代克、维果斯基学习理论。",
+   "tip": "维果斯基重社会互动，但“必须成人指导”过于绝对。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -22337,8 +34470,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "A",
-   "analysis": "按知识存在形式和复杂程度可分为符号学习、概念学习、命题学习。历史事件、地形等事实性知识属于符号学习或表征学习；命题学习是掌握概念间关系。学生选D命题学习错误，正确答案A。",
-   "tip": "事实、事件、地形多属符号学习；概念间关系才是命题学习。",
+   "analysis": "按知识存在形式和复杂程度，知识学习分为符号学习、概念学习、命题学习。符号学习又称表征学习，指学习单个符号或一组符号的意义，包括事实性知识。历史事件、地形等事实性知识属于符号学习。A正确。B连锁学习是加涅学习分类，不属于此分类；C过程学习不是该分类；D命题学习是掌握概念间关系，如“圆的直径是半径的两倍”。学生选D错误。依据：知识学习分类。",
+   "tip": "事实性知识属符号学习，概念间关系才属命题学习。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -22359,8 +34492,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "×（错误）",
-   "analysis": "题干关键“成都是一座历史悠久的城市”是具体城市的事实陈述，属于非概括性命题或事实性命题；概括性命题需反映一类事物的普遍本质联系。学生判为概括性命题错误，正确答案为错。",
-   "tip": "具体事实陈述不等于概括性命题；概括性命题要有普遍性。",
+   "analysis": "题干关键限定词是“成都是一座历史悠久的城市”，这是对具体城市的事实陈述，属于非概括性命题（事实性命题）。概括性命题需反映一类事物的普遍本质联系，如“城市是人口集中的地方”。学生判为概括性命题，混淆了具体事实陈述与普遍性概括。依据：命题学习分类。",
+   "tip": "具体事实陈述是非概括性命题，普遍本质联系才是概括性命题。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -22386,8 +34519,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "B",
-   "analysis": "布鲁纳认为学习过程包括获得、转化、评价。“超越给定信息”指对获得的信息进行改造、重组并超越原信息，对应转化；获得只是获取新信息，评价是检验加工是否适当。学生选A错误，正确答案B。",
-   "tip": "获得是拿信息，转化是超越重组，评价是检验。",
+   "analysis": "布鲁纳认为学习过程包括获得、转化、评价三个阶段。“超越给定信息”指对获得的信息进行改造、重组，超越原有信息，对应转化阶段。A获得只是获取新信息；C评价是检验加工是否适当；D动机不是学习过程阶段。学生选A，混淆了获得与转化。依据：布鲁纳学习过程三阶段。",
+   "tip": "获得—转化—评价，“超越给定信息”对应转化。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -22413,8 +34546,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "A",
-   "analysis": "同化指新信息与原有认知经验建立逻辑联系后，被纳入已有图式，并能利用背景知识进一步推理、预期，从而超越给定信息；题干正体现这一点。顺应需改变原有图式以适应新信息，题干未体现图式改组；平衡是认知冲突后的调节，重组也不是此处机制。错选B是把同化误作顺应。",
-   "tip": "同化纳新不改图式，顺应则须改变原有图式来适应新信息。",
+   "analysis": "同化指新信息与原有认知经验建立逻辑联系后，被纳入已有图式，并能利用背景知识进一步推理、预期，从而超越给定信息，题干正体现同化。A正确。B顺应需改变原有图式以适应新信息，题干未体现图式改组；C平衡是认知冲突后的调节；D重组不是此处机制。学生选B，把同化误作顺应。依据：皮亚杰同化与顺应。",
+   "tip": "纳入已有图式是同化，改变图式才是顺应。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -22441,8 +34574,8 @@ window.JYX_DATA = {
    ],
    "mine": "ACE",
    "answer": "AC",
-   "analysis": "A先学轴对称图形再学圆，是下位学习，正确；B由具体蔬菜到“蔬菜”概念是上位学习，错误；C由猫会爬树到邻居家的猫爬树，是派生类属下位，正确；D杠杆到定滑轮属下位或相关类属，不是上位；E平行四边形到菱形是下位而非上位。正确答案AC，学生多选E。",
-   "tip": "圆、菱形都是特例，归入上位概念是下位；具体到总类是上位。",
+   "analysis": "A先学“轴对称图形”再学“圆也是轴对称图形”，新知识纳入原有概念，属下位学习，正确；B由具体蔬菜到“蔬菜”概念，属上位学习，错误；C由“猫会爬树”到“邻居家的猫爬树”，属派生类属下位学习，正确；D杠杆到定滑轮属相关类属下位学习，不是上位；E平行四边形到菱形属下位学习，不是上位。学生多选E。依据：奥苏贝尔认知同化类型。",
+   "tip": "先具体后概括是上位，先概括后具体是下位。",
    "special": "",
    "errorType": "多选",
    "importance": 3,
@@ -22463,8 +34596,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错",
    "answer": "√（正确）",
-   "analysis": "相关类属学习指新知识纳入原有概念后使原有概念意义得到扩展、深化或修饰。记单词时从课文释义扩展到其他情境中的意义和用法，原有词义理解被丰富扩展，属于相关类属学习，不是派生类属。题干判断正确，学生误判为错。",
-   "tip": "派生类属只例证不改概念，相关类属会扩展原概念。",
+   "analysis": "题干核心限定是“不要只记课文中的汉语释义，还要通过课外阅读留心其他情境下的意义和用法”。相关类属学习指新知识纳入原有概念后使原有概念意义得到扩展、深化或修饰。记单词时从课文释义扩展到其他情境的意义和用法，原有词义理解被丰富扩展，属于相关类属学习，不是派生类属。题干判断正确，学生误判为错。依据：奥苏贝尔相关类属学习。",
+   "tip": "词义扩展、深化属相关类属，不是派生类属。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -22491,8 +34624,8 @@ window.JYX_DATA = {
    ],
    "mine": "CDE",
    "answer": "BCE",
-   "analysis": "A错，下位学习虽一般到特殊，但不属于发现学习；B对，下位学习常由教师或教科书呈现新知识；C对，上位学习对获得基本概念与规则重要；D错，上位学习需概括，效率不一定更高；E对，上位学习可由教师或教科书呈现结论或反馈。正确答案BCE，学生选CDE，多D漏B。",
-   "tip": "下位学习多由教材呈现，上位学习需概括；效率更高无依据。",
+   "analysis": "A错：下位学习虽遵循一般到特殊，但奥苏贝尔认为其多为接受学习，非发现学习。B对：下位学习常由教师或教科书呈现新知识，学生将其纳入已有上位观念。C对：上位学习需概括具体事例形成上位概念，对获得基本概念与规则意义重大。D错：上位学习需归纳概括，效率未必高于下位学习，不能一概而论。E对：上位学习可由教师或教科书呈现结论或反馈，引导学生概括。依据：奥苏贝尔认知同化理论。",
+   "tip": "下位学习多为接受学习，上位学习需概括，效率不必然更高。",
    "special": "",
    "errorType": "多选、漏选",
    "importance": 3,
@@ -22518,8 +34651,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "A",
-   "analysis": "教师先展示生活现象，为化学反应原理提供引导性、上位性的固定点，使学生把新知识纳入已有经验，运用的是奥苏贝尔认知同化学习理论。发现学习强调学生自主探究并获得结论；符号、完形理论均不符。学生错选B，误把教师引导当发现。",
-   "tip": "教师先给引导材料再讲解，多为同化而非发现。",
+   "analysis": "A对：曾老师先展示生活现象，为化学反应原理提供引导性固定点，使学生将新知识纳入已有经验，符合奥苏贝尔认知同化学习理论。B错：认知发现学习强调学生自主探究发现结论，题干是教师呈现引导材料，非学生发现。C错：符号学习理论指学习单个符号或词语的意义，不符。D错：完形学习理论强调顿悟与整体情境，不符。依据：奥苏贝尔认知同化理论。",
+   "tip": "教师先呈现引导材料助同化，属认知同化而非发现学习。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -22545,8 +34678,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "A",
-   "analysis": "记述文六要素是学生尚未具备的上位、概括性框架，先呈现后可同化具体课文，属于解释性（陈述性）组织者。学生选B错误：材料并非用已有相似观念作比较和辨别，比较性组织者强调新旧知识异同，故B不成立。",
-   "tip": "新材料陌生→解释性上位框架；有旧知需辨析→比较性。",
+   "analysis": "A对：记述文六要素是学生尚未具备的上位概括性框架，先呈现后可同化具体课文，属解释性（陈述性）组织者。B错：比较性组织者强调用已有相似观念作比较辨别新旧异同，题干非此。C错：派生性组织者指新知识从属已有上位观念，非先呈现框架。D错：并列性组织者指新旧知识为并列关系，不符。依据：奥苏贝尔先行组织者分类。",
+   "tip": "先呈现上位框架同化课文，属解释性组织者，非比较性。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -22573,8 +34706,8 @@ window.JYX_DATA = {
    ],
    "mine": "AB",
    "answer": "ABC",
-   "analysis": "A、B分别指出发现与接受、能力与知识的侧重，C也正确：布鲁纳认知结构观与奥苏贝尔同化论都强调新旧知识联系。学生漏选C。D不准确，发现学习不以掌握系统知识为直接优势；奥苏贝尔强调一般到特殊，E也不成立。",
-   "tip": "相同点抓新旧联系；差异记发现/接受、能力/知识。",
+   "analysis": "A对：布鲁纳强调发现学习，奥苏贝尔强调接受学习。B对：布鲁纳重能力培养，奥苏贝尔重知识掌握。C对：布鲁纳认知结构观与奥苏贝尔同化论都强调新旧知识联系。D错：发现学习不以掌握系统知识为直接优势，表述不准确。E错：奥苏贝尔强调一般到特殊，布鲁纳也非都关注特殊到一般。依据：布鲁纳与奥苏贝尔学习理论比较。",
+   "tip": "两者都强调新旧知识联系，但发现与接受、能力与知识各有侧重。",
    "special": "",
    "errorType": "漏选",
    "importance": 3,
@@ -22600,8 +34733,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "B",
-   "analysis": "加涅模式中，感觉登记、短时与长时记忆是信息加工的结构；期望事项与执行控制是贯穿全程的调控系统，决定学习动机、注意选择和加工策略，因此整个学习过程受二者作用。学生选C只看到记忆结构，忽略上位调控。",
-   "tip": "记忆结构管贮存，期望与执行控制管全程调控，勿混。",
+   "analysis": "A错：反应器与感受器是信息输入输出结构，非全程调控。B对：加涅模式中期望事项与执行控制是贯穿全程的调控系统，决定动机、注意选择与加工策略。C错：长时与短时记忆是信息存储结构，非全程作用。D错：感受器与感觉登记属信息输入阶段结构。依据：加涅信息加工学习模式。",
+   "tip": "期望事项与执行控制贯穿全程，是加涅模式的上位调控系统。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -22627,8 +34760,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "D",
-   "analysis": "把单词贴到对应物品上，借环境线索反复接触，目的是延长保持、防止遗忘，属于保持阶段的教学安排。获得阶段指首次编码把新信息纳入记忆；选择在知觉注意阶段，概括强调迁移，故学生选B不当。",
-   "tip": "贴标签助巩固是保持；首次理解编码才是获得。",
+   "analysis": "A错：选择阶段属知觉注意，指对信息的选择性注意。B错：获得阶段指首次编码将新信息纳入记忆，非反复接触。C错：概括阶段强调迁移应用。D对：将单词贴于对应物品，借环境线索反复接触，目的是延长保持、防止遗忘，属保持阶段的教学安排。依据：加涅信息加工学习阶段理论。",
+   "tip": "借环境线索反复接触以延长保持，属保持阶段而非获得阶段。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -22655,8 +34788,8 @@ window.JYX_DATA = {
    ],
    "mine": "ABD",
    "answer": "BDE",
-   "analysis": "B、D、E正确：布鲁纳提出获得—转化—评价三过程；先行组织者是先于任务的引导材料；认知派主张主动形成认知结构。A错，苛勒顿悟恰恰强调意识或完形中介；C错，奥苏贝尔主张有意义的接受学习。学生多选A且漏选E。",
-   "tip": "苛勒顿悟有中介；奥苏贝尔重接受；布鲁纳三过程获转评。",
+   "analysis": "A错：苛勒顿悟说强调完形与意识中介，非无需意识。B对：布鲁纳提出获得、转化、评价三过程。C错：奥苏贝尔主张有意义的接受学习，非发现学习。D对：先行组织者是先于学习任务的引导性材料。E对：认知派强调主动形成认知结构，非被动形成反应。依据：认知派学习理论各代表人物观点。",
+   "tip": "奥苏贝尔主张有意义接受学习，苛勒顿悟强调意识中介。",
    "special": "",
    "errorType": "多选",
    "importance": 3,
@@ -22682,8 +34815,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "A",
-   "analysis": "该方案关键是在未过关时提供额外练习与一对一指导，故优势是获得针对性补救，选A。学生选C错在把掌握学习等同于完全自定进度：单元顺序固定、达标才前进，材料并未强调自由调快慢；B、D更违背掌握学习要求。",
-   "tip": "掌握学习重在足够时间加及时反馈矫正，不等于自由跳学或自定进度。",
+   "analysis": "A对：方案关键在未过关时提供额外练习与一对一指导，优势是获得针对性补救。B错：掌握学习单元顺序固定，不能跳过内容。C错：虽允许达标时间不同，但材料未强调自由自定进度，且顺序固定、达标才前进。D错：掌握学习强调理解与达标，非以大量练习代替理解。依据：布卢姆掌握学习理论。",
+   "tip": "掌握学习优势在未达标时提供针对性补救指导，非自由跳学。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -22709,8 +34842,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "A",
-   "analysis": "A错误：80%～90%通常是掌握测验的正确率，并非只要求该比例学生达标，掌握学习追求绝大多数学生掌握。C不宜理解为达标水平差距，学生混淆了学习快慢、拓展量与掌握差距；B、D符合理论，故指定错误项为A。",
-   "tip": "掌握学习追求绝大多数达标；勿把正确率80%～90%误当达标学生比例。",
+   "analysis": "A错：80%～90%通常是掌握测验的正确率标准，并非只要求该比例学生达标，掌握学习追求绝大多数学生掌握。B对：达标时间可不同。C对：掌握学习缩小差距，非加大差距。D对：掌握学习是累积性学习。依据：布卢姆掌握学习理论。",
+   "tip": "80%～90%是测验正确率标准，非达标学生比例，注意区分。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -22737,8 +34870,8 @@ window.JYX_DATA = {
    ],
    "mine": "CD",
    "answer": "BCD",
-   "analysis": "建构主义的心理学思想渊源主要包括杜威的经验学习论、皮亚杰的发生认识论和维果斯基的文化—历史发展论，故BCD正确。A桑代克试误学习论属行为主义联结说，E罗杰斯人本主义也不是其直接心理学渊源。学生选CD，漏选了B杜威的经验学习论。",
-   "tip": "记牢杜威经验、皮亚杰发生、维果文化历史三条渊源。",
+   "analysis": "A错：桑代克试误学习论属行为主义联结说，非建构主义渊源。B对：杜威经验学习论是建构主义思想渊源之一。C对：皮亚杰发生认识论是建构主义重要渊源。D对：维果斯基文化—历史发展论是建构主义重要渊源。E错：罗杰斯人本主义心理学非建构主义直接心理学渊源。依据：建构主义学习理论的思想渊源。",
+   "tip": "建构主义渊源含杜威、皮亚杰、维果斯基，不含桑代克与罗杰斯。",
    "special": "",
    "errorType": "漏选",
    "importance": 3,
@@ -22759,8 +34892,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错",
    "answer": "√（正确）",
-   "analysis": "苏格拉底“助产术”通过持续问答、诘问引导学生自己发现并生成认识，教师不直接灌输结论，符合建构主义自主建构观。学生判错，误解了助产术与建构主义的关系；正确答案为对。",
-   "tip": "助产术引导自主生成，不是教师直接灌输。",
+   "analysis": "题干核心限定词是“从建构主义观点看”和“成功范例”。苏格拉底“助产术”通过持续问答、诘问引导学生自己发现并生成认识，教师不直接灌输结论，符合建构主义自主建构观，故判断为正确。易错点：误以为助产术是教师主导的灌输或与建构主义无关。依据：建构主义知识主动建构观。",
+   "tip": "助产术引导学生自主生成认识，符合建构主义，判断为对。",
    "special": "",
    "errorType": "知识盲区",
    "importance": 3,
@@ -22786,8 +34919,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "C",
-   "analysis": "随机通达教学由斯皮罗等人在建构主义认知灵活性理论指导下提出，针对高级学习，主张通过不同途径多次进入同一内容以获得多角度理解。学生选D“情境教学理论”混淆了相近教学理念；正确答案C。",
-   "tip": "随机通达对应认知灵活性理论，不是情境教学理论。",
+   "analysis": "A错：干扰说属遗忘理论，与随机通达教学无关。B错：概括化理论属迁移理论，非其指导理论。C对：随机通达教学由斯皮罗等在建构主义认知灵活性理论指导下提出，针对高级学习，主张多途径多次进入同一内容以获得多角度理解。D错：情境教学理论是相近理念，非随机通达教学的直接指导理论。依据：斯皮罗认知灵活性理论。",
+   "tip": "随机通达教学依据认知灵活性理论，非情境教学理论。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -22813,8 +34946,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "B",
-   "analysis": "认知学徒式学习主张在真实现场活动中获取、发展和使用认知工具，通过示范、指导、退隐等让学习者参与实践。学生选D支架式学习，误把提供支持等同于现场认知工具学习；正确答案B。",
-   "tip": "真实现场活动与认知工具学习对应认知学徒式学习。",
+   "analysis": "认知学徒式学习主张学习者在真实情境中通过观察、参与实践，获取、发展和使用认知工具，教师以示范、指导、逐步退隐等方式支持学习，故B正确。A抛锚式学习强调以真实问题情境为“锚”驱动学习，核心是问题情境而非认知工具；C随机通达学习强调从不同角度多次进入同一内容以促进灵活迁移；D支架式学习强调教师提供临时支持并逐步撤除，虽含支持但不等同于现场活动中使用认知工具。学生选D，误把提供支持等同于认知学徒式学习。依据：情境学习理论中的认知学徒制。",
+   "tip": "区分认知学徒与支架式：前者重真实实践与认知工具，后者重临时支持。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -22841,8 +34974,8 @@ window.JYX_DATA = {
    ],
    "mine": "BD",
    "answer": "ABD",
-   "analysis": "罗杰斯有意义学习具有个人参与、自发、渗透性、由学生自我评价等特点。A自发、B渗透性、D个人参与正确；C由教师评价、E内容仅由教师决定错误。学生选BD漏A，属漏选；正确答案ABD。",
-   "tip": "有意义学习要素记个人参与、自发、渗透、自我评价。",
+   "analysis": "罗杰斯有意义学习强调学习具有个人参与性（D）、由学习者自发产生（A）、具有渗透性，能影响行为、态度乃至人格（B），并由学生自我评价。C“由教师评价”与罗杰斯以学生为中心、自我评价的主张相悖；E“学习内容仅由教师决定”违背学生自主选择与参与原则。学生选BD漏A，属漏选。依据：罗杰斯人本主义有意义学习观。",
+   "tip": "记住四要素：个人参与、自发、渗透性、自我评价。",
    "special": "",
    "errorType": "漏选",
    "importance": 3,
@@ -22869,8 +35002,8 @@ window.JYX_DATA = {
    ],
    "mine": "AB",
    "answer": "ABC",
-   "analysis": "罗杰斯认为促进学习的气氛需真诚一致、无条件的积极关注和同理心三个条件。A、B、C正确；D提供探究环境、E教学技巧不是其提出的核心条件。学生选AB漏C；正确答案ABC。",
-   "tip": "促进气氛三条件：真诚一致、无条件积极关注、同理心。",
+   "analysis": "罗杰斯非指导性教学强调创设促进学习的气氛，其核心条件为真诚一致（C）、无条件的积极关注（A）和同理心（B），三者共同构成安全、接纳的心理氛围。D提供探究环境虽有助于学习，但不是罗杰斯提出的气氛三条件；E教学技巧属于方法层面，也非其核心条件。学生选AB漏C，属漏选。依据：罗杰斯促进学习气氛的三条件。",
+   "tip": "三条件口诀：真诚、无条件关注、同理心。",
    "special": "",
    "errorType": "漏选",
    "importance": 3,
@@ -22897,8 +35030,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "A",
-   "analysis": "“将心比心”要求设身处地理解他人的感受和立场，心理学上称为移情或共情，即体验他人情绪并产生相应反应。近因效应指最近信息影响判断，期望效应是他人期望引起表现改变，安慰剂效应由虚假处理产生效果，均非换位思考机制。",
-   "tip": "将心比心=换位体验他人情绪；期望效应强调外部期望改变行为。",
+   "analysis": "“将心比心”要求设身处地理解他人的感受与立场，即移情（共情），A正确。B近因效应指最近获得的信息对印象形成影响更大；C期望效应指他人期望引起个体表现改变；D安慰剂效应指虚假处理产生实际效果。三者均非换位思考的心理机制。学生选C，混淆了期望效应与移情。依据：社会认知中的移情概念。",
+   "tip": "将心比心=移情，注意与期望效应区分。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -22924,8 +35057,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "C",
-   "analysis": "按知识传递难易程度，可把知识分为易于言语表达和传播的编码化知识与难以言传的意会知识。题干强调可外显、可用文字数据陈述传递，故为C编码化知识。A间接经验知识是按来源划分，并非该标准下的类别。",
-   "tip": "“传递难易”看编码化/意会；“来源”才分直接/间接经验。",
+   "analysis": "按知识传递难易程度，知识分为编码化知识与意会知识。编码化知识易于用言语表达和传播，可外显为文字、数据等，故C正确。A间接经验知识、B直接经验知识是按知识来源划分，不属该标准；D生产化知识不是该分类下的类别。学生选A，混淆了分类标准。依据：知识传递难易程度分类。",
+   "tip": "传递难易分编码化与意会，来源分直接与间接。",
    "special": "",
    "errorType": "审题漏限定词",
    "importance": 3,
@@ -22952,8 +35085,8 @@ window.JYX_DATA = {
    ],
    "mine": "CE",
    "answer": "ACE",
-   "analysis": "语文句子规则是关于如何组词成句、如何表达的规则程序，属程序性知识，故A应选；物理基本原理、化学元素符号主要是可陈述的事实与符号，属陈述性知识。体育动作技巧、数学运算技能也是程序性知识。学生选CE漏A，应选ACE。",
-   "tip": "规则、技巧、运算技能属程序性；原理、符号事实属陈述性。",
+   "analysis": "程序性知识是关于“怎么做”的知识。A语文句子规则指导如何组词成句，属程序性知识；C体育动作技巧、E数学运算技能均为操作程序，属程序性知识。B物理基本原理、D化学元素符号主要是可陈述的事实与符号，属陈述性知识。学生选CE漏A，应补选A。依据：程序性知识与陈述性知识的区分。",
+   "tip": "规则、技巧、技能属程序性；原理、符号属陈述性。",
    "special": "",
    "errorType": "漏选",
    "importance": 3,
@@ -22980,8 +35113,8 @@ window.JYX_DATA = {
    ],
    "mine": "AD",
    "answer": "CD",
-   "analysis": "数学老师写出解题思路和详细步骤，内容是关于“怎样推导”的操作程序，属程序性知识；又以板书公开呈现，便于言语理解，属显性知识。A陈述性知识与前者不符，B隐性知识与公开板书相反，E感性知识不属此分类。学生选AD，多选A且漏C，正确CD。",
-   "tip": "板书讲步骤：公开可说=显性，解决怎么做=程序性。",
+   "analysis": "教师板书解题思路与详细步骤，内容是“怎样推导”的操作程序，属程序性知识（C）；又以公开板书呈现，便于言语理解，属显性知识（D）。A陈述性知识指“是什么”，与解题步骤不符；B隐性知识难以言传，与公开板书相反；E感性知识不属此分类。学生选AD，多选A且漏C，正确为CD。依据：知识类型辨别。",
+   "tip": "解题步骤=程序性；板书公开=显性。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -23008,8 +35141,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "A",
-   "analysis": "儿童先背乘法口诀形成可陈述的规则知识，再据口诀边念边算，体现陈述性知识往往是学习程序性知识的基础，故A成立。B把二者作用方向说反；C无关；D虽提联系，但题干突出的是“先知道规则再学会操作”，不是程序性深化。学生选D不恰当。",
-   "tip": "先记口诀后学计算，体现陈述性知识为程序性学习奠基。",
+   "analysis": "儿童先背诵乘法口诀，形成可陈述的规则知识，再据口诀边念边算，体现陈述性知识常是学习程序性知识的基础，A正确。B把二者作用方向说反；C“创造的基础”与题干无关；D虽提联系，但题干突出“先知道规则再学会操作”，并非程序性知识深化陈述性知识。学生选D不恰当。依据：陈述性知识与程序性知识的关系。",
+   "tip": "先背口诀再计算=陈述性知识为程序性知识打基础。",
    "special": "",
    "errorType": "过度推理",
    "importance": 3,
@@ -23035,8 +35168,8 @@ window.JYX_DATA = {
    ],
    "mine": "未作答",
    "answer": "C",
-   "analysis": "C错误在于把“陈述性知识常是程序性知识基础”推成“程序性知识高级复杂”。两类知识只是性质与表征不同，并无绝对高低；程序性知识可为简单自动化动作。A、B、D均符合联系与区别。学生未作答，应识别错误项C。",
-   "tip": "陈述与程序无绝对高低级；“是基础”不等于“后者更高级”。",
+   "analysis": "C错误在于由“陈述性知识常是程序性知识的基础”推出“程序性知识是高级复杂的”，两类知识只是性质与表征不同，并无绝对高低，程序性知识也可为简单自动化动作。A程序性知识掌握可促进陈述性知识理解，正确；B两类知识都需理解与记忆加工，正确；D同一知识点可形成两类知识，正确。学生未作答，应识别错误项C。依据：两类知识的关系。",
+   "tip": "基础不等于高级，程序性知识未必复杂。",
    "special": "",
    "errorType": "知识盲区",
    "importance": 3,
@@ -23062,8 +35195,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "C",
-   "analysis": "题干强调学习时如何记忆、解题时如何明确思维方向，是对自身认知活动进行计划、监控和调节的策略，属于策略性知识，答案C。程序性知识虽涵盖智慧技能、动作技能和认知策略，但B过于宽泛；此处需突出调控认知的策略性质。学生选B未准确落到策略性知识。",
-   "tip": "“如何学习、如何思考”是监控调节认知的策略性知识。",
+   "analysis": "题干“学习时如何有效记忆、解题时如何明确思维方向”是对自身认知活动进行计划、监控与调节，属策略性知识，C正确。A陈述性知识指“是什么”；B程序性知识虽涵盖智慧技能、动作技能和认知策略，但过于宽泛，此处需突出调控认知的策略性质；D感性知识指直观感知经验。学生选B未准确落到策略性知识。依据：策略性知识概念。",
+   "tip": "调控自己怎么学、怎么想=策略性知识。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -23090,8 +35223,8 @@ window.JYX_DATA = {
    ],
    "mine": "AB",
    "answer": "ABC",
-   "analysis": "程序性知识按性质和特点可分为智慧技能、动作技能与认知策略，分别指脑内操作程序、外显动作程序和调控认知活动的程序，故ABC均选。命题网络和知识结构是陈述性知识的表征形式，不属程序性知识。学生选AB漏C，应补选认知策略。",
-   "tip": "程序性三类：智慧技能、动作技能、认知策略；命题网络属陈述性。",
+   "analysis": "程序性知识按性质和特点分为智慧技能（A，脑内操作程序）、动作技能（B，外显动作程序）和认知策略（C，调控认知活动的程序），故ABC均选。D命题网络、E知识结构是陈述性知识的表征形式，不属程序性知识。学生选AB漏C，应补选认知策略。依据：程序性知识分类。",
+   "tip": "程序性知识三分类：智慧技能、动作技能、认知策略。",
    "special": "",
    "errorType": "漏选",
    "importance": 3,
@@ -23118,8 +35251,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "B",
-   "analysis": "表象是人们头脑中形成的与现实情境相似的心理图像，具有直观形象性。图式是概括化的知识结构或框架；命题以句子意义表征知识；产生式是“如果—那么”的动作规则。故应选B，学生选A混淆了表象与图式。",
-   "tip": "心理图像选表象；知识框架选图式，二者别混。",
+   "analysis": "表象是人们头脑中形成的与现实世界情境相类似的心理图像，具有直观形象性，B正确。A图式是概括化的知识结构或框架；C命题以句子意义表征知识；D产生式是“如果—那么”的动作规则。学生选A，混淆了表象与图式。依据：知识表征形式。",
+   "tip": "心理图像=表象；知识框架=图式。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -23145,8 +35278,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "D",
-   "analysis": "A、C正确；B强调用多正例包含不同无关特征，属于变式思路，可防止概括不足，故B并非错误。D错误在于“例子—规则—例子”的发现学习虽可引导学生归纳，但较耗时，不能笼统说提高效率，应据概念类型选用。故选D。",
-   "tip": "发现学习不等于高效；正例变式防概括不足。",
+   "analysis": "本题考查概念教学策略。A项正确，突出关键特征、控制无关特征可减少干扰，降低认知负荷。B项正确，同时呈现多个含不同无关特征的正例属于变式，能防止学生概括不足。C项正确，反例有助于排除无关特征干扰，加深对概念本质的理解。D项错误，“例子—规则—例子”的发现学习虽能引导学生归纳概念，但过程较耗时，不能笼统说“提高学习效率”，应依据概念类型和学情选用。依据：概念教学中的变式与反例策略。故选D。",
+   "tip": "发现学习较耗时，不能一概说提高效率，注意“例子—规则—例子”的适用条件。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -23172,8 +35305,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "B",
-   "analysis": "生长阶段指新知识与原有知识建立联系并纳入原有认知结构，使知识由零散走向系统；重构是原有结构发生质变重组，协调是不同知识间调整一致。题中强调与原有知识建立联系，故属生长阶段，B正确，学生选A混淆。",
-   "tip": "建立联系、纳入旧结构是生长；改旧结构才是重构。",
+   "analysis": "本题考查知识掌握阶段。生长阶段指新知识与原有知识建立联系并纳入原有认知结构，使零散知识走向系统化，与题干“将相对零散和独立的知识与原有知识建立联系”相符，故B正确。A项重构阶段强调原有认知结构发生质变重组，不是简单建立联系。C项协调阶段指不同知识间调整一致。D项提取阶段指从记忆中检索知识。学生选A混淆了生长与重构。依据：知识掌握的生长阶段理论。故选B。",
+   "tip": "抓住“与原有知识建立联系、由零散走向系统”这一关键，属生长阶段而非重构。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -23194,8 +35327,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错",
    "answer": "√（正确）",
-   "analysis": "题干限定为“传统上被称为技能的东西”在现代信息加工心理学中的称谓。现代信息加工心理学把传统技能纳入程序性知识范畴，强调如何做的知识，故该表述正确。学生判错，是把技能与程序性知识完全等同的误解，或忽略了“传统技能被纳入其范畴”的限定。",
-   "tip": "传统技能纳入程序性知识范畴，但技能不等于全部程序性知识。",
+   "analysis": "本题考查程序性知识概念。题干核心限定是“传统上被称为技能的东西”在现代信息加工心理学中的称谓。现代信息加工心理学把传统技能纳入程序性知识范畴，强调“如何做”的知识，故该表述正确。易错点在于把技能与程序性知识完全等同，或忽略“传统技能被纳入其范畴”的限定而误判为错。依据：现代信息加工心理学关于程序性知识的界定。故正确答案为对。",
+   "tip": "注意“传统技能被纳入程序性知识范畴”的限定，不能把二者简单对立。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -23222,8 +35355,8 @@ window.JYX_DATA = {
    ],
    "mine": "未作答",
    "answer": "ABCD",
-   "analysis": "A阅读构思、B运算解题、D观察记忆均以内部认知活动为主；C色彩构图以观察、想象和审美构思为核心，也属心智技能。E吹拉弹唱需发声和肢体操作，属动作技能。学生未作答，漏选A、B、C、D；E不应选，答案ABCD。",
-   "tip": "ABCD属心智，E吹拉弹唱是动作技能；争议题按答案记。",
+   "analysis": "本题考查心智技能分类。A项阅读与构思以内部认知活动为主，属心智技能。B项运算与解题主要依靠内部思维操作，属心智技能。C项色彩、构图以观察、想象和审美构思为核心，属心智技能。D项观察与记忆以内部认知活动为主，属心智技能。E项吹、拉、弹、唱需发声和肢体操作，属动作技能，不应选。故答案为ABCD。依据：心智技能与动作技能的划分标准。",
+   "tip": "判断标准是活动是否以内部认知为主；吹拉弹唱需肢体操作，属动作技能。",
    "special": "",
    "errorType": "漏选",
    "importance": 3,
@@ -23249,8 +35382,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "B",
-   "analysis": "最初边看乐谱边在头脑中想象下一步并据此弹奏，是理解要领、建立动作表象的认知阶段，不是模仿阶段；长期练习后可边弹边聊天，说明动作已自动化，无需意识控制。故为认知阶段和自动化阶段，应选B。学生选D，错在把认知阶段误判为模仿阶段。",
-   "tip": "看谱想象是认知定向，非模仿；边弹边聊是自动化。",
+   "analysis": "本题考查动作技能形成阶段。最初边看乐谱边在头脑中想象下一步并据此弹奏，是理解动作要领、建立动作表象的认知阶段，不是模仿阶段。长期练习后可边弹边聊天，说明动作已自动化、无需意识控制，属自动化阶段。故为认知阶段和自动化阶段，选B。A项联系阶段强调分解动作连成整体；C、D项模仿阶段强调在示范下模仿动作，均不符。学生选D错在把认知阶段误判为模仿阶段。依据：动作技能形成的三阶段理论。",
+   "tip": "看乐谱、想下一步是认知阶段；边弹边聊天是自动化阶段，勿误判为模仿。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -23276,8 +35409,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "A",
-   "analysis": "谢老师需参照说明书尝试，并时刻想着每一步，还在头脑中形成“给螺丝拧螺帽”等动作画面，说明其仍在理解任务、明确动作方式和顺序，属认知阶段。联系形成阶段重在将分解动作连成整体、减少干扰。学生选B，错在阶段混淆，正确答案为A。",
-   "tip": "靠说明书和头脑画面定向是认知，非联系形成。",
+   "analysis": "本题考查动作技能认知阶段。谢老师需参照说明书尝试，并时刻想着每一步，还在头脑中形成“给螺丝拧螺帽”等动作画面，说明其仍在理解任务、明确动作方式和顺序，属认知阶段，选A。B项联系阶段重在将分解动作连成整体、减少干扰。C项练习阶段非标准阶段名称。D项自动化阶段动作已无需意识控制。学生选B错在阶段混淆。依据：动作技能形成的认知阶段特征。",
+   "tip": "参照说明书、时刻想着步骤并形成动作画面，是认知阶段的典型表现。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -23303,8 +35436,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "C",
-   "analysis": "学生误选D。以词的声音表象、动觉表象为支柱进行智力活动，说明动作虽不出声但仍依赖言语表象支持，属无声的外部言语阶段，应选C。内部言语阶段已高度简缩、自动化，不再需要这些表象作支柱；D混淆了无声外部言语与内部言语。",
-   "tip": "无声外部言语仍有表象支柱，内部言语高度简缩自动化。",
+   "analysis": "本题考查心智技能形成阶段。以词的声音表象、动觉表象为支柱进行智力活动，说明动作虽不出声但仍依赖言语表象支持，属无声的外部言语阶段，选C。A项物质活动或物质化活动依赖实物或模型操作。B项出声的外部言语需实际出声。D项内部言语已高度简缩、自动化，不再需要这些表象作支柱。学生选D混淆了无声外部言语与内部言语。依据：加里培林心智技能形成阶段理论。",
+   "tip": "仍依赖声音表象、动觉表象作支柱的是无声外部言语，不是内部言语。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -23330,8 +35463,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "B",
-   "analysis": "加里培林认为，出声外部言语之后进入不出声的外部言语，此时仍保留较完整的言语动作；最终转入内部言语，活动高度简缩、自动化。题干“心算”直接得出答案，体现内部言语阶段，故选B。学生选C混淆了“不出声的外部言语”与“内部言语”，前者仍需展开默读默算，后者已压缩为内部操作。",
-   "tip": "心算≠默算：默算仍有外部言语动作残留；心算已高度压缩、自动化。",
+   "analysis": "本题考查知识经验内化阶段。加里培林认为，出声外部言语之后进入不出声的外部言语，此时仍保留较完整的言语动作；最终转入内部言语，活动高度简缩、自动化。题干“心算直接得出答案”体现内部言语阶段，选B。A项出声外部言语需实际出声。C项不出声的外部言语仍需展开默读默算。D项物质化活动依赖实物或模型。学生选C混淆了“不出声的外部言语”与“内部言语”。依据：加里培林内化阶段理论。",
+   "tip": "心算直接得出答案、高度简缩自动化，属内部言语阶段，勿与不出声外部言语混淆。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -23357,8 +35490,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "C",
-   "analysis": "结构不良问题的特点是初始状态、目标状态及解决路径或所需信息不明确，但基本概念是否明确不是其划分特征，故不属于的是C。学生选B，把“目标状态不明确”误判为非特点；它恰恰是结构不良问题的典型特点。",
-   "tip": "结构不良看起点、目标、路径是否清晰；不要把基本概念混入特征。",
+   "analysis": "本题考查结构不良问题的特点。结构不良问题的特点是初始状态不明确、目标状态不明确、解决路径或所需信息不明确，故A、B、D均属其特点。C项“基本概念不明确”不是结构不良问题的划分特征，故不属于的是C。学生选B，把“目标状态不明确”误判为非特点，而它恰恰是结构不良问题的典型特点。依据：结构不良问题的界定。故选C。",
+   "tip": "结构不良问题看初始状态、目标状态、解决路径是否明确，基本概念不是划分特征。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -23384,8 +35517,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "A",
-   "analysis": "题干强调必要时扩大当前状态与目标状态的差异，这是手段—目的分析法允许的暂时绕行，为总目标服务。爬山法通常通过局部比较逐步缩小差异、逼近目标，学生选D混淆二者。A成立，故选A。",
-   "tip": "可暂时扩大差异选手段—目的；爬山法通常步步逼近。",
+   "analysis": "本题考查问题解决策略。题干强调必要时扩大当前状态与目标状态的差异以实现最终目标，这是手段—目的分析法允许的暂时绕行，为总目标服务，选A。B项最近发展区是维果茨基的发展概念，非问题解决策略。C项算法式是逐一尝试所有可能方案。D项爬山法通过局部比较逐步缩小差异、逼近目标，一般不扩大差异。学生选D混淆了手段—目的分析法与爬山法。依据：手段—目的分析法的特点。",
+   "tip": "允许暂时扩大差异、绕行达成总目标的是手段—目的分析法，不是爬山法。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -23406,8 +35539,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错",
    "answer": "√（正确）",
-   "analysis": "题干中习惯杯子用来喝水后想不到插花，是已形成的使用习惯限制了思路。功能固着是物体功能固定化的特殊表现，也可视为广义思维定势的一种；题干说“思维定势”可成立。学生判错是把二者绝对对立，属概念混淆。故正确答案为对。",
-   "tip": "功能固着是定势在物体功能上的特殊表现，勿绝对割裂。",
+   "analysis": "本题考查思维定势。题干核心是习惯杯子用来喝水后想不到插花，是已形成的使用习惯限制了思路。功能固着是物体功能固定化的特殊表现，也可视为广义思维定势的一种，故题干说“思维定势”可成立，正确答案为对。易错点在于把功能固着与思维定势绝对对立而判错。依据：思维定势与功能固着的关系。",
+   "tip": "功能固着可视为广义思维定势的特殊表现，二者并非绝对对立。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -23433,8 +35566,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "D",
-   "analysis": "凯库勒长期思考苯结构而不得，暂离问题后于梦中无意识加工，醒来突然顿悟，符合酝酿效应。原型启发需由外部原型的相似特征直接促成；本题强调长期困惑后的潜伏加工与顿悟，故按题意选D。",
-   "tip": "长期思考后放下再顿悟是酝酿，不是直接原型启发。",
+   "analysis": "本题考查酝酿效应。凯库勒长期思考苯结构而不得，暂离问题后于梦中无意识加工，醒来突然顿悟，符合酝酿效应，选D。A项反应定势指先前反应倾向影响当前反应。B项功能固着指物体功能固定化限制思路。C项原型启发需由外部原型的相似特征直接促成，本题强调长期困惑后的潜伏加工与顿悟，故按题意选D。依据：酝酿效应的界定。",
+   "tip": "长期思考未果、暂离后顿悟属酝酿效应；原型启发需外部原型直接促成。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -23455,8 +35588,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "×（错误）",
-   "analysis": "关键限定词是“常规问题”和“困难新问题”。专家对常规问题表征快，因知识经验丰富；面对困难新问题，专家也会花更多时间深入表征，并非新手更长。题干前后矛盾，故错误。",
-   "tip": "常规专家快，新颖困难题专家也可能慢在表征。",
+   "analysis": "题干关键限定词是“常规问题”和“困难的新问题”。依据专家—新手问题解决研究，专家因知识经验丰富、图式完善，表征常规问题比新手快得多；但面对困难的新问题，专家往往比新手花更多时间深入表征，而非新手更长。题干后半句“新手用于表征问题的时间比专家要长一些”与前半句及研究结论相矛盾，故判断错误。",
+   "tip": "注意区分常规问题与困难新问题，专家在新问题上表征时间可能更长。",
    "special": "",
    "errorType": "知识盲区",
    "importance": 3,
@@ -23483,8 +35616,8 @@ window.JYX_DATA = {
    ],
    "mine": "ABDE",
    "answer": "ABCDE",
-   "analysis": "A体现功能固着，B是原型启发，C是定势或削足适履的思维僵化，D是酝酿效应，E是情绪与动机影响。五者都属于影响问题解决的主要因素。学生漏选C，误以为其非因素。",
-   "tip": "功能固着、原型、定势、酝酿、情绪动机均属影响因素。",
+   "analysis": "A体现功能固着，只记得纯净水可饮用而忘记漱口用途，属影响问题解决的因素；B是原型启发，科学家由鸟的飞翔特点研制飞机；C是思维定势或削足适履的僵化思维，属定势影响；D是酝酿效应，打完篮球后找到答案；E是情绪与动机影响，受表扬后解决难题。五项均属影响问题解决的主要因素，故全选ABCDE。",
+   "tip": "功能固着、原型启发、定势、酝酿效应、情绪动机均属问题解决影响因素。",
    "special": "",
    "errorType": "漏选",
    "importance": 3,
@@ -23506,8 +35639,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "×（错误）",
-   "analysis": "知识储备是解决问题的重要条件，但并非越多越好。若知识组织不良、受定势束缚或不能灵活提取，反而可能妨碍解决；知识需结构化并能迁移。题干“越大越有利”绝对化，故错误。",
-   "tip": "知识不是越多越好，关键是结构化和灵活提取。",
+   "analysis": "知识储备是解决问题的重要条件，但题干“知识储备量越大，越有利于问题解决”绝对化。依据知识组织与迁移理论，知识若组织不良、受定势束缚或不能灵活提取，反而可能妨碍问题解决；知识需结构化、可迁移才能促进解决。故“越大越有利”表述错误。",
+   "tip": "知识储备是条件但非越多越好，关键在组织与灵活提取。",
    "special": "",
    "errorType": "过度推理",
    "importance": 3,
@@ -23535,8 +35668,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "B",
-   "analysis": "B正确，思维策略直接影响问题解决效率。A错，定势和功能固着有消极也有积极可能；C错，知识总量不等于解题效率；D错，原型与问题需有本质相似且能启发，并非有相似性就一定。学生选D过度绝对。",
-   "tip": "定势功能固着非全坏，原型启发需相似且可迁移。",
+   "analysis": "B正确，思维策略直接影响问题解决的效率，是最直接因素之一。A错，定势和功能固着既有消极也有积极可能，并非必然妨碍。C错，知识总量多不等于解题效率高，知识组织与提取更关键。D错，原型与问题需有本质相似并能启发，仅有相似性不一定具有启发作用。故选B。",
+   "tip": "定势功能固着非必然消极；知识总量不等于效率；原型启发需本质相似。",
    "special": "",
    "errorType": "过度推理",
    "importance": 3,
@@ -23564,8 +35697,8 @@ window.JYX_DATA = {
    ],
    "mine": "ABCDE",
    "answer": "BCDE",
-   "analysis": "B图形化组织、C多角度分析、D反思总结、E案例讨论均能促进理解与策略迁移；A只模仿记忆步骤，易形成机械套用，不利于灵活解决问题。学生多选A。",
-   "tip": "给步骤死记不如图形化、多角度、反思和讨论。",
+   "analysis": "B图形化工具组织理解问题、C多角度分析鼓励思考、D反思解题过程总结经验、E案例讨论共同探索策略，均能促进问题理解与策略迁移，属有效教学措施。A只给步骤让学生模仿记忆，易形成机械套用，不利于灵活解决问题，故不选。答案BCDE。",
+   "tip": "机械模仿步骤不利灵活解题；图形化、多角度、反思、讨论均有效。",
    "special": "",
    "errorType": "多选",
    "importance": 3,
@@ -23592,8 +35725,8 @@ window.JYX_DATA = {
    ],
    "mine": "ABCDE",
    "answer": "ACDE",
-   "analysis": "A、C、D、E均正确。B错误，问题解决一般分为发现问题、明确问题、提出假设、检验假设，而非“理解问题、解决问题”等表述；且提出假设方法有算法式与启发式。学生多选B。",
-   "tip": "四阶段是发现、明确、假设、检验假设，别记混。",
+   "analysis": "A正确，问题解决包括常规性与创造性问题解决。C正确，提出假设有算法式和启发式。D正确，智力、性格、情绪、认知风格均影响解决效果。E正确，应鼓励自我评价与反思。B错误，问题解决一般分为发现问题、明确问题、提出假设、检验假设，题干表述不准确。故选ACDE。",
+   "tip": "问题解决四阶段为发现、明确、提出假设、检验假设，B表述有误。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -23620,8 +35753,8 @@ window.JYX_DATA = {
    ],
    "mine": "B",
    "answer": "A",
-   "analysis": "态度的认知成分表现为对态度对象的认识、理解、信念与评价。该生因“数学成绩总第一、能带来荣誉”而喜欢数学，核心是对数学意义和自己成绩的评价性认识，并非单纯情绪体验，故选A。",
-   "tip": "“喜欢”未必是情感，须看理由：涉及价值判断、信念的是认知。",
+   "analysis": "态度含认知、情感、行为倾向三成分。该生喜欢数学，核心在于认为“数学成绩总第一，可带来荣誉”，这是对数学意义和自身成绩的评价性认识，属认知成分，故选A。B情感成分指情绪体验，非题干核心；C意志成分不属态度三成分；D行为倾向指准备反应倾向，题干未体现。",
+   "tip": "态度三成分为认知、情感、行为倾向；评价性认识属认知成分。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -23648,8 +35781,8 @@ window.JYX_DATA = {
    ],
    "mine": "ACDE",
    "answer": "ACD",
-   "analysis": "品德是个体后天在社会生活和教育中形成的稳定道德品质，具有相对稳定性，是道德认识与行为的统一。A、C、D正确。B把品德当先天禀赋错误；E把个体品德等同于社会道德错误。",
-   "tip": "品德≠道德：品德属个体心理品质，道德属社会规范现象；品德是后天形成。",
+   "analysis": "A正确，品德是后天在社会生活和教育中形成的。C正确，品德具有相对稳定性。D正确，品德是道德认识与行为的统一。B错，品德非先天禀赋。E错，品德是个体道德品质，不等同于社会道德。故选ACD。",
+   "tip": "品德后天形成、相对稳定、知情行统一；非先天，不等同社会道德。",
    "special": "",
    "errorType": "多选",
    "importance": 3,
@@ -23675,8 +35808,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "A",
-   "analysis": "品德心理结构通常包括道德认识、情感、意志和行为。道德认识是个体对是非善恶及其意义的认识，是品德形成与发展的基础，也是品德结构的核心成分；道德行为则是品德的外部标志和最终体现，故选A。",
-   "tip": "核心/基础是道德认识，外部标志/最终体现是道德行为，勿把二者颠倒。",
+   "analysis": "品德心理结构包括道德认识、情感、意志和行为。道德认识是个体对是非善恶及其意义的认识，是品德形成发展的基础，也是品德结构的核心成分，故选A。B情感是伴随体验；C意志是坚持力量；D行为是外部标志和最终体现，均非核心。",
+   "tip": "道德认识是品德核心与基础；道德行为是外部标志和最终体现。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -23697,8 +35830,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "×（错误）",
-   "analysis": "评定学生思想品德水平的根本标准是道德行为及其实践表现，不是道德认识；认识只有转化为行为才有实际意义。德育还应知情意行统一培养，不能仅从思想认识塑造。题干把认识当根本标准，故错误。",
-   "tip": "认识是基础，行为是衡量品德高低的根本尺度；不可唯认识论。",
+   "analysis": "题干关键限定词是“根本标准就是道德认识”。衡量学生思想品德水平的根本标准应是道德行为及其实践表现，而非道德认识；认识只有转化为行为才有实际意义。德育应知情意行统一培养，不能仅从思想认识塑造。题干把认识当根本标准，故错误。",
+   "tip": "品德评价根本标准是道德行为及实践表现，不是道德认识。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -23724,8 +35857,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "D",
-   "analysis": "认知失调理论强调让个体觉察现有态度与重要目标间的冲突。D使其认识不认真学习的危害，会引发认知失调并促使其改变态度。C为错误行为找理由反而可能合理化行为、降低失调，强化不认真学习，故D更恰当。",
-   "tip": "失调法要制造利害冲突促改变，不是替错误行为找理由自我合理化。",
+   "analysis": "依据认知失调理论，改变态度需让个体觉察现有态度与重要目标间的冲突。D使学生认识到学习不认真对自己的危害，会引发认知失调并促使其改变态度，最恰当。C让学生为不认真找理由，反而可能合理化行为、降低失调，强化不认真。A表扬、B批评未直接针对认知冲突。故选D。",
+   "tip": "认知失调需引发冲突促改变；为错误行为找理由会合理化行为。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -23746,8 +35879,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "对",
    "answer": "×（错误）",
-   "analysis": "题干把3～6岁笼统说成以外在权威为准且视规范绝对，限定过宽。皮亚杰理论中3～6岁主要为自我中心阶段，约6～8岁才进入权威他律阶段，且并非所有3～6岁儿童都如此，故判断错误。",
-   "tip": "关键限定词“3～6岁”和“绝对”：此段以自我中心为主，权威他律多在6～8岁。",
+   "analysis": "题干关键限定词是“3～6岁”和“认为道德原则规范是绝对的”。依据皮亚杰道德发展阶段理论，3～6岁主要为自我中心阶段，约6～8岁才进入权威他律阶段；且并非所有3～6岁儿童都以成人和外在权威为判断标准。题干年龄限定过宽、表述绝对，故判断错误。",
+   "tip": "皮亚杰：3～6岁多为自我中心阶段，约6～8岁才进入他律阶段。",
    "special": "",
    "errorType": "审题漏限定词",
    "importance": 3,
@@ -23773,8 +35906,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "C",
-   "analysis": "可逆性阶段儿童认识到规则由同伴共同约定，经协商可以改变，强调合作与互惠。题干只体现共同协商、投票改规则，属可逆性阶段；公正阶段还要依据同情、关心和具体情境作公道判断，故选C。",
-   "tip": "能协商改规则、讲互惠→可逆性；兼顾同情与个别情境的平等→公正阶段。",
+   "analysis": "依据皮亚杰儿童道德发展阶段理论，可逆性阶段（约9-11岁）的儿童认识到规则是同伴共同约定的，可以经协商改变，强调合作与互惠。题干中“全体成员共同协商并投票一致通过”正体现规则可由集体协商修改，符合可逆性阶段。A权威阶段（他律阶段）认为规则不可改变，由权威制定；B自我中心阶段（前道德阶段）尚无规则意识；D公正阶段虽也涉及规则，但更强调依据同情、关心和具体情境作公道判断，题干未体现此特点。故选C。",
+   "tip": "抓住“共同协商改规则”这一可逆性阶段核心特征。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -23800,8 +35933,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "C",
-   "analysis": "题干限定“判断行为对错时”，皮亚杰指出儿童判断责任由客观责任向主观责任发展：先只看行为后果，后逐渐考虑动机和意图。A是从他律到自律的整体发展方向，非题干所问具体判断依据，故选C。",
-   "tip": "关键限定“判断对错时”：看后果→看动机；不要误选整体他律到自律。",
+   "analysis": "依据皮亚杰道德判断发展理论，儿童判断行为对错时，责任判断由客观责任向主观责任发展：年幼儿童只看行为后果的大小，年长儿童逐渐考虑行为动机和意图。题干限定“判断行为对错时”，问的是具体判断依据的发展方向，故C正确。A“从他律向自律发展”是道德发展的整体方向，非题干所问的判断依据；B方向错误；D与皮亚杰理论相反。故选C。",
+   "tip": "区分整体发展方向与具体判断依据，题干问的是后者。",
    "special": "",
    "errorType": "审题漏限定词",
    "importance": 3,
@@ -23828,8 +35961,8 @@ window.JYX_DATA = {
    ],
    "mine": "BC",
    "answer": "BD",
-   "analysis": "回答承认救妻可理解，却强调应顾及所有人的生命价值、对他人公正，依据普遍、可逆的公正原则，属于后习俗水平中的普遍伦理原则定向，故B、D正确。社会契约定向侧重规则是公众协商的契约，此处未突出契约程序，故C不选；A、E也不符。学生漏选D且多选C。",
-   "tip": "兼顾所有人生命与公正=普遍原则；契约程序才是C。",
+   "analysis": "依据科尔伯格道德发展理论，该回答承认救妻可理解，但强调应顾及所有人的生命价值、对他人公正，依据的是普遍、可逆的公正原则，属于后习俗水平中的普遍伦理原则定向，故B、D正确。A习俗水平侧重维护社会秩序和他人期望，不符；C社会契约定向侧重规则是公众协商的契约，此处未突出契约程序；E前习俗水平依据奖惩和自身利害，不符。故选BD。",
+   "tip": "抓住“所有人生命价值”“公正”等普遍原则关键词。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -23855,8 +35988,8 @@ window.JYX_DATA = {
    ],
    "mine": "C",
    "answer": "B",
-   "analysis": "B不恰当：惩罚与服从定向学生主要依据直接奖惩和权威后果判断，只讲“遵守规则的重要性”过于抽象，超出其水平。C对前习俗学生说明违规会受罚，符合其外部后果取向；A、D也分别符合低龄与后习俗特点。学生误选C，实际C是恰当做法。",
-   "tip": "教育要略高于阶段但不能脱离；对怕罚者讲空道理无效。",
+   "analysis": "依据科尔伯格道德发展理论，惩罚与服从定向阶段的学生主要依据直接奖惩和权威后果作判断，只讲“遵守规则的重要性”过于抽象，超出其认知水平，故B不恰当。C对前习俗水平学生说明违规会受罚，符合其外部后果取向，是恰当做法；A对六岁左右儿童要求遵守既定规范，符合他律特点；D让后习俗水平学生依据普遍原则参与制度制定，符合其水平。故选B。",
+   "tip": "惩罚服从定向需具体奖惩，抽象讲规则重要性不匹配。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -23882,8 +36015,8 @@ window.JYX_DATA = {
    ],
    "mine": "A",
    "answer": "C",
-   "analysis": "小学高年级及中学生因同情而关心他人、能设身处地为他人着想，体现观点采择和共情体验，属于自我投射的、移情的取向，故C正确。A他人需求取向只是根据对方是否需要帮助作简单判断，缺少设身处地的情感体验；B重赞许，D重自我利害，均不符。学生误选A。",
-   "tip": "“同情+设身处地”是移情取向；只说需要是A。",
+   "analysis": "依据艾森伯格亲社会行为发展理论，小学高年级及中学生能出于同情关心他人、设身处地为他人着想，体现观点采择和共情体验，属于自我投射的、移情的取向，故C正确。A他人需求取向只是根据对方是否需要帮助作简单判断，缺少设身处地的情感体验；B赞许和人际关系取向重他人赞许和维持关系；D自我关注取向以自身利害为出发点。故选C。",
+   "tip": "“设身处地”是移情取向的关键标志，非简单需求判断。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -23909,8 +36042,8 @@ window.JYX_DATA = {
    ],
    "mine": "D",
    "answer": "C",
-   "analysis": "“三人行必有我师”强调主动学习他人的思想、情感和品质并与之保持一致，是以榜样为参照的模仿和趋同，符合认同阶段。内化要求价值观念已成为个体稳定、自主的信念系统并能独立指导行为；这里只强调向他人看齐，未体现完全内化，故学生误选D。",
-   "tip": "向榜样看齐、与之一致是认同；形成自主信念才是内化。",
+   "analysis": "依据品德形成阶段理论，“三人行，必有我师焉”强调主动学习他人的思想、情感和品质并使自己与之保持一致，是以榜样为参照的模仿和趋同，符合认同阶段，故C正确。A服从、B依从阶段主要因外部压力而暂时顺从，缺乏主动趋同；D内化要求价值观念已成为个体稳定、自主的信念系统并能独立指导行为，题干只强调向他人看齐，未体现完全内化。故选C。",
+   "tip": "“向榜样看齐、保持一致”是认同，内化需自主信念系统。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -23936,8 +36069,8 @@ window.JYX_DATA = {
    ],
    "mine": "未作答",
    "answer": "B",
-   "analysis": "唱歌时学生产生羞愧，羞愧属于道德情感，伍老师以情境体验引发羞耻感来抑制迟到，属于道德情感培养方法。A侧重道德认识，C侧重行为训练，D须综合多方面；本题落点是利用羞愧感这一情感体验。",
-   "tip": "羞愧、同情、责任感属道德情感；抓情绪体验定情感培养。",
+   "analysis": "题干中学生在唱歌时产生羞愧表情，羞愧属于道德情感。伍老师以情境体验引发羞耻感来抑制迟到行为，落点是利用情感体验，属于道德情感的培养方法，故B正确。A道德认知培养侧重道德认识、观念的理解；C道德行为培养侧重行为训练与习惯养成；D品德综合培养须兼顾知、情、意、行多方面，本题只突出羞愧感这一情感体验。故选B。",
+   "tip": "羞愧属道德情感，抓住“利用羞愧感”这一落点。",
    "special": "",
    "errorType": "知识盲区",
    "importance": 3,
@@ -23958,8 +36091,8 @@ window.JYX_DATA = {
    "options": [],
    "mine": "错",
    "answer": "√（正确）",
-   "analysis": "班主任组织学生共同讨论制定班级公约，使规则成为集体认同的规范，能增强执行意愿，并在日常监督与练习中落实为行为习惯，因此有助于培养道德行为。不能因讨论含认知成分就否定其行为养成作用；判断中的“有助于”使该说法成立。",
-   "tip": "共同制定公约既明认知又约行为；看到“有助于”不等于只能认知。",
+   "analysis": "题干核心限定词是“有助于”，而非“直接决定”。班主任组织学生共同讨论制定班级公约，使规则成为集体认同的规范，能增强执行意愿，并在日常监督与练习中落实为行为习惯，因此有助于培养道德行为，说法正确。易错点在于因讨论含认知成分就否定其行为养成作用；共同制定公约既含认知认同，也促进行为落实，故判断为正确。",
+   "tip": "注意“有助于”是弱限定，不能因含认知成分就否定。",
    "special": "",
    "errorType": "概念混淆",
    "importance": 3,
@@ -23986,8 +36119,8 @@ window.JYX_DATA = {
    ],
    "mine": "ABC",
    "answer": "CDE",
-   "analysis": "A、B表述绝对：双面论据、情感性内容是否有效受年龄、原有态度和内容影响，不能一概说更好。C利用不同判断引发认知冲突，D共同讨论公约促进行为，E分析基本道德观念提升认知，均正确。学生误选A、B，且漏选D、E。",
-   "tip": "说服效果看对象与条件；C认知冲突、D共同规范、E概念分析要记牢。",
+   "analysis": "A、B表述绝对：双面论据、情感性内容是否更有效受年龄、原有态度和内容影响，不能一概说更好。C将道德判断不同的学生编组，利用认知冲突提高道德判断水平，正确；D集体充分讨论公约并达成一致，增强认同，利于道德行为培养，正确；E分析基本道德概念和观念，利于提高道德认知水平，正确。故选CDE。",
+   "tip": "警惕“比……更”的绝对化表述，A、B均属此类。",
    "special": "",
    "errorType": "多选",
    "importance": 3,
@@ -23995,6 +36128,6753 @@ window.JYX_DATA = {
     "t-p5-4-5"
    ],
    "source": "P5四 Q42",
+   "mislabeled": false
+  },
+  {
+   "id": "z24-j-10",
+   "sec": "z24-judge",
+   "no": 10,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "桑代克的学习律",
+   "stem": "李老师每次在新课开始时会对学生进行适当的复习和引导，帮助学生回忆已有知识。该做法遵循了桑代克学习理论中的准备律。",
+   "options": [],
+   "mine": "×（错误）",
+   "answer": "√（正确）",
+   "analysis": "桑代克提出学习的三大律：准备律、练习律、效果律。准备律指学习者在学习开始前的预备定势或准备状态：有准备而学习则满意，无准备而被迫学习则苦恼。李老师新课前复习旧知、引导注意，是帮助学生形成学习的心向与准备状态，符合准备律。练习律强调重复练习强化联结；效果律强调满意/烦恼的结果对联结的增强或削弱。本题是“准备”而非“重复练习”，故答案应为A，学生误判断为B。\n【知识点】桑代克试误说三律：①准备律——学习前的准备/定势/动机；②练习律——重复练习使联结增强（应用律）或不用则减弱（失用律）；③效果律——满意结果增强联结，烦恼结果削弱联结。口诀：“准备定心向，练习靠重复，效果看反馈”。",
+   "tip": "“复习旧知、唤起注意”是准备，不是机械练习。错因：把“复习”直接等同于“练习律”。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-z24-judge"
+   ],
+   "source": "2024真题·判断10",
+   "mislabeled": false
+  },
+  {
+   "id": "z24-j-13",
+   "sec": "z24-judge",
+   "no": 13,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "德育方法：群体约定",
+   "stem": "新学期第一次班会上，班主任王老师和同学们一起讨论制定班级公约，该方法有助于培养同学们的道德行为。",
+   "options": [],
+   "mine": "×（错误）",
+   "answer": "√（正确）",
+   "analysis": "群体约定是道德行为培养的重要方法：通过集体讨论、共同制定规则，使成员产生认同与群体压力，承担执行责任，从而把规范落实到行动上。题干“一起讨论制定班级公约”正是群体约定，能促进学生道德行为养成，故正确。学生误判为错误，可能是把“定公约”只当成讲道理；其实群体约定属于行为培养法。\n【知识点】德育方法：说服教育（晓之以理）、榜样示范、实际锻炼、情感陶冶、道德修养、品德评价、群体约定。群体约定三步：集体讨论—共同制定—共同遵守、相互监督。口诀：“说服榜样亲锻炼，陶冶修养评约定”。",
+   "tip": "“制定班规并共同遵守”=群体约定，培养道德行为，不是单纯提高道德认识。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-z24-judge"
+   ],
+   "source": "2024真题·判断13",
+   "mislabeled": false
+  },
+  {
+   "id": "z24-j-17",
+   "sec": "z24-judge",
+   "no": 17,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "心理健康的标准",
+   "stem": "心理健康的人与人相处时不会有畏惧、猜疑等消极态度。",
+   "options": [],
+   "mine": "√（正确）",
+   "answer": "×（错误）",
+   "analysis": "心理健康的人乐于与人交往，能接纳他人，积极态度（同情、友善、信任、尊重）多于消极态度（猜疑、嫉妒、畏惧、敌视）。但人际关系复杂、个体经历不同，情绪会随情境变化，不能“完全排除”畏惧、猜疑等消极情绪。题干“不会有”过于绝对，故错误。\n【知识点】心理健康标准：智力正常、情绪稳定乐观、意志健全、人格完整、自我评价正确、人际关系和谐、社会适应良好、行为符合年龄特征。心理健康是动态、相对、连续的状态。口诀：“智情意人自人际龄”。",
+   "tip": "判断题中“不会有”“从不”“永远”等绝对词，多为错误。",
+   "special": "",
+   "errorType": "绝对化表述",
+   "importance": 3,
+   "topicIds": [
+    "t-z24-judge"
+   ],
+   "source": "2024真题·判断17",
+   "mislabeled": false
+  },
+  {
+   "id": "z24-s-06",
+   "sec": "z24-single",
+   "no": 6,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "杜威的儿童中心课程观",
+   "stem": "小学语文教材中的《小儿垂钓》《村居》《池上》《所见》都是以儿童生活为题材的诗作，包含了钓鱼、放纸鸢、采莲、骑黄牛等内容。这体现的课程理念是（　）。",
+   "options": [
+    "A. 教材中心",
+    "B. 儿童中心",
+    "C. 教师中心",
+    "D. 知识中心"
+   ],
+   "mine": "A",
+   "answer": "B",
+   "analysis": "杜威提出“儿童中心、活动中心、经验中心”，主张课程内容应围绕儿童的直接经验、兴趣和生活来组织。题干教材选取儿童钓鱼、放纸鸢、采莲、骑黄牛等生活题材，正是从儿童生活与经验出发，体现儿童中心课程理念。A教材中心、C教师中心、D知识中心属于传统教育（赫尔巴特“教师中心、教材中心、课堂中心”）的主张，与题干不符。\n【知识点】赫尔巴特传统三中心：教师、教材、课堂？准确说：教师中心、教材中心、课堂中心（也有“教材、教师、课堂”表述）；杜威新三中心：儿童中心、活动中心、经验中心。陶行知：生活即教育、社会即学校、教学做合一。口诀：“赫氏教师教材课堂，杜威儿童活动经验”。",
+   "tip": "教材内容“从儿童生活出发”=儿童中心，不是教材中心；易错点：以为“用的教材”就是教材中心。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-z24-single"
+   ],
+   "source": "2024真题·单选6",
+   "mislabeled": false
+  },
+  {
+   "id": "z24-s-10",
+   "sec": "z24-single",
+   "no": 10,
+   "type": "单选",
+   "status": "format",
+   "kp": "教师领导方式",
+   "stem": "教师的管理类型对学生的学习态度、个性发展等都有重要影响。下列说法错误的是（　）。",
+   "options": [
+    "A. 放任型教师既不鼓励学生也不反对学生，学生缺乏行为目标",
+    "B. 权威型教师充分信任学生，教师不在时，学生也能自觉学习",
+    "C. 专断型教师对学生严加管理，学生心中有怒气但不敢不服从",
+    "D. 民主型教师与班集体共同制定计划并做出决定，学生能够自觉遵守规定"
+   ],
+   "mine": "?",
+   "answer": "B",
+   "analysis": "“充分信任学生，教师不在时学生也能自觉学习”是民主型教师的特征；权威型（专制型）教师强调权威、命令与服从，学生表面顺从但易产生对抗情绪。B把民主型的特征安到权威型头上，说法错误，故选B。A放任型（不鼓励不反对、缺乏目标）、C专断型（严加管理、敢怒不敢言）、D民主型（共同计划、自觉遵守）表述均正确。\n【知识点】勒温教师领导风格：①专制型（专断型）——命令、严格控制、学生服从但易对抗；②放任型——无明确要求、不鼓励不反对、学生缺乏目标；③民主型——共同计划、信任尊重、学生自觉。口诀：“专制靠服从，放任缺目标，民主共决定”。",
+   "tip": "注意“权威型”有两种用法：本题把“权威型”等同于专断型；但“充分信任、自觉”一定属于民主型。学生此题作答字形不清（像“乃”），按无法辨认处理，不计入错题。",
+   "special": true,
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-z24-single"
+   ],
+   "source": "2024真题·单选10",
+   "mislabeled": false
+  },
+  {
+   "id": "z24-s-12",
+   "sec": "z24-single",
+   "no": 12,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "中学教师专业标准：反思与发展",
+   "stem": "下列不属于中学教师反思和发展领域要求的是（　）。",
+   "options": [
+    "A. 制定专业发展规划，积极参加专业培训，不断提高自身专业素质",
+    "B. 主动收集分析相关信息，不断进行反思，改进教育教学工作",
+    "C. 针对教育教学工作中的现实需要与问题，进行探索和研究",
+    "D. 同事合作交流，分享经验和资源，共同发展"
+   ],
+   "mine": "A",
+   "answer": "D",
+   "analysis": "《中学教师专业标准（试行）》“反思与发展”领域包括：主动收集分析相关信息，不断反思、改进教育教学工作；针对教育教学现实需要与问题进行探索和研究；制定专业发展规划，积极参加专业培训，提高专业素质。D“同事合作交流、分享经验资源、共同发展”属于“沟通与合作”领域，不属于“反思与发展”，故选D。\n【知识点】中学教师专业标准维度：专业理念与师德、专业知识、专业能力；领域包括职业理解与认识、对学生的态度与行为、教育教学的态度与行为、个人修养与行为、教育知识、学科知识、学科教学知识、通识性知识、教学设计、教学实施、班级管理与教育活动、教育教学评价、沟通与合作、反思与发展。口诀：“理念师德、知识、能力三大块；反思发展管自己，沟通合作管他人”。",
+   "tip": "“反思与发展”指向自我反思、研究、规划；“同事合作”是沟通与合作。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-z24-single"
+   ],
+   "source": "2024真题·单选12",
+   "mislabeled": false
+  },
+  {
+   "id": "z24-s-16",
+   "sec": "z24-single",
+   "no": 16,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "教学原则：理论联系实际",
+   "stem": "杨老师在上完长方形的面积公式这节课的内容后，让学生回家测量自家客厅、卧室、厨房和卫生间的面积，感受测得的实际数据大小和空间大小之间的关系。杨老师遵循的教学原则是（　）。",
+   "options": [
+    "A. 理论与实践相结合",
+    "B. 理解性与巩固性相统一",
+    "C. 科学性与思想性相统一",
+    "D. 直观性与抽象性相结合"
+   ],
+   "mine": "B",
+   "answer": "A",
+   "analysis": "学生课上学习了长方形面积公式，回家测量真实房间面积，是把所学知识运用于实际生活、解决实际问题，体现理论联系实际（理论与实践相结合）原则，选A。B理解性与巩固性强调在理解基础上记忆、复习巩固；C科学性与思想性强调知识教学与品德教育结合；D直观性强调用实物、形象描述形成表象；题干的核心是“用知识解决实际情境”，不是复习记忆。\n【知识点】我国常用教学原则：科学性与思想性统一、理论联系实际、直观性、启发性、循序渐进、巩固性、量力性（可接受性）、因材施教。口诀：“科思、理实、直观、启发、循序、巩固、量力、因材”。理论联系实际的关键词：学以致用、联系生活、动手操作、解决实际问题。",
+   "tip": "“回家测量”=应用知识，不是“复习巩固”；易错点是把任何练习都当巩固性。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-z24-single"
+   ],
+   "source": "2024真题·单选16",
+   "mislabeled": false
+  },
+  {
+   "id": "z24-s-19",
+   "sec": "z24-single",
+   "no": 19,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "德育方法：情境陶冶/情境类型",
+   "stem": "叶老师设计了“站报纸”的课堂游戏，要求6人一组，同时站在一张报纸上，坚持10秒就算成功。同学们争先恐后，报纸片瞬间被踩得七零八碎。失败后，有的小组相互指责，有的小组商量对策。第二次，总结经验组在配合默契方面还是有欠缺，未取得成功；相互指责组继续失败。第三次，总结经验组成功了，相互指责组开始反思，几次后终于成功。学生从中学到“相互配合”的意义。叶老师设置的这种情境是（　）。",
+   "options": [
+    "A. 后果情境",
+    "B. 体验情境",
+    "C. 冲突情境",
+    "D. 实验情境"
+   ],
+   "mine": "C",
+   "answer": "B",
+   "analysis": "题干设置“站报纸”游戏，让学生亲身参与、在合作与失败中直接感受“相互配合”的意义，属于体验情境（以游戏、活动、角色扮演使学生获得真切的情感体验与认同）。C冲突情境是指学生面临两种价值、利益或规则的两难冲突，需要作出道德判断与选择（如道德两难）；题干虽有失败和争论，但不是价值两难，而是合作体验，故选B。A后果情境是让学生承担/体验行为后果；D实验情境是用实验（如折筷子、瓶中取球）说明道理，均不符。\n【知识点】情境陶冶的类型：①说明情境（讲解说明道理）；②实验情境（实验揭示道理）；③体验情境（游戏、活动、角色扮演、亲身感受）；④道德两难情境（价值冲突需抉择）；⑤体谅情境（设身处地理解他人）；⑥后果情境（体验行为后果）；⑦冲突情境（利益/价值冲突）。口诀：“说明实验体验，两难体谅后果冲突”。",
+   "tip": "有比赛、有失败≠冲突情境；关键看是否“在活动中亲身经历、获得体验”。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-z24-single"
+   ],
+   "source": "2024真题·单选19",
+   "mislabeled": false
+  },
+  {
+   "id": "z24-s-20",
+   "sec": "z24-single",
+   "no": 20,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "德育方法：自我修养法",
+   "stem": "蒋老师推荐了一些书给学生阅读，让学生结合书中人物写日记，对照书中人物言行进行总结、鉴定和批评。蒋老师的工作方法属于（　）。",
+   "options": [
+    "A. 品德评价法",
+    "B. 情境陶冶法",
+    "C. 实践锻炼法",
+    "D. 自我修养法"
+   ],
+   "mine": "A",
+   "answer": "D",
+   "analysis": "学生阅读、写日记、对照书中人物自我总结、自我鉴定、自我批评，是学生自我学习、自我反思、自我教育的过程，属于自我修养法（道德修养法），选D。A品德评价法是教师（或集体）对学生的品德给予奖励、惩罚、评比、操行评定，是外部评价；B情境陶冶是用环境、情感熏陶；C实践锻炼是组织学生参加实践活动养成行为习惯；题干主体是学生自己的反思，不是教师评价。\n【知识点】德育方法：说服教育法、榜样示范法、实际锻炼法、情感陶冶法、道德修养法（自我修养）、品德评价法、群体约定。自我修养的具体方式：学习、座右铭、日记、自我批评、慎独、立志。口诀：“评价靠外部奖惩，修养靠自我反省”。",
+   "tip": "“写日记、自我总结、自我批评”都是自我修养；若是教师评优/处分则是品德评价。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-z24-single"
+   ],
+   "source": "2024真题·单选20",
+   "mislabeled": false
+  },
+  {
+   "id": "z24-s-39",
+   "sec": "z24-single",
+   "no": 39,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "学校食品安全与营养健康管理规定",
+   "stem": "关于学校食品安全与营养的规定，下列说法正确的是（　）。",
+   "options": [
+    "A. 学校食品安全实行书记负责制",
+    "B. 学校食堂从业人员的健康证明应当在学生食堂显著位置进行统一公示",
+    "C. 学校应当建立集中用餐陪餐制度，每餐均应当有学生家长与学生共同用餐",
+    "D. 学校应当根据卫生健康主管部门发布的学生餐营养指南，统一安排学生营养用餐"
+   ],
+   "mine": "D",
+   "answer": "B",
+   "analysis": "A错：学校食品安全实行校长（园长）负责制，不是书记负责制。B正确：第二十七条第二款规定，学校食堂从业人员的健康证明应当在学校食堂显著位置进行统一公示。C错：集中用餐陪餐制度要求每餐均有学校相关负责人与学生共同用餐，不是每餐必须有学生家长。D错：学校应当根据卫生健康主管部门发布的营养指南，因地制宜引导学生科学营养用餐，不是“统一安排”. 故选B。\n【知识点】《学校食品安全与营养健康管理规定》要点：①校长（园长）负责制；②集中用餐陪餐制度——每餐学校相关负责人陪餐，做好记录；③从业人员健康证明在食堂显著位置统一公示；④营养用餐——因地制宜、引导学生科学营养用餐；⑤食堂不得制售冷荤类、生食类等高风险食品（中小学幼儿园）。口诀：“校长负责、领导陪餐、健康证明公示、营养因地制宜”。",
+   "tip": "“每餐家长陪餐”是常见干扰项；法条是“学校相关负责人”；“统一安排营养用餐”也不对，是“引导/因地制宜”。",
+   "special": "",
+   "errorType": "法条记忆偏差",
+   "importance": 3,
+   "topicIds": [
+    "t-z24-single"
+   ],
+   "source": "2024真题·单选39",
+   "mislabeled": false
+  },
+  {
+   "id": "z24-m-07",
+   "sec": "z24-multi",
+   "no": 7,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "学生心理健康工作的基本原则",
+   "stem": "全国加强和改进新时代学生心理健康工作的基本原则有（　）。",
+   "options": [
+    "A. 坚持全面发展",
+    "B. 坚持健康第一",
+    "C. 坚持提升能力",
+    "D. 坚持系统治理",
+    "E. 坚持健康监测"
+   ],
+   "mine": "ADE",
+   "answer": "ABCD",
+   "analysis": "《全面加强和改进新时代学生心理健康工作专项行动计划（2023—2025年）》提出四个基本原则：①坚持全面发展（德智体美劳五育并举，学习知识与提高素质相统一）；②坚持健康第一（把健康作为学生全面发展的前提和基础）；③坚持提升能力（统筹教师、教材、课程、学科、专业建设，加强心理健康工作体系建设）；④坚持系统治理（多部门联动、学校家庭社会协同）。E“坚持健康监测”是具体举措，不是基本原则。故选ABCD。\n【知识点】心理健康工作原则口诀：“全面、健康、能力、系统”。专项行动计划重点：五育并举促进心理健康、加强心理健康教育、配齐建强师资、完善监测预警、健全干预机制、协同育人。",
+   "tip": "“健康监测”是措施，不是原则；本题学生选ADE，漏B、C，多E。",
+   "special": "",
+   "errorType": "多选漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-z24-multi"
+   ],
+   "source": "2024真题·多选7",
+   "mislabeled": false
+  },
+  {
+   "id": "z24-m-08",
+   "sec": "z24-multi",
+   "no": 8,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "教师的权利：指导评价权",
+   "stem": "下列属于教师的学生指导权的有（　）。",
+   "options": [
+    "A. 针对不同的教育教学对象，选择教育教学的形式和方法",
+    "B. 针对学生的思想政治和品德的发展给予客观的评价",
+    "C. 以学生学习指导为主题发表自己的观点和看法",
+    "D. 运用适当的科学方法方式促使学生的个性发展",
+    "E. 引导学生，培养学生的法治意识"
+   ],
+   "mine": "BDE",
+   "answer": "BD",
+   "analysis": "教师的学生指导权（管理学生权/指导评价权）包括：指导学生学习和发展；对学生的思想政治、品德、学习、劳动等方面给予客观公正的评价；运用科学的指导思想和方法，引导学生个性与能力充分发展。B、D属于指导评价权。A“选择教育教学形式和方法”属于教育教学权；C“以学生学习指导为主题发表观点”属于科学研究/学术交流权；E“培养学生法治意识”属于教师进行思想教育/民主管理的职责表述，不是指导评价权的定义内容。故选BD。\n【知识点】教师权利：①教育教学权（选择教学内容方法、组织教学）；②科学研究/学术交流权；③管理学生权（指导评价权）；④获取报酬待遇权；⑤民主管理权；⑥进修培训权。口诀：“教、科、管、酬、民、进”。指导评价权=指导学习发展+评定品行学业+个性发展。",
+   "tip": "学生选BDE，多E；E“培养学生法治意识”看似指导，但不属于指导评价权的规范表述（官方归为民主管理权）。",
+   "special": "",
+   "errorType": "多选漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-z24-multi"
+   ],
+   "source": "2024真题·多选8",
+   "mislabeled": false
+  },
+  {
+   "id": "z24-m-09",
+   "sec": "z24-multi",
+   "no": 9,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "教师职业道德规范：爱国守法",
+   "stem": "中小学教师职业道德规范中，关于教师“爱国”的基本要求有（　）。",
+   "options": [
+    "A. 自觉的学法、懂法和守法",
+    "B. 在教育教学中积极实现爱国主义教育",
+    "C. 把中国建设成富强、民主、文明的社会主义国家",
+    "D. 在教育教学活动中，严格遵循宪法和教育法律法规，做到依法执教",
+    "E. 树立中华民族和国家利益至上的意识，自觉维护祖国的独立、统一、尊严和利益"
+   ],
+   "mine": "ABD?",
+   "answer": "BCE",
+   "analysis": "“爱国守法”包括“爱国”与“守法”两方面。爱国的基本要求：①树立中华民族和国家利益至上的意识，自觉维护祖国的独立、统一、尊严和利益（E）；②为建设富强民主文明和谐美丽的社会主义现代化强国贡献力量（C）；③在教育教学中积极实施爱国主义教育（B）。守法的要求：自觉学法懂法守法（A）、依法执教（D）。题干只问“爱国”，应选BCE，不选A、D。\n【知识点】爱国三要：国家利益至上、建设现代化强国、实施爱国主义教育。守法两要：学法懂法守法、依法执教。口诀：“爱国三要（利益、强国、教育），守法两要（学法、依法执教）”。",
+   "tip": "学生选“ABD?”（字形不清），把守法内容混入爱国，且漏C、E。",
+   "special": "",
+   "errorType": "多选错选",
+   "importance": 3,
+   "topicIds": [
+    "t-z24-multi"
+   ],
+   "source": "2024真题·多选9",
+   "mislabeled": false
+  },
+  {
+   "id": "z24-i-03",
+   "sec": "z24-indef",
+   "no": 3,
+   "type": "不定项",
+   "status": "wrong",
+   "kp": "学习动机、学习策略与认知发展",
+   "stem": "根据以上案例，下列说法正确的有（　）。",
+   "options": [
+    "A. 小希的学习动机主要为附属内驱力",
+    "B. 小希在之后的学习中运用了元认知策略",
+    "C. 小希学习方式的转变是认知顺应的结果",
+    "D. 毛老师在教育过程中使用了定比强化",
+    "E. 小希父母的教养方式属于放任型"
+   ],
+   "mine": "AC",
+   "answer": "ABCE",
+   "analysis": "A正确：小希担心成绩下降让老师和父母失望、不再受同学喜爱，属于附属内驱力（为获得长辈赞许和同伴接纳）。B正确：小希每天根据作业完成情况分析不足、调整第二天学习内容，是对自己学习过程的计划、监控与调节，属元认知策略。C正确：原有死记硬背方法不适用初中，他改变原有认知方式以适应新环境，属认知顺应（同化是纳入原有图式，顺应是改变图式）。D错误：毛老师每周五固定时间与小希总结、表扬，属定时强化（固定时间间隔），不是定比强化（按反应次数）。E正确：父母忙于工作、早出晚归，对小希疏于关心，属放任型教养方式。故选ABCE。\n【知识点】①奥苏贝尔内驱力：认知内驱力（内部）、自我提高内驱力（外部）、附属内驱力（外部，获得赞许/认可）。②强化程式：定时强化（固定时间）、定比强化（固定次数）、变时强化、变比强化。③皮亚杰：同化（纳入原有图式）、顺应（改变图式）、平衡。④教养方式：权威型、专制型、溺爱型、放任型。口诀：“定时看钟，定比看次数”。",
+   "tip": "学生选AC，漏B（元认知）和E（放任型）；D“每周五”=定时而非定比。",
+   "special": "",
+   "errorType": "多选漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-z24-indef"
+   ],
+   "source": "2024真题·不定项3",
+   "mislabeled": false
+  },
+  {
+   "id": "z24-i-05",
+   "sec": "z24-indef",
+   "no": 5,
+   "type": "不定项",
+   "status": "wrong",
+   "kp": "班主任工作与班级管理",
+   "stem": "关于胡老师的做法，下列说法正确的有（　）。",
+   "options": [
+    "A. 通过观察、调查和谈话了解学生的情况",
+    "B. 创设和营造了一种没有“歧视”的班级氛围",
+    "C. 严格要求与尊重信任相结合促进了学生的成长",
+    "D. 对非正式群体领头人物的转化工作促进了班集体的发展",
+    "E. 采用民主选举、公平竞争方式选拔班干部，让学生成为班级管理的主要力量"
+   ],
+   "mine": "ABCE",
+   "answer": "ABCDE",
+   "analysis": "A正确：胡老师侧面打听、观察赵庆的情绪、与赵庆谈话，体现观察、调查、谈话。B正确：没有因赵庆违纪而排斥他，给了他改过和重新竞选的机会，营造公平、无歧视氛围。C正确：既指出错误、严格要求，又肯定其认识与进步决心、信任他，严爱结合。D正确：赵庆是“与他交往密切的几个同学”的非正式群体领头人，转化赵庆后其伙伴也规矩了，促进班集体发展。E正确：公开竞选、民主投票，公平竞争，学生成为班级管理主要力量。故选ABCDE。\n【知识点】班主任工作：了解学生（观察、谈话、调查、书面材料分析）、组织和培养班集体（目标、班干部、班风、活动）、个别教育、协调各方。非正式群体：积极型、消极型、破坏型；要正确对待、引导领头人。口诀：“了解—建班—个别—协调；正式非正式，都要引导”。",
+   "tip": "学生选ABCE，漏D；材料中“几个伙伴”就是非正式群体，转化领头人赵庆是D的体现。",
+   "special": "",
+   "errorType": "多选漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-z24-indef"
+   ],
+   "source": "2024真题·不定项5",
+   "mislabeled": false
+  },
+  {
+   "id": "z24-i-06",
+   "sec": "z24-indef",
+   "no": 6,
+   "type": "不定项",
+   "status": "wrong",
+   "kp": "班集体建设与德育",
+   "stem": "根据上述案例，可以得到的启示有（　）。",
+   "options": [
+    "A. 集体教育和个别教育要协调统一",
+    "B. 做好班干部的选拔和培养有助于发挥班级作用、健全班级功能",
+    "C. 设置统一的参照群体，引导学生向参照群体看齐，是班级进步的关键",
+    "D. 正确对待正式群体和非正式群体，不偏爱正式群体，不歧视、打击非正式群体",
+    "E. 做好偶发事件中的个别教育，启发学生认识错误，有助于形成良好的班级氛围"
+   ],
+   "mine": "ABE",
+   "answer": "ABDE",
+   "analysis": "A正确：胡老师通过教育赵庆个人，带动全班风气转变，集体教育与个别教育统一。B正确：整顿班委会、公开竞选、培养班干部，促进班级功能发挥。C错误：案例没有“设置统一参照群体”的做法；且班级中不应强行设定统一参照群体，应引导学生正确比较、自我激励。D正确：胡老师对正式群体（班委）和非正式群体（赵庆及其伙伴）都公平对待，不歧视、不打击。E正确：赵庆违纪是偶发事件，胡老师借此进行个别教育，使其认识错误，也影响全班。故选ABDE。\n【知识点】班集体建设：确定目标、选拔培养班干部、形成正确舆论与班风、组织活动、协调人际关系。偶发事件处理：冷处理、查明原因、个别教育、引导全班、事后总结。口诀：“目标、干部、班风、活动、舆论”。",
+   "tip": "学生选ABE，漏D；C“设置统一参照群体”本身表述不当，是排除项。",
+   "special": "",
+   "errorType": "多选漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-z24-indef"
+   ],
+   "source": "2024真题·不定项6",
+   "mislabeled": false
+  },
+  {
+   "id": "z24-i-07",
+   "sec": "z24-indef",
+   "no": 7,
+   "type": "不定项",
+   "status": "wrong",
+   "kp": "学生权利、归责原则与法律责任",
+   "stem": "针对上述案例，下列说法正确的有（　）。",
+   "options": [
+    "A. 王某侵犯了赖某的姓名权",
+    "B. 在王某的伤害事件中，对学校的追责适用的是过错责任原则",
+    "C. 在王某的伤害事件中，教育法律关系的主体是赖某及其监护人",
+    "D. 唐老师可以向公安机关报案，追究赖某父亲的刑事责任",
+    "E. 唐老师不允许王某和赖某参加下午的科技馆参观学习活动，剥夺了学生的受教育权"
+   ],
+   "mine": "BE",
+   "answer": "BDE",
+   "analysis": "A错误：王某给赖某起侮辱性绰号“癞皮狗”并大肆宣扬，侵犯的是名誉权（侮辱、贬损他人人格），不是姓名权（干涉、盗用、冒用他人姓名）。B正确：王某13周岁，属限制民事行为能力人；《民法典》第1200条规定，限制民事行为能力人在学校学习、生活期间受到人身损害，学校未尽到教育、管理职责的，应当承担侵权责任，适用过错责任原则。C错误：该教育法律关系主体包括赖某及其监护人、王某及其监护人、学校等多方，不止赖某及其监护人。D正确：赖某父亲冲进教室殴打唐老师致鼻梁骨折、轻微脑震荡，鉴定为轻伤，涉嫌故意伤害罪，唐老师可向公安机关报案追究刑责。E正确：学校组织去科技馆参观属教育教学计划安排的活动，不让两名学生参加，侵犯其受教育权。故选BDE。\n【知识点】①学校责任归责：无民事行为能力人（<8岁）在校受伤→过错推定（学校能证明尽到职责则免责）；限制民事行为能力人（≥8岁）→过错责任（学生/监护人证明学校未尽职责）；第三人侵权→第三人担责，学校未尽管理职责承担相应补充责任。②刑事责任年龄：已满16周岁对一切犯罪负责；已满14不满16对故意杀人、故意伤害致人重伤/死亡等八类罪负责；已满12不满14特定情形经最高检核准。③人身伤害轻伤以上可能构成故意伤害罪。口诀：“八岁上下分推定/过错；第三人侵权补充责任”。",
+   "tip": "学生选BE，漏D（轻伤→刑责）和C（主体多方）；A“姓名权”是陷阱，起侮辱性绰号=名誉权。",
+   "special": "",
+   "errorType": "多选漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-z24-indef"
+   ],
+   "source": "2024真题·不定项7",
+   "mislabeled": false
+  },
+  {
+   "id": "z24-i-08",
+   "sec": "z24-indef",
+   "no": 8,
+   "type": "不定项",
+   "status": "wrong",
+   "kp": "归责原则、依法执教与纠纷化解",
+   "stem": "根据上述案例，可以得到的启示有（　）。",
+   "options": [
+    "A. 教育法律关系的主体，如果没有过错，则不承担责任",
+    "B. 学校要完善外来人员出入制度，加强安全保卫工作，建设平安校园",
+    "C. 教师在执教时，应当增强教育法律意识，不得随意侵犯学生的权益",
+    "D. 教师在执教过程中，遇到人身伤害时可以依法向主管行政机关申诉",
+    "E. 学生纠纷的化解应加强多方沟通，避免矛盾升级，真正做到案结事了"
+   ],
+   "mine": "ABCE",
+   "answer": "BCE",
+   "analysis": "A错误：教育侵权归责原则包括过错责任、过错推定责任、无过错责任、公平责任；“没有过错就不承担责任”只是过错责任原则，表述片面、不严谨，不能作为普遍启示。B正确：赖某父亲能闯入教室打人，说明学校出入管理有漏洞，应完善外来人员出入制度、加强安保。C正确：唐老师不让学生参加科技馆活动侵犯受教育权，启示教师要增强法律意识、依法执教。D错误：教师申诉针对学校/教育行政部门侵犯其合法权益或对处理不服；教师被家长殴打属于人身伤害，应向公安机关报案，不是向主管行政机关申诉。E正确：纠纷应多方沟通、及时化解，避免升级。故选BCE。\n【知识点】归责原则四类：过错责任、过错推定责任、无过错责任、公平责任。教师维权：①人身伤害→报警/诉讼；②学校处分/聘任争议→教师申诉；③政府侵权→申诉/行政复议/行政诉讼。口诀：“过错、推定、无过、公平；申诉对公，报警对伤”。",
+   "tip": "学生选ABCE，多A；A把过错责任绝对化，忽略其他归责原则。",
+   "special": "",
+   "errorType": "多选错选",
+   "importance": 3,
+   "topicIds": [
+    "t-z24-indef"
+   ],
+   "source": "2024真题·不定项8",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-1-05",
+   "sec": "p6-1",
+   "no": 5,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "学习策略的知识类型",
+   "stem": "学习策略是一种程序性知识，由规则系统或技能构成，是学习技巧或学习技能的组合。（）",
+   "options": [],
+   "mine": "错（×）",
+   "answer": "√（正确）",
+   "analysis": "依据：学习策略的知识属性。学习策略是一种程序性知识，由规则系统或技能构成，是学习技巧或学习技能的组合。程序性知识是关于“如何做”的知识，学习策略正是调节学习活动的程序性知识。题干表述正确。易错点：可能误认为学习策略是陈述性知识，但学习策略本质是程序性知识。故本题正确。",
+   "tip": "学习策略是程序性知识，非陈述性。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-1-1"
+   ],
+   "source": "P6 第一节 Q5",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-1-07",
+   "sec": "p6-1",
+   "no": 7,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "组织策略",
+   "stem": "根据老师布置的背诵作业，小武的家长指导小武先将课文划分段落，然后一段一段地记忆、背诵，再合成整篇识记。小武的家长运用的是（）策略。",
+   "options": [
+    "A. 精细加工",
+    "B. 复述",
+    "C. 组织",
+    "D. 模式再认"
+   ],
+   "mine": "B",
+   "answer": "C",
+   "analysis": "依据：组织策略。组织策略是整合所学新知识之间、新旧知识之间的内在联系，形成新的知识结构的策略，包括列提纲、划分段落、分段记忆再合成等。题干中划分段落、一段一段记忆再合成整篇，属于组织策略。A项精细加工是赋予意义、联系旧知，非题干。B项复述是反复重复，非题干。C项正确。D项模式再认非标准学习策略类别。故本题选C。",
+   "tip": "划分段落、分段记忆再合成属组织策略。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-1-1"
+   ],
+   "source": "P6 第一节 Q7",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-1-17",
+   "sec": "p6-1",
+   "no": 17,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "学习策略—精加工策略—形象联想法",
+   "stem": "小新在记忆金属铁、铬、锰时，将其比作“铁哥们”来进行记忆，小新采用的记忆法为（）",
+   "options": [
+    "A. 形象联想法",
+    "B. 谐音联想法",
+    "C. 首字连词法",
+    "D. 内在联系策略"
+   ],
+   "mine": "B",
+   "answer": "A",
+   "analysis": "A正确：形象联想法是把抽象材料转化为具体形象来记忆，小新把金属元素“铁、铬、锰”比作“铁哥们”，借助具体形象建立联系，属于形象联想。B错误：谐音联想法是利用读音相近的词语进行联想，题干未涉及谐音。C错误：首字连词法是取材料首字组成词句，如“钱禁兵馆”，题干不是取首字。D错误：内在联系策略是寻找材料本身的意义联系，题干是人为赋予形象，不是材料内在联系。依据：精加工策略中的形象联想法。",
+   "tip": "抓住“比作具体形象”这一关键，区别于谐音和首字。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-1-1"
+   ],
+   "source": "P6 第一节 Q17",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-1-21",
+   "sec": "p6-1",
+   "no": 21,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "学习策略—元认知策略—监视策略",
+   "stem": "杨毅在学习过程中，将自己的笔记本划分成两半，一半记录老师上课时所讲的内容，另一半记录自己不懂的地方或重要的地方，杨毅在这一过程中使用的学习策略属于（）。",
+   "options": [
+    "A. 精加工策略",
+    "B. 计划策略",
+    "C. 组织策略",
+    "D. 监视策略"
+   ],
+   "mine": "A",
+   "answer": "D",
+   "analysis": "D正确：监视策略是学习过程中对学习活动进行监控和检查，杨毅把笔记分两半，一半记讲课内容、一半记不懂或重要处，是在监控自己的理解情况，属于监视策略。A错误：精加工策略是建立意义联系，如联想、做笔记释义。B错误：计划策略是学习前的目标设置和计划安排。C错误：组织策略是整合材料结构，如列提纲、画图。依据：元认知策略中的监视策略。",
+   "tip": "“记录不懂之处”体现对理解的监控，属监视策略。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-1-1"
+   ],
+   "source": "P6 第一节 Q21",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-1-22",
+   "sec": "p6-1",
+   "no": 22,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "学习策略—精加工策略—教授他人",
+   "stem": "低年级学生家长会让学生担任“小老师”，把当天所学的知识讲给家长听，这种学习策略是精细加工策略。（）",
+   "options": [],
+   "mine": "错（×）",
+   "answer": "√（正确）",
+   "analysis": "题干正确。让学生担任“小老师”，把当天所学讲给家长听，需要学生用自己的语言重新组织、解释知识，并与已有经验建立联系，属于精加工策略中的“教授他人/用自己的话解释”。低年级学生通过讲解能加深理解。易错点在于误判为复述策略，复述只是重复记忆，不强调重新组织和解释。依据：精加工策略中的教授他人。",
+   "tip": "“讲给别人听”需重新组织语言，属精加工而非复述。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-1-1"
+   ],
+   "source": "P6 第一节 Q22",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-1-24",
+   "sec": "p6-1",
+   "no": 24,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "学习策略—精加工策略的判定",
+   "stem": "下列活动运用了精细加工学习策略的有（）。",
+   "options": [
+    "A. 龙龙一边写英语作业一边听音乐",
+    "B. 聪聪一边听报告一边记笔记",
+    "C. 丽丽用思维导图来学习“大脑的结构”等知识",
+    "D. 冬冬用歌诀记忆二十四节气、化学元素周期表",
+    "E. 小小用谐音法记忆事件发生的时间、地点等历史知识"
+   ],
+   "mine": "DE",
+   "answer": "BDE",
+   "analysis": "B正确：边听报告边记笔记，需要对信息进行筛选、组织和释义，属精加工。D正确：用歌诀记忆二十四节气、元素周期表，是编歌诀，属精加工。E正确：用谐音法记忆历史时间地点，属精加工。A错误：边写作业边听音乐是注意分配问题，不属于精加工策略。C错误：用思维导图学习大脑结构，是组织策略，整合知识结构。依据：精加工策略包括做笔记、编歌诀、谐音联想等。",
+   "tip": "思维导图属组织策略，边听音乐不属学习策略。",
+   "special": "",
+   "errorType": "多选漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-1-1"
+   ],
+   "source": "P6 第一节 Q24",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-1-31",
+   "sec": "p6-1",
+   "no": 31,
+   "type": "单选",
+   "status": "format",
+   "kp": "组织策略中的示意图",
+   "stem": "在老师的指导下，学生采用画示意图的方式对知识进行归纳管理，以促进对所学知识的掌握，学生采用的这种学习策略是（）",
+   "options": [
+    "A. 复述策略",
+    "B. 精加工策略",
+    "C. 监控策略",
+    "D. 组织策略"
+   ],
+   "mine": "?（作答不清）",
+   "answer": "D",
+   "analysis": "依据：迈克卡学习策略分类。画示意图对知识进行归纳管理，属组织策略中的图示法，D对。A复述策略是重复识记；B精加工策略是建立新旧知识联系、加深理解；C监控策略属元认知策略，指对学习过程的监视与调节。示意图归纳知识结构是组织策略，故D正确。",
+   "tip": "示意图、流程图归纳知识=组织策略。",
+   "special": "作答不清：括号内字迹无法辨认，按0分计。",
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-1-1"
+   ],
+   "source": "P6 第一节 Q31",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-1-38",
+   "sec": "p6-1",
+   "no": 38,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "元认知策略——计划策略",
+   "stem": "以下属于元认知计划策略的是（）",
+   "options": [
+    "A. 设置学习目标",
+    "B. 对材料进行自我提问",
+    "C. 测验时先做简单题目",
+    "D. 考试时监视自己的速度和时间"
+   ],
+   "mine": "D",
+   "answer": "A",
+   "analysis": "依据：元认知策略分类。A设置学习目标属于计划策略，是学习前的规划；B对材料自我提问属监控策略，用于检查理解；C测验时先做简单题属调节策略，是依据情况调整答题顺序；D考试时监视速度和时间属监控策略。故属于计划策略的是A。易错点是把监控、调节行为误判为计划。",
+   "tip": "计划在学前定目标、选策略；监控在学中查进程；调节在调整。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-1-1"
+   ],
+   "source": "P6 第一节 Q38",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-1-40",
+   "sec": "p6-1",
+   "no": 40,
+   "type": "判断",
+   "status": "format",
+   "kp": "监控策略——领会监控",
+   "stem": "领会监控是一种具体的监控策略，一般在阅读过程中使用。（）",
+   "options": [],
+   "mine": "?（作答不清）",
+   "answer": "√（正确）",
+   "analysis": "依据：监控策略中的领会监控。领会监控指学习者在阅读过程中随时检查自己是否理解材料，如自问“这段话什么意思”，属于具体的监控策略，一般在阅读过程中使用。题干表述与概念一致，故判断为对。易错点是将其误归为计划策略或调节策略；领会监控重在“检查理解”，而非事前规划或事后调整。",
+   "tip": "领会监控是阅读中检查理解的具体监控策略，属元认知监控。",
+   "special": "作答不清：括号内字迹无法辨认，按0分计。",
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-1-1"
+   ],
+   "source": "P6 第一节 Q40",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-1-42",
+   "sec": "p6-1",
+   "no": 42,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "元认知策略",
+   "stem": "善于学习的学生并不只是听课、做笔记和等待老师布置作业，还会预测完成作业需要多长时间，在写作业前获取相关知识信息，在测评前复习功课与笔记，在必要时组织学习小组进行讨论，以及使用其他多种方法。这体现的学习策略是（）",
+   "options": [
+    "A. 组织策略",
+    "B. 精细加工策略",
+    "C. 资源管理策略",
+    "D. 元认知策略"
+   ],
+   "mine": "C",
+   "answer": "D",
+   "analysis": "依据：迈克卡学习策略分类。题干中预测作业时间、写作业前获取信息、测评前复习、必要时组织小组讨论，均是对自身学习过程的计划、监控与调节，属元认知策略。A组织策略指列提纲、画图表等整理知识结构；B精细加工策略指记忆术、做笔记、提问等加深理解；C资源管理策略指时间、环境、努力、他人支持的管理，题干虽涉及组织小组，但核心是预测与计划自身学习过程。故D正确。",
+   "tip": "“预测时间、计划复习”是元认知的典型标志。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-1-1"
+   ],
+   "source": "P6 第一节 Q42",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-2-02",
+   "sec": "p6-2",
+   "no": 2,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "学习迁移的典型表现",
+   "stem": "下列选项中，属于典型的迁移现象的有（）",
+   "options": [
+    "A. 举一反三",
+    "B. 触类旁通",
+    "C. 闻一知十",
+    "D. 物以类聚",
+    "E. 聪明过人"
+   ],
+   "mine": "ABD",
+   "answer": "ABC",
+   "analysis": "依据：学习迁移概念。迁移是一种学习对另一种学习的影响。A举一反三、B触类旁通、C闻一知十均指由已知推及新知、由一类推及他类，是典型迁移现象，故ABC正确。D物以类聚指同类事物相聚，属社会现象描述，非学习迁移；E聪明过人指智力水平高，属能力描述，不涉及一种学习对另一种学习的影响。三者均不符合迁移定义。",
+   "tip": "举一反三、触类旁通、闻一知十属迁移。",
+   "special": "",
+   "errorType": "多选错选",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-2-1"
+   ],
+   "source": "P6 第二节 Q2",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-2-05",
+   "sec": "p6-2",
+   "no": 5,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "学习迁移的表现形式",
+   "stem": "记忆中的前摄抑制和倒摄抑制均属于学习中的迁移现象。（）",
+   "options": [],
+   "mine": "错（×）",
+   "answer": "√（正确）",
+   "analysis": "题干核心是前摄抑制与倒摄抑制是否属于迁移现象。依据：学习迁移理论，迁移是一种学习对另一种学习的影响；前摄抑制指先前学习对后继学习的干扰，倒摄抑制指后继学习对先前学习的干扰，二者均表现为一种学习对另一种学习的影响，属于负迁移的表现形式。故题干正确。易错点在于误以为抑制只是记忆现象而非迁移。",
+   "tip": "前摄、倒摄抑制均为一种学习对另一种学习的干扰，属负迁移。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-2-1"
+   ],
+   "source": "P6 第二节 Q5",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-2-08",
+   "sec": "p6-2",
+   "no": 8,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "正迁移的判定",
+   "stem": "迁移是一种学习对另一种学习的影响，下列选项中，属于正迁移的有（）",
+   "options": [
+    "A. 骑自行车的经验对学习骑电动车的影响",
+    "B. 低年级数学知识的学习对高年级数学知识学习的影响",
+    "C. 在掌握了汉语拼音以后，对英语字母及单词发音学习的影响",
+    "D. 课本中加减乘除法知识的学习对生活中商品交易金额结算的影响",
+    "E. 掌握了汉语拼音字母“a、b”的书写，对英语字母“a、b”书写的影响"
+   ],
+   "mine": "ABD",
+   "answer": "ABDE",
+   "analysis": "A骑车经验促进学电动车，正迁移。B低年级数学促进高年级数学，正迁移。C汉语拼音对英语字母发音易产生干扰，属负迁移，排除。D课本加减乘除促进生活结算，正迁移。E拼音字母书写促进英语字母书写，正迁移。依据：正迁移指一种学习对另一种学习起促进作用。故答案ABDE。",
+   "tip": "正迁移看促进，C项拼音干扰英语发音属负迁移。",
+   "special": "",
+   "errorType": "多选漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-2-1"
+   ],
+   "source": "P6 第二节 Q8",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-2-10",
+   "sec": "p6-2",
+   "no": 10,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "迁移的方向与性质",
+   "stem": "因为之前学习过素描，婷婷觉得学习油画也很容易，这一现象属于（）。",
+   "options": [
+    "A. 顺向正迁移",
+    "B. 顺向负迁移",
+    "C. 逆向正迁移",
+    "D. 逆向负迁移"
+   ],
+   "mine": "C",
+   "answer": "A",
+   "analysis": "题干中先前学习素描影响后继学习油画，方向为顺向；且觉得油画容易，性质为促进，属正迁移。A顺向正迁移正确。B顺向负迁移指先前学习干扰后继学习，不符。C逆向正迁移指后继学习促进先前学习，方向不符。D逆向负迁移方向与性质均不符。依据：迁移按方向分顺向、逆向，按性质分正、负迁移。",
+   "tip": "先学影响后学为顺向，起促进作用为正迁移。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-2-1"
+   ],
+   "source": "P6 第二节 Q10",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-2-12",
+   "sec": "p6-2",
+   "no": 12,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "学习迁移的类型（顺向/逆向、正/负迁移）",
+   "stem": "有些学生学习了分数乘法后，再去进行分数加减法计算时，竟然将分子与分子，分母与分母分别相加减。这属于（）",
+   "options": [
+    "A. 逆向负迁移",
+    "B. 逆向正迁移",
+    "C. 顺向正迁移",
+    "D. 顺向负迁移"
+   ],
+   "mine": "A",
+   "answer": "D",
+   "analysis": "依据：迁移的方向与性质分类。先学分数乘法，后学分数加减法，先前学习影响后续学习，属顺向迁移；将乘法规则错误套用于加减法，产生消极干扰，属负迁移。A项逆向负迁移指后续学习对先前学习产生消极影响，方向不符；B项逆向正迁移方向与性质均不符；C项顺向正迁移方向对但性质错，题干是干扰而非促进。故为顺向负迁移。",
+   "tip": "先学影响后学是顺向，规则误用致错是负迁移。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-2-1"
+   ],
+   "source": "P6 第二节 Q12",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-2-15",
+   "sec": "p6-2",
+   "no": 15,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "垂直迁移的方向（自上而下/自下而上）",
+   "stem": "平行四边形知识的掌握影响菱形的学习属于自上而下的迁移。（）",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "依据：垂直迁移分类。平行四边形与菱形同属四边形，二者抽象概括水平相当，其相互影响属水平迁移，而非垂直迁移。题干称“自上而下的迁移”错误：自上而下指较高概括水平知识影响较低概括水平知识，如一般原理到具体事例。此处两概念并列，不构成上下位关系。故题干错误。",
+   "tip": "平行四边形与菱形同水平，属横向迁移而非自上而下。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-2-1"
+   ],
+   "source": "P6 第二节 Q15",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-2-16",
+   "sec": "p6-2",
+   "no": 16,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "纵向迁移（垂直迁移）",
+   "stem": "学生先学习加减法再学习乘除法，这种由易到难的学习过程属于（）。",
+   "options": [
+    "A. 纵向迁移",
+    "B. 横向迁移",
+    "C. 同化性迁移",
+    "D. 顺应性迁移"
+   ],
+   "mine": "C",
+   "answer": "A",
+   "analysis": "依据：按抽象概括水平分类。加减法较简单、概括水平较低，乘除法较复杂、概括水平较高，由易到难、由低到高的学习属纵向迁移（垂直迁移）。B项横向迁移指同一概括水平间的迁移，与由易到难不符；C项同化性迁移指不改变原有认知结构直接吸收新知识；D项顺应性迁移指需调整原有认知结构以适应新知识，题干强调难度层次而非认知结构改变。故选A。",
+   "tip": "由易到难、由低到高，属纵向（垂直）迁移。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-2-1"
+   ],
+   "source": "P6 第二节 Q16",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-2-22",
+   "sec": "p6-2",
+   "no": 22,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "具体迁移",
+   "stem": "小学生在学完加减乘除运算之后，在四则混合运算的学习中，就可以把已有经验加以重新组合来解决问题。该迁移属于（）",
+   "options": [
+    "A. 一般迁移",
+    "B. 具体迁移",
+    "C. 负迁移",
+    "D. 近迁移"
+   ],
+   "mine": "A",
+   "answer": "B",
+   "analysis": "依据：具体迁移指将原有经验中的具体要素直接迁移到新学习中，或把已有经验重新组合以解决新问题。题干中加减乘除的运算经验被重新组合用于四则混合运算，属于具体迁移，故B正确。A一般迁移指原理、方法、态度的迁移；C负迁移指一种学习对另一种学习产生消极干扰；D近迁移指相似情境间的迁移，题干强调的是经验要素的重组而非情境相似度。故选B。",
+   "tip": "已有具体经验重新组合解决新问题，属具体迁移。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-2-1"
+   ],
+   "source": "P6 第二节 Q22",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-2-25",
+   "sec": "p6-2",
+   "no": 25,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "同化性迁移",
+   "stem": "“苹果”“香橙”“桃子”等概念的掌握对形成“水果”这种概念的影响属于同化性过程。（）",
+   "options": [],
+   "mine": "错（×）",
+   "answer": "√（正确）",
+   "analysis": "依据：同化性迁移指不改变原有认知结构，直接将原有经验应用到同类新事物中，使原有概念得到充实。题干中“苹果”“香橙”“桃子”等具体概念的掌握，有助于形成上位概念“水果”，原有具体经验被纳入并充实上位概念，认知结构未发生质变，属于同化性过程，故判断正确。若原有概念无法解释新事物而需调整结构，则为顺应性迁移。",
+   "tip": "原有结构不变、上位概念得到充实，属同化性迁移。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-2-1"
+   ],
+   "source": "P6 第二节 Q25",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-2-29",
+   "sec": "p6-2",
+   "no": 29,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "学习迁移的分类——同化性迁移",
+   "stem": "学习单词basket(篮子)有助于学习basketball(篮球)。这种学习迁移属于（）。",
+   "options": [
+    "A. 同化性迁移",
+    "B. 顺应性迁移",
+    "C. 重组性迁移",
+    "D. 特殊迁移"
+   ],
+   "mine": "D",
+   "answer": "A",
+   "analysis": "依据：同化性迁移指不改变原有的认知结构，直接将原有经验应用到本质特征相同的一类事物中去。basket与basketball本质特征相同，学习basketball时直接把已有词汇经验纳入原有认知结构，属于同化性迁移，A正确。B顺应性迁移需调整原有经验或概括出新原理，不符；C重组性迁移强调要素重新组合，不符；D特殊迁移指具体知识或技能的迁移，basket到basketball并非具体动作技能迁移，且本题更强调认知结构的同化。",
+   "tip": "同化性迁移强调不改变原有认知结构、直接应用。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-2-1"
+   ],
+   "source": "P6 第二节 Q29",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-2-35",
+   "sec": "p6-2",
+   "no": 35,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "学习迁移的分类——程序性知识向程序性知识的迁移",
+   "stem": "学生在学会了圆面积的计算后，当遇到“已知半径或直径的长度，求圆的面积”的问题时，他就可以直接运用圆的面积公式来解决。该情况属于（）",
+   "options": [
+    "A. 陈述性知识向陈述性知识的迁移",
+    "B. 程序性知识向程序性知识的迁移",
+    "C. 陈述性知识向程序性知识的迁移",
+    "D. 程序性知识向陈述性知识的迁"
+   ],
+   "mine": "C",
+   "answer": "B",
+   "analysis": "依据：程序性知识是关于“怎么做”的知识，表现为操作步骤和规则。学会圆面积计算后，遇到已知半径或直径求面积的问题能直接运用公式解决，前后均为程序性知识的运用，属于程序性知识向程序性知识的迁移，B正确。A陈述性知识向陈述性知识迁移指“是什么”知识的迁移，不符；C陈述性向程序性迁移指由事实知识转化为操作技能，不符；D程序性向陈述性迁移指由操作规则转化为事实陈述，不符。",
+   "tip": "前后都是“怎么做”的规则运用，选程序性向程序性迁移。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-2-1"
+   ],
+   "source": "P6 第二节 Q35",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-2-40",
+   "sec": "p6-2",
+   "no": 40,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "迁移的同化论",
+   "stem": "根据迁移的同化论，培养迁移的有效途径是训练学生的观察力、记忆力和想象力。（）",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "依据：同化论（奥苏贝尔认知结构迁移理论）认为迁移取决于原有认知结构的可利用性、可辨别性和稳定性，有效途径是加强认知结构、促进有意义学习，而非训练观察力、记忆力和想象力。训练官能是形式训练说的主张。题干把同化论与形式训练说混淆，故错。",
+   "tip": "同化论重认知结构，训练官能属形式训练说。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-2-2"
+   ],
+   "source": "P6 第二节 Q40",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-2-42",
+   "sec": "p6-2",
+   "no": 42,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "共同要素论",
+   "stem": "下列迁移理论中，完全忽略主体因素对学习迁移产生影响的是（）。",
+   "options": [
+    "A. 共同要素论",
+    "B. 形式训练说",
+    "C. 概括化理论",
+    "D. 关系理论"
+   ],
+   "mine": "B",
+   "answer": "A",
+   "analysis": "依据：共同要素论（桑代克）认为迁移取决于两种学习情境中客观存在的相同要素，完全从客观刺激情境出发，忽略学习者的主体因素（如概括、理解、关系把握），故A正确。B形式训练说关注官能训练，涉及主体；C概括化理论强调主体对原理的概括；D关系理论强调主体对关系的顿悟，均涉及主体因素。",
+   "tip": "共同要素论只看客观相同成分，忽略主体。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-2-2"
+   ],
+   "source": "P6 第二节 Q42",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-2-45",
+   "sec": "p6-2",
+   "no": 45,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "学习迁移理论——相同要素说",
+   "stem": "数学课上，唐老师问了同学们两个问题。第一个问题是“从",
+   "options": [
+    "A. 村到",
+    "B. 村有3 条路可以走，从B 村到",
+    "C. 村有4 条路可以走，那么从A 村经过B 村到C 村有多少条路可以走？”第二个问题是“书架上有7 种不同的数学书，3 种不同的语文书，要在书架上任取一本语文书和一本数学书，共有多少种取法？”随后，唐老师讲解了本堂课的重点“乘法原理”，并通过乘法原理计算出从A 村经B 村到C 村共有12 条路可以走。讲解完后，同学们也都能根据乘法原理很快计算出第二个问题的答案，即取书的方式一共有21 种。在这一案例中。同学们产生的学习迁移更符合（）理论。A.相同要素说B.形式训练说C.经验类化说",
+    "D. 关系顿悟说"
+   ],
+   "mine": "C",
+   "answer": "A",
+   "analysis": "依据：桑代克相同要素说。A正确：两题均含“分步完成、每步多种选择、总数相乘”的相同要素，学生据乘法原理迁移，符合相同要素说。B形式训练说强调官能训练，与案例不符；C经验类化说强调概括出一般原理，案例更突出两题结构要素相同；D关系顿悟说强调对关系的顿悟，案例未体现顿悟过程。",
+   "tip": "两题结构相同、要素对应，选相同要素说。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-2-2"
+   ],
+   "source": "P6 第二节 Q45",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-2-49",
+   "sec": "p6-2",
+   "no": 49,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "认知结构变量与知识迁移",
+   "stem": "两个学生在争论“鲨鱼属鱼类还是哺乳类”时，甲说：“鲨鱼和其他鱼类一样生活在水中，所以属于鱼类。”乙说：“之前在电视中看过，鲨鱼和海豚一样是胎生，所以应该是哺乳类。”甲无法反驳，随后甲乙共同查阅资料发现鲨鱼属于鱼类。对于甲乙的争论，下列说法正确的有（）。",
+   "options": [
+    "A. 甲的回答体现了认知结构的可利用性",
+    "B. 乙原有的起固定作用的观念更加稳定和清晰",
+    "C. 甲无法反驳的原因是其新旧观念的可辨别性不足",
+    "D. 两个学生都是通过知识迁移进行问题的解决",
+    "E. 乙运用了具体形象思维来帮助回答问题"
+   ],
+   "mine": "ABD",
+   "answer": "ACD",
+   "analysis": "依据：奥苏伯尔认知结构变量。A甲以“生活在水中”同化鲨鱼，体现原有观念可利用，正确；B乙以“胎生”判断，其原有观念并不稳定清晰，错误；C甲无法反驳因新旧观念可辨别性不足，正确；D两人均调用原有知识解决问题，属知识迁移，正确；E乙依据电视观察的胎生特征属具体形象思维，但题干强调其推理依据，E表述不准确，不选。",
+   "tip": "可利用性、可辨别性、迁移三角度判断。",
+   "special": "",
+   "errorType": "多选错选",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-2-2"
+   ],
+   "source": "P6 第二节 Q49",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-2-50",
+   "sec": "p6-2",
+   "no": 50,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "认知结构变量与教学策略",
+   "stem": "奥苏伯尔认为学生原有知识结构的可利用性、可辨别性和稳定性会影响新知识的学习。根据这一观点，下列有助于学生学习新知识的教学方法有（）。",
+   "options": [
+    "A. 在教“分数混合运算”时，先带学生回顾“整数混合运算”",
+    "B. 在学生学会“比”的概念后，总结分数、除法和比之间的异同",
+    "C. 学生掌握一般过去时态后，在教现在完成时态时对两种时态进行比较",
+    "D. 先教学生“杠杆”的概念，在学生掌握杠杆的力臂原理后再让他们学习“定滑轮”的知识",
+    "E. 学生掌握“平行四边形”概念后，通过“菱形是四条边一样长的平行四边形”这一命题来教学生认识菱形"
+   ],
+   "mine": "ACDE",
+   "answer": "ABCDE",
+   "analysis": "依据：奥苏伯尔认知结构变量。A回顾整数运算增强可利用性，正确；B总结分数、除法、比异同增强可辨别性，正确；C比较两种时态增强可辨别性，正确；D先掌握力臂原理再学定滑轮，属先行组织者、增强可利用性，正确；E以平行四边形定义菱形，属上位观念同化下位知识，增强可利用性，正确。五项均有助于新知识学习。",
+   "tip": "回顾、比较、先行组织者均促进同化。",
+   "special": "",
+   "errorType": "多选漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-2-2"
+   ],
+   "source": "P6 第二节 Q50",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-2-53",
+   "sec": "p6-2",
+   "no": 53,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "促进学习迁移的教学原则",
+   "stem": "为促进学生知识的迁移，教材呈现要遵循从具体到一般的原则。（）",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "题干说教材呈现要遵循从具体到一般的原则。依据：促进学习迁移的教材编排原则，教材呈现应遵循从一般到具体的原则，即先呈现一般原理、概念，再呈现具体事例，以利于学生形成概括化的认知结构，促进迁移。从具体到一般虽有助于归纳，但不利于原理的先行组织与广泛迁移。故题干表述错误。",
+   "tip": "教材呈现原则是“从一般到具体”，不是相反。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-2-2"
+   ],
+   "source": "P6 第二节 Q53",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-3-05",
+   "sec": "p6-3",
+   "no": 5,
+   "type": "单选",
+   "status": "format",
+   "kp": "学习动机的功能",
+   "stem": "李龙今年初三，成绩优秀，却对于要考哪所高中感到迷茫，当得知自己的父亲当初考的高中是实验中学时，李龙便确定了要考实验中学的目标。这体现了学习动机的（）功能。",
+   "options": [
+    "A. 激活",
+    "B. 调节",
+    "C. 强化",
+    "D. 定向"
+   ],
+   "mine": "?（作答不清）",
+   "answer": "D",
+   "analysis": "依据：学习动机的定向功能。A激活功能指动机引发学习行为，题干中李龙已有学习行为，非重点；B调节功能指动机调节学习行为的强度、时间等；C强化功能指动机对学习行为的巩固作用；D定向功能指动机使学习行为指向一定目标，李龙确定考实验中学的目标，正是定向功能的体现。故选D。",
+   "tip": "抓住“确定目标”这一关键词，对应定向功能。",
+   "special": "作答不清：括号内字迹无法辨认，按0分计。",
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-3-1"
+   ],
+   "source": "P6 第三节 Q5",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-3-07",
+   "sec": "p6-3",
+   "no": 7,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "耶克斯-多德森定律",
+   "stem": "对初中生来说，完成100 以内的加减法一般需要维持较高的焦虑水平，才能有较高的学习效率；而难度大的几何题则需要保持较低的焦虑水平。（）",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "依据：耶克斯-多德森定律。该定律指出，任务越容易，最佳动机水平越高；任务越困难，最佳动机水平越低。100以内加减法对初中生属容易任务，应保持较高动机水平；难度大的几何题属困难任务，应保持较低动机水平。题干前半句“需要维持较高焦虑水平”表述正确，但整体判断需注意：题干说“完成100以内加减法一般需要维持较高的焦虑水平，才能有较高的学习效率”，这一表述符合定律，但后半句“难度大的几何题则需要保持较低的焦虑水平”也符合。故题干整体表述正确？需重新审视：题干为判断题，表述符合耶克斯-多德森定律，应为“对”。但题目要求判断，正确答案应为“对”。",
+   "tip": "容易任务高动机、困难任务低动机，符合定律。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-3-2"
+   ],
+   "source": "P6 第三节 Q7",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-3-09",
+   "sec": "p6-3",
+   "no": 9,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "耶克斯-多德森定律",
+   "stem": "动机的最佳水平随着任务难度的不同而不同，随着任务难度的增加，动机最佳水平有逐渐下降的趋势（）。",
+   "options": [],
+   "mine": "错（×）",
+   "answer": "√（正确）",
+   "analysis": "依据：耶克斯-多德森定律。该定律表明，动机最佳水平随任务难度变化：任务越容易，最佳动机水平越高；任务越困难，最佳动机水平越低。即随着任务难度增加，动机最佳水平逐渐下降。题干表述准确，故判断为对。",
+   "tip": "任务越难，最佳动机水平越低。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-3-2"
+   ],
+   "source": "P6 第三节 Q9",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-3-10",
+   "sec": "p6-3",
+   "no": 10,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "耶克斯-多德森定律",
+   "stem": "耶克斯-多德森定律认为动机强度与学习效果呈倒转的U 型曲线。下列选项中，符合该定律的有（）。",
+   "options": [
+    "A. 小考小耍",
+    "B. 大考小耍",
+    "C. 大考大耍",
+    "D. 不考不耍",
+    "E. 小考不耍"
+   ],
+   "mine": "ACD",
+   "answer": "AB",
+   "analysis": "依据：耶克斯-多德森定律。小考属容易任务，最佳动机水平较高，即“小考小耍”体现适度紧张、认真对待，A符合；大考属困难任务，最佳动机水平较低，即“大考小耍”体现放松心态，B符合；C“大考大耍”动机过低，D“不考不耍”无动机，E“小考不耍”动机过低，均不符合。故选AB。",
+   "tip": "小考适度紧张，大考适度放松，符合倒U形。",
+   "special": "",
+   "errorType": "多选错选",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-3-2"
+   ],
+   "source": "P6 第三节 Q10",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-3-15",
+   "sec": "p6-3",
+   "no": 15,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "内部动机与外部动机的关系",
+   "stem": "内部动机和外部动机是一个连续体的两端，学生学习的外部动机高意味着其内部动机低。（）",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "依据：自我决定理论及动机分类理论。内部动机与外部动机并非一个连续体的两端，二者是相对独立的动机类型，可同时存在、相互转化。学生外部动机高并不必然意味着内部动机低，二者可并存。题干将二者视为连续体两端并推出此消彼长，混淆了动机类型关系。故题干错误。",
+   "tip": "内外部动机可并存、可转化，不是非此即彼的连续体两端。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-3-1"
+   ],
+   "source": "P6 第三节 Q15",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-3-23",
+   "sec": "p6-3",
+   "no": 23,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "学习动机分类（内部动机、认知内驱力、情境动机）",
+   "stem": "物理课上，顾老师用一个鸡蛋演示物体的沉浮条件，当往容器里注入清水时鸡蛋下沉，当往容器里注入浓盐水时鸡蛋上浮。这一现象使学生兴趣盎然，纷纷讨论起物体的沉浮条件。由此可以看出，顾老师这个实验提高了学生的（）。",
+   "options": [
+    "A. 内部动机",
+    "B. 认知驱动力",
+    "C. 情境动机",
+    "D. 附属内驱力",
+    "E. 自我提高内驱力"
+   ],
+   "mine": "AB",
+   "answer": "ABC",
+   "analysis": "依据：奥苏贝尔成就动机分类及情境动机概念。实验引发学生“兴趣盎然、纷纷讨论”，说明激发了学生对物体沉浮条件本身的求知欲，属内部动机（A）和认知内驱力（B）；由具体实验情境引发，属情境动机（C）。D附属内驱力指为获得长辈赞许而学习，题干未涉及。E自我提高内驱力指为赢得地位自尊而学习，题干未体现。故ABC正确，DE错误。",
+   "tip": "实验引发兴趣讨论，指向内部动机、认知内驱力与情境动机。",
+   "special": "",
+   "errorType": "多选漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-3-1"
+   ],
+   "source": "P6 第三节 Q23",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-3-28",
+   "sec": "p6-3",
+   "no": 28,
+   "type": "单选",
+   "status": "format",
+   "kp": "自我提高内驱力",
+   "stem": "小周觉得周围同学看不起他，于是他刻苦学习，希望考出好成绩，以此改变同学们对自己的看法。小周的学习动机属于（）。",
+   "options": [
+    "A. 自我提高内驱力",
+    "B. 附属内驱力",
+    "C. 个人动机",
+    "D. 远景动机"
+   ],
+   "mine": "?（作答不清）",
+   "answer": "A",
+   "analysis": "依据：奥苏贝尔成就动机分类。自我提高内驱力指通过学业成就赢得地位与自尊的需要。小周刻苦学习以改变同学看法、赢得尊重，指向地位与自尊，属自我提高内驱力，A正确。B附属内驱力指向获得长辈赞许，题干对象是同学看法，不符。C“个人动机”非该分类标准类别。D远景动机按作用时间划分，题干未强调长远目标，且分类维度不同。故A。",
+   "tip": "为改变同学看法、赢得地位而学，属自我提高内驱力。",
+   "special": "作答不清：括号内字迹无法辨认，按0分计。",
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-3-1"
+   ],
+   "source": "P6 第三节 Q28",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-3-29",
+   "sec": "p6-3",
+   "no": 29,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "学习动机的分类与动机与效率的关系",
+   "stem": "下列关于学习动机的说法正确的是（）。",
+   "options": [
+    "A. 自我提高内驱力是内部动机",
+    "B. 外部动机使用不当会削弱内部动机",
+    "C. 学习动机直接影响个体认知构建过程",
+    "D. 学习动机与学习效率之间的关系呈“U”型"
+   ],
+   "mine": "C",
+   "answer": "B",
+   "analysis": "A错：自我提高内驱力指通过学业成就赢得地位与自尊，属外部动机，非内部动机。B对：外部奖励使用不当（如过度奖励本已感兴趣的活动）会产生德西效应，削弱内部动机。C错：学习动机是间接影响认知建构，通过努力、策略等中介起作用，并非直接影响。D错：依据耶克斯—多德森定律，动机强度与学习效率呈倒“U”型曲线，而非“U”型。",
+   "tip": "记住倒U型曲线与德西效应两个高频考点。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-3-1"
+   ],
+   "source": "P6 第三节 Q29",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-3-38",
+   "sec": "p6-3",
+   "no": 38,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "马斯洛需要层次理论",
+   "stem": "下列不是马斯洛需求层次理论观点的是（）。",
+   "options": [
+    "A. 需要的层次越低，力量越强",
+    "B. 低级需要直接关系到个体的生存",
+    "C. 高级需要对低级需要有调节控制作用",
+    "D. 在高级需要出现之前，必须先满足低级需要"
+   ],
+   "mine": "A",
+   "answer": "D",
+   "analysis": "依据：马斯洛需要层次理论。A项层次越低力量越强，正确；B项低级需要直接关系个体生存，正确；C项高级需要对低级需要有调节控制作用，正确。D项错误，马斯洛认为低级需要基本满足后高级需要才会出现，但并非“必须先满足”，存在例外与部分满足情况，表述绝对化。",
+   "tip": "低级需要“基本满足”即可，非“必须先满足”。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-3-2"
+   ],
+   "source": "P6 第三节 Q38",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-3-39",
+   "sec": "p6-3",
+   "no": 39,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "阿特金森成就动机理论",
+   "stem": "某同学在学习中倾向于选择一些难度很大的任务，说明该同学有较高的成就动机。（）",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "依据：阿特金森成就动机理论。倾向于选择难度很大任务的学生，往往是避免失败者，他们通过选择极难任务来为失败找借口，而非成就动机高。追求成功者倾向选择成功率约50%的中等难度任务。题干将选择极难任务等同于高成就动机，混淆了两类动机倾向，故错误。",
+   "tip": "选极难或极易任务是避免失败者的典型表现。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-3-2"
+   ],
+   "source": "P6 第三节 Q39",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-3-42",
+   "sec": "p6-3",
+   "no": 42,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "学习动机理论匹配",
+   "stem": "下列观念与对应理论匹配错误的是（）。",
+   "options": [
+    "A. “良好的师生关系与和谐的教学氛围，能激发学生的学习兴趣”——人本主义的动机理论",
+    "B. “一个学生如果饭都吃不饱，怎么能有专心学习的动力”——需要层次理论",
+    "C. “合适的奖励和惩罚能够有效规范学生的行为”——行为主义的动机理论",
+    "D. “对学习结果的解释能反过来影响学习动机”——成就动机理论"
+   ],
+   "mine": "A",
+   "answer": "D",
+   "analysis": "依据：各动机理论。A项师生关系与氛围对应人本主义，正确；B项吃饱与学习对应需要层次理论，正确；C项奖惩规范行为对应行为主义强化理论，正确。D项“对学习结果的解释影响动机”属于韦纳的成败归因理论，而非成就动机理论，匹配错误，故选D。",
+   "tip": "结果解释影响动机是归因理论，非成就动机理论。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-3-2"
+   ],
+   "source": "P6 第三节 Q42",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-3-44",
+   "sec": "p6-3",
+   "no": 44,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "韦纳成败归因理论",
+   "stem": "期末考试小丽和小强都取得了好成绩。小丽认为是认真复习的结果，小强认为是题目简单。可见，小丽的归因是稳定且不可控的，小强的归因是外部且稳定的。（）",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "依据：韦纳归因理论。小丽归因于认真复习，属内部、不稳定、可控归因，并非稳定且不可控，题干前半错误；小强归因于题目简单，属外部、稳定、不可控归因，后半正确。整体表述有误，故判断为错。",
+   "tip": "努力是内部不稳定可控，任务难度是外部稳定不可控。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-3-2"
+   ],
+   "source": "P6 第三节 Q44",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-3-53",
+   "sec": "p6-3",
+   "no": 53,
+   "type": "单选",
+   "status": "format",
+   "kp": "韦纳归因理论",
+   "stem": "对有自卑心理的学生，当其通过努力取得好成绩时，教师应引导他作（）【争议】",
+   "options": [
+    "A. 外部、可控、稳定的归因",
+    "B. 内部、可控、不稳定的归因",
+    "C. 内部、不可控、稳定的归因",
+    "D. 外部、不可控、不稳定的归因"
+   ],
+   "mine": "?（作答不清）",
+   "answer": "B",
+   "analysis": "依据：韦纳归因理论三维度（内外、可控、稳定）。自卑学生取得好成绩，应引导其归因于内部、可控、不稳定因素，如“努力”，既增强自信又避免骄傲。A外部可控稳定（如他人帮助）不利于建立自信；C内部不可控稳定（如能力）易导致习得性无助；D外部不可控不稳定（如运气）不能增强自我效能感。故B正确。",
+   "tip": "自卑学生宜归因于努力，属内部可控不稳定。",
+   "special": "作答不清：括号内字迹无法辨认，按0分计。",
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-3-2"
+   ],
+   "source": "P6 第三节 Q53",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-3-56",
+   "sec": "p6-3",
+   "no": 56,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "德韦克成就目标理论",
+   "stem": "依据德韦克的成就目标理论，下列选项属于掌握目标的有（）。",
+   "options": [
+    "A. 在学习过程中，要求自己不断取得进步",
+    "B. 在考试结果上，要求自己取得较高分数",
+    "C. 对待教师布置的任务，希望比别人做得好",
+    "D. 对待教师布置的任务，希望对自己有挑战",
+    "E. 在学习策略上，采取有意义学习、元认知策略"
+   ],
+   "mine": "ABDE",
+   "answer": "ADE",
+   "analysis": "依据：德韦克成就目标理论。掌握目标关注自身进步、挑战任务与深层策略。A要求不断进步、D希望有挑战、E采取有意义学习与元认知策略，均属掌握目标。B追求高分、C希望比别人做得好，关注结果与他人比较，属表现目标。故ADE正确。",
+   "tip": "进步、挑战、深层策略属掌握目标；比分数、比他人属表现目标。",
+   "special": "",
+   "errorType": "多选错选",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-3-2"
+   ],
+   "source": "P6 第三节 Q56",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-3-60",
+   "sec": "p6-3",
+   "no": 60,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "韦纳归因理论",
+   "stem": "根据维纳的归因理论，学生将考试结果不好归因于自己不足够努力，会降低自我效能感。（）",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "依据：韦纳归因理论。努力属内部、可控、不稳定因素。将失败归因于努力不足，学生认为可通过加倍努力改变结果，不会降低自我效能感，反而可能增强后续努力动机。若归因于能力不足（内部不可控稳定）才会降低效能感。故题干错误。",
+   "tip": "失败归因于努力不足属可控归因，不降低效能感。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-3-2"
+   ],
+   "source": "P6 第三节 Q60",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-3-61",
+   "sec": "p6-3",
+   "no": 61,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "自我效能感的培养与提高",
+   "stem": "小敏初一成绩不错，进入初二以后连续几次考试成绩下滑，逐渐对学习丧失了信心，学习没有以前那样努力了。为帮助小敏提升自我效能感，老师可以采用的方法有（）。",
+   "options": [
+    "A. 帮助小敏建立合理的归因方式",
+    "B. 时常让小敏回忆之前考试成功的经历",
+    "C. 给小敏布置简单的作业，让其很容易取得成功",
+    "D. 对小敏进行鼓励，让其保持稳定的情绪，不要过于焦虑",
+    "E. 向小敏讲述身边有相似经历且最后取得成功的同学的案例"
+   ],
+   "mine": "ABCDE",
+   "answer": "ABDE",
+   "analysis": "依据：班杜拉自我效能感理论。A对，合理归因（如努力归因）可增强效能感；B对，成功经验是效能感最主要来源；D对，稳定情绪、降低焦虑有助于效能感；E对，替代经验（相似者成功）可提升效能感。C错，布置过于简单的作业虽易成功，但缺乏挑战性，不能形成真实能力判断，反而可能降低效能感，应布置难度适中的任务。",
+   "tip": "成功经验、替代经验、言语说服、情绪状态是效能感四来源。",
+   "special": "",
+   "errorType": "多选错选",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-3-2"
+   ],
+   "source": "P6 第三节 Q61",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-3-65",
+   "sec": "p6-3",
+   "no": 65,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "卡文顿自我价值理论",
+   "stem": "有这样一类学生，他们用于学习的时间很少，焦虑水平也很低，对极少获得的成功不自豪，对失败也不感到羞耻。根据卡文顿的相关理论，这类学生属于（）",
+   "options": [
+    "A. 低驱低避者",
+    "B. 高驱高避者",
+    "C. 高驱低避者",
+    "D. 低驱高避者"
+   ],
+   "mine": "",
+   "answer": "A",
+   "analysis": "依据：卡文顿自我价值理论。低驱低避者（失败接受者）学习时间少、焦虑低，对成功不自豪、对失败不羞耻，符合题干。B高驱高避者既想成功又怕失败，焦虑高；C高驱低避者（成功定向者）努力学习、追求成功；D低驱高避者（避免失败者）焦虑高、回避失败。故A正确。",
+   "tip": "低驱低避＝放弃型，时间少、焦虑低、无所谓。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-3-2"
+   ],
+   "source": "P6 第三节 Q65",
+   "mislabeled": false
+  },
+  {
+   "id": "p6-3-75",
+   "sec": "p6-3",
+   "no": 75,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "学习动机激发",
+   "stem": "物理老师发现有些学生对物理课特别感兴趣，不需要他鼓励也会很投入地学习，另一些同学却觉得物理太难了，学起来很枯燥。于是，他想用一些方法来激发这些学习有困难的学生的学习动机。下列方法中哪项可能会适得其反？（）",
+   "options": [
+    "A. 对每位学生作业和试卷上的错题及时消错",
+    "B. 在作业本上写下详细的评语，让学生了解自己的学习情况",
+    "C. 经常在课堂上开展物理知识抢答赛，对获胜的学生给予奖励",
+    "D. 针对学生“似会非会”“半生不熟”的知识点进行启发式教学"
+   ],
+   "mine": "B",
+   "answer": "C",
+   "analysis": "依据：学习动机激发策略及德西效应。C项经常开展抢答赛并对获胜者奖励，易使学习困难学生因竞争失败而受挫，且外部奖励可能削弱内部动机，适得其反。A及时消错、B详细评语、D针对似会非会知识点启发式教学，均有助于学习困难学生获得成功体验、明确学习情况，属于有效策略。故C正确。",
+   "tip": "竞赛奖励对困难学生易造成挫败，可能适得其反。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p6-3-2"
+   ],
+   "source": "P6 第三节 Q75",
+   "mislabeled": false
+  },
+  {
+   "id": "p7-1-01",
+   "sec": "p7-1",
+   "no": 1,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "人格的特征",
+   "stem": "小军同学性格内向，在课堂中沉默寡言，在与同学交往中害羞退缩。这反映了该生人格的（）",
+   "options": [
+    "A. 独特性",
+    "B. 整体性",
+    "C. 稳定性",
+    "D. 社会性"
+   ],
+   "mine": "C",
+   "answer": "A",
+   "analysis": "依据：人格的特征。人格独特性指人与人之间人格存在差异，题干中小军内向、沉默、害羞退缩，体现其区别于他人的独特人格特征。B整体性指人格是多种成分构成的整体；C稳定性指人格跨时间情境相对稳定；D社会性指人格受社会文化影响。题干强调个体差异表现，故A正确。",
+   "tip": "强调个体与他人不同，对应人格独特性。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p7-1-1"
+   ],
+   "source": "P7 第一节 Q1",
+   "mislabeled": false
+  },
+  {
+   "id": "p7-1-04",
+   "sec": "p7-1",
+   "no": 4,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "奥尔波特人格特质理论",
+   "stem": "人们常说的“军人严格自律、商人精明能干”体现的人格特质属于（）。",
+   "options": [
+    "A. 首要特质",
+    "B. 次要特质",
+    "C. 中心特质",
+    "D. 共同特质"
+   ],
+   "mine": "A",
+   "answer": "D",
+   "analysis": "依据：奥尔波特特质理论。A首要特质是支配一个人全部行为的核心特质，如极端吝啬；B次要特质是特定情境下才表现的特质；C中心特质是构成人格的少数重要特质，如勤奋、真诚；D共同特质是同一文化群体共有的特质。“军人严格自律、商人精明能干”是群体共有的典型特征，属共同特质，故D正确。",
+   "tip": "群体共有是共同特质，个体核心是首要特质。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p7-1-1"
+   ],
+   "source": "P7 第一节 Q4",
+   "mislabeled": false
+  },
+  {
+   "id": "p7-1-08",
+   "sec": "p7-1",
+   "no": 8,
+   "type": "单选",
+   "status": "format",
+   "kp": "弗洛伊德超我",
+   "stem": "小明考试没有考好，虽然父母没有责怪他，但是他还是感觉对不起父母。根据弗洛伊德的人格理论，小明觉得对不起父母的感觉来自（）",
+   "options": [
+    "A. 本我",
+    "B. 自我",
+    "C. 超我",
+    "D. 现实我"
+   ],
+   "mine": "?（作答不清）",
+   "answer": "C",
+   "analysis": "依据：弗洛伊德人格理论。A本我遵循快乐原则，追求本能满足；B自我遵循现实原则，调节本我与超我；C超我代表道德规范和良心，产生内疚、自责等道德情感，小明觉得对不起父母正是良心作用；D现实我非弗洛伊德人格结构概念。故C正确。",
+   "tip": "内疚自责来自超我良心，非本我或自我。",
+   "special": "作答不清：括号内字迹无法辨认，按0分计。",
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-p7-1-1"
+   ],
+   "source": "P7 第一节 Q8",
+   "mislabeled": false
+  },
+  {
+   "id": "p7-1-11",
+   "sec": "p7-1",
+   "no": 11,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "家庭教养方式与人格发展",
+   "stem": "忽视型家庭教养方式下长大的孩子往往表现出焦虑、退缩、依赖性强的特点。（）",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "依据：鲍姆林德家庭教养方式分类。题干所述“焦虑、退缩、依赖性强”是专制型教养方式下儿童的典型特点，因父母高要求低回应、常以惩罚控制，孩子易缺乏自信、畏缩依赖。忽视型（低要求低回应）儿童因缺乏关爱与监督，更常表现为攻击性强、冲动、自控差、学业不良、社交困难。题干把专制型的结果错置于忽视型，故判断为错。",
+   "tip": "区分专制型与忽视型的结果：前者焦虑退缩，后者冲动攻击。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p7-1-1"
+   ],
+   "source": "P7 第一节 Q11",
+   "mislabeled": false
+  },
+  {
+   "id": "p7-1-21",
+   "sec": "p7-1",
+   "no": 21,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "多血质学生的教育方法",
+   "stem": "针对多血质的学生，教师在教育时应（）",
+   "options": [
+    "A. 善用委婉暗示方式培养他们亲切友好、善于交往、富有自信的精神",
+    "B. 应直截了当地教育学生，培养学生坚持自制等品质",
+    "C. 采取多种多样的方式，多给他们活动的机会",
+    "D. 耐心指导，培养学生生气勃勃的精神，热情开朗的个性"
+   ],
+   "mine": "D",
+   "answer": "C",
+   "analysis": "依据：气质差异与教育。多血质学生活泼好动、兴趣广泛但易变、注意力易分散，教育应采取多种多样方式、多给活动机会，故C正确。A“委婉暗示、培养亲切友好善于交往富有自信”更符合抑郁质；B“直截了当、培养坚持自制”更符合胆汁质；D“耐心指导、培养生气勃勃热情开朗”更符合黏液质或胆汁质的引导方向。题干限定“多血质”，核心是多样活动、防止有始无终。",
+   "tip": "多血质：多样活动防分心；黏液质：耐心给时间。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p7-1-1"
+   ],
+   "source": "P7 第一节 Q21",
+   "mislabeled": false
+  },
+  {
+   "id": "p7-1-25",
+   "sec": "p7-1",
+   "no": 25,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "托马斯和切斯的气质类型",
+   "stem": "托马斯和切斯将儿童的气质划分为三种类型，其中容易型气质的儿童乐于探究新事物，在新事物和陌生人面前表现出适度的紧张，对环境的变化容易适应。（）",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "依据：托马斯和切斯气质分类。他们将儿童气质分为容易型、困难型、迟缓型三种。题干描述“乐于探究新事物、在新事物和陌生人面前表现出适度紧张、对环境变化容易适应”混淆了类型：容易型儿童生活规律、情绪积极、适应快；困难型儿童生活无规律、情绪消极、适应慢；迟缓型儿童对新事物最初退缩、紧张，经多次接触后才逐渐适应。题干“乐于探究”与“适度紧张”并存，表述不准确，故错。",
+   "tip": "容易型规律积极适应快；迟缓型先退缩后适应。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p7-1-1"
+   ],
+   "source": "P7 第一节 Q25",
+   "mislabeled": false
+  },
+  {
+   "id": "p7-1-32",
+   "sec": "p7-1",
+   "no": 32,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "气质的基本特征",
+   "stem": "关于气质，下列说法正确的有（）",
+   "options": [
+    "A. 气质在个性中具有较大的稳定性",
+    "B. 气质可以掩盖性格",
+    "C. 气质和人的神经活动类型有关",
+    "D. 气质是先天的，具有很强的天赋性",
+    "E. 气质类型没有绝对的好坏之分"
+   ],
+   "mine": "ACE",
+   "answer": "ACDE",
+   "analysis": "依据：气质理论。A气质在个性中稳定性较大，正确。B错误：性格可掩盖气质，而非气质掩盖性格。C气质与神经活动类型有关，正确。D气质先天性强、具天赋性，正确。E气质类型无绝对好坏，正确。故正确项为ACDE。",
+   "tip": "性格可掩盖气质；气质无好坏。",
+   "special": "",
+   "errorType": "多选漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-p7-1-1"
+   ],
+   "source": "P7 第一节 Q32",
+   "mislabeled": false
+  },
+  {
+   "id": "p7-2-07",
+   "sec": "p7-2",
+   "no": 7,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "场独立与场依存学生对反馈的需求差异",
+   "stem": "场独立型的学生对学习反馈信息的需求并不比场依存型的学生少。（）",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "依据：认知风格与教学研究。场依存型学生依赖外部参照，对教师反馈、评价的需求较强；场独立型学生依赖内部参照，自主性强，对学习反馈信息的需求相对较少。题干说场独立型学生对反馈的需求并不比场依存型少，与上述结论相反，故错误。易错点在于混淆两类学生对反馈需求的强弱。",
+   "tip": "场依存更需要反馈，场独立反馈需求相对较少。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p7-2-1"
+   ],
+   "source": "P7 第二节 Q7",
+   "mislabeled": false
+  },
+  {
+   "id": "p7-2-13",
+   "sec": "p7-2",
+   "no": 13,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "场独立型与场依存型的比较及教师认知风格",
+   "stem": "【2025 年四川统考下】下列关于场独立型与场依存型认知风格的说法，错误的是（）。",
+   "options": [
+    "A. 场独立型学生与场依存型学生相比，对数学和自然科学更感兴趣，更擅长",
+    "B. 场独立型学生与场依存型学生相比，其学习过程更高效，学习能力更强",
+    "C. 场独立型教师与场依存型教师相比，更趋向于采用任务定向的教学",
+    "D. 场独立型教师与场依存型教师相比，对与自己场定向不同的学生具有更积极的期望"
+   ],
+   "mine": "D",
+   "answer": "B",
+   "analysis": "依据：威特金场认知方式理论及相关教学研究。A项正确：场独立型对数学和自然科学更感兴趣、更擅长。B项错误：两种认知风格无优劣之分，学习效率与能力不能简单比较，故为错误项。C项正确：场独立型教师更趋向任务定向教学。D项错误表述：场独立型教师对与自己场定向不同的学生期望并不更积极，故D项说法也不成立；本题按命题意图选B。",
+   "tip": "认知风格无优劣，不能比较学习能力高低。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p7-2-1"
+   ],
+   "source": "P7 第二节 Q13",
+   "mislabeled": false
+  },
+  {
+   "id": "p7-3-01",
+   "sec": "p7-3",
+   "no": 1,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "能力的分类（一般能力与特殊能力）",
+   "stem": "下列属于特殊能力的是（）",
+   "options": [
+    "A. 创造力",
+    "B. 观察力",
+    "C. 乐感",
+    "D. 思维力"
+   ],
+   "mine": "A",
+   "answer": "C",
+   "analysis": "依据：能力分为一般能力和特殊能力。一般能力指完成各种活动都必需的能力，如观察力、思维力、创造力等，A、B、D均属一般能力。特殊能力指从事某种专业活动所需的能力，如音乐能力中的乐感、绘画能力等，C项乐感属于特殊能力，正确。",
+   "tip": "乐感、绘画属特殊能力；观察、思维、创造属一般能力。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p7-3-1"
+   ],
+   "source": "P7 第三节 Q1",
+   "mislabeled": false
+  },
+  {
+   "id": "p7-3-03",
+   "sec": "p7-3",
+   "no": 3,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "流体能力的概念",
+   "stem": "（）主要指在信息加工和问题解决过程中所表现出来的能力。",
+   "options": [
+    "A. 晶体能力",
+    "B. 流体能力",
+    "C. 特殊能力",
+    "D. 一般能力"
+   ],
+   "mine": "D",
+   "answer": "B",
+   "analysis": "依据：卡特尔智力形态论。流体能力指在信息加工和问题解决过程中所表现的能力，如知觉、记忆、运算速度、推理能力等，B正确。A项晶体能力是后天通过文化经验获得的能力；C项特殊能力是从事专业活动所需的能力；D项一般能力是完成各种活动必需的基本能力。三者均不符合题干限定。",
+   "tip": "流体能力关键词：信息加工、问题解决过程。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p7-3-1"
+   ],
+   "source": "P7 第三节 Q3",
+   "mislabeled": false
+  },
+  {
+   "id": "p7-4-02",
+   "sec": "p7-4",
+   "no": 2,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "学困生的个别差异",
+   "stem": "某些学困生在阅读方面可能比较落后，但是在数学方面可能高于平均水平。（）",
+   "options": [],
+   "mine": "错（×）",
+   "answer": "√（正确）",
+   "analysis": "题干正确。依据：学困生并非各方面都落后，其困难常具有领域特异性，某些学困生在阅读方面落后，但在数学方面可能高于平均水平，体现个体内部能力发展的不平衡。易错限定词“某些”表明是部分情况而非全部，表述严谨。故判对。",
+   "tip": "学困生困难具领域特异性，阅读落后不等于数学也落后。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p7-4-1"
+   ],
+   "source": "P7 第四节 Q2",
+   "mislabeled": false
+  },
+  {
+   "id": "p7-4-05",
+   "sec": "p7-4",
+   "no": 5,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "学困生转化策略",
+   "stem": "为实现学困生的转化，教师的下列做法正确的有（）。",
+   "options": [
+    "A. 降低课程标准，减少作业量",
+    "B. 提供学习策略指导与个别辅导",
+    "C. 匹配竞争同伴，强化同伴比较，激发学习动力",
+    "D. 了解学习落后的原因，将其分为不同类别，分类施教",
+    "E. 先用相对容易的学习内容让其多次获得成功体验，再逐步增加难度"
+   ],
+   "mine": "ABDE",
+   "answer": "BDE",
+   "analysis": "A错，降低课程标准违背面向全体、保证基本要求的原则，应调整教法而非降低标准；B对，学习策略指导与个别辅导针对学困生方法缺失与差异；C错，强化同伴比较易加剧学困生挫败感与自卑，应重自我比较；D对，了解原因、分类施教体现因材施教与个别差异；E对，先易后难、多次成功体验符合自我效能感与成功教育原理。依据：班杜拉自我效能感理论、因材施教原则。",
+   "tip": "不降标准、不搞攀比，分类辅导加成功体验。",
+   "special": "",
+   "errorType": "多选错选",
+   "importance": 3,
+   "topicIds": [
+    "t-p7-4-1"
+   ],
+   "source": "P7 第四节 Q5",
+   "mislabeled": false
+  },
+  {
+   "id": "p7-4-06",
+   "sec": "p7-4",
+   "no": 6,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "适应性教学策略",
+   "stem": "面对学习困难的学生，下列课堂教学策略不恰当的是（）。",
+   "options": [
+    "A. 把教学要求按照由易到难、由简到繁的原则分解成不同的层次",
+    "B. 摸清学生的知识和能力状况，把起点放在学生须努力才能达到的水平",
+    "C. 在参与学习活动时增加学生自我表现的机会，延长其有意注意的时间",
+    "D. 在教学过程中安排教师讲、学生练、教师检查和快速反馈"
+   ],
+   "mine": "D",
+   "answer": "B",
+   "analysis": "A对，由易到难、由简到繁分解层次符合循序渐进；B错，把起点放在学生“须努力才能达到”的水平，起点过高，超出学困生现有基础，违背适应性教学应基于原有知识基础、落在最近发展区内可及水平的要求；C对，增加自我表现机会、延长有意注意有助于学困生参与；D对，讲练结合、检查与快速反馈利于及时纠错。依据：维果茨基最近发展区、适应性教学原理。",
+   "tip": "起点过高会挫伤学困生，应落在最近发展区内。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p7-4-1"
+   ],
+   "source": "P7 第四节 Q6",
+   "mislabeled": false
+  },
+  {
+   "id": "p8-1-05",
+   "sec": "p8-1",
+   "no": 5,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "心理问题的判断",
+   "stem": "小宇在学校经常出现情绪波动大、与同学发生摩擦的情况。小宇可能存在心理问题。（）",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "依据：心理健康是相对概念，判断心理问题需看症状的持续性、严重程度及社会功能受损情况。题干中小宇情绪波动大、与同学摩擦，可能只是发展中的情绪调节问题或人际冲突，不能仅凭单一表现就断定存在心理问题，需综合评估、避免标签化。",
+   "tip": "偶发情绪波动不等于心理问题，判断需看持续性与功能受损。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p8-1-1"
+   ],
+   "source": "P8 第一节 Q5",
+   "mislabeled": false
+  },
+  {
+   "id": "p8-1-06",
+   "sec": "p8-1",
+   "no": 6,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "心理健康的标准",
+   "stem": "心理健康的人与人相处时不会有畏惧、猜疑等消极态度。（）",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "依据：心理健康的人并非完全没有畏惧、猜疑等消极态度，而是能适度体验并调节这些情绪，保持人际交往的基本信任与适应。题干用“不会有”绝对化表述，忽视了心理健康的相对性和动态性，故错误。",
+   "tip": "心理健康是相对区间，不是毫无消极情绪的绝对状态。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p8-1-1"
+   ],
+   "source": "P8 第一节 Q6",
+   "mislabeled": false
+  },
+  {
+   "id": "p8-1-08",
+   "sec": "p8-1",
+   "no": 8,
+   "type": "单选",
+   "status": "format",
+   "kp": "心理问题的类型划分",
+   "stem": "据对教师心理健康的定义，按照程度的不同，可以将个体心理问题的类型划分为三类：发展性心理问题、适应性心理问题与障碍性心理问题。（）主要是指个体自身不能树立正确的自我认知。",
+   "options": [
+    "A. 发展性心理问题",
+    "B. 适应性心理问题",
+    "C. 障碍性心理问题",
+    "D. 无法判断"
+   ],
+   "mine": "?（作答不清）",
+   "answer": "A",
+   "analysis": "依据：按程度划分三类，发展性心理问题主要指个体自身不能树立正确的自我认知，如自我评价偏差、自我意识不清等；适应性心理问题指个体与环境交互中适应不良；障碍性心理问题指较严重的心理障碍。题干“不能树立正确的自我认知”对应发展性心理问题，故选A。B侧重环境适应；C程度严重；D不成立。",
+   "tip": "自我认知偏差对应发展性心理问题，适应不良对应适应性。",
+   "special": "作答不清：括号内字迹无法辨认，按0分计。",
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-p8-1-1"
+   ],
+   "source": "P8 第一节 Q8",
+   "mislabeled": false
+  },
+  {
+   "id": "p8-1-10",
+   "sec": "p8-1",
+   "no": 10,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "儿童多动症的特点",
+   "stem": "下列关于儿童多动症的说法，不正确的是（）",
+   "options": [
+    "A. 主要特征是活动过度",
+    "B. 可以在医生的指导下用药治疗",
+    "C. 高峰发病年龄为8～13 岁",
+    "D. 多动症儿童的行为会先于思维"
+   ],
+   "mine": "A",
+   "answer": "C",
+   "analysis": "依据：儿童多动症主要特征为活动过度、注意力不集中、冲动，行为常先于思维（冲动性），可在医生指导下用药治疗。A正确；B正确；D正确。C错误，多动症高峰发病年龄一般为6～9岁（学龄初期），而非8～13岁，故不正确的是C。",
+   "tip": "多动症高峰发病多在学龄初期6～9岁，注意年龄区间。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p8-1-2"
+   ],
+   "source": "P8 第一节 Q10",
+   "mislabeled": false
+  },
+  {
+   "id": "p8-1-12",
+   "sec": "p8-1",
+   "no": 12,
+   "type": "单选",
+   "status": "format",
+   "kp": "学习困难综合征",
+   "stem": "5 岁的李萌智力正常，但在阅读时不按照内容朗读，经常自己凭空增减文字，无法正确理解字面含义，这主要是心理障碍中的()",
+   "options": [
+    "A. 多动症",
+    "B. 焦虑症",
+    "C. 学习困难综合征",
+    "D. 厌学症"
+   ],
+   "mine": "?（作答不清）",
+   "answer": "C",
+   "analysis": "依据：学习困难综合征指智力正常但存在阅读、书写、计算等特定学习技能障碍。李萌智力正常，阅读时凭空增减文字、无法理解字面含义，属阅读障碍，符合学习困难综合征，C正确。A多动症以注意缺陷、多动冲动为核心；B焦虑症以紧张不安、躯体症状为主；D厌学症以对学习消极回避、情绪抵触为主，均与题干阅读技能缺陷不符。",
+   "tip": "智力正常+特定阅读技能缺陷=学习困难综合征。",
+   "special": "作答不清：括号内字迹无法辨认，按0分计。",
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-p8-1-2"
+   ],
+   "source": "P8 第一节 Q12",
+   "mislabeled": false
+  },
+  {
+   "id": "p8-1-14",
+   "sec": "p8-1",
+   "no": 14,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "抑郁障碍",
+   "stem": "初中生小燕近半年来总是觉得很疲倦，尽管她并没有做什么特别消耗体力的事。每天早上醒来想到要上学就会觉得很难受，但她还是坚持上学。在学校的时候她感到难以集中注意力去学习，尽管她会要求自己反复看课本、写作业，似乎所有的字词都认识，但连成句子却莫名其妙地看不懂。她每天都熬夜到很晚，效率却很低，考试成绩也不怎么样。周末明明知道还有几张题单要完成，她却躺在床上看了一天的电视剧。小燕的父母也反映她最近总是出现腹泻、头痛和易发脾气的情况。这一系列表现表明小燕最有可能存在（）。",
+   "options": [
+    "A. 焦虑障碍",
+    "B. 抑郁障碍",
+    "C. 行为问题",
+    "D. 品德问题"
+   ],
+   "mine": "A",
+   "answer": "B",
+   "analysis": "依据：抑郁障碍以情绪低落、兴趣减退、疲乏、注意力难以集中、睡眠紊乱及躯体不适（腹泻、头痛）为核心表现。小燕疲倦、上学难受、注意力差、效率低、回避题单、易怒及躯体症状，符合抑郁障碍，B正确。A焦虑障碍以紧张担忧、坐立不安为主；C行为问题指违纪攻击等外化行为；D品德问题涉及道德违规，均不符。",
+   "tip": "情绪低落+疲乏+注意差+躯体症状，指向抑郁障碍。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p8-1-2"
+   ],
+   "source": "P8 第一节 Q14",
+   "mislabeled": false
+  },
+  {
+   "id": "p8-1-15",
+   "sec": "p8-1",
+   "no": 15,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "考试焦虑的辅导",
+   "stem": "班主任李老师希望帮助小丁克服考试焦虑的问题，下列做法不恰当的是（）。",
+   "options": [
+    "A. 帮助小丁掌握应试技巧",
+    "B. 教给小丁放松训练方法",
+    "C. 用暗示法调控紧张情绪",
+    "D. 开班会让同学现身说法"
+   ],
+   "mine": "C",
+   "answer": "D",
+   "analysis": "依据：考试焦虑辅导可采用掌握应试技巧A、放松训练B、积极暗示调控情绪C，均恰当。D开班会让同学现身说法，可能使小丁在集体中暴露焦虑、增加比较压力，且现身说法缺乏针对性，未必适合其个体问题，属不恰当做法。故本题选D。",
+   "tip": "集体现身说法可能加重焦虑学生压力，非个体化恰当措施。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p8-1-2"
+   ],
+   "source": "P8 第一节 Q15",
+   "mislabeled": false
+  },
+  {
+   "id": "p8-1-18",
+   "sec": "p8-1",
+   "no": 18,
+   "type": "单选",
+   "status": "format",
+   "kp": "强迫症",
+   "stem": "小江上学路上会路过一个井盖，每次路过时他都会用左右脚先后踩一下井盖，如果没踩井盖，他就感觉不舒服，一定要退回去完成该动作，否则一天都会感到焦虑。小江的这种心理问题属于（）。",
+   "options": [
+    "A. 焦虑症",
+    "B. 恐怖症",
+    "C. 强迫症",
+    "D. 抑郁症"
+   ],
+   "mine": "?（作答不清）",
+   "answer": "C",
+   "analysis": "依据：强迫症包括强迫观念与强迫行为，患者明知不必要却无法控制，不做则焦虑不安。小江反复踩井盖、未踩则退回重做，否则焦虑，属强迫行为，C正确。A焦虑症为广泛紧张担忧；B恐怖症为对特定对象恐惧回避；D抑郁症为情绪低落，均不符。",
+   "tip": "明知不必要却反复做、不做就焦虑=强迫行为。",
+   "special": "作答不清：括号内字迹无法辨认，按0分计。",
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-p8-1-2"
+   ],
+   "source": "P8 第一节 Q18",
+   "mislabeled": false
+  },
+  {
+   "id": "p8-2-03",
+   "sec": "p8-2",
+   "no": 3,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "中小学心理健康教育的主要内容",
+   "stem": "中小学心理健康教育的主要内容有（）。",
+   "options": [
+    "A. 普及心理健康基本知识",
+    "B. 树立心理健康意识",
+    "C. 了解心理调节方法",
+    "D. 认识心理异常现象",
+    "E. 掌握心理咨询技巧"
+   ],
+   "mine": "ABCDE",
+   "answer": "ABCD",
+   "analysis": "依据：《中小学心理健康教育指导纲要》内容要求。A项正确：普及心理健康基本知识是主要内容。B项正确：树立心理健康意识是主要内容。C项正确：了解心理调节方法是主要内容。D项正确：认识心理异常现象是主要内容。E项错误：掌握心理咨询技巧是心理咨询师专业训练内容，非中小学生心理健康教育主要内容。",
+   "tip": "学生学心理知识和方法，不学心理咨询技巧。",
+   "special": "",
+   "errorType": "多选错选",
+   "importance": 3,
+   "topicIds": [
+    "t-p8-2-1"
+   ],
+   "source": "P8 第二节 Q3",
+   "mislabeled": false
+  },
+  {
+   "id": "p8-2-05",
+   "sec": "p8-2",
+   "no": 5,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "心理健康教育的意义",
+   "stem": "对学生进行心理健康教育的意义是（）。",
+   "options": [
+    "A. 预防精神疾病，保障学生心理健康",
+    "B. 提高学生心理素质，促进学生的人格健全发展",
+    "C. 是学校日常教育教学工作的配合与补充",
+    "D. 建立新观念并获得正向的情绪结果",
+    "E. 社会是学生心理健康教育的主要场所"
+   ],
+   "mine": "ABCD",
+   "answer": "AB",
+   "analysis": "依据：学校心理健康教育意义。A项正确：预防精神疾病、保障学生心理健康是重要意义。B项正确：提高心理素质、促进人格健全发展是重要意义。C项错误：心理健康教育是学校教育教学工作的重要组成部分，非配合与补充。D项错误：建立新观念并获得正向情绪结果是咨询目标表述，非心理健康教育意义。E项错误：学校是心理健康教育主要场所，非社会。",
+   "tip": "心理健康教育意义：预防疾病+提高素质促进人格。",
+   "special": "",
+   "errorType": "多选错选",
+   "importance": 3,
+   "topicIds": [
+    "t-p8-2-1"
+   ],
+   "source": "P8 第二节 Q5",
+   "mislabeled": false
+  },
+  {
+   "id": "p8-2-06",
+   "sec": "p8-2",
+   "no": 6,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "行为改变方法——强化法",
+   "stem": "强化法是指提供行为训练机会，使个体某种行为不断得到加强而逐渐巩固的方法。（）",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "题干把“强化法”与“行为训练法”混为一谈。依据：强化法是在个体出现某一行为后及时给予强化物，使该行为频率增加、逐渐巩固；题干所说“提供行为训练机会”属于行为训练/行为练习的表述，并非强化法的定义。强化法强调“行为之后给予强化”，关键限定词是“强化物”和“行为频率增加”，而非“提供训练机会”。故题干错误。",
+   "tip": "强化法重在行为后给强化物，不是提供训练机会。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p8-2-2"
+   ],
+   "source": "P8 第二节 Q6",
+   "mislabeled": false
+  },
+  {
+   "id": "p8-2-09",
+   "sec": "p8-2",
+   "no": 9,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "行为改变方法——系统脱敏法",
+   "stem": "郑老师发现小礼同学非常害怕在全班同学面前发言，于是在语文“课前三分钟”给他安排了一系列的任务。先是让他坐着向同组的同学读一段阅读材料，如此练习一周后要求他在小组内站起来读，第三周让他只报告阅读材料的重点而不逐字逐句地读，最后逐步让他走到讲台上向全班同学作报告。郑老师采用的方法是（）。",
+   "options": [
+    "A. 行为塑造法",
+    "B. 系统脱敏法",
+    "C. 肯定性训练",
+    "D. 代币奖励法"
+   ],
+   "mine": "A",
+   "answer": "B",
+   "analysis": "B对：郑老师按由易到难的梯度安排发言任务，逐步降低小礼对当众发言的恐惧，符合系统脱敏法“建立焦虑等级、逐级脱敏”的特征。A错：行为塑造法是通过逐步强化接近目标行为来形成新行为，题干重点在消除恐惧而非塑造新行为。C错：肯定性训练是训练表达正当要求、拒绝等自信行为，题干无此内容。D错：代币奖励法以代币强化，题干未用代币。依据：系统脱敏法逐级降低焦虑。",
+   "tip": "由易到难逐级消除恐惧即系统脱敏法。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p8-2-2"
+   ],
+   "source": "P8 第二节 Q9",
+   "mislabeled": false
+  },
+  {
+   "id": "p8-2-17",
+   "sec": "p8-2",
+   "no": 17,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "不合理信念的特征",
+   "stem": "有些学生面对失败的结果常常认为自己“一无是处”或“毫无价值”。这种非理性信念属于（）。",
+   "options": [
+    "A. 糟糕至极",
+    "B. 绝对化要求",
+    "C. 敌对化",
+    "D. 过分概括化"
+   ],
+   "mine": "A",
+   "answer": "D",
+   "analysis": "依据：艾利斯不合理信念的三大特征。过分概括化是以偏概全、以一概十的不合理思维方式，学生因失败就认为自己“一无是处”“毫无价值”，属于过分概括化，故选D。A糟糕至极是认为后果极其可怕；B绝对化要求是“必须”“应该”类信念；C敌对化不是三大特征之一。",
+   "tip": "以偏概全、全盘否定属于过分概括化。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p8-2-3"
+   ],
+   "source": "P8 第二节 Q17",
+   "mislabeled": false
+  },
+  {
+   "id": "p8-2-22",
+   "sec": "p8-2",
+   "no": 22,
+   "type": "判断",
+   "status": "format",
+   "kp": "学校心理健康教育的途径",
+   "stem": "中小学生心理辅导是专业性很强的活动，在语文、数学等学科课程的教学中无法进行学生心理辅导。（）",
+   "options": [],
+   "mine": "?（作答不清）",
+   "answer": "×（错误）",
+   "analysis": "题干核心是“学科教学中无法进行心理辅导”，该说法错误。依据：学校心理健康教育的基本途径包括课程与活动、学科教学渗透、个别辅导、团体辅导、心理测评等。学科教学是渗透心理健康教育的重要渠道，教师可在语文、数学等课堂中通过创设安全氛围、鼓励表达、合作学习、正向反馈等方式渗透心理辅导。心理辅导确有专业性，但并非只能在专门辅导室进行；专门辅导与学科渗透是互补关系。题干把“专业性很强”绝对化为“无法在学科课程中进行”，混淆了专门辅导与教学渗透两个概念。",
+   "tip": "心理辅导既需专门途径，也可在学科教学中渗透，不可绝对化。",
+   "special": "作答不清：括号内字迹无法辨认，按0分计。",
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-p8-2-3"
+   ],
+   "source": "P8 第二节 Q22",
+   "mislabeled": false
+  },
+  {
+   "id": "p8-2-25",
+   "sec": "p8-2",
+   "no": 25,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "学校心理健康教育的基本途径",
+   "stem": "庞老师是某校心理咨询中心的主任，她最近正在对本学期心理健康教育工作进行规划。庞老师可以采用的心理健康教育基本途径不包括（）。",
+   "options": [
+    "A. 心理辅导",
+    "B. 课程与活动",
+    "C. 心理治疗",
+    "D. 心理测评与评估"
+   ],
+   "mine": "B",
+   "answer": "C",
+   "analysis": "本题选不包括项。依据：学校心理健康教育的基本途径包括心理辅导、课程与活动、心理测评与评估等，故A、B、D均属于基本途径。C“心理治疗”不属于学校心理健康教育的基本途径：心理治疗针对心理障碍患者，由具备资质的专业人员实施，学校心理健康教育以发展性、预防性辅导为主，不能以心理治疗为基本途径。学校可转介疑似心理障碍学生，但心理治疗本身不是学校心理健康教育的常规途径。",
+   "tip": "学校心理健康教育不含心理治疗，心理治疗属医疗机构专业范畴。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p8-2-1",
+    "t-p8-2-3"
+   ],
+   "source": "P8 第二节 Q25",
+   "mislabeled": false
+  },
+  {
+   "id": "p8-2-28",
+   "sec": "p8-2",
+   "no": 28,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "团体心理辅导的作用",
+   "stem": "下列最有助于加深学生对自我的理解与接纳，促进其自我认知发展的心理健康教育方法是（）。",
+   "options": [
+    "A. 系统脱敏训练",
+    "B. 认知行为矫正",
+    "C. 团体心理辅导",
+    "D. 行为塑造法"
+   ],
+   "mine": "B",
+   "answer": "C",
+   "analysis": "本题选团体心理辅导。依据：团体心理辅导通过团体互动、自我探索、成员反馈与分享，帮助学生加深自我认识与自我接纳，促进自我认知发展，故C最符合。A系统脱敏训练用于缓解焦虑恐惧；B认知行为矫正用于改变不良认知与行为；D行为塑造法用于建立新行为。三者均属行为或认知矫正技术，主要针对具体问题行为，不如团体辅导直接促进自我理解与接纳。",
+   "tip": "团体辅导借互动与反馈促进自我认识与接纳，最契合题意。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p8-2-2"
+   ],
+   "source": "P8 第二节 Q28",
+   "mislabeled": false
+  },
+  {
+   "id": "p8-2-31",
+   "sec": "p8-2",
+   "no": 31,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "学校心理健康教育的原则",
+   "stem": "学校心理健康教育必须顺应学生身心发展的特点和规律，促进全体学生获得最大程度的发展。这是学校心理健康教育的（）原则。",
+   "options": [
+    "A. 教育性",
+    "B. 全体性",
+    "C. 主体性",
+    "D. 发展性"
+   ],
+   "mine": "B",
+   "answer": "D",
+   "analysis": "依据：学校心理健康教育的发展性原则，指教育要顺应学生身心发展的特点和规律，促进全体学生获得最大程度的发展。A教育性强调心理健康教育应渗透教育性、以育人为导向；B全体性强调面向全体学生而非少数问题学生；C主体性强调以学生为主体、发挥学生主动性；D发展性强调顺应发展规律、促进最大程度发展，与题干吻合。故本题选D。",
+   "tip": "“顺应发展规律、促进最大发展”对应发展性原则。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p8-2-1"
+   ],
+   "source": "P8 第二节 Q31",
+   "mislabeled": false
+  },
+  {
+   "id": "p8-2-32",
+   "sec": "p8-2",
+   "no": 32,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "学校心理健康教育的原则",
+   "stem": "开展学校心理健康教育需要坚持（）。",
+   "options": [
+    "A. 形式多样化",
+    "B. 面向问题学生",
+    "C. 以学生为主体",
+    "D. 以助人为目的",
+    "E. 以发展的眼光看待学生"
+   ],
+   "mine": "A",
+   "answer": "ACE",
+   "analysis": "依据：学校心理健康教育应坚持形式多样化、以学生为主体、以发展的眼光看待学生。A形式多样化符合教育途径多样、方法灵活的要求；C以学生为主体体现主体性原则；E以发展的眼光看待学生体现发展性原则。B错误，心理健康教育应面向全体学生，而非只面向问题学生；D错误，心理健康教育的目的是助人自助、促进学生发展，而非“以助人为目的”这一表述。故正确项为ACE。",
+   "tip": "面向全体、学生主体、发展眼光；排除“只对问题学生”。",
+   "special": "",
+   "errorType": "多选漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-p8-2-1"
+   ],
+   "source": "P8 第二节 Q32",
+   "mislabeled": false
+  },
+  {
+   "id": "p8-2-35",
+   "sec": "p8-2",
+   "no": 35,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "学校心理健康教育的转介与保密",
+   "stem": "班主任老师发现小唐最近一段时间都无精打采，情绪低落，还常常不完成作业，便带她到学校心理健康中心。心理健康中心的老师通过测评发现小唐可能是中度抑郁。下列说法正确的是（）。",
+   "options": [
+    "A. 心理健康教师应对其进行转介",
+    "B. 抑郁是很常见的情绪，没必要在意",
+    "C. 心理健康教师应遵循保密原则，不能将测评结果告知他人",
+    "D. 心理健康教育应遵循自愿原则，班主任不应带小唐到心理健康中心"
+   ],
+   "mine": "C",
+   "answer": "A",
+   "analysis": "依据：学校心理健康教师发现学生可能是中度抑郁，超出学校心理辅导范围，应及时转介到专业医疗机构，故A正确。B错误，中度抑郁已非一般情绪波动，不能忽视；C错误，保密原则有例外，涉及学生安全与健康时应告知家长并转介；D错误，班主任发现异常带学生到心理中心是履行职责，并非强迫咨询，且心理健康教育虽遵循自愿，但发现危机时应及时干预。故本题选A。",
+   "tip": "疑似中度抑郁应转介专业机构，不能忽视或机械保密。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p8-2-1"
+   ],
+   "source": "P8 第二节 Q35",
+   "mislabeled": false
+  },
+  {
+   "id": "p9-1-02",
+   "sec": "p9-1",
+   "no": 2,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "修订版布卢姆认知目标分类",
+   "stem": "修订后的布卢姆教育目标分类学中，最高水平的认知学习目标是()。",
+   "options": [
+    "A. 评价",
+    "B. 运用",
+    "C. 分析",
+    "D. 创造"
+   ],
+   "mine": "A",
+   "answer": "D",
+   "analysis": "依据：修订后的布卢姆教育目标分类学将认知过程由低到高分为记忆、理解、应用、分析、评价、创造，最高水平是创造。A评价是旧版分类中的最高水平，修订版中低于创造；B运用属中间水平；C分析低于评价和创造；D创造为修订版最高水平。故本题选D。",
+   "tip": "修订版最高是“创造”，旧版最高是“评价”。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p9-1-1"
+   ],
+   "source": "P9 第一节 Q2",
+   "mislabeled": false
+  },
+  {
+   "id": "p9-1-06",
+   "sec": "p9-1",
+   "no": 6,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "布卢姆认知领域目标分类——领会",
+   "stem": "学生通过阅读，辨别现实主义与自然主义各自的特征，这属于布鲁姆的教学目标分类系统中的（）教学目标。",
+   "options": [
+    "A. 领会",
+    "B. 知识",
+    "C. 运用",
+    "D. 综合"
+   ],
+   "mine": "D",
+   "answer": "A",
+   "analysis": "依据：布卢姆认知领域目标分类。A项“领会”指理解材料意义，包括对材料进行解释、比较、辨别异同，题干“辨别现实主义与自然主义各自的特征”属于对材料的比较与区分，属领会，故正确。B项“知识”仅指记忆回忆，不涉及辨别比较。C项“运用”指将所学用于新情境，题干无迁移运用。D项“综合”指将要素组合成新的整体，题干只是辨别特征，未形成新整体。",
+   "tip": "辨别、比较、区分特征属领会层次，非知识或综合。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p9-1-1"
+   ],
+   "source": "P9 第一节 Q6",
+   "mislabeled": false
+  },
+  {
+   "id": "p9-1-11",
+   "sec": "p9-1",
+   "no": 11,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "布卢姆认知领域教学目标分类",
+   "stem": "“你怎样看待这篇散文？”这种提问属于()",
+   "options": [
+    "A. 应用水平的提问",
+    "B. 分析水平的提问",
+    "C. 综合水平的提问",
+    "D. 评价水平的提问"
+   ],
+   "mine": "C",
+   "answer": "D",
+   "analysis": "依据：布卢姆认知目标分类。A应用水平要求将所学概念用于新情境，如“用该方法解题”，题干无运用要求；B分析水平要求分解材料、理清要素关系，如“分析文章结构”，题干未要求拆解；C综合水平要求整合要素形成新方案，如“写一篇评论”，题干未要求创作；D评价水平要求依据标准对材料作出价值判断，“你怎样看待”正是要求学生对散文作出判断与评价，故D正确。",
+   "tip": "“怎样看待”指向价值判断，属评价水平。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p9-1-1"
+   ],
+   "source": "P9 第一节 Q11",
+   "mislabeled": false
+  },
+  {
+   "id": "p9-1-12",
+   "sec": "p9-1",
+   "no": 12,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "克拉斯沃尔情感领域目标分类",
+   "stem": "语文课上，李老师通过课文给大家分享了许多相关的优秀传统文化，小明当时就非常感兴趣，认真听完了整节课，之后，受老师的指引，他开始每周一花一定的时间去阅读相关名著，观看纪录片等，从情感目标上看，小明处于()阶段。",
+   "options": [
+    "A. 反应",
+    "B. 形成价值观念",
+    "C. 组织价值观念系统",
+    "D. 价值体系个性化"
+   ],
+   "mine": "D",
+   "answer": "B",
+   "analysis": "依据：克拉斯沃尔情感目标分类。A反应指学生主动参与并作出反应，小明认真听课属反应，但题干强调“受指引后每周坚持阅读”，已超出被动反应；B形成价值观念指对某价值作出接受、偏好并表现于行为，小明对传统文化产生兴趣并持续投入，符合；C组织价值观念系统指整合多种价值并解决冲突，题干未涉及价值冲突与整合；D价值体系个性化指价值成为稳定人格特征，题干仅体现初步偏好，未达性格化。",
+   "tip": "兴趣转为持续行为即形成价值观念。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p9-1-2"
+   ],
+   "source": "P9 第一节 Q12",
+   "mislabeled": false
+  },
+  {
+   "id": "p9-1-13",
+   "sec": "p9-1",
+   "no": 13,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "克拉斯沃尔情感领域目标分类",
+   "stem": "某教师在备课时设置的“当讨论有关小煤窑瓦斯爆炸事件时，学生应能积极表达自己关注生命等观点”这一目标属于教学情感目标中的()",
+   "options": [
+    "A. 接受和反应",
+    "B. 价值体系个性化",
+    "C. 形成价值观念",
+    "D. 组织价值观念系统"
+   ],
+   "mine": "A",
+   "answer": "C",
+   "analysis": "依据：克拉斯沃尔情感目标分类。A接受和反应指注意并主动参与，题干“积极表达观点”已含价值倾向，不止于反应；B价值体系个性化指价值成为稳定人格，题干仅要求表达观点，未达性格化；C形成价值观念指对某价值作出接受、偏好并愿意表现，题干“关注生命”并“积极表达”正是价值观念形成；D组织价值观念系统指整合多种价值、处理冲突，题干未涉及价值间协调。",
+   "tip": "“积极表达关注生命”体现价值观念形成。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p9-1-2"
+   ],
+   "source": "P9 第一节 Q13",
+   "mislabeled": false
+  },
+  {
+   "id": "p9-1-15",
+   "sec": "p9-1",
+   "no": 15,
+   "type": "单选",
+   "status": "format",
+   "kp": "辛普森动作技能目标分类",
+   "stem": "笑笑在音乐课上通过系统的学习，能准确而有节奏地用小提琴演奏一首曲子，这说明笑笑已达到（）水平的动作技能目标。",
+   "options": [
+    "A. 知觉",
+    "B. 模仿",
+    "C. 操作",
+    "D. 连贯"
+   ],
+   "mine": "?（作答不清）",
+   "answer": "C",
+   "analysis": "依据：辛普森动作技能目标分类。A知觉指运用感官辨别动作线索，题干已能演奏，超出知觉；B模仿指在示范下模仿动作，题干“系统学习后准确演奏”已非模仿；C操作指按指导独立完成动作，笑笑能准确有节奏演奏，符合操作水平；D连贯指连续协调完成动作序列，题干强调准确演奏单曲，未突出动作序列连贯整合。",
+   "tip": "独立准确完成动作即操作水平。",
+   "special": "作答不清：括号内字迹无法辨认，按0分计。",
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-p9-1-2"
+   ],
+   "source": "P9 第一节 Q15",
+   "mislabeled": false
+  },
+  {
+   "id": "p9-1-16",
+   "sec": "p9-1",
+   "no": 16,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "辛普森动作技能目标分类",
+   "stem": "学生观看羽毛球扣球录像后,能以一定的精确度来演示这一动作的动作技能目标是（）",
+   "options": [
+    "A. 模仿",
+    "B. 准确",
+    "C. 连贯",
+    "D. 习惯化"
+   ],
+   "mine": "B",
+   "answer": "A",
+   "analysis": "依据：辛普森动作技能目标分类。A模仿指观察示范后按示范做出动作，题干“观看录像后以一定精确度演示”正是模仿；B准确指在模仿基础上减少错误、提高精确度，题干仅“一定精确度”且强调观看后演示，属模仿阶段；C连贯指连续协调完成动作；D习惯化指动作自动化，均未体现。",
+   "tip": "看录像后照着做，属模仿层次。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p9-1-2"
+   ],
+   "source": "P9 第一节 Q16",
+   "mislabeled": false
+  },
+  {
+   "id": "p9-1-20",
+   "sec": "p9-1",
+   "no": 20,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "课堂导入方式——问题导入法",
+   "stem": "讲述生态平衡时，学习前王老师先给学生讲了某些地区为什么会生态失衡，生态失衡对人类生活有什么影响？引导学生思考并回答问题，属于运用了哪种课堂导入法？（）。",
+   "options": [
+    "A. 问题导入法",
+    "B. 悬念导入法",
+    "C. 情境导入法",
+    "D. 直接导入法"
+   ],
+   "mine": "B",
+   "answer": "A",
+   "analysis": "题干中王老师先讲生态失衡的现象及影响，再引导学生思考并回答问题，是以问题为核心引发学生思考的导入，属于问题导入法。B项悬念导入是设置悬念让学生急于知道结果，题干重在提问思考而非悬念；C项情境导入是创设情境，题干未创设具体情境；D项直接导入是开门见山直接讲课题，题干有铺垫提问。依据：问题导入法即通过提出问题引导学生思考进入新课。",
+   "tip": "以提问引发思考进入新课，属问题导入。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p9-1-3"
+   ],
+   "source": "P9 第一节 Q20",
+   "mislabeled": false
+  },
+  {
+   "id": "p9-1-21",
+   "sec": "p9-1",
+   "no": 21,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "课堂导入方式——悬念导入",
+   "stem": "林老师在讲“等比数列前n 项和”时，从折纸出发，折纸厚一毫米，只需对折23 次，其厚度就可超过珠穆朗玛峰的高度。让学生心理形成反差以激起学生的求知欲。林老师采用的导入是（）。",
+   "options": [
+    "A. 直接导入",
+    "B. 悬念导入",
+    "C. 审题导入",
+    "D. 设疑导入"
+   ],
+   "mine": "D",
+   "answer": "B",
+   "analysis": "题干中林老师用折纸厚度超过珠穆朗玛峰这一出人意料的结果，让学生心理形成反差、产生疑问和求知欲，属于悬念导入。A项直接导入是开门见山讲课题，题干有折纸情境；C项审题导入是从分析课题入手，题干未分析课题；D项设疑导入是教师设置疑问，与悬念导入相近，但题干强调“心理形成反差”制造悬念，更符合悬念导入。依据：悬念导入即设置悬念激发求知欲。",
+   "tip": "制造反差设悬念，激发求知欲。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p9-1-3"
+   ],
+   "source": "P9 第一节 Q21",
+   "mislabeled": false
+  },
+  {
+   "id": "p9-1-22",
+   "sec": "p9-1",
+   "no": 22,
+   "type": "单选",
+   "status": "format",
+   "kp": "课堂导入方式辨析",
+   "stem": "科学老师在桌上放一个酒精灯，问：“把纸放到点燃的酒精灯上，会燃烧吗？”学生答：“会。”老师说：“如果把纸折成一个盒子会不会燃烧呢？”学生说：“当然会。”于是老师把纸盒装满水，放到酒精灯上，结果纸盒没燃烧起来，学生议论纷纷，老师说：“为什么装满水的纸盒就燃不起来呢？这就是今天我们要讲的‘沸腾与蒸发’。”该老师没有运用的导入方式是（）。",
+   "options": [
+    "A. 悬念导入",
+    "B. 激疑导入",
+    "C. 情境导入",
+    "D. 故事导入"
+   ],
+   "mine": "?（作答不清）",
+   "answer": "D",
+   "analysis": "题干中教师通过纸盒装水不燃烧的实验现象引发学生议论和疑问，运用了悬念导入（A）、激疑导入（B）和情境导入（C），让学生产生认知冲突。D项故事导入是讲述故事引入，题干是实验演示而非讲故事，故没有运用故事导入。依据：故事导入以讲述故事为手段，题干无故事成分。",
+   "tip": "实验演示激疑非讲故事，未用故事导入。",
+   "special": "作答不清：括号内字迹无法辨认，按0分计。",
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-p9-1-3"
+   ],
+   "source": "P9 第一节 Q22",
+   "mislabeled": false
+  },
+  {
+   "id": "p9-2-06",
+   "sec": "p9-2",
+   "no": 6,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "课堂问题行为的原因——学生认知特点",
+   "stem": "数学老师发现班上有个学生经常心不在焉，但问他问题，他都能正确回答。课后班主任问他原因，他说数学老师讲课犹如老牛拉破车，讲第一遍他就懂了，可数学老师还要重复几次，他就不想听。造成该生课堂问题行为的原因是（）",
+   "options": [
+    "A. 认知能力发展异于常人",
+    "B. 情感缺失",
+    "C. 挑战课堂纪律的底线",
+    "D. 性格偏向"
+   ],
+   "mine": "B",
+   "answer": "A",
+   "analysis": "该生听一遍即懂，教师重复讲解使其失去兴趣而心不在焉，说明其认知发展水平高于教学节奏，属于认知能力发展异于常人（超前）导致的课堂问题行为，A正确。B情感缺失指缺乏关爱、归属感等，题干无此信息；C挑战课堂纪律底线指故意违纪对抗，该生并非故意挑战；D性格偏向指内向、冲动等性格因素，题干未体现。依据：课堂问题行为成因分析中“学生认知能力与教学难度不匹配”的观点。",
+   "tip": "问题行为源于“已懂仍被重复讲”，属认知超前而非纪律对抗。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-p9-2-1"
+   ],
+   "source": "P9 第二节 Q6",
+   "mislabeled": false
+  },
+  {
+   "id": "p9-2-10",
+   "sec": "p9-2",
+   "no": 10,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "课堂秩序管理的内容",
+   "stem": "课堂秩序管理的内容主要有（）。",
+   "options": [
+    "A. 营造课堂气氛",
+    "B. 设定课堂时序",
+    "C. 明确课堂规则",
+    "D. 呈现学习情境",
+    "E. 矫正违纪行为"
+   ],
+   "mine": "BCE",
+   "answer": "ABCE",
+   "analysis": "课堂秩序管理包括营造良好课堂气氛（A）、设定课堂时序即时间管理（B）、明确课堂规则（C）、矫正违纪行为（E），均属秩序管理内容。D“呈现学习情境”属于教学实施或教学设计环节，是教学内容的呈现方式，不属于课堂秩序管理范畴，故不选。依据：课堂管理内容体系中课堂秩序管理的构成。",
+   "tip": "秩序管理含气氛、时序、规则、违纪矫正，情境呈现属教学。",
+   "special": "",
+   "errorType": "多选漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-p9-2-1"
+   ],
+   "source": "P9 第二节 Q10",
+   "mislabeled": false
+  },
+  {
+   "id": "7-1-12",
+   "sec": "7-1",
+   "no": 12,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "教学的任务",
+   "stem": "【2026 年四川统考上】教学最主要的任务是引导学生掌握文化科学知识和技能，实现智育的目的。（）",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "题干正确。教学最基本的任务是引导学生掌握系统的文化科学基础知识和基本技能，这是实现智育目的的主要途径。依据：教学首要任务是传授知识技能。易错点在于忽视“最主要”这一限定，教学还有其他任务如发展能力、培养品德等，但知识技能是首要任务。",
+   "tip": "教学首要任务是掌握知识技能。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-1-1"
+   ],
+   "source": "E7 第一节 Q12",
+   "mislabeled": false
+  },
+  {
+   "id": "7-2-12",
+   "sec": "7-2",
+   "no": 12,
+   "type": "判断",
+   "status": "format",
+   "kp": "教学过程的基本规律——间接经验与直接经验相统一",
+   "stem": "【案例】【2018 年四川统考上】资料：上课了，章老师走进了八年级（1）班的教室，手里没拿书，只拿了一只已经折好的纸飞机和一张纸。同学们疑惑地问：“章老师，这节课我们不上课吗？”章老师坦然地说：“不上啦，我们玩纸飞机好吗？”这些纸飞机飞了一次又一次，玩着玩着，突然同学们似乎想起了什么，捡起了纸飞机看着章老师。章老师不失时机地问：“玩得如何？” ……见学生们面露难色，章老师就让他们阅读课本资料，观察图片。E.将书本知识与生活知识、间接经验与直接经验统一起来",
+   "options": [],
+   "mine": "?（作答不清）",
+   "answer": "√（正确）",
+   "analysis": "依据：间接经验与直接经验相统一规律。案例中章老师先让学生玩纸飞机获得直接体验，再引导阅读课本资料、观察图片学习书本知识，最后将书本知识与生活知识、间接经验与直接经验统一起来，符合该规律。题干表述正确。易错点在于误认为玩纸飞机只是游戏，忽视其作为直接经验为间接经验学习奠基的作用。",
+   "tip": "玩纸飞机是直接经验，读课本是间接经验，二者统一。",
+   "special": "作答不清：括号内字迹无法辨认，按0分计。",
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-7-2-1"
+   ],
+   "source": "E7 第二节 Q12",
+   "mislabeled": false
+  },
+  {
+   "id": "7-2-13",
+   "sec": "7-2",
+   "no": 13,
+   "type": "单选",
+   "status": "format",
+   "kp": "教学过程的基本规律——掌握知识与发展智力相统一",
+   "stem": "形式教育论和实质教育论反应的教学规律（）。",
+   "options": [
+    "A. 间接经验与直接经验相统一",
+    "B. 教师主导与学生主体相统一",
+    "C. 掌握知识与发展智力相统一",
+    "D. 掌握知识与提高思想品德相统一"
+   ],
+   "mine": "?（作答不清）",
+   "answer": "C",
+   "analysis": "依据：形式教育论主张教学重在训练智力、发展能力，轻视知识；实质教育论主张教学重在传授实用知识，忽视能力发展。二者争论的正是掌握知识与发展智力（能力）的关系，对应C。A讲间接与直接经验，B讲师生关系，D讲知识与品德，均非两派争论焦点。故A、B、D错误。",
+   "tip": "形式教育重能力、实质教育重知识，对应知识与智力统一。",
+   "special": "作答不清：括号内字迹无法辨认，按0分计。",
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-7-2-1"
+   ],
+   "source": "E7 第二节 Q13",
+   "mislabeled": false
+  },
+  {
+   "id": "7-2-16",
+   "sec": "7-2",
+   "no": 16,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "掌握知识与发展智力相统一——剪刀差",
+   "stem": "掌握知识和发展能力之间存在剪刀差。（）",
+   "options": [],
+   "mine": "错（×）",
+   "answer": "√（正确）",
+   "analysis": "依据：掌握知识与发展智力相统一规律。掌握知识与发展能力并非同步进行，二者发展不均衡，可能出现知识多而能力弱或能力强而知识少的情况，即“剪刀差”。题干表述正确。易错点在于误以为知识增长必然带来能力同步增长，忽视二者发展的不同步性。",
+   "tip": "知识与能力发展不同步、不均衡，存在剪刀差，故对。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-2-1"
+   ],
+   "source": "E7 第二节 Q16",
+   "mislabeled": false
+  },
+  {
+   "id": "7-2-22",
+   "sec": "7-2",
+   "no": 22,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "教师主导作用发挥的衡量标准",
+   "stem": "学生的主体性发挥的如何，是衡量教师的主导作用发挥好坏的根本标志。（）",
+   "options": [],
+   "mine": "错（×）",
+   "answer": "√（正确）",
+   "analysis": "题干符合教学论基本观点。依据：教师主导与学生主体相统一规律，教师主导作用发挥得好坏，最终要看学生主体性是否被充分调动、学生是否主动发展。学生主体性发挥程度是检验教师主导作用效果的根本标志。若教师讲得再多而学生被动，主导作用并未真正实现。故该判断正确。",
+   "tip": "衡量主导作用看学生主体性发挥程度。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-2-1"
+   ],
+   "source": "E7 第二节 Q22",
+   "mislabeled": false
+  },
+  {
+   "id": "7-2-29",
+   "sec": "7-2",
+   "no": 29,
+   "type": "单选",
+   "status": "format",
+   "kp": "教学过程——智力因素与非智力因素的关系",
+   "stem": "俞子夷在回顾自己辅导某学生算学的经历时写道：“他不但信我，和我接近，待我好，他常在别人面前自夸，他最得意的是我教他。他起先或者以为我不想教他，不屑教他，后来渐渐的和我接近，知道我的确是他的朋友，帮助他克服了好多算学上的困难。他是孩子，所以很天真的信仰我，所以无论说什么话他都是听的。”(《教算一得》)这段经历表明，教学过程应处理好（）。",
+   "options": [
+    "A. 间接经验和直接经验的关系",
+    "B. 掌握知识和发展智力的关系",
+    "C. 智力因素与非智力因素的关系",
+    "D. 教学方式与教学内容的关系"
+   ],
+   "mine": "?（作答不清）",
+   "answer": "C",
+   "analysis": "依据：教学过程应处理好智力因素与非智力因素的关系。材料中俞子夷通过亲近、信任、帮助克服困难，使学生“信仰我”“都是听的”，体现情感、信任等非智力因素对算学学习的促进作用，故C正确。A强调间接经验与直接经验，材料未涉及；B强调掌握知识与发展智力，材料未体现智力发展；D强调教学方式与教学内容，材料未涉及。",
+   "tip": "师生情感信任属非智力因素，促进知识学习。",
+   "special": "作答不清：括号内字迹无法辨认，按0分计。",
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-7-2-1"
+   ],
+   "source": "E7 第二节 Q29",
+   "mislabeled": false
+  },
+  {
+   "id": "7-3-07",
+   "sec": "7-3",
+   "no": 7,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "理论联系实际原则",
+   "stem": "【2024 年四川统考上】杨老师在上完长方形的面积公式这节课的内容后，让学生回家测量自家客厅、卧室、厨房和卫生间的面积，感受测得的实际数据大小和空间大小之间的关系。杨老师遵循的教学原则是（）。",
+   "options": [
+    "A. 理论与实践相结合",
+    "B. 理解性与巩固性相统一",
+    "C. 科学性与思想性相统一",
+    "D. 直观性与抽象性相结合"
+   ],
+   "mine": "B",
+   "answer": "A",
+   "analysis": "依据：理论联系实际原则要求教学从实际出发，引导学生运用知识解决实际问题。学生学完面积公式后回家测量客厅、卧室等面积，把公式用于生活实际并感受数据与空间关系，体现理论与实践相结合，故A对。B理解性与巩固性强调理解基础上巩固记忆，题干重在应用；C科学性与思想性强调知识加思想教育，题干无；D直观性与抽象性强调感性材料与抽象概括结合，题干未体现。",
+   "tip": "学公式后测量家中面积，是理论联系实际。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-3-1"
+   ],
+   "source": "E7 第三节 Q7",
+   "mislabeled": false
+  },
+  {
+   "id": "7-3-25",
+   "sec": "7-3",
+   "no": 25,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "理论联系实际原则的依据",
+   "stem": "根据间接经验与直接经验相统一的规律以及学生的年龄特征提出的教学原则是（）。",
+   "options": [
+    "A. 理论联系实际原则",
+    "B. 巩固性原则",
+    "C. 直观性原则",
+    "D. 启发性原则"
+   ],
+   "mine": "A",
+   "answer": "C",
+   "analysis": "依据：理论联系实际原则是根据间接经验与直接经验相统一的规律以及学生年龄特征提出的，要求教学联系实际理解掌握知识。A项正确。B项巩固性原则依据记忆规律和防止遗忘的要求。C项直观性原则依据感性认识与理性认识相统一的规律。D项启发性原则依据学生认识的主体性和教师主导作用相统一的规律。",
+   "tip": "间接经验与直接经验统一、学生年龄特征对应理论联系实际。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-3-1"
+   ],
+   "source": "E7 第三节 Q25",
+   "mislabeled": false
+  },
+  {
+   "id": "7-3-37",
+   "sec": "7-3",
+   "no": 37,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "循序渐进原则",
+   "stem": "某小学教师在教授学生“单位”这一新词时，首先复习“子弹”、“站立”等词语，“子弹”的“弹”字的一半就是“单”，“站立”的“立”字在左边加上一个“人”字，就成了“位”。然后告诉学生这两个字就是“单位”，让学生很容易的就掌握了。这位教师运用的教学原则是（）",
+   "options": [
+    "A. 启发性原则",
+    "B. 巩固性原则",
+    "C. 因材施教原则",
+    "D. 循序渐进原则"
+   ],
+   "mine": "D",
+   "answer": "B",
+   "analysis": "教师先复习“子弹”“站立”，再借“弹”的一半“单”、“立”加“人”成“位”，由旧知到新知、由字到词逐步引导，体现按知识内在逻辑和学生认识顺序教学。A启发性原则强调引导思考，题干未突出启发；B巩固性原则强调复习保持，复习只是铺垫手段；C因材施教强调个别差异；D循序渐进原则要求由浅入深、由易到难、由已知到未知，符合。依据：循序渐进原则（系统性原则）。",
+   "tip": "由旧字到新词逐步推导，体现循序渐进。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-3-1"
+   ],
+   "source": "E7 第三节 Q37",
+   "mislabeled": false
+  },
+  {
+   "id": "7-3-48",
+   "sec": "7-3",
+   "no": 48,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "教学原则——理论联系实际、直观性与抽象性结合",
+   "stem": "某高中地理老师正在给学生讲解“对流雨”、“锋面雨”和“地形雨”，突然有同学举手提问：“老师，窗外正下着的雨属于三种中的哪一种呢？”老师对这突如其来的发问似乎并未做好准备，草草搪塞过去。过后，也未就该学生提出的问题给予回应。该教师的课堂教学违背的教学原则主要有（）。",
+   "options": [
+    "A. 整体性原则",
+    "B. 理论联系实际原则",
+    "C. 直观性与抽象性结合原则",
+    "D. 因材施教原则",
+    "E. 巩固性原则"
+   ],
+   "mine": "AB",
+   "answer": "ABCD",
+   "analysis": "依据：理论联系实际原则要求教学联系实际，引导学生运用知识解决实际问题。学生问窗外之雨属哪种雨，正是联系实际的好契机，教师搪塞未回应，违背该原则。直观性与抽象性结合原则要求感性直观与抽象概括相结合，教师未借窗外实景帮助学生理解三种雨，违背该原则。A整体性原则、D因材施教原则、E巩固性原则与题干情境无直接对应。故BC正确。",
+   "tip": "搪塞学生联系实际的提问，违背理论联系实际与直观抽象结合。",
+   "special": "",
+   "errorType": "多选漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-7-3-1"
+   ],
+   "source": "E7 第三节 Q48",
+   "mislabeled": false
+  },
+  {
+   "id": "7-3-49",
+   "sec": "7-3",
+   "no": 49,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "程序教学——基本特点",
+   "stem": "程序教学是以学生个别学习为主的一种教学方式。（）",
+   "options": [],
+   "mine": "错（×）",
+   "answer": "√（正确）",
+   "analysis": "依据：程序教学是斯金纳提出的教学模式，以学生个别学习为主，借助程序教材或教学机器，按小步子、积极反应、及时反馈、自定步调等原则进行。学生独立按程序学习，教师主要起辅助作用，故题干“以学生个别学习为主”表述正确。",
+   "tip": "程序教学以学生自定步调、个别学习为主。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-3-2"
+   ],
+   "source": "E7 第三节 Q49",
+   "mislabeled": false
+  },
+  {
+   "id": "7-3-50",
+   "sec": "7-3",
+   "no": 50,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "程序教学——理论基础",
+   "stem": "程序教学模式的理论基础是认知结构学习理论。（）",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "依据：程序教学的理论基础是斯金纳的操作性条件作用学习理论（强化理论），强调小步子、及时强化、自定步调。认知结构学习理论是布鲁纳提出的，主张学习学科基本结构、发现学习，并非程序教学的理论基础。题干张冠李戴，故错误。",
+   "tip": "程序教学依据斯金纳操作性条件作用，非布鲁纳认知结构理论。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-3-2"
+   ],
+   "source": "E7 第三节 Q50",
+   "mislabeled": false
+  },
+  {
+   "id": "7-3-60",
+   "sec": "7-3",
+   "no": 60,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "讲授法的方式",
+   "stem": "（）教学时，要求教师不仅要系统全面地描述事实，而且要通过深入分析、推理、论证来归纳、概括科学的概念或结论。",
+   "options": [
+    "A. 讲述",
+    "B. 讲解",
+    "C. 讲演",
+    "D. 讲读"
+   ],
+   "mine": "B",
+   "answer": "C",
+   "analysis": "C正确：讲演要求教师不仅系统全面描述事实，还要通过分析、推理、论证来归纳概括科学概念或结论，多用于中学高年级。A错误：讲述侧重描述事实、叙述过程，不强调论证概括。B错误：讲解侧重对概念、原理、公式的解释说明和论证，但题干“系统全面描述事实”更符合讲演。D错误：讲读是读、讲、练结合，侧重教材阅读。依据：讲授法分类中讲演的特点。",
+   "tip": "讲演＝描述事实＋分析论证概括，高年级常用。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-3-2"
+   ],
+   "source": "E7 第三节 Q60",
+   "mislabeled": false
+  },
+  {
+   "id": "7-3-63",
+   "sec": "7-3",
+   "no": 63,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "讲演",
+   "stem": "（）是中学高年级采用的一种教学方法，教师不仅要系统全面地描述事实，还要通过分析、推理来概括与阐释科学的概念或原理。",
+   "options": [
+    "A. 讲读",
+    "B. 讲述",
+    "C. 讲解",
+    "D. 讲演"
+   ],
+   "mine": "C",
+   "answer": "D",
+   "analysis": "D正确：讲演是中学高年级采用的方法，教师既系统全面描述事实，又通过分析、推理概括阐释科学概念或原理。A错误：讲读是读、讲、练结合。B错误：讲述侧重描述事实、叙述过程，不强调分析推理概括。C错误：讲解侧重对概念、原理、公式的解释论证，但题干“系统全面描述事实”更符合讲演。依据：讲授法分类中讲演的特点。",
+   "tip": "高年级、描述事实加分析推理概括即讲演。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-3-2"
+   ],
+   "source": "E7 第三节 Q63",
+   "mislabeled": false
+  },
+  {
+   "id": "7-3-66",
+   "sec": "7-3",
+   "no": 66,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "讲述与讲解的区别",
+   "stem": "讲述的侧重点在于说理而不是讲事，其目的在于帮助学生形成鲜明的表象，并从情绪上受到感染。（）",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "题干错误。讲述的侧重点在于讲事，即叙述事实、描述过程，帮助学生形成鲜明表象并从情绪上受到感染；说理、分析论证是讲解的侧重点。题干把讲述与讲解的特点混淆。依据：讲授法中讲述与讲解的区别。易错限定词“说理而不是讲事”与讲述特点相反。",
+   "tip": "讲述讲事重表象感染，讲解说理重分析论证。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-3-2"
+   ],
+   "source": "E7 第三节 Q66",
+   "mislabeled": false
+  },
+  {
+   "id": "7-3-69",
+   "sec": "7-3",
+   "no": 69,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "课堂问答的基本环节与理答",
+   "stem": "【2020 年12 月5 日】语文课上，老师提了一个问题，小红非常开心地举起手来，老师示意起来回答，小红站起来后说了一段话，但这些话却与老师提的问题毫不相关。老师非常不耐烦地打断了她的回答，大声说：“不要乱说了，坐下！”小红脸涨得通红，沮丧地坐了下来。此后，每当老师要求学生回答问题时，小红总是一言不发。针对此事，下列说法正确的有（）。",
+   "options": [
+    "A. 教师果断中止学生的答非所问，提高了课堂教学效率",
+    "B. 老师的提问-候答-叫答-理答，包含了课堂问答的基本环节",
+    "C. 教师要尊重学生，无论学生如何回答都应该让学生体面地坐下",
+    "D. 小红之所以后来“总是一言不发”，是因为其自尊心受到了伤害",
+    "E. 在理答环节，老师说话声音大，吓到学生了，说明学生胆子小，心理素质差"
+   ],
+   "mine": "CD",
+   "answer": "BCD",
+   "analysis": "依据：课堂问答包括发问、候答、叫答、理答四个基本环节，题干中老师提问、示意回答、叫答、打断评价，体现了基本环节，B正确。小红答非所问被粗暴打断，自尊心受挫，此后一言不发，D正确。A错误，教师应引导而非粗暴中止，且伤害学生；C错误，“无论如何回答都应体面坐下”表述绝对，答非所问时教师应引导纠正，而非一味迁就；E错误，把责任归于学生胆子小、心理素质差，忽视了教师理答方式不当这一主因。",
+   "tip": "理答要尊重学生，答非所问应引导而非粗暴打断。",
+   "special": "",
+   "errorType": "多选漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-7-3-2"
+   ],
+   "source": "E7 第三节 Q69",
+   "mislabeled": false
+  },
+  {
+   "id": "7-3-71",
+   "sec": "7-3",
+   "no": 71,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "课堂提问的有效性特征",
+   "stem": "【2024 年四川统考下】课堂提问是教学中的重要环节，富有成效的课堂提问应具备的特征有（）。",
+   "options": [
+    "A. 目的清晰",
+    "B. 对象明确",
+    "C. 方式合理",
+    "D. 时机恰当",
+    "E. 问题统一"
+   ],
+   "mine": "ABCDE",
+   "answer": "ABCD",
+   "analysis": "依据：富有成效的课堂提问应具备目的清晰、对象明确、方式合理、时机恰当等特征。A目的清晰指提问指向明确的教学目标；B对象明确指针对不同学生分层提问；C方式合理指提问表述清晰、类型多样；D时机恰当指在合适教学节点提问。E“问题统一”错误，有效提问应面向全体又兼顾差异，问题应有层次性、启发性，而非千篇一律统一。故本题选ABCD。",
+   "tip": "有效提问要目的清、对象明、方式活、时机准，忌一刀切。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-3-2"
+   ],
+   "source": "E7 第三节 Q71",
+   "mislabeled": false
+  },
+  {
+   "id": "7-3-72",
+   "sec": "7-3",
+   "no": 72,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "读书指导法",
+   "stem": "【2023 年山西】【单选】阅读材料，回答下列问题。老师教学《鲸》这一课文的过程是：（1）读书质疑。引导学生读课文提出问题，归纳出三个问题，课文怎样来说明鲸是很大的？鲸的生活习性怎样？为什么说鲸是哺乳动物？（2）合作探究。让学生从上述三个问题中选择一个进行自主探究，根据学生所选问题进行分组。每个小组4—5 人，根据兴趣特长，分工合作，有的读书，有的展示材料有的画画，有的表演，有的评议。（3）积累内化。师生对话，漫谈感受，抄写美词佳句。（4）学以致用。从作业“超市”中任选一题完成，如，动笔画出鲸睡觉的样子；写封建议书，建议人们不要随意捕杀鲸；运用课文中的说明方法，写一种动物等。材料中，老师引导学生读课文提出问题，在这个环节中，这位老师主要采用的教学方法是（）。",
+   "options": [
+    "A. 讲授法",
+    "B. 读书指导法",
+    "C. 练习法",
+    "D. 演示法"
+   ],
+   "mine": "",
+   "answer": "B",
+   "analysis": "依据：读书指导法是教师指导学生通过阅读教科书和参考书以获得知识、培养阅读能力的方法。材料中老师引导学生读课文、提出问题，正是指导学生阅读文本、在阅读中质疑，属于读书指导法，B正确。A讲授法是教师口头系统传授，材料中教师未直接讲授；C练习法是学生反复完成作业以形成技能，质疑环节非练习；D演示法是教师展示实物、直观教具或实验，材料中无演示。故本题选B。",
+   "tip": "引导学生读课文、在阅读中质疑，属于读书指导法。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-3-2"
+   ],
+   "source": "E7 第三节 Q72",
+   "mislabeled": false
+  },
+  {
+   "id": "7-3-73",
+   "sec": "7-3",
+   "no": 73,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "教学方法辨析",
+   "stem": "【2024 年山东】【多选】马老师在教授《远离火灾》一课时，先为学生播放了生活中所发生的一些火灾的视频；然后，针对“如何在火灾中自救”这一问题，组织学生进行讨论，同学们讨论热烈；最后，马老师向学生推荐了安全教育学习资料，组织学生交流心得，在班级再次强调火警电话，并让学生牢记于心。马老师运用了哪些教学方法?（）",
+   "options": [
+    "A. 读书指导法",
+    "B. 参观法",
+    "C. 讨论法",
+    "D. 演示法"
+   ],
+   "mine": "CD",
+   "answer": "ACD",
+   "analysis": "依据：马老师播放火灾视频属于演示法（D）；组织学生讨论自救问题属于讨论法（C）；推荐安全教育资料、组织交流心得属于读书指导法（A）。B参观法是组织学生到校外实地观察，材料中未涉及，故不选。注意题干标注“多选”，答案为ACD。演示法以直观感知为主，讨论法以语言交流为主，读书指导法以阅读指导为主，三者在本课中均有体现。",
+   "tip": "播放视频是演示，组织讨论是讨论，推荐资料是读书指导。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-3-2"
+   ],
+   "source": "E7 第三节 Q73",
+   "mislabeled": false
+  },
+  {
+   "id": "7-3-79",
+   "sec": "7-3",
+   "no": 79,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "现场教学法",
+   "stem": "【2022 年11 月26 日】张老师在教《桥之美》的时候，请专业工程师到教室用模具讲解造桥的技术，张老师采用的是现场教学法。（）",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "依据：现场教学法是教师组织学生到生产现场或社会生活现场进行教学，如实地参观、调查。题干中请专业工程师到教室用模具讲解造桥技术，教学仍在教室进行，属于请校外人员进课堂的讲授或演示，不是现场教学法，故错误。易错点在于把“专业人员讲解”等同于现场教学，现场教学的关键是教学地点在生产或生活现场。",
+   "tip": "现场教学强调到现场，请人进教室不算。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-3-2"
+   ],
+   "source": "E7 第三节 Q79",
+   "mislabeled": false
+  },
+  {
+   "id": "7-3-84",
+   "sec": "7-3",
+   "no": 84,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "演示法的概念",
+   "stem": "教师在课堂上通过展示各种实物、直观教具或进行示范性实验，让学生通过观察获得感性认识的教学方法是（）。",
+   "options": [
+    "A. 演示法",
+    "B. 实验法",
+    "C. 探究法",
+    "D. 观察法"
+   ],
+   "mine": "B",
+   "answer": "A",
+   "analysis": "A对：演示法是教师通过展示实物、直观教具或进行示范性实验，让学生观察获得感性认识的方法，题干表述与定义一致。B错：实验法是学生在教师指导下独立操作仪器进行实验。C错：探究法是学生自主发现问题、提出假设并验证。D错：观察法强调学生有目的、有计划地感知，不是教师展示教具的方法。依据：演示法定义。",
+   "tip": "关键词“教师展示、学生观察”即演示法，注意与实验法区分。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-3-2"
+   ],
+   "source": "E7 第三节 Q84",
+   "mislabeled": false
+  },
+  {
+   "id": "7-3-86",
+   "sec": "7-3",
+   "no": 86,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "演示法与实验法的结合",
+   "stem": "化学教师在课堂上先做示范性实验，使学生通过直观感观，从而获得知识，然后再让学生独立操作，这种教学方法为（）。",
+   "options": [
+    "A. 教授法",
+    "B. 练习法",
+    "C. 实验法",
+    "D. 演示法"
+   ],
+   "mine": "C",
+   "answer": "CD",
+   "analysis": "C对：教师示范后让学生独立操作，属实验法。D对：教师先做示范性实验供学生直观感知，属演示法。A错：教授法（讲授法）以语言传递为主，题干是实验操作。B错：练习法是反复练习形成技能，题干是实验操作而非练习。依据：演示法与实验法定义。",
+   "tip": "先示范是演示法，后独立操作是实验法，二者结合选CD。",
+   "special": "",
+   "errorType": "多选漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-7-3-2"
+   ],
+   "source": "E7 第三节 Q86",
+   "mislabeled": false
+  },
+  {
+   "id": "7-3-95",
+   "sec": "7-3",
+   "no": 95,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "教学方法——演示法与练习法",
+   "stem": "【2025 年河南省联考】【多选】为了让学生掌握立定跳远要领，毛老师带来一只青蛙，请同学们观看青蛙后腿是怎样起跳的，同学们模仿着青蛙跳跃的动作，很快掌握了立定跳远的动作技术。毛老师随后把全班同学分为六组进行实际操作，以巩固知识与形成技能技巧。这一教学案例中毛老师运用的教学方法有（）。",
+   "options": [
+    "A. 参观法",
+    "B. 练习法",
+    "C. 演示法",
+    "D. 实验法"
+   ],
+   "mine": "AB",
+   "answer": "BC",
+   "analysis": "依据：演示法、练习法定义。A参观法是组织学生到现场观察，题干未体现；B练习法是学生分组实际操作以巩固知识、形成技能技巧，符合“分六组实际操作”；C演示法是教师展示青蛙供学生观察其起跳动作，属演示法；D实验法是学生用仪器设备进行实验，题干无实验操作。故毛老师运用了演示法和练习法，选BC。",
+   "tip": "展示青蛙观察是演示，分组操作巩固是练习。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-3-2"
+   ],
+   "source": "E7 第三节 Q95",
+   "mislabeled": false
+  },
+  {
+   "id": "7-3-96",
+   "sec": "7-3",
+   "no": 96,
+   "type": "单选",
+   "status": "format",
+   "kp": "教学方法——实验法",
+   "stem": "一位物理老师在引导学生探索“阿基米德定律”时，把“浮力”和“阿基米德定律”两个课题组成一个教学单元，并把课本中的验证性演示实验改为探索性实验，让学生自己探索、发现浮力——阿基米德定律。这位老师使用了（）。",
+   "options": [
+    "A. 演示法",
+    "B. 实习作业法",
+    "C. 练习法",
+    "D. 实验法"
+   ],
+   "mine": "?（作答不清）",
+   "answer": "D",
+   "analysis": "依据：实验法定义。A演示法是教师演示实验供学生观察，题干已改为学生自己探索；B实习作业法是运用书本知识于校内外实际操作，与探索定律不符；C练习法是反复操作形成技能；D实验法是学生在教师指导下使用仪器设备进行独立操作，以获取或验证知识，题干把验证性演示实验改为探索性实验、让学生自己探索发现，属实验法，故选D。",
+   "tip": "学生亲自动手做探索性实验，属实验法而非演示法。",
+   "special": "作答不清：括号内字迹无法辨认，按0分计。",
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-7-3-2"
+   ],
+   "source": "E7 第三节 Q96",
+   "mislabeled": false
+  },
+  {
+   "id": "7-3-97",
+   "sec": "7-3",
+   "no": 97,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "教学原则与教学方法——循序渐进、启发性、讲授法",
+   "stem": "教师讲课根据教学内容的主次和顺序而采用不同的讲解方式，重点内容精讲，易懂内容少讲。讲课时留有余地，耐人寻味，学生随着老师的讲课而活动，兴趣盎然，注意力集中，情绪活跃。上述教师的教学行为所运用的教学原则和方法主要有（）。",
+   "options": [
+    "A. 循序渐进原则",
+    "B. 启发性原则",
+    "C. 疏导原则",
+    "D. 讲授法",
+    "E. 问答法"
+   ],
+   "mine": "AD",
+   "answer": "ABD",
+   "analysis": "依据：循序渐进原则、启发性原则、讲授法。A按内容主次和顺序讲解，体现循序渐进原则；B留有余地、耐人寻味、学生随讲课活动，体现启发性原则；C疏导原则属德育原则，非教学原则；D教师系统讲解体现讲授法；E问答法需师生问答互动，题干未体现提问回答。故选ABD。",
+   "tip": "注意疏导是德育原则，问答法需有师生问答。",
+   "special": "",
+   "errorType": "多选漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-7-3-1"
+   ],
+   "source": "E7 第三节 Q97",
+   "mislabeled": false
+  },
+  {
+   "id": "7-3-99",
+   "sec": "7-3",
+   "no": 99,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "教学过程中教与学的辩证统一关系",
+   "stem": "【2022 年河南】【单选】教学过程是教师和学生、教和学的双边活动过程。下列关于教与学辩证统一关系的观点不正确的是（）。",
+   "options": [
+    "A. 教师是教学中起主导作用的主体",
+    "B. 学生是参与教学活动的学习主体",
+    "C. 教学的中心是儿童，教师处于顾问地位",
+    "D. 教学是“教师教”和“学生学”的矛盾统一过程"
+   ],
+   "mine": "B",
+   "answer": "C",
+   "analysis": "依据：教学过程双边性规律。A项正确，教师是教学中起主导作用的主体，负责组织、引导教学；B项正确，学生是参与教学活动的学习主体，具有主观能动性；C项错误，教学的中心是儿童、教师处于顾问地位属于杜威“儿童中心论”观点，忽视了教师的主导作用，与教与学辩证统一关系不符；D项正确，教学是“教师教”和“学生学”的矛盾统一过程，二者相互依存、相互促进。故不正确的是C。",
+   "tip": "区分教师主导与学生主体，警惕“儿童中心”否定教师主导。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-3-1"
+   ],
+   "source": "E7 第三节 Q99",
+   "mislabeled": false
+  },
+  {
+   "id": "7-3-106",
+   "sec": "7-3",
+   "no": 106,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "教学方法按活动主体分类",
+   "stem": "中小学常用的教学方法，按活动主体可分为以教师的教授活动为主的方法和以学生的学习活动为主的方法，以下属于以学生的学习活动为主的方法有（）。",
+   "options": [
+    "A. 谈话",
+    "B. 演示",
+    "C. 读书",
+    "D. 讨论",
+    "E. 研究"
+   ],
+   "mine": "BCE",
+   "answer": "CDE",
+   "analysis": "依据：教学方法分类。以教师教授活动为主的方法包括讲授、谈话、演示等；以学生学习活动为主的方法包括读书、讨论、研究等。A项错误，谈话是师生问答，以教师引导为主；B项错误，演示是教师展示，以教师活动为主；C项正确，读书是学生自主阅读学习；D项正确，讨论是学生围绕问题交流；E项正确，研究是学生自主探究。故选CDE。",
+   "tip": "教师为主：讲授谈话演示；学生为主：读书讨论研究。",
+   "special": "",
+   "errorType": "多选错选",
+   "importance": 3,
+   "topicIds": [
+    "t-7-3-2"
+   ],
+   "source": "E7 第三节 Q106",
+   "mislabeled": false
+  },
+  {
+   "id": "7-4-05",
+   "sec": "7-4",
+   "no": 5,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "教学过程设计与教案的关系",
+   "stem": "设计教学过程实质上指的就是设计教案。（）",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "依据：教案是课时教学计划，包含教学目标、重难点、方法、过程、板书等；设计教学过程只是教案编写中的核心部分，二者是部分与整体关系，不能等同。题干把“设计教学过程”等同于“设计教案”，缩小了教案的外延，故错。",
+   "tip": "教学过程设计是教案核心部分，不等于教案全部。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-4-1"
+   ],
+   "source": "E7 第四节 Q5",
+   "mislabeled": false
+  },
+  {
+   "id": "7-4-06",
+   "sec": "7-4",
+   "no": 6,
+   "type": "判断",
+   "status": "format",
+   "kp": "组织教学贯穿全课",
+   "stem": "【2016 下·四川·统考】组织教学是在课前进行的，目的在于使学生做好上课前的准备。（）",
+   "options": [],
+   "mine": "?（作答不清）",
+   "answer": "×（错误）",
+   "analysis": "依据：组织教学不仅在上课前进行，而且贯穿于一节课的始终，包括课前准备、课中维持秩序与集中注意、课末小结等。题干限定“是在课前进行的”，把组织教学局限于课前，缩小了其时间范围，故错。",
+   "tip": "组织教学贯穿课堂始终，不限于课前准备。",
+   "special": "作答不清：括号内字迹无法辨认，按0分计。",
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-7-4-1"
+   ],
+   "source": "E7 第四节 Q6",
+   "mislabeled": false
+  },
+  {
+   "id": "7-4-10",
+   "sec": "7-4",
+   "no": 10,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "上好课的基本要求",
+   "stem": "怎样才能上好每堂课呢？下列说法错误的是（）。",
+   "options": [
+    "A. 明确教学目的是上好课的前提",
+    "B. 调动学生积极性是上好课的内在动力",
+    "C. 组织好教学活动是上好课的保障",
+    "D. 注重纠错是上好课的基本质量要求"
+   ],
+   "mine": "B",
+   "answer": "D",
+   "analysis": "依据：上好课的基本要求。A明确教学目的是上好课的前提，正确；B调动学生积极性是上好课的内在动力，正确；C组织好教学活动是上好课的保障，正确；D上好课的基本质量要求是保证教学的科学性与思想性、目标明确、内容正确等，“注重纠错”不是基本质量要求，表述错误，符合题意。故本题选D。",
+   "tip": "上好课基本要求：目标明确、内容正确、方法得当。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-4-1"
+   ],
+   "source": "E7 第四节 Q10",
+   "mislabeled": false
+  },
+  {
+   "id": "7-4-14",
+   "sec": "7-4",
+   "no": 14,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "教学水平与教学时间分配",
+   "stem": "【2021 年5 月29 日】万老师给小学生上《登鹳雀楼》，前25 分钟主要介绍作者王之涣及其作品，后15 分钟领着学生读课文、讲解字词和诗意，布置的作业是课后背诵。课后当问及为什么这么安排时，她说：“这首诗就四句话，讲不了多少时间，只好介绍作者了。”以下对万老师的评价正确的有（）。",
+   "options": [
+    "A. 教学属于记忆水平",
+    "B. 教学时间分配不合理",
+    "C. 主要采用了读书指导法",
+    "D. 专业发展处于“任务关注”阶段",
+    "E. 对教学对象的认知特点把握不准确"
+   ],
+   "mine": "ABDE",
+   "answer": "ABE",
+   "analysis": "依据：教学水平分类与教学时间分配理论。A万老师主要介绍作者、领读讲解，停留在记忆水平，正确；B前25分钟介绍作者、后15分钟读讲，时间分配不合理，正确；C主要采用讲授法而非读书指导法，错误；D其关注的是“怎么教”而非任务本身，不能简单判定为“任务关注”阶段，错误；E对小学生认知特点把握不准，用大量时间介绍作者，正确。故本题选ABE。",
+   "tip": "评价教学看时间分配、学生特点和教学水平。",
+   "special": "",
+   "errorType": "多选错选",
+   "importance": 3,
+   "topicIds": [
+    "t-7-4-1"
+   ],
+   "source": "E7 第四节 Q14",
+   "mislabeled": false
+  },
+  {
+   "id": "7-4-15",
+   "sec": "7-4",
+   "no": 15,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "教学水平分类",
+   "stem": "张老师上课重教而不重学，重教师主导而不重发挥学生主动性，培养学生独立思考与探索能力不够。这体现出张老师的教学水平处于（）。",
+   "options": [
+    "A. 记忆水平",
+    "B. 理解水平",
+    "C. 探索水平",
+    "D. 应用水平"
+   ],
+   "mine": "A",
+   "answer": "B",
+   "analysis": "依据：教学水平分类理论。教学水平一般分为记忆水平、理解水平、探索水平。A记忆水平表现为重教不重学、重教师主导不重学生主动、忽视独立思考与探索，与题干相符，正确；B理解水平强调学生理解知识、师生互动，不符合；C探索水平强调引导学生主动探究、培养创造能力，与题干相反；D应用水平不是该分类中的标准层次。故本题选A。",
+   "tip": "重教不重学、忽视探索，属记忆水平。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-4-1"
+   ],
+   "source": "E7 第四节 Q15",
+   "mislabeled": false
+  },
+  {
+   "id": "7-4-23",
+   "sec": "7-4",
+   "no": 23,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "信度与效度的关系",
+   "stem": "关于信度与效度等测验指标，下列说法错误的是（）。",
+   "options": [
+    "A. 效度是指测验能够准确测出所需要测量的事物的程度",
+    "B. 信度是指测验获得的信息的可靠性与一致程度",
+    "C. 效度低，信度一定低",
+    "D. 信度低，效度一定低"
+   ],
+   "mine": "D",
+   "answer": "C",
+   "analysis": "依据：信度是效度的必要非充分条件。A正确，效度即准确测出所测事物的程度。B正确，信度即结果的可靠性与一致程度。C错误，效度低时信度未必低，效度低可能因测量目标偏离，但结果仍可稳定一致。D正确，信度低则效度一定低，因为结果不稳定就无法准确测量。题干选错误项，故本题选C。",
+   "tip": "效度低信度未必低；信度低效度必低。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-4-2"
+   ],
+   "source": "E7 第四节 Q23",
+   "mislabeled": false
+  },
+  {
+   "id": "7-4-25",
+   "sec": "7-4",
+   "no": 25,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "难度与区分度的关系",
+   "stem": "【2023 河北】下列关于“难度”与“区分度”的表述正确的是（）。",
+   "options": [
+    "A. 难度越大，区分度越大；难度越小，区分度越小",
+    "B. 难度与区分度无关",
+    "C. 难度值越接近0 或1，区分度越大",
+    "D. 难度值接近0.5，区分度最大"
+   ],
+   "mine": "A",
+   "answer": "D",
+   "analysis": "依据：教育测量学中难度P与区分度D的关系。A错：难度与区分度非简单正比，过难或过易区分度都低。B错：二者有关联，难度适中时区分度最大。C错：难度值接近0或1时，题目过难或过易，区分度反而小。D对：难度值接近0.5时，题目中等难度，能最大程度区分不同水平学生，区分度最大。",
+   "tip": "难度0.5左右，区分度最大。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-4-2"
+   ],
+   "source": "E7 第四节 Q25",
+   "mislabeled": false
+  },
+  {
+   "id": "7-5-02",
+   "sec": "7-5",
+   "no": 2,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "个别教学制的历史实例",
+   "stem": "鲁迅小时候在三味书屋就读，寿镜吾先生所采用的教学组织形式是（）。",
+   "options": [
+    "A. 班级授课制",
+    "B. 个别教学制",
+    "C. 道尔顿制",
+    "D. 分组教学制"
+   ],
+   "mine": "A",
+   "answer": "B",
+   "analysis": "依据：教学组织形式的历史演变。三味书屋中寿镜吾先生对鲁迅等学生分别施教，学生年龄、程度不一，教师逐个指导，属个别教学制。A错：班级授课制是近代夸美纽斯系统论述、按年龄编班统一授课，三味书屋非此。C错：道尔顿制是20世纪初柏克赫斯特创立的个别化教学制度，非寿镜吾所用。D错：分组教学制按能力或成绩分组，亦非三味书屋形式。",
+   "tip": "三味书屋是典型个别教学制。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-5-1"
+   ],
+   "source": "E7 第五节 Q2",
+   "mislabeled": false
+  },
+  {
+   "id": "7-5-08",
+   "sec": "7-5",
+   "no": 8,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "现场教学的特点与局限",
+   "stem": "【2024 年四川统考下】依据本学期的教学任务，李老师组织全班学生到汽车生产现场进行教学。下列关于李老师现场教学的说法，错误的是（）。",
+   "options": [
+    "A. 便于学生了解全部情况",
+    "B. 可以扩大学生的信息来源",
+    "C. 可以调动学生的学习积极性",
+    "D. 便于加强书本理论知识与实践的联系"
+   ],
+   "mine": "B",
+   "answer": "A",
+   "analysis": "A项错误：现场教学受场地、时间、安全等条件限制，学生往往只能观察生产现场的局部环节，难以“了解全部情况”，故A表述绝对化。B项正确：现场教学能让学生接触真实生产情境，扩大信息来源。C项正确：真实情境能激发兴趣，调动学习积极性。D项正确：现场教学便于书本理论知识与生产实践相联系。依据：现场教学是与课堂教学相联系的教学组织形式，具有直观性、实践性，但受条件限制。",
+   "tip": "现场教学受条件限制，难以了解全部情况。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-5-2"
+   ],
+   "source": "E7 第五节 Q8",
+   "mislabeled": false
+  },
+  {
+   "id": "7-5-09",
+   "sec": "7-5",
+   "no": 9,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "复式教学的特点与要求",
+   "stem": "下列关于复式教学的叙述中，正确的有（）。",
+   "options": [
+    "A. 复式教学的主要特点是直接教学和学生自学或做作业交替进行",
+    "B. 备课时对教学过程的组织、教学时间的分配和教学秩序的处理等有更复杂的要求",
+    "C. 复式班的编制以尽可能地减少各年级之间的相互干扰为一般原则",
+    "D. 复式教学的日课表的编制以“同堂异科”编排为好"
+   ],
+   "mine": "ABCD",
+   "answer": "ABC",
+   "analysis": "A项正确：复式教学的主要特点是直接教学与学生自学或做作业交替进行。B项正确：复式教学备课时对教学过程组织、时间分配和教学秩序处理有更复杂要求。C项正确：复式班编制以尽可能减少各年级间相互干扰为一般原则。D项错误：复式教学日课表编制以“同堂异科”为好并不准确，复式教学强调动静搭配、减少干扰，日课表编排需考虑直接教学与自动作业的交替，不能简单以“同堂异科”为好。依据：复式教学的组织原则。",
+   "tip": "复式教学核心是直接教学与自动作业交替。",
+   "special": "",
+   "errorType": "多选错选",
+   "importance": 3,
+   "topicIds": [
+    "t-7-5-2"
+   ],
+   "source": "E7 第五节 Q9",
+   "mislabeled": false
+  },
+  {
+   "id": "7-5-14",
+   "sec": "7-5",
+   "no": 14,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "教学组织形式的历史与班级授课制",
+   "stem": "【2026 年江西】关于教学组织形式，下列表述错误的观点是（）。",
+   "options": [
+    "A. 孔子讲学采用的教学组织形式是个别教学",
+    "B. 在我国，京师同文馆最早采用班级授课制",
+    "C. 理论与实际容易脱节，是班级授课制的缺点",
+    "D. 小班化教学不适合我国义务教育阶段学生人数众多的实际要求"
+   ],
+   "mine": "C",
+   "answer": "D",
+   "analysis": "A项正确：孔子讲学采用个别教学组织形式。B项正确：我国最早采用班级授课制的是京师同文馆（1862年）。C项正确：理论与实际容易脱节是班级授课制的缺点之一。D项错误：小班化教学有利于因材施教，我国义务教育阶段学生人数众多，推进小班化教学是改革方向，说“不适合”表述错误。依据：教学组织形式相关史实与班级授课制优缺点。",
+   "tip": "小班化教学是改革方向，并非不适合我国实际。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-5-2"
+   ],
+   "source": "E7 第五节 Q14",
+   "mislabeled": false
+  },
+  {
+   "id": "7-5-16",
+   "sec": "7-5",
+   "no": 16,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "教学组织形式·小班教学",
+   "stem": "从发达国家的理论来说，小班教学通常采取的方式是（)。",
+   "options": [
+    "A. 分科任教",
+    "B. 走班授课",
+    "C. 教师包班",
+    "D. 分层教学"
+   ],
+   "mine": "D",
+   "answer": "C",
+   "analysis": "依据：发达国家小班教学实践。小班教学通常采取教师包班方式，即一位教师负责一个班多门课程的教学，便于全面了解学生、实施因材施教。A分科任教是大班或中学常见做法；B走班授课是选课制下的组织形式；D分层教学是按能力或水平分组，属分组教学范畴。题干问“通常采取的方式”，故选C。",
+   "tip": "小班常“包班”，大班多“分科”，注意区分。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-5-2"
+   ],
+   "source": "E7 第五节 Q16",
+   "mislabeled": false
+  },
+  {
+   "id": "7-5-21",
+   "sec": "7-5",
+   "no": 21,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "教学组织形式·班级授课制优点",
+   "stem": "下列教学组织形式中，有利于发挥学生集体的作用，促进学生多方面发展的是（）。",
+   "options": [
+    "A. 班级授课制",
+    "B. 个别教学",
+    "C. 分组教学",
+    "D. 现场教学"
+   ],
+   "mine": "C",
+   "answer": "A",
+   "analysis": "依据：班级授课制优点。班级授课制以班集体为单位组织教学，有利于发挥学生集体的教育作用，促进学生多方面发展，同时经济有效地大面积培养人才。B个别教学难以发挥集体作用；C分组教学侧重按组施教；D现场教学侧重联系实际获取直接经验。题干强调“发挥学生集体作用”，故选A。",
+   "tip": "“集体作用”是班级授课制的标志性优点。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-5-2"
+   ],
+   "source": "E7 第五节 Q21",
+   "mislabeled": false
+  },
+  {
+   "id": "7-5-23",
+   "sec": "7-5",
+   "no": 23,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "分组教学——外部分组",
+   "stem": "打乱传统的按年龄编班的做法，而按学生的能力和学习成绩编班属于（）。",
+   "options": [
+    "A. 内部分组",
+    "B. 外部分组",
+    "C. 班级授课",
+    "D. 个别教学"
+   ],
+   "mine": "A",
+   "answer": "B",
+   "analysis": "依据：分组教学分类。外部分组是打乱传统按年龄编班，按学生能力或学习成绩重新编班，故B正确。A内部分组是在按年龄编班前提下，班内再按能力或成绩分组，与题干“打乱按年龄编班”不符。C班级授课是按年龄、固定班级的集体教学，不是按能力编班。D个别教学是教师对个别学生施教，不涉及按能力编班。",
+   "tip": "打乱年龄编班、按能力重新编班，选外部分组。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-5-2"
+   ],
+   "source": "E7 第五节 Q23",
+   "mislabeled": false
+  },
+  {
+   "id": "7-5-28",
+   "sec": "7-5",
+   "no": 28,
+   "type": "单选",
+   "status": "format",
+   "kp": "班级教学与走班制",
+   "stem": "【2024 年河南】【不定项】Y 同学在学校除了要在既定班级学习必修课程，还要学习一定数量的学校自主开发的校本选修课程。《普通高中课程方案》(2017 年版2020 年修订)规定，上选修的学生可以根据自己的喜好选择自己喜欢的学科方向和教师，安排自己当堂学习。该题干中的信息暗含的教学组织形式有（）。",
+   "options": [
+    "A. 班级教学",
+    "B. 走班制",
+    "C. 合作教学",
+    "D. 道尔顿制"
+   ],
+   "mine": "?（作答不清）",
+   "answer": "AB",
+   "analysis": "依据：《普通高中课程方案》及教学组织形式。题干“在既定班级学习必修课程”体现班级教学，A正确；“根据喜好选择学科方向和教师、安排当堂学习”体现走班制，B正确。C合作教学强调师生、生生合作，题干未体现。D道尔顿制是学生自订公约、在实验室自学、教师指导，与题干选班选师不符。",
+   "tip": "既定班级必修=班级教学；选科选师=走班制。",
+   "special": "作答不清：括号内字迹无法辨认，按0分计。",
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-7-5-2"
+   ],
+   "source": "E7 第五节 Q28",
+   "mislabeled": false
+  },
+  {
+   "id": "7-5-37",
+   "sec": "7-5",
+   "no": 37,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "道尔顿制",
+   "stem": "教师为学生指定自学参考书、布置作业，学生独立完成作业后向老师汇报和接受考查。这种组织形式是（）。",
+   "options": [
+    "A. 导生制",
+    "B. 设计教学法",
+    "C. 道尔顿制",
+    "D. 特朗普制"
+   ],
+   "mine": "B",
+   "answer": "C",
+   "analysis": "题干描述教师指定自学参考书、布置作业，学生独立完成并向教师汇报接受考查，这是道尔顿制的典型做法。道尔顿制由柏克赫斯特创立，以公约和作业室代替课堂讲授。A错：导生制是学生教学生的教学组织形式。B错：设计教学法以活动单元和兴趣为中心，不指定参考书自学。D错：特朗普制是大班上课、小班研究、个别教学结合。依据：柏克赫斯特道尔顿制。",
+   "tip": "指定参考书、独立作业、汇报考查即道尔顿制。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-5-1"
+   ],
+   "source": "E7 第五节 Q37",
+   "mislabeled": false
+  },
+  {
+   "id": "7-5-38",
+   "sec": "7-5",
+   "no": 38,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "道尔顿制与设计教学法的区别",
+   "stem": "相比于道尔顿制，设计教学法是不向学生系统地讲授教材，而只为学生指定自学参考书目、布置作业，由学生自学和独立完成作业，有疑难时才请教师辅导的教学组织形式。（）",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "题干把道尔顿制的特征误归于设计教学法。不系统讲授教材、指定自学参考书、布置作业、学生自学独立完成、有疑难请教师辅导，这是道尔顿制的做法，而非设计教学法。设计教学法主张打破学科界限、废除教科书，以学生兴趣和生活经验确定学习单元开展活动。依据：柏克赫斯特道尔顿制与克伯屈设计教学法。故题干错误。",
+   "tip": "指定参考书自学是道尔顿制，非设计教学法。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-5-1"
+   ],
+   "source": "E7 第五节 Q38",
+   "mislabeled": false
+  },
+  {
+   "id": "7-5-42",
+   "sec": "7-5",
+   "no": 42,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "协同教学",
+   "stem": "关于协同教学，以下说法正确的有（）。",
+   "options": [
+    "A. 是一种弹性教学组织形式",
+    "B. 采用灵活时间单位代替固定划一的上课时间",
+    "C. 根据学习的内容不同，将学生编为大组或小组",
+    "D. 把大班上课，小班讨论，个人独立研究结合在一起",
+    "E. 既可以发挥教师专长，又可以激发学生的学习动机"
+   ],
+   "mine": "AE",
+   "answer": "ABCE",
+   "analysis": "依据：协同教学是弹性教学组织形式，A对；用灵活时间单位代替固定划一上课时间，B对；按学习内容不同将学生编为大组或小组，C对；能发挥教师专长并激发学习动机，E对。D“大班上课、小班讨论、个人独立研究结合”是特朗普制，非协同教学，故D错。",
+   "tip": "D是特朗普制特征，勿与协同教学混淆。",
+   "special": "",
+   "errorType": "多选漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-7-5-2"
+   ],
+   "source": "E7 第五节 Q42",
+   "mislabeled": false
+  },
+  {
+   "id": "7-5-50",
+   "sec": "7-5",
+   "no": 50,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "教学组织形式——个别教学特征",
+   "stem": "以下具有个别教学特征的教学组织形式有（）。",
+   "options": [
+    "A. 复式教学",
+    "B. 文纳特卡制",
+    "C. 班级授课制",
+    "D. 特朗普制",
+    "E. 道尔顿制"
+   ],
+   "mine": "DE",
+   "answer": "BE",
+   "analysis": "本题考查具有个别教学特征的组织形式。依据：文纳特卡制课程分学科与活动两部分，学科部分由学生个人自学，具有个别教学特征，B正确；道尔顿制以契约式作业、学生到实验室个别学习为特征，E正确。A复式教学是同一教师在同一教室对两个以上年级学生同时教学，属集体教学的特殊形式；C班级授课制是集体教学的基本形式；D特朗普制虽含个别教学环节，但整体是大班上课、小班研究、个别教学三者结合，不属于以个别教学为特征的组织形式。故答案为BE。",
+   "tip": "文纳特卡制学科自学、道尔顿制契约作业均属个别化。",
+   "special": "",
+   "errorType": "多选错选",
+   "importance": 3,
+   "topicIds": [
+    "t-7-5-1"
+   ],
+   "source": "E7 第五节 Q50",
+   "mislabeled": false
+  },
+  {
+   "id": "7-5-53",
+   "sec": "7-5",
+   "no": 53,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "翻转课堂——课前学习内容",
+   "stem": "【2015 年四川统考下】翻转课堂强调学生在家先根据自己的兴趣爱好学习新知识，然后教师再进行课内辅导。（）",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "题干“翻转课堂强调学生在家先根据自己的兴趣爱好学习新知识，然后教师再进行课内辅导”错误。依据：翻转课堂课前学生在家学习的是教师预先设计、制作或指定的教学视频与学习任务，内容由课程目标和教师安排决定，并非学生“根据自己的兴趣爱好”自由选择；课内也不是简单“辅导”，而是答疑、讨论、协作探究和个性化指导。题干将课前学习内容曲解为按兴趣自选，混淆了翻转课堂与自由学习。故判断为错。",
+   "tip": "课前学习内容是教师预设的，不是按兴趣自选。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-5-1"
+   ],
+   "source": "E7 第五节 Q53",
+   "mislabeled": false
+  },
+  {
+   "id": "7-5-57",
+   "sec": "7-5",
+   "no": 57,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "翻转课堂的特点",
+   "stem": "翻转课堂就是教师制作视频，学生在家中或课外观看视频讲解，回到课堂上面对面交流的一种教学形态。下列说法正确的有（）。",
+   "options": [
+    "A. 翻转课堂是对基于印刷术的传统课堂教学结构与教学流程的彻底颠覆",
+    "B. 翻转课堂的教学视频短小精悍，大多数只有几分钟的时间",
+    "C. 翻转课堂中学生的学习过程分为信息传递和吸收内化两个阶段",
+    "D. 翻转课堂的复习检测更加方便快捷",
+    "E. 翻转课堂的教学信息清晰明确"
+   ],
+   "mine": "ABDE",
+   "answer": "ABCDE",
+   "analysis": "依据：翻转课堂的特征。A正确，翻转课堂被视为对基于印刷术的传统课堂教学结构与流程的颠覆；B正确，教学视频短小精悍，多为几分钟；C正确，学习过程分为信息传递与吸收内化两阶段，且顺序颠倒；D正确，视频后附检测题，复习检测方便快捷；E正确，视频信息清晰明确、针对性强。五项均为翻转课堂的典型特征，故全选。",
+   "tip": "翻转课堂五特征：颠覆结构、视频短小、两阶段、检测便捷、信息清晰。",
+   "special": "",
+   "errorType": "多选漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-7-5-1"
+   ],
+   "source": "E7 第五节 Q57",
+   "mislabeled": false
+  },
+  {
+   "id": "7-6-06",
+   "sec": "7-6",
+   "no": 6,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "课堂教学策略的类型",
+   "stem": "【2022 年下】王老师在教授《枫桥夜泊》中有这样的一段：王老师：“江枫渔火对愁眠”，愁眠是什么？生1：无眠。生2：未眠。生3：不眠。生4：难眠。王老师：为什么无眠、未眠、不眠、难眠？学生（齐）：愁。王老师：愁啊，诗人张继因为愁而睡不着觉。王老师使用的课堂教学策略是（）。",
+   "options": [
+    "A. 讲授策略",
+    "B. 对话策略",
+    "C. 指导策略",
+    "D. 讨论策略"
+   ],
+   "mine": "D",
+   "answer": "B",
+   "analysis": "依据：课堂教学策略的类型。B正确，对话策略强调师生通过问答、追问展开交流，王老师以“愁眠是什么”提问，学生依次回答，教师再追问“为什么”，引导学生得出“愁”，是典型对话。A讲授策略以教师系统讲解为主；C指导策略侧重教师指导学生自主学习；D讨论策略侧重学生之间围绕问题交流，均与题干不符。",
+   "tip": "一问一答加追问，锁定“对话策略”。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-6-1"
+   ],
+   "source": "E7 第六节 Q6",
+   "mislabeled": false
+  },
+  {
+   "id": "7-6-07",
+   "sec": "7-6",
+   "no": 7,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "教学策略与教学方法",
+   "stem": "小组讨论是一种教学策略。（）",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "依据：教学策略与教学方法的区别。小组讨论属于具体的教学方法或教学组织形式，而非教学策略。教学策略是对教学活动整体进行谋划与调控的方案，具有指向性、整合性、可操作性、调控性；教学方法只是策略实施中的具体手段。故题干错误。",
+   "tip": "区分：策略是整体谋划，方法是具体手段。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-6-1"
+   ],
+   "source": "E7 第六节 Q7",
+   "mislabeled": false
+  },
+  {
+   "id": "7-7-01",
+   "sec": "7-7",
+   "no": 1,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "教学评价的类型",
+   "stem": "一般在教学开始前进行，摸清学生现有水平及个别差异，以便安排教学的评价是（）。",
+   "options": [
+    "A. 正式评价",
+    "B. 非正式评价",
+    "C. 配置性评价",
+    "D. 诊断性评价"
+   ],
+   "mine": "D",
+   "answer": "C",
+   "analysis": "依据：教学评价按功能分类。C正确，配置性评价（安置性评价）一般在教学开始前进行，旨在摸清学生现有水平与个别差异，以便安排教学、合理编班分组。D诊断性评价侧重查明学习困难的原因；A正式评价、B非正式评价是按评价的规范化程度划分，与题干“教学开始前摸清水平”不符。",
+   "tip": "教学前摸底编班——配置性（安置性）评价。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-7-7-1"
+   ],
+   "source": "E7 第七节 Q1",
+   "mislabeled": false
+  },
+  {
+   "id": "8-1-01",
+   "sec": "8-1",
+   "no": 1,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "德育的个体性功能",
+   "stem": "（）功能是德育个体性功能的本质体现和最高境界。",
+   "options": [
+    "A. 生存性",
+    "B. 发展性",
+    "C. 享用性",
+    "D. 生活性"
+   ],
+   "mine": "B",
+   "answer": "C",
+   "analysis": "依据：德育个体性功能包括生存性、发展性和享用性功能。享用性功能指德育使个体获得精神满足与愉悦，是德育个体性功能的本质体现和最高境界，C对。A生存性功能指德育帮助个体适应社会生活；B发展性功能指促进个体品德与人格发展；D生活性功能非德育个体性功能的标准分类表述。",
+   "tip": "享用性是德育个体功能的最高境界。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-1-1"
+   ],
+   "source": "E8 第一节 Q1",
+   "mislabeled": false
+  },
+  {
+   "id": "8-1-02",
+   "sec": "8-1",
+   "no": 2,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "德育的社会功能",
+   "stem": "使学生形成新的人生观、自然观，认识人与自然关系中的善与恶，规范人与自然的交往行为，这体现了学校德育的（）。",
+   "options": [
+    "A. 政治功能",
+    "B. 经济功能",
+    "C. 文化功能",
+    "D. 生态功能"
+   ],
+   "mine": "C",
+   "answer": "D",
+   "analysis": "依据：德育社会功能包括政治、经济、文化、生态功能。题干强调形成自然观、认识人与自然关系中的善恶、规范人与自然交往行为，属生态功能，D对。A政治功能指向政治方向与政治素养；B经济功能指向劳动力素质与经济发展；C文化功能指向文化传承与创新，均与人与自然关系不符。",
+   "tip": "人与自然关系、自然观对应生态功能。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-1-1"
+   ],
+   "source": "E8 第一节 Q2",
+   "mislabeled": false
+  },
+  {
+   "id": "8-1-07",
+   "sec": "8-1",
+   "no": 7,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "德育的个体性功能",
+   "stem": "“勤能补拙”体现了德育的（）。",
+   "options": [
+    "A. 教育性功能",
+    "B. 生存功能",
+    "C. 社会性功能",
+    "D. 享用功能"
+   ],
+   "mine": "A",
+   "answer": "B",
+   "analysis": "依据：德育个体性功能包括生存性、发展性、享用性功能。“勤能补拙”指勤奋可弥补不足，体现德育帮助个体适应生活、获得生存与发展能力的生存功能，B对。A教育性功能指德育对其他教育活动的促进作用；C社会性功能指对社会的影响；D享用功能指精神愉悦与满足，均与题意不符。",
+   "tip": "勤能补拙体现德育的生存功能。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-1-1"
+   ],
+   "source": "E8 第一节 Q7",
+   "mislabeled": false
+  },
+  {
+   "id": "8-1-08",
+   "sec": "8-1",
+   "no": 8,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "德育的功能",
+   "stem": "【2025 年四川统考下】在班级开展传统节日文化体验活动体现了德育的文化传承功能。（）",
+   "options": [],
+   "mine": "错（×）",
+   "answer": "√（正确）",
+   "analysis": "题干核心是传统节日文化体验活动与德育文化传承功能的关系。德育具有文化功能，包括文化传承、文化选择、文化创新等。班级开展传统节日文化体验活动，使学生在活动中感受、认同并传递中华优秀传统文化，正是德育文化传承功能的具体体现。依据：德育的文化功能理论。易错点在于把文化传承功能误认为只属于智育或美育；实际上德育通过价值观引导实现文化传承。",
+   "tip": "传统节日活动属德育文化传承功能，勿与美育混淆。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-1-1"
+   ],
+   "source": "E8 第一节 Q8",
+   "mislabeled": false
+  },
+  {
+   "id": "8-1-12",
+   "sec": "8-1",
+   "no": 12,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "德育内容的依据",
+   "stem": "【2014 年四川统考下】确立德育内容的依据不包括（）。",
+   "options": [
+    "A. 当前的形式",
+    "B. 学生的年龄特征",
+    "C. 学生的思想实际",
+    "D. 德育的方法"
+   ],
+   "mine": "A",
+   "answer": "D",
+   "analysis": "D正确：德育方法是实施德育的手段，不是确立德育内容的依据。A错误：当前形势（题干“形式”应为“形势”）影响德育内容选择。B错误：学生年龄特征是确定内容深浅的依据。C错误：学生思想实际是确定内容针对性的依据。依据：德育内容确立依据包括社会形势、学生年龄特征和思想实际等。易错点是把德育方法与德育内容依据混为一谈。",
+   "tip": "德育方法是手段，不是确定德育内容的依据。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-1-1"
+   ],
+   "source": "E8 第一节 Q12",
+   "mislabeled": false
+  },
+  {
+   "id": "8-1-16",
+   "sec": "8-1",
+   "no": 16,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "德育的构成（道德教育）",
+   "stem": "【2015 江西】教育学生“诚实守信”是属于（）。",
+   "options": [
+    "A. 心理教育",
+    "B. 法制教育",
+    "C. 思想教育",
+    "D. 道德教育"
+   ],
+   "mine": "C",
+   "answer": "D",
+   "analysis": "德育包括政治教育、思想教育、道德教育、法制教育和心理教育等。A项心理教育侧重心理健康与调适；B项法制教育侧重法律规范与法治意识；C项思想教育侧重世界观、人生观、价值观；D项道德教育侧重社会道德规范与个人品德，“诚实守信”属于公民基本道德规范，故属道德教育。依据：德育内容分类中道德教育的界定。",
+   "tip": "诚实守信是道德规范，归道德教育。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-1-1"
+   ],
+   "source": "E8 第一节 Q16",
+   "mislabeled": false
+  },
+  {
+   "id": "8-1-17",
+   "sec": "8-1",
+   "no": 17,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "德育的概念",
+   "stem": "德育是指教育者培养受教育者（）。",
+   "options": [
+    "A. 政治立场和观点的教育",
+    "B. 政治思想品质的教育",
+    "C. 共产主义道德品质教育",
+    "D. 品德的教育"
+   ],
+   "mine": "B",
+   "answer": "D",
+   "analysis": "德育是教育者培养受教育者品德的教育活动，广义德育涵盖政治、思想、道德、法制、心理等方面。A、B、C三项分别只强调政治立场观点、政治思想品质、共产主义道德品质，均属德育的某一方面，外延过窄；D项“品德的教育”概括了德育的本质，即培养受教育者品德。依据：德育概念的通说。",
+   "tip": "德育本质是培养品德，勿以偏概全。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-1-1"
+   ],
+   "source": "E8 第一节 Q17",
+   "mislabeled": false
+  },
+  {
+   "id": "8-1-18",
+   "sec": "8-1",
+   "no": 18,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "德育过程与品德形成过程的关系",
+   "stem": "下列关于德育过程与品德形成过程关系的说法，正确的有（）。",
+   "options": [
+    "A. 德育过程的结果和品德形成过程的结果均存在与社会要求相一致的情况",
+    "B. 德育过程是双边活动过程，而品德形成过程是单边活动过程",
+    "C. 德育过程中学生主要受有目的、有计划、有组织的教育影响，而品德形成过程学生受各种因素影响",
+    "D. 德育过程不能与品德形成过程画等号"
+   ],
+   "mine": "ABCD",
+   "answer": "ACD",
+   "analysis": "A项正确：两过程结果都可能与社会要求一致，也可能不一致。B项错误：品德形成过程并非单边活动，个体在环境与自身活动中主动建构品德。C项正确：德育过程主要受有目的、有计划、有组织的教育影响，品德形成过程受家庭、社会等多种因素影响。D项正确：德育过程是教育过程，品德形成过程是个体发展过程，二者不能画等号。依据：德育过程与品德形成过程联系与区别。",
+   "tip": "品德形成是主动建构，非单边过程。",
+   "special": "",
+   "errorType": "多选错选",
+   "importance": 3,
+   "topicIds": [
+    "t-8-1-2"
+   ],
+   "source": "E8 第一节 Q18",
+   "mislabeled": false
+  },
+  {
+   "id": "8-1-24",
+   "sec": "8-1",
+   "no": 24,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "品德的心理结构",
+   "stem": "【2016 年6 月4 日】学生的品德是一个立体的结构，在这个结构中，顶端是（）。",
+   "options": [
+    "A. 道德认识",
+    "B. 道德情感",
+    "C. 道德行为",
+    "D. 道德信念"
+   ],
+   "mine": "B",
+   "answer": "D",
+   "analysis": "依据：品德结构理论。品德由道德认识、道德情感、道德意志、道德行为构成，其中道德信念是道德认识的高级形式，处于品德结构的顶端，是道德认识、情感、意志的有机统一，是品德形成的关键。A道德认识是基础，处于较低层次；B道德情感是伴随道德认识产生的内心体验；C道德行为是品德的外在表现和衡量标志；D道德信念居于顶端，正确。",
+   "tip": "品德结构顶端是道德信念，注意与道德认识区分。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-1-2"
+   ],
+   "source": "E8 第一节 Q24",
+   "mislabeled": false
+  },
+  {
+   "id": "8-1-27",
+   "sec": "8-1",
+   "no": 27,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "道德情感",
+   "stem": "古人云“唯仁者能好人，能恶人”，这属于德育过程中的（）。",
+   "options": [
+    "A. 道德认识",
+    "B. 道德情感",
+    "C. 道德意志",
+    "D. 道德行为"
+   ],
+   "mine": "A",
+   "answer": "B",
+   "analysis": "依据：品德结构理论。“唯仁者能好人，能恶人”意为只有有仁德的人才能正确地爱憎，体现对善恶的爱憎态度与内心体验，属于道德情感。A道德认识是对道德规范的理解；B道德情感是依据道德认识对事物产生的爱憎体验，符合题意；C道德意志是克服困难的力量；D道德行为是外在行动。",
+   "tip": "“好人恶人”是爱憎体验，属道德情感。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-1-2"
+   ],
+   "source": "E8 第一节 Q27",
+   "mislabeled": false
+  },
+  {
+   "id": "8-1-35",
+   "sec": "8-1",
+   "no": 35,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "德育概述——知情意行统一规律",
+   "stem": "【2025 年四川统考上】德育过程是培养学生知情意行的过程，道德认知是品德形成的基础，因此对学生进行德育应从“知”开始。（）",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "依据：德育过程知情意行统一规律。道德认知是品德形成的基础，但德育过程具有多端性，可根据学生实际从知、情、意、行任一环节入手，并非必须从“知”开始。题干前半句正确，后半句“应从‘知’开始”把基础性等同于起点唯一性，表述错误。易错限定词是“应从……开始”，混淆了“基础”与“开端”。",
+   "tip": "“知是基础”不等于“必须从知开始”。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-1-2"
+   ],
+   "source": "E8 第一节 Q35",
+   "mislabeled": false
+  },
+  {
+   "id": "8-1-36",
+   "sec": "8-1",
+   "no": 36,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "德育概述——知情意行统一规律",
+   "stem": "【2025 年四川统考下】小强趁小刚站起身时抽走他的板凳，小刚摔倒在地痛苦不堪，小强却哈哈大笑。老师问小强为何要捉弄小刚，他却满不在乎：“我和他闹着玩的。”老师问：“你觉得自己这样做对吗？”小强一脸无所谓地说：“他又没受伤。”如需对小强进一步教育，老师应从（）着手。",
+   "options": [
+    "A. 道德认知",
+    "B. 道德情感",
+    "C. 道德意志",
+    "D. 道德行为"
+   ],
+   "mine": "A",
+   "answer": "B",
+   "analysis": "依据：德育过程知情意行统一规律。小强明知捉弄人不对却“满不在乎”“一脸无所谓”，对他人痛苦缺乏同情与愧疚，说明其道德情感缺失，故应从道德情感着手，B正确。A道德认知：小强能回答“他又没受伤”，并非完全不知，认知不是主要缺口。C道德意志：题干未体现其克服困难、坚持正确行为的过程。D道德行为：行为已发生，但根源在于情感冷漠，直接矫正行为治标不治本。",
+   "tip": "“满不在乎、无所谓”指向道德情感缺失。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-1-2"
+   ],
+   "source": "E8 第一节 Q36",
+   "mislabeled": false
+  },
+  {
+   "id": "8-1-37",
+   "sec": "8-1",
+   "no": 37,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "德育概述——德育过程规律",
+   "stem": "下列关于德育的规律，表述错误的是（）。",
+   "options": [
+    "A. 德育过程是一个会出现倒退，但整体趋势上升的过程",
+    "B. 一个人的品德高低可以通过他的行为来衡量",
+    "C. 学校良好的品德教育一定可以把一个坏孩子塑造成一个品学兼优的好孩子",
+    "D. 学生在活动和交往中只受到学校的影响",
+    "E. 提高道德认识是德育过程的基础"
+   ],
+   "mine": "CD",
+   "answer": "BCD",
+   "analysis": "依据：德育过程规律。A德育过程是长期、反复、逐步提高的过程，会出现倒退但整体趋势上升，表述正确。B品德高低不能仅凭一时行为衡量，需知情意行统一考察，表述错误。C学校德育受家庭、社会等多因素影响，不能保证“一定”塑造好孩子，表述绝对化，错误。D学生在活动和交往中受学校、家庭、社会多方面影响，“只受学校影响”错误。E提高道德认识是德育过程的基础，表述正确。故错误项为B、C、D。",
+   "tip": "“一定”“只受”等绝对化表述多为错误项。",
+   "special": "",
+   "errorType": "多选漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-8-1-2"
+   ],
+   "source": "E8 第一节 Q37",
+   "mislabeled": false
+  },
+  {
+   "id": "8-1-38",
+   "sec": "8-1",
+   "no": 38,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "德育概述——知情意行统一体",
+   "stem": "学生的思想品德是知、情、意、行的统一体，关于这四种成分说法正确的是（）。",
+   "options": [
+    "A. 个体品德的核心成分是道德认识",
+    "B. 道德情感是个体道德认识的外在表现",
+    "C. 道德意志是个体自觉调节道德行为的精神力量",
+    "D. 道德行为是道德形成的最终环节",
+    "E. 道德情感是品德实现转化的催化剂答案：1.C"
+   ],
+   "mine": "CDE",
+   "answer": "ACDE",
+   "analysis": "依据：德育过程知情意行统一规律。A道德认识是个体品德的核心成分，正确。B道德情感是伴随道德认识产生的情感体验，道德行为才是道德认识的外在表现，B错误。C道德意志是自觉调节道德行为的精神力量，正确。D道德行为是道德形成的最终环节，正确。E道德情感是品德实现转化的催化剂，正确。故正确项为A、C、D、E。",
+   "tip": "外在表现是道德行为，不是道德情感。",
+   "special": "",
+   "errorType": "多选漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-8-1-2"
+   ],
+   "source": "E8 第一节 Q38",
+   "mislabeled": false
+  },
+  {
+   "id": "8-2-01",
+   "sec": "8-2",
+   "no": 1,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "德育原则——疏导原则",
+   "stem": "【2017 上·四川统考】阿亮痴迷网络无法自拔，李老师找阿亮谈心，聊互联网和比尔· 盖茨，并肯定他上网学习电脑技术的积极性，借此了解了阿亮的内心世界，在此基础上采取了一系列措施，转变了阿亮。李老师的做法最能体现的德育原则是（）。",
+   "options": [
+    "A. 疏导原则",
+    "B. 在集体中教育的原则",
+    "C. 理论与生活相结合的原则",
+    "D. 严格要求与尊重学生相结合的原则"
+   ],
+   "mine": "C",
+   "answer": "A",
+   "analysis": "依据：德育疏导原则。李老师通过谈心、聊互联网和比尔·盖茨，肯定阿亮上网学习电脑技术的积极性，因势利导、以理服人，了解内心世界后采取措施转变阿亮，体现疏导原则，A正确。B在集体中教育原则强调通过集体教育个人，题干未体现集体。C理论与生活相结合原则强调理论联系实际，题干侧重疏导沟通。D严格要求与尊重学生相结合原则强调严慈相济，题干未突出严格要求。",
+   "tip": "“谈心、肯定积极性、因势利导”体现疏导原则。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-2-1"
+   ],
+   "source": "E8 第二节 Q1",
+   "mislabeled": false
+  },
+  {
+   "id": "8-2-07",
+   "sec": "8-2",
+   "no": 7,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "德育原则——严格要求与尊重信任相结合",
+   "stem": "赵老师是一位刚毕业的年轻教师。为了更好的了解和接近学生，他经常与学生打成一片，与学生一起看电影、看足球赛、打王者荣耀等。他从来不批评学生，几乎对学生的各种合理和不合理的愿望都是有求必应。赵老师的教育方式违背了（）原则。",
+   "options": [
+    "A. 从实际出发",
+    "B. 集体教育与个别教育相结合",
+    "C. 严格要求与尊重信任相结合",
+    "D. 正面教育与纪律约束相结合"
+   ],
+   "mine": "D",
+   "answer": "C",
+   "analysis": "赵老师与学生打成一片、有求必应、从不批评，只讲尊重信任而无严格要求，违背严格要求与尊重信任相结合原则。A从实际出发强调依据学生实际开展教育，题干未体现；B集体教育与个别教育相结合强调通过集体教育个人，题干未涉及；D正面教育与纪律约束相结合强调正面引导与纪律约束并重，题干侧重缺乏要求而非纪律问题。依据：该原则要求严慈相济，既尊重信任又严格要求。",
+   "tip": "“有求必应、从不批评”=只有尊重没有要求，选严慈相济原则。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-2-1"
+   ],
+   "source": "E8 第二节 Q7",
+   "mislabeled": false
+  },
+  {
+   "id": "8-2-09",
+   "sec": "8-2",
+   "no": 9,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "德育原则——尊重学生与严格要求相结合",
+   "stem": "【判析】【2015 年4 月26 日】【资料】某校学生陈功，性格内向，一次数学考试不及格，班主任王老师当着全班同学的面对他说：“你还‘成功’呢，你干脆改名叫‘失败’吧，叫‘失败’多好，还是‘成功之母’。”（1）王老师的做法是否正确？（）（2）为什么？（）",
+   "options": [
+    "A. 王老师的语言诙谐幽默",
+    "B. 王老师的语言有失规范",
+    "C. 王老师不尊重学生，伤害了学生的心灵",
+    "D. 教师对学生的教育方式要因人而异",
+    "E. 王老师严格要求学生是对的"
+   ],
+   "mine": "C",
+   "answer": "BC",
+   "analysis": "王老师当众用“失败”讥讽学生，语言有失规范（B），不尊重学生、伤害学生心灵（C），做法错误。A“诙谐幽默”不成立，属讽刺挖苦；D“教育方式要因人而异”虽为正确理念，但题干问王老师做法为何错误，非其错误所在；E“严格要求学生是对的”不成立，王老师并非严格要求而是侮辱。依据：尊重学生与严格要求相结合原则要求尊重学生人格，不得讽刺挖苦。",
+   "tip": "当众讥讽改名属语言失范、伤自尊，选B、C两项。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-2-1"
+   ],
+   "source": "E8 第二节 Q9",
+   "mislabeled": false
+  },
+  {
+   "id": "8-2-14",
+   "sec": "8-2",
+   "no": 14,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "德育原则——发扬积极因素与克服消极因素相结合",
+   "stem": "【2021 年四川统考上】冬冬篮球打得好，但不爱学习，经常搞恶作剧、撒谎、打架，张老师认为冬冬满身缺点，不可救药。如果你是张老师，采用哪一德育原则教育冬冬效果最好？（）",
+   "options": [
+    "A. 正面教育与纪律约束相结合",
+    "B. 严格要求与尊重信任相结合",
+    "C. 统一要求与从实际出发相结合",
+    "D. 发扬积极因素与克服消极因素相结合"
+   ],
+   "mine": "A",
+   "answer": "D",
+   "analysis": "依据：长善救失原则要求发扬积极因素克服消极因素。D项正确：冬冬篮球打得好是积极因素，张老师认为其不可救药是只看缺点，应发扬其篮球特长克服缺点，故该原则效果最好。A项错误：正面教育与纪律约束指说理与制度并用，未针对其特长。B项错误：严格要求与尊重信任指二者结合，未针对其特长。C项错误：统一要求与从实际出发指要求一致又因材施教，未针对其特长。",
+   "tip": "抓住篮球特长发扬积极因素，是长善救失的典型。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-2-1"
+   ],
+   "source": "E8 第二节 Q14",
+   "mislabeled": false
+  },
+  {
+   "id": "8-2-15",
+   "sec": "8-2",
+   "no": 15,
+   "type": "单选",
+   "status": "format",
+   "kp": "德育原则——长善救失（发扬积极因素克服消极因素）",
+   "stem": "某初中学生小李在黑板上画了幅漫画，并写上“班长是班主任的小跟班。”班主任王老师看见了漫画，认为他有绘面天赋，于是请他担任班上的板报和班刊绘画编辑，并安排班长协助他。小李发挥自己的才能，出色地完成了任务，并克服了散漫的毛病。王老师主要遵从的德育原则是（）。",
+   "options": [
+    "A. 疏导原则",
+    "B. 教育影响的一致性与连贯性原则",
+    "C. 长善救失原则",
+    "D. 尊重学生与严格要求学生相结合原则"
+   ],
+   "mine": "?（作答不清）",
+   "answer": "C",
+   "analysis": "依据：长善救失原则要求发扬积极因素克服消极因素。C项正确：王老师发现小李绘画天赋，让其担任板报编辑，发挥才能并克服散漫毛病，正是发扬积极因素克服消极因素。A项错误：疏导原则强调循循善诱以理服人，题干未涉及说理。B项错误：一致性连贯性指各方影响协调统一，题干未涉及。D项错误：尊重与严格要求指二者结合，题干未突出严格要求。",
+   "tip": "用绘画特长克服散漫，体现长善救失原则。",
+   "special": "作答不清：括号内字迹无法辨认，按0分计。",
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-8-2-1"
+   ],
+   "source": "E8 第二节 Q15",
+   "mislabeled": false
+  },
+  {
+   "id": "8-2-20",
+   "sec": "8-2",
+   "no": 20,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "德育原则——长善救失、因材施教",
+   "stem": "小红平时数学成绩比较差，上课也不认真听课，有一次数学老师发现小红又在数学课本上画画，虽有些生气，但仔细看小红的画得真不错。课后数学老师想到了一个帮助小红的好办法：和小红一起把每一个数学知识都转化成图画的方式来学习。从此以后，小红爱上了数学课，还在全省数学大赛中拿到了第三名。数学老师对小红的教育方式遵循了（）。",
+   "options": [
+    "A. 长善救失原则",
+    "B. 因材施教原则",
+    "C. 平行教育原则",
+    "D. 巩固性原则",
+    "E. 尊重学生与严格要求相结合原则"
+   ],
+   "mine": "ABE",
+   "answer": "AB",
+   "analysis": "依据：长善救失原则与因材施教原则。A正确：老师利用小红画画特长这一积极因素，克服不爱学数学的消极因素。B正确：针对小红数学差、爱画画的个别特点施教。C错误：平行教育指通过集体教育个人、通过个人影响集体，题干未涉及集体。D错误：巩固性原则属教学原则，强调复习巩固，题干未体现。E错误：题干未体现对学生提出严格要求。",
+   "tip": "特长转化选长善救失，针对个别特点选因材施教。",
+   "special": "",
+   "errorType": "多选错选",
+   "importance": 3,
+   "topicIds": [
+    "t-8-2-1"
+   ],
+   "source": "E8 第二节 Q20",
+   "mislabeled": false
+  },
+  {
+   "id": "8-2-25",
+   "sec": "8-2",
+   "no": 25,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "德育原则——导向性原则、知行统一原则",
+   "stem": "【2024 上四川统考】早晨，伴随着庄严的国歌，学校升国旗仪式正在进行。小王同学心不在焉，东张西望，忽然看到班主任兰老师正在专注的目视国旗冉冉升起，他也立即平静下来，认真的向国旗行注目礼。下列说法正确的有（）。D.此德育过程符合德育的导向性原则和知行统一",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "依据：导向性原则与知行统一原则。题干核心是升旗仪式中小王受老师榜样影响而认真行礼。该过程主要体现榜样示范法（教师以身作则）和情感陶冶，而非导向性原则（指明政治方向）与知行统一原则（认识与行为统一）。易错限定词“导向性和知行统一”：题干未体现方向引领与知行统一，故D说法错误，判断为错。",
+   "tip": "榜样感染属示范法，非导向性与知行统一，判断错误。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-2-1"
+   ],
+   "source": "E8 第二节 Q25",
+   "mislabeled": false
+  },
+  {
+   "id": "8-2-26",
+   "sec": "8-2",
+   "no": 26,
+   "type": "单选",
+   "status": "format",
+   "kp": "德育原则——导向性原则",
+   "stem": "【2023 安徽】某班主任以“树文明新风，立安全意识”作为德育工作的方向和目标，这体现的德育原则是（）。",
+   "options": [
+    "A. 知行统一原则",
+    "B. 导向性原则",
+    "C. 长善救失原则",
+    "D. 因材施教原则"
+   ],
+   "mine": "?（作答不清）",
+   "answer": "B",
+   "analysis": "导向性原则指德育要有理想性和方向性，引导学生向正确方向发展。题干中班主任以“树文明新风，立安全意识”作为德育工作的方向和目标，正体现用明确方向引领学生，故B正确。A知行统一强调认识与行为结合，题干未涉及践行；C长善救失强调发扬积极因素克服消极因素，题干无此意；D因材施教强调依据学生个别差异施教，题干未体现。依据：德育原则中导向性原则的内涵。",
+   "tip": "抓“方向和目标”关键词，对应导向性。",
+   "special": "作答不清：括号内字迹无法辨认，按0分计。",
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-8-2-1"
+   ],
+   "source": "E8 第二节 Q26",
+   "mislabeled": false
+  },
+  {
+   "id": "8-2-28",
+   "sec": "8-2",
+   "no": 28,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "德育过程——内化于心外化于行",
+   "stem": "【2023 年四川统考上】下列教育现象不符合德育过程“内化于心，外化于行”的是（）。",
+   "options": [
+    "A. 小王同学被老师教育后，认识到了错误，不再迟到了",
+    "B. 小张同学看了电影《长津湖》后，撰写了一篇5000 字的观后感",
+    "C. 小黄同学上了《道德与法制》课后，过马路时严格遵守交通规则",
+    "D. 小李同学听老师讲了故事《小猫钓鱼》后，做事情时专心致志，一心一意"
+   ],
+   "mine": "D",
+   "answer": "B",
+   "analysis": "“内化于心，外化于行”指道德认识转化为道德行为。A认识错误后不再迟到，知与行统一；C课后遵守交通规则，认识落实为行为；D听故事后做事专心，认识转化为行为，均符合。B看《长津湖》后写观后感，仅停留在情感体验与文字表达，未体现行为落实，不符合“外化于行”，故选B。依据：德育过程是促进学生知、情、意、行统一发展的过程。",
+   "tip": "只写观后感未落实到行动，选B。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-2-1"
+   ],
+   "source": "E8 第二节 Q28",
+   "mislabeled": false
+  },
+  {
+   "id": "8-3-01",
+   "sec": "8-3",
+   "no": 1,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "德育方法——陶冶法",
+   "stem": "德育老师带学生参观红谷滩新区，对他们进行爱国主义教育，这位老师的德育方法是（）。",
+   "options": [
+    "A. 说服法",
+    "B. 实践锻炼法",
+    "C. 陶冶法",
+    "D. 榜样法"
+   ],
+   "mine": "C",
+   "answer": "A",
+   "analysis": "依据：德育方法分类中，陶冶法是通过创设良好情境、组织学生接触自然与社会文化环境，使其在潜移默化中受到熏陶。A项说服法侧重摆事实讲道理，题干未体现说理；B项实践锻炼法强调学生亲自参与活动以形成行为习惯，参观以感受为主；D项榜样法需有具体人物示范。老师带学生参观红谷滩新区，借助新区建设成就这一情境进行爱国主义熏陶，属于陶冶法。",
+   "tip": "参观新区重情境熏陶，非说理或行为训练。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-3-1"
+   ],
+   "source": "E8 第三节 Q1",
+   "mislabeled": false
+  },
+  {
+   "id": "8-3-02",
+   "sec": "8-3",
+   "no": 2,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "德育方法——陶冶教育法",
+   "stem": "清明节来临，某学校组织学生参观烈士陵园，这样的方法是（）。",
+   "options": [
+    "A. 道德修养",
+    "B. 榜样示范法",
+    "C. 陶冶教育法",
+    "D. 说服教育法"
+   ],
+   "mine": "C",
+   "answer": "D",
+   "analysis": "依据：陶冶教育法通过创设情境、环境熏陶使学生受到感化。清明节组织学生参观烈士陵园，借助庄严肃穆的纪念场所和缅怀氛围进行情感熏陶，属于陶冶教育法。A项道德修养是学生自我反省、自我教育；B项榜样示范需以具体人物为示范；D项说服教育侧重讲解道理。题干强调在特定情境中受感染，故选C。",
+   "tip": "烈士陵园缅怀属情境熏陶，注意与榜样法区分。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-3-1"
+   ],
+   "source": "E8 第三节 Q2",
+   "mislabeled": false
+  },
+  {
+   "id": "8-3-04",
+   "sec": "8-3",
+   "no": 4,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "德育方法——榜样示范法",
+   "stem": "初中生某同学在学习上散漫，不刻苦，不认真，在班里“自助阅读活动月”的活动中，语文老师听取了班主任的意见，给这位同学推荐了几本名人传记和名人发奋读书的故事集，以使学生理解刻苦学习的意义，这里主要运用的德育方法是（）。",
+   "options": [
+    "A. 说服教育法",
+    "B. 实际锻炼法",
+    "C. 榜样示范法",
+    "D. 品德评价法"
+   ],
+   "mine": "C",
+   "answer": "A",
+   "analysis": "依据：榜样示范法是以他人高尚思想、模范行为影响学生的方法。老师推荐名人传记和名人发奋读书的故事集，用名人刻苦学习的榜样激励该生，属于榜样示范法。A项说服教育侧重直接说理；B项实际锻炼强调学生亲自实践；D项品德评价是对学生品德进行评定。题干以名人故事为示范，故选C。",
+   "tip": "名人传记作示范，属榜样示范法。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-3-1"
+   ],
+   "source": "E8 第三节 Q4",
+   "mislabeled": false
+  },
+  {
+   "id": "8-3-05",
+   "sec": "8-3",
+   "no": 5,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "德育方法——说服教育法",
+   "stem": "第55 届金马奖颁奖典礼风波——获奖导演发表关于“台湾是一个国家”的不当言论，在网上愈演愈烈。政治老师决定以此为契机，引导学生围绕此次事件进行讨论，最终明确“一个中国”“中国一点都不能少”的原则。这体现的德育方法是（）。",
+   "options": [
+    "A. 角色扮演法",
+    "B. 道德修养法",
+    "C. 情感陶冶法",
+    "D. 说服教育法"
+   ],
+   "mine": "B",
+   "answer": "D",
+   "analysis": "依据：说服教育法包括讲解、谈话、讨论、辩论等方式，通过摆事实讲道理提高学生认识。政治老师引导学生围绕事件讨论，最终明确“一个中国”原则，属于通过讨论进行说服教育。A项角色扮演法需学生扮演角色体验；B项道德修养法强调自我反省；C项情感陶冶法侧重情境感化。题干以讨论明理为核心，故选D。",
+   "tip": "组织讨论明辨是非，属说服教育法。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-3-2"
+   ],
+   "source": "E8 第三节 Q5",
+   "mislabeled": false
+  },
+  {
+   "id": "8-3-06",
+   "sec": "8-3",
+   "no": 6,
+   "type": "单选",
+   "status": "format",
+   "kp": "德育方法——榜样示范法",
+   "stem": "【2020 上·四川统考】我国古代教育提倡“论学取友”“择其善者而从之”。这体现的德育方法是（）。",
+   "options": [
+    "A. 说服教育法",
+    "B. 自我修养法",
+    "C. 榜样示范法",
+    "D. 情境陶冶法"
+   ],
+   "mine": "?（作答不清）",
+   "answer": "C",
+   "analysis": "依据：榜样示范法是以榜样人物的模范行为影响学生。“论学取友”指选择良友相互学习，“择其善者而从之”指向善者学习，均强调以他人善行为榜样，属于榜样示范法。A项说服教育侧重说理；B项自我修养强调自我反省；D项情境陶冶侧重环境熏陶。题干核心是向善者学习，故选C。",
+   "tip": "择善而从即以人为榜样，属榜样示范法。",
+   "special": "作答不清：括号内字迹无法辨认，按0分计。",
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-8-3-1"
+   ],
+   "source": "E8 第三节 Q6",
+   "mislabeled": false
+  },
+  {
+   "id": "8-3-09",
+   "sec": "8-3",
+   "no": 9,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "德育方法——榜样示范法与皮格马利翁效应",
+   "stem": "【2022 上·四川统考】“皮格马利翁效应”表明教师的优良品德会成为学生学习的榜样。（）",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "题干将“皮格马利翁效应”与“教师品德成为榜样”混为一谈。依据：罗森塔尔效应（皮格马利翁效应）指教师对学生抱有积极期望，通过态度、情感等使学生产生自我实现预言，属于期望效应，并非教师以自身品德作示范。榜样示范法强调以他人高尚思想、模范行为、优异成就影响学生，题干所述“优良品德成为榜样”属榜样示范，而非皮格马利翁效应。故题干张冠李戴，判断为错。",
+   "tip": "皮格马利翁效应是教师期望效应，不是品德榜样示范。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-3-1"
+   ],
+   "source": "E8 第三节 Q9",
+   "mislabeled": false
+  },
+  {
+   "id": "8-3-14",
+   "sec": "8-3",
+   "no": 14,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "德育方法——情境陶冶法",
+   "stem": "为了提醒幼儿便后冲水，秦老师在每一个马桶盖上都贴上了一张特别漂亮且富有提示意义的卡通画，效果很好。秦老师这一做法运用的德育方法是（）。",
+   "options": [
+    "A. 榜样示范",
+    "B. 说服教育",
+    "C. 情境陶冶",
+    "D. 品德评价"
+   ],
+   "mine": "D",
+   "answer": "C",
+   "analysis": "C正确：秦老师在马桶盖上贴卡通画，创设富有提示意义的情境，使幼儿在潜移默化中养成便后冲水习惯，属情境陶冶（情感陶冶法）。A错：榜样示范法以人物榜样影响学生，卡通画非人物榜样。B错：说服教育法通过语言说理，题干是情境暗示而非说理。D错：品德评价法是对品德进行奖惩评定，题干无评价。依据：情感陶冶法通过创设情境潜移默化培养品德。",
+   "tip": "贴卡通画创设提示情境，属情境陶冶法。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-3-1"
+   ],
+   "source": "E8 第三节 Q14",
+   "mislabeled": false
+  },
+  {
+   "id": "8-3-21",
+   "sec": "8-3",
+   "no": 21,
+   "type": "单选",
+   "status": "format",
+   "kp": "德育方法——情感陶冶法（艺术陶冶）",
+   "stem": "《放牛班的春天》中，马修老师通过组建合唱团，让调皮的学生在音乐中得到感化和净化，这体现的德育方法是（）。",
+   "options": [
+    "A. 品德评价法",
+    "B. 品德修养法",
+    "C. 情感陶冶法",
+    "D. 实践锻炼法"
+   ],
+   "mine": "?（作答不清）",
+   "answer": "C",
+   "analysis": "依据：情感陶冶法通过创设情境、艺术感染等使学生潜移默化受熏陶。A品德评价法指对品德进行表扬、奖励、批评等评价，题干未涉及评价；B品德修养法指学生自我反省修养，题干是教师组织合唱团；C情感陶冶法借助音乐艺术使学生感化净化，组建合唱团让调皮学生在音乐中受感化，属艺术陶冶，正确；D实践锻炼法指参加实践活动锻炼品德，题干核心是音乐感染而非实践操作。故选C。",
+   "tip": "合唱团、音乐感染学生属情感陶冶法中的艺术陶冶。",
+   "special": "作答不清：括号内字迹无法辨认，按0分计。",
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-8-3-1"
+   ],
+   "source": "E8 第三节 Q21",
+   "mislabeled": false
+  },
+  {
+   "id": "8-3-28",
+   "sec": "8-3",
+   "no": 28,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "德育方法——情感陶冶法",
+   "stem": "张老师在工作中，注重以自己的高尚品德、人格魅力以及对学生的深切期望和真诚的爱来触动、感化学生，促使学生思维转变。这种德育方法是（）。",
+   "options": [
+    "A. 实际锻炼法",
+    "B. 品德评价法",
+    "C. 榜样示范法",
+    "D. 情感陶冶法"
+   ],
+   "mine": "C",
+   "answer": "D",
+   "analysis": "依据：情感陶冶法是通过创设良好情境，以人格感化、环境熏陶、艺术感染等方式潜移默化培养学生品德的方法，包括人格感化。D正确，张老师以高尚品德、人格魅力和真诚的爱触动感化学生，属人格感化式的情感陶冶；A实际锻炼法需组织实践活动；B品德评价法通过奖惩评定；C榜样示范法强调树立榜样供学生模仿，题干重在教师人格感化而非树立榜样。",
+   "tip": "教师人格感化、以爱育人属情感陶冶法。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-3-1"
+   ],
+   "source": "E8 第三节 Q28",
+   "mislabeled": false
+  },
+  {
+   "id": "8-3-33",
+   "sec": "8-3",
+   "no": 33,
+   "type": "单选",
+   "status": "format",
+   "kp": "德育方法——榜样示范法",
+   "stem": "本学期学校组织同学们观看了《长津湖之水门桥》，引导大家学习该电影中伍佰里、伍万里等军人的崇高的爱国精神与品质。该学校运用的德育方法是（）。",
+   "options": [
+    "A. 情感陶冶法",
+    "B. 榜样示范法",
+    "C. 心理咨询法",
+    "D. 品德评价法"
+   ],
+   "mine": "?（作答不清）",
+   "answer": "B",
+   "analysis": "依据：榜样示范法是以他人高尚思想、模范行为、卓越成就影响学生品德的方法。题干中组织观看《长津湖之水门桥》，以伍佰里、伍万里等军人的爱国精神与品质引导学生学习，属于以英雄人物为榜样进行示范教育，故选B。A情感陶冶法强调创设情境、潜移默化地感染学生，如环境、艺术熏陶，题干是明确引导学习人物品质，非陶冶；C心理咨询法侧重心理疏导与咨询，与题干无关；D品德评价法是对学生品德进行肯定或否定的评价，如奖惩、操行评定，题干未涉及评价。",
+   "tip": "抓住“学习英雄人物品质”这一关键，即榜样示范。",
+   "special": "作答不清：括号内字迹无法辨认，按0分计。",
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-8-3-1"
+   ],
+   "source": "E8 第三节 Q33",
+   "mislabeled": false
+  },
+  {
+   "id": "8-3-38",
+   "sec": "8-3",
+   "no": 38,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "德育方法——实际锻炼法",
+   "stem": "明代王阳明提出“如言学孝，则必服劳奉养，躬行孝道，而后谓之学”，这体现的德育方法是（）。",
+   "options": [
+    "A. 说服教育法",
+    "B. 实际锻炼法",
+    "C. 陶冶教育法",
+    "D. 榜样示范法"
+   ],
+   "mine": "A",
+   "answer": "B",
+   "analysis": "依据：实际锻炼法是组织学生参加实践活动，在行动中培养品德的方法。王阳明“学孝则必服劳奉养，躬行孝道”强调孝道要在躬行实践中体现，即通过实际行为锻炼养成品德，故选B。A说服教育法侧重讲道理提高认识，题干强调“躬行”非说理；C陶冶教育法通过情境潜移默化感染，题干强调亲身践行；D榜样示范法以他人模范行为影响，题干未涉及榜样人物。",
+   "tip": "“躬行孝道”强调实践践行，属实际锻炼法。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-3-2"
+   ],
+   "source": "E8 第三节 Q38",
+   "mislabeled": false
+  },
+  {
+   "id": "8-3-40",
+   "sec": "8-3",
+   "no": 40,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "德育方法——榜样示范法",
+   "stem": "“三人行，必有我师焉。择其善者而从之，其不善者而改之。”体现了（）。",
+   "options": [
+    "A. 陶冶法",
+    "B. 自我修养法",
+    "C. 品德评价法",
+    "D. 榜样示范法"
+   ],
+   "mine": "D",
+   "answer": "B",
+   "analysis": "依据：榜样示范法是以他人高尚思想、模范行为影响学生品德的方法。“三人行，必有我师焉。择其善者而从之，其不善者而改之”强调向他人学习优点、以他人为鉴改正不足，体现以他人为榜样进行示范教育，故选D。A陶冶法通过情境潜移默化感染，题干强调向他人学习；B自我修养法强调自我反省、自我教育，题干侧重向他人学习；C品德评价法是对品德进行评价奖惩，题干无评价。",
+   "tip": "“择善而从”即向他人榜样学习，选榜样示范法。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-3-1"
+   ],
+   "source": "E8 第三节 Q40",
+   "mislabeled": false
+  },
+  {
+   "id": "8-3-43",
+   "sec": "8-3",
+   "no": 43,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "德育方法——陶冶教育法",
+   "stem": "【2024 安徽】梅、兰、竹、菊四君子一直以清雅淡泊的品质为世人所钟爱，给世人以警喻。学校也时常采取这种托物言志的方式来对学生进行道德教育。这种德育方法是（）。",
+   "options": [
+    "A. 陶冶教育法",
+    "B. 自我修养法",
+    "C. 榜样示范法",
+    "D. 说理教育法"
+   ],
+   "mine": "D",
+   "answer": "A",
+   "analysis": "A陶冶教育法包括人格感化、环境陶冶和艺术陶冶，托物言志借梅兰竹菊的清雅品质潜移默化地警喻学生，属艺术/文化陶冶，正确；B自我修养法强调学生自我反省、自我监督，题干是学校施加的熏陶；C榜样示范法是以具体人物示范，梅兰竹菊是象征物而非人物榜样；D说理教育法侧重讲道理，题干未涉及说理。依据：陶冶教育法的三种形式。",
+   "tip": "托物言志、以物喻德属艺术陶冶，选陶冶法。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-3-1"
+   ],
+   "source": "E8 第三节 Q43",
+   "mislabeled": false
+  },
+  {
+   "id": "8-3-45",
+   "sec": "8-3",
+   "no": 45,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "德育方法——品德修养法",
+   "stem": "小赵在学习中经常虎头蛇尾，不能持之以恒。班主任王老师发现后，择机给他讲了越王勾践卧薪尝胆的故事，并帮助小赵选择对联“有志者，事竟成，破釜沉舟，百二秦关终属楚；苦心人，天不负，卧薪尝胆，三千越甲可吞吴”作为他的座右铭。小赵深受启发，从此发奋学习，再不懈怠。王老师的德育方法是（）。",
+   "options": [
+    "A. 情感陶冶法",
+    "B. 角色扮演法",
+    "C. 品德修养法",
+    "D. 实际锻炼法"
+   ],
+   "mine": "A",
+   "answer": "C",
+   "analysis": "A情感陶冶法靠情境熏陶，讲故事、选座右铭虽含激励但核心是学生自我修养；B角色扮演法让学生扮演角色体验，题干无角色扮演；C品德修养法（自我修养法）指学生在教师引导下自我反省、自我立志、自我激励，小赵受启发后自我发奋、以座右铭自勉，属自我修养，正确；D实际锻炼法通过实践活动养成行为习惯，题干未突出行为训练。依据：品德修养法的含义与座右铭、自我激励形式。",
+   "tip": "座右铭自勉、自我发奋属品德修养法。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-3-1"
+   ],
+   "source": "E8 第三节 Q45",
+   "mislabeled": false
+  },
+  {
+   "id": "8-3-46",
+   "sec": "8-3",
+   "no": 46,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "德育方法——自我修养法",
+   "stem": "【2024 年四川统考上】蒋老师推荐了一些书给学生阅读，让学生结合书中人物写日记，对照书中人物言行动作进行总结、鉴定和批评。蒋老师的工作方法属于（）。",
+   "options": [
+    "A. 品德评价法",
+    "B. 情境陶冶法",
+    "C. 实践锻炼法",
+    "D. 自我修养法"
+   ],
+   "mine": "A",
+   "answer": "D",
+   "analysis": "A品德评价法是通过奖惩、操行评定等对学生品德进行评价，题干中总结鉴定由学生自己对照人物完成；B情境陶冶法靠环境艺术熏陶，题干是阅读与自我对照；C实践锻炼法通过实际活动训练行为，题干未突出行为实践；D自我修养法强调学生自觉学习、自我反省、自我批评与鉴定，学生读书后对照人物言行自我总结、鉴定和批评，正是自我修养，正确。依据：自我修养法的含义。",
+   "tip": "对照人物自我总结批评，是自我修养法。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-3-1"
+   ],
+   "source": "E8 第三节 Q46",
+   "mislabeled": false
+  },
+  {
+   "id": "8-3-47",
+   "sec": "8-3",
+   "no": 47,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "德育方法——自我修养法与榜样示范法",
+   "stem": "班主任王老师通过引导学生设计学年奋斗目标、座右铭和读名人传记来加强对学生的道德教育，并时刻提醒自己身体力行、为人师表。以上表述中王老师主要运用了下列哪些德育方法（）。",
+   "options": [
+    "A. 自我修养法",
+    "B. 品德评价法",
+    "C. 说服教育法",
+    "D. 榜样示范法"
+   ],
+   "mine": "AD",
+   "answer": "ACD",
+   "analysis": "A设计奋斗目标、座右铭属学生自我立志、自我激励，是自我修养法，正确；B品德评价法指奖惩与操行评定，题干未涉及评价奖惩，排除；C说服教育法侧重摆事实讲道理提高认识，题干未突出说理讲解，排除；D读名人传记、教师身体力行、为人师表，是以人物和教师自身为榜样影响学生，属榜样示范法，正确。依据：自我修养法与榜样示范法的含义。",
+   "tip": "座右铭属自我修养，名人传记与师表属榜样。",
+   "special": "",
+   "errorType": "多选漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-8-3-1"
+   ],
+   "source": "E8 第三节 Q47",
+   "mislabeled": false
+  },
+  {
+   "id": "8-3-49",
+   "sec": "8-3",
+   "no": 49,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "德育方法——自我修养法",
+   "stem": "某小学创造了希望树，让孩子把自己进步的希望以“果子”的形式贴到希望树上，一旦目标达到了，“果子”成熟，就可以拿下来，然后再挂一个希望。这种德育方法属于（）",
+   "options": [
+    "A. 榜样示范法",
+    "B. 实际锻炼法",
+    "C. 自我修养法",
+    "D. 品德评价法"
+   ],
+   "mine": "D",
+   "answer": "C",
+   "analysis": "A榜样示范法是以他人高尚思想、模范行为影响学生，题干无榜样；B实际锻炼法是组织学生参加实践活动以形成品德，题干无实践锻炼；C自我修养法（含自我评价、自我激励、自我监督等）是学生自觉进行思想转化和行为控制，学生把进步希望以“果子”形式贴出、目标达成再挂新希望，体现自我设定目标、自我激励与自我监督，故正确；D品德评价法是对学生品德进行肯定或否定的评价（奖惩、评比），题干重在学生自我激励而非教师评价。依据：德育方法中自我修养法的含义。",
+   "tip": "抓住“自己贴希望、自我激励”这一自我教育特征。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-3-1"
+   ],
+   "source": "E8 第三节 Q49",
+   "mislabeled": false
+  },
+  {
+   "id": "8-3-57",
+   "sec": "8-3",
+   "no": 57,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "德育途径",
+   "stem": "各科教学是对学生进行德育工作最基本、最经常的有效途径。（）",
+   "options": [],
+   "mine": "错（×）",
+   "answer": "√（正确）",
+   "analysis": "依据：德育途径中“各科教学”是学校德育最基本、最经常、最有效的途径。教学是学校中心工作，各科教学在传授知识的同时渗透思想品德教育，具有经常性、系统性和覆盖面广的特点。题干表述与教材一致，核心词“最基本、最经常、有效”均符合。易错点在于混淆“基本途径”与“基本方法”，或误认为班主任工作才是最基本途径；实际上班主任工作是重要途径，各科教学才是最基本、最经常途径。",
+   "tip": "记住“各科教学”是德育最基本、最经常途径，勿与班主任工作混淆。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-3-2"
+   ],
+   "source": "E8 第三节 Q57",
+   "mislabeled": false
+  },
+  {
+   "id": "8-4-03",
+   "sec": "8-4",
+   "no": 3,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "德育模式（社会学习理论）",
+   "stem": "【案分】【2019 年12 月7 日】……张老师还安排一个责任心强、学习成绩好、乐于助人、细心细致的女同学与他同桌，事先提醒她，不要歧视小汪，要耐心帮助他。根据上述材料，对张老师评价正确的有（）。B.符合社会观察学习理论",
+   "options": [],
+   "mine": "错（×）",
+   "answer": "√（正确）",
+   "analysis": "依据：班杜拉社会观察学习理论认为，个体通过观察榜样行为及其结果进行学习。张老师安排责任心强、成绩好、乐于助人、细心的女同学与小王同桌，并提醒不歧视、耐心帮助，是为小王提供可观察模仿的良好榜样，符合社会观察学习理论，故B正确。易错点在于误认为只是同伴互助而忽略“榜样示范—观察模仿”这一社会学习核心机制。",
+   "tip": "安排优秀同桌示范帮助=班杜拉观察学习（榜样示范）。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-8-4-1"
+   ],
+   "source": "E8 第四节 Q3",
+   "mislabeled": false
+  },
+  {
+   "id": "8-4-05",
+   "sec": "8-4",
+   "no": 5,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "德育模式·认知模式",
+   "stem": "【2018 内蒙】关于德育的认知模式，下列说法正确的是（）。",
+   "options": [
+    "A. 是当代德育理论中占据主导地位的德育学说",
+    "B. 主张人的本质是理性的",
+    "C. 注重个体认知发展与社会客体的相互作用",
+    "D. 强调按照道德认知能力发展的要求进行学校道德教育"
+   ],
+   "mine": "ABD",
+   "answer": "ABCD",
+   "analysis": "认知模式以皮亚杰、科尔伯格为代表，是当代德育理论中占主导地位的学说，A对；主张人的本质是理性的，B对；注重个体认知发展与社会客体的相互作用，C对；强调按道德认知能力发展要求进行学校道德教育，D对。四项均符合认知模式基本主张，故全选。",
+   "tip": "认知模式关键词：理性、认知发展、主客体相互作用。",
+   "special": "",
+   "errorType": "多选漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-8-4-1"
+   ],
+   "source": "E8 第四节 Q5",
+   "mislabeled": false
+  },
+  {
+   "id": "8-4-06",
+   "sec": "8-4",
+   "no": 6,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "德育模式·体谅模式特征",
+   "stem": "【2018 山东】德育教育中体谅模式的特征有（）。",
+   "options": [
+    "A. 坚持性善论，尊重儿童发展要求",
+    "B. 注重个体道德认知能力的发展过程",
+    "C. 坚持人具有一种天赋的自我实现趋向",
+    "D. 大力倡导民主的德育观",
+    "E. 把培养健全人格作为德育目标"
+   ],
+   "mine": "ABCDE",
+   "answer": "ACDE",
+   "analysis": "体谅模式由麦克费尔提出，坚持性善论、尊重儿童发展要求，A对；坚持人具有天赋的自我实现趋向，C对；倡导民主的德育观，D对；把培养健全人格作为德育目标，E对。B“注重个体道德认知能力的发展过程”是认知模式的特征，不属于体谅模式，故排除B。",
+   "tip": "体谅模式重情感、人格与民主，认知发展属认知模式。",
+   "special": "",
+   "errorType": "多选错选",
+   "importance": 3,
+   "topicIds": [
+    "t-8-4-1"
+   ],
+   "source": "E8 第四节 Q6",
+   "mislabeled": false
+  },
+  {
+   "id": "9-1-03",
+   "sec": "9-1",
+   "no": 3,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "班级管理·班级地位",
+   "stem": "【2017 河南】在学校行政体系中，最基层的教育和教学行政组织单位是（）。",
+   "options": [
+    "A. 教研组",
+    "B. 年级组",
+    "C. 班级",
+    "D. 班级小组"
+   ],
+   "mine": "B",
+   "answer": "C",
+   "analysis": "班级是学校行政体系中最基层的教育和教学行政组织单位，C对。A教研组是教学研究组织；B年级组是年级管理组织；D班级小组是班级内部的小组，均非学校行政体系最基层单位。依据：班级是学校最基层的教育教学组织单位。",
+   "tip": "学校最基层教育教学组织单位是班级。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-9-1-1"
+   ],
+   "source": "E9 第一节 Q3",
+   "mislabeled": false
+  },
+  {
+   "id": "9-1-04",
+   "sec": "9-1",
+   "no": 4,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "正式群体与非正式群体的关系",
+   "stem": "班级组织中存在着正式群体和非正式群体，下列对于正式群体和非正式群体的说法正确的是（)。①正式群体和非正式群体往往是同时发生作用，相互影响的②非正式群体在学校人际关系系统中起主导作用③非正式群体具有满足个体需要、保护心理健康等重要作用④教师应当避免将非正式群体作为重点管理和防范的对象",
+   "options": [
+    "A. ①②③",
+    "B. ①②④",
+    "C. ①③④",
+    "D. ①②③④"
+   ],
+   "mine": "D",
+   "answer": "C",
+   "analysis": "依据：班级群体理论。①正确，正式与非正式群体同时存在、相互影响；②错误，正式群体在学校人际关系系统中起主导作用，非正式群体是补充；③正确，非正式群体能满足个体归属需要、保护心理健康；④正确，教师应引导而非把非正式群体作为重点防范对象。故①③④正确，选C。",
+   "tip": "正式群体主导，非正式群体是补充，不可防范化。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-9-1-1"
+   ],
+   "source": "E9 第一节 Q4",
+   "mislabeled": false
+  },
+  {
+   "id": "9-1-05",
+   "sec": "9-1",
+   "no": 5,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "非正式组织类型",
+   "stem": "班级中有一种群体会自觉、不自觉地与班主任发生对立，如破坏纪律，发牢骚，不参加集体活动等，这种非正式组织属于（）。",
+   "options": [
+    "A. 积极型",
+    "B. 娱乐型",
+    "C. 消极型",
+    "D. 破坏型"
+   ],
+   "mine": "D",
+   "answer": "C",
+   "analysis": "依据：班级非正式群体分类。消极型非正式组织自觉或不自觉地与班主任、班委会对立，表现为破坏纪律、发牢骚、不参加集体活动等，但尚未构成严重破坏行为。积极型与班级目标一致；娱乐型以消遣为主；破坏型有违法乱纪、伤害他人等严重行为。题干符合消极型，选C。",
+   "tip": "对立但未严重违法乱纪，属消极型。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-9-1-1"
+   ],
+   "source": "E9 第一节 Q5",
+   "mislabeled": false
+  },
+  {
+   "id": "9-1-06",
+   "sec": "9-1",
+   "no": 6,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "非正式组织类型",
+   "stem": "班级中自觉和不自觉地与班主任、班委会发生对立的群体属于()。",
+   "options": [
+    "A. 积极型非正式组织",
+    "B. 娱乐型非正式组织",
+    "C. 消极型非正式组织",
+    "D. 破坏型非正式组织"
+   ],
+   "mine": "D",
+   "answer": "C",
+   "analysis": "依据：班级非正式群体分类。消极型非正式组织自觉或不自觉地与班主任、班委会发生对立，如不参加集体活动、发牢骚等。积极型与集体目标一致；娱乐型以娱乐消遣为目的；破坏型有打架、偷窃等严重破坏行为。题干仅描述对立，未达破坏程度，选C。",
+   "tip": "仅对立未破坏，判为消极型。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-9-1-1"
+   ],
+   "source": "E9 第一节 Q6",
+   "mislabeled": false
+  },
+  {
+   "id": "9-1-07",
+   "sec": "9-1",
+   "no": 7,
+   "type": "单选",
+   "status": "format",
+   "kp": "非正式组织类型",
+   "stem": "李磊和几个平时关系不错的同班同学经常一起玩耍，久而久之便形成了一个小群体。他们组成的小群体经常会与班主任和班委会对抗，还不参加集体活动。他们这个群体属于()。",
+   "options": [
+    "A. 积极型非正式组织",
+    "B. 娱乐型非正式组织",
+    "C. 消极型非正式组织",
+    "D. 破坏型非正式组织"
+   ],
+   "mine": "?（作答不清）",
+   "answer": "C",
+   "analysis": "依据：班级非正式群体分类。李磊小群体与班主任和班委会对抗、不参加集体活动，属于自觉或不自觉对立的消极型非正式组织。积极型与班级目标一致；娱乐型以娱乐为目的；破坏型有违法乱纪、伤害他人等严重行为。题干未涉及严重破坏，选C。",
+   "tip": "对抗但不严重破坏，属消极型。",
+   "special": "作答不清：括号内字迹无法辨认，按0分计。",
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-9-1-1"
+   ],
+   "source": "E9 第一节 Q7",
+   "mislabeled": false
+  },
+  {
+   "id": "9-1-12",
+   "sec": "9-1",
+   "no": 12,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "非正式群体的特点",
+   "stem": "【2023 年四川统考下】下列关于班级中非正式群体特点的说法，正确的是（）。",
+   "options": [
+    "A. 规模大，人数多",
+    "B. 群体内部有较强的凝聚力和约束力",
+    "C. 群体内都成员自由平等，没有领袖人物",
+    "D. 群体内部信息传导和沟通的效率较低"
+   ],
+   "mine": "C",
+   "answer": "B",
+   "analysis": "A错：非正式群体规模小、人数少，多为三五人自发结合。B对：非正式群体成员情感联系紧密，有较强的凝聚力和不成文的约束力。C错：非正式群体通常有自然形成的领袖人物，并非没有领袖。D错：非正式群体内部信息沟通直接、频繁，效率较高而非较低。依据：班级管理中非正式群体具有规模小、凝聚力强、有核心人物、信息沟通效率高等特点。",
+   "tip": "非正式群体：小、聚、有领袖、沟通快。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-9-1-1"
+   ],
+   "source": "E9 第一节 Q12",
+   "mislabeled": false
+  },
+  {
+   "id": "9-1-13",
+   "sec": "9-1",
+   "no": 13,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "非正式群体的管理策略",
+   "stem": "【2020 山东】班级中，非正式群体的存在是必然的，非正式群体对促进学生个体发展和正式群体的发展都有重要的意义。班主任加强对非正式群体的管理，应做到（）。",
+   "options": [
+    "A. 争取非正式群体中的核心人物",
+    "B. 通过各种方式将非正式群体转化为正式群体",
+    "C. 制造正确的舆论和导向",
+    "D. 加强与非正式群体的沟通",
+    "E. 正确认识非正式群体的性质，加以区别对待"
+   ],
+   "mine": "ABCD",
+   "answer": "ACDE",
+   "analysis": "A对：争取核心人物可借助其影响力引导群体方向。B错：非正式群体是自发形成的，不能强行转化为正式群体，应引导而非转化。C对：制造正确舆论和导向可发挥群体正向作用。D对：加强沟通有助于了解并引导非正式群体。E对：正确认识其性质并区别对待是管理前提。依据：班主任对非正式群体应区别对待、争取核心人物、加强沟通、正确导向。",
+   "tip": "非正式群体要引导，不可强行转化。",
+   "special": "",
+   "errorType": "多选错选",
+   "importance": 3,
+   "topicIds": [
+    "t-9-1-1"
+   ],
+   "source": "E9 第一节 Q13",
+   "mislabeled": false
+  },
+  {
+   "id": "9-1-14",
+   "sec": "9-1",
+   "no": 14,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "班级组织的功能",
+   "stem": "【2018 年四川统考上】在班级开展的各种活动中，每一个成员都会通过自己和他人的表现以及所获得的评价，判断其表现的优势与不足。这主要体现了班级的（）。",
+   "options": [
+    "A. 矫正功能",
+    "B. 诊断功能",
+    "C. 促进发展功能",
+    "D. 社会化功能"
+   ],
+   "mine": "A",
+   "answer": "B",
+   "analysis": "A错：矫正功能指纠正学生不良行为。B对：成员通过自己和他人表现及评价判断优势与不足，属于班级的诊断功能。C错：促进发展功能指促进学生能力与个性发展。D错：社会化功能指传递社会规范、培养社会角色。依据：班级组织功能中诊断功能表现为通过活动中的表现与评价认识自身优势与不足。",
+   "tip": "判断优势不足——诊断功能。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-9-1-1"
+   ],
+   "source": "E9 第一节 Q14",
+   "mislabeled": false
+  },
+  {
+   "id": "9-1-15",
+   "sec": "9-1",
+   "no": 15,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "班级组织的功能",
+   "stem": "【2017 年四川统考下】班级组织按照社会需要和教育目标给学生传递科学文化知识，提供角色学习条件，形成生活基本技能。这主要体现了班级组织的（）。",
+   "options": [
+    "A. 个性化功能",
+    "B. 满足需求功能",
+    "C. 矫正功能",
+    "D. 社会化功能"
+   ],
+   "mine": "B",
+   "answer": "D",
+   "analysis": "A错：个性化功能指发展学生个性。B错：满足需求功能指满足学生各种需要。C错：矫正功能指纠正不良行为。D对：传递科学文化知识、提供角色学习条件、形成生活基本技能，均体现按社会需要培养人的社会化功能。依据：班级组织社会化功能表现为传递社会文化、提供角色学习、形成基本技能。",
+   "tip": "传递知识、角色学习——社会化功能。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-9-1-1"
+   ],
+   "source": "E9 第一节 Q15",
+   "mislabeled": false
+  },
+  {
+   "id": "9-1-17",
+   "sec": "9-1",
+   "no": 17,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "班级组织的功能",
+   "stem": "在班集体中，原来以自我为中心的学生会因为受到伙伴的批评而改变行为，自我能力欠缺的学生能够在集体监督约束下逐步形成自律意识，这体现了班级组织的（)。",
+   "options": [
+    "A. 矫正功能",
+    "B. 促进发展功能",
+    "C. 诊断功能",
+    "D. 自我评价功能"
+   ],
+   "mine": "B",
+   "answer": "A",
+   "analysis": "A对：自我中心学生因伙伴批评改变行为、能力欠缺学生在集体监督下形成自律，均体现班级组织纠正不良行为、促进自我矫正的矫正功能。B错：促进发展功能指促进能力与个性发展。C错：诊断功能指识别判断学生优势与不足。D错：自我评价功能非班级组织基本功能表述。依据：矫正功能表现为集体影响下纠正不良行为、形成自律。",
+   "tip": "集体纠正不良行为——矫正功能。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-9-1-1"
+   ],
+   "source": "E9 第一节 Q17",
+   "mislabeled": false
+  },
+  {
+   "id": "9-1-22",
+   "sec": "9-1",
+   "no": 22,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "班级民主管理",
+   "stem": "建立班级干部轮换制度、定期评议制度、值日生制度等,体现了班级（）管理。",
+   "options": [
+    "A. 平行管理",
+    "B. 民主管理",
+    "C. 目标管理",
+    "D. 常规管理"
+   ],
+   "mine": "D",
+   "answer": "B",
+   "analysis": "依据：班级民主管理。干部轮换、定期评议、值日生制度都体现学生参与、监督与自主管理，属民主管理。A平行管理强调集体与个人相互影响；C目标管理强调目标体系；D常规管理强调规章制度与日常秩序。",
+   "tip": "轮换、评议、值日体现学生参与，选民主管理。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-9-1-2"
+   ],
+   "source": "E9 第一节 Q22",
+   "mislabeled": false
+  },
+  {
+   "id": "9-1-23",
+   "sec": "9-1",
+   "no": 23,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "班级管理模式综合",
+   "stem": "新学期开始时，班主任李老师开班会宣布了新的班级管理制度，让学生在按照规章制度的前提下，相互监督，轮流参与到班级管理之中。班主任的做法体现了（）。",
+   "options": [
+    "A. 班级常规管理",
+    "B. 班级目标管理",
+    "C. 班级平行管理",
+    "D. 班级民主管理"
+   ],
+   "mine": "D",
+   "answer": "AD",
+   "analysis": "依据：班级常规管理、平行管理、民主管理。宣布规章制度属常规管理（A）；相互监督体现集体与个人相互影响，属平行管理（C）；轮流参与管理属民主管理（D）。B目标管理需形成总体、小组、个人目标体系，题干未体现目标分解与自我控制，故不选。",
+   "tip": "制度、监督、轮流参与分别对应常规、平行、民主。",
+   "special": "",
+   "errorType": "多选漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-9-1-2"
+   ],
+   "source": "E9 第一节 Q23",
+   "mislabeled": false
+  },
+  {
+   "id": "9-1-26",
+   "sec": "9-1",
+   "no": 26,
+   "type": "判断",
+   "status": "format",
+   "kp": "班级目标管理",
+   "stem": "【案例】【2020 年7 月18 日】以下是何老师的教学日记片段：……我将学生的心里话反馈给科任老师，并召开家长会进行沟通，又做出一个大胆的决定——“提前公布荣誉的相关信息”。首先，告知学生每一学期都有什么荣誉在等待他们，如区级“雷锋式少年”；校级“三好学生”“优秀班委”；年级“学习之星”等。其次，告知学生每一份荣誉都需要什么品质，如校级“文明奖”需满足在学习态度、学习成绩、文明礼仪等方面的12 条相应标准。再次，提前申请，提前行动。我把所有荣誉的份额扩大2-3 倍，提前印发出各类《XXX 申请表》，鼓励学生们主动申请。最后，鼓励没有自主领取申请表的学生，充分表达自己意愿，让老师看见他们“追求美好”的愿望。现在，同学们的精神面貌发生了明显的改变。针对以上材料，下列说法正确的有（）。B.何老师采用了目标管理法，以此实现了学生的自我管理",
+   "options": [],
+   "mine": "?（作答不清）",
+   "answer": "×（错误）",
+   "analysis": "依据：班级目标管理。何老师提前公布荣誉信息、明确标准、鼓励学生申请并行动，引导学生自我设定目标、自我激励与自我管理，体现目标管理法，故说法正确。易错点在于误认为只是常规奖惩；其实质是目标引导下的自我管理。",
+   "tip": "公布标准、自主申请、自我行动体现目标管理。",
+   "special": "作答不清：括号内字迹无法辨认，按0分计。",
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-9-1-2"
+   ],
+   "source": "E9 第一节 Q26",
+   "mislabeled": false
+  },
+  {
+   "id": "9-1-29",
+   "sec": "9-1",
+   "no": 29,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "班级教学管理的核心",
+   "stem": "【2020 宁夏】班级教学管理的核心是（）。",
+   "options": [
+    "A. 班级组织管理",
+    "B. 班级活动管理",
+    "C. 教学质量管理",
+    "D. 班级制度管理"
+   ],
+   "mine": "A",
+   "answer": "C",
+   "analysis": "班级教学管理是班级管理的重要组成部分，其核心是教学质量管理。A项班级组织管理是班级管理的基础，但不是教学管理的核心；B项班级活动管理属于班级活动范畴；D项班级制度管理是保障性工作。教学管理的根本目的在于提高教学质量，故核心是教学质量管理。依据：班级教学管理以教学质量管理为核心。",
+   "tip": "教学管理抓质量，质量管理是核心。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-9-1-2"
+   ],
+   "source": "E9 第一节 Q29",
+   "mislabeled": false
+  },
+  {
+   "id": "9-1-32",
+   "sec": "9-1",
+   "no": 32,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "课堂气氛的类型",
+   "stem": "肖老师的课堂上，学生的精神欠佳，多数同学反应迟钝，且被动地回答问题。该课堂气氛属于（）。",
+   "options": [
+    "A. 积极的课堂气氛",
+    "B. 消极的课堂气氛",
+    "C. 对抗的课堂气氛",
+    "D. 懒惰的课堂气氛"
+   ],
+   "mine": "D",
+   "answer": "B",
+   "analysis": "课堂气氛一般分为积极、消极和对抗三种类型。题干中学生精神欠佳、反应迟钝、被动回答问题，属于消极的课堂气氛。A项积极气氛表现为学生精神饱满、主动参与；C项对抗气氛表现为学生故意捣乱、与教师对立；D项“懒惰的课堂气氛”不是课堂气氛的标准分类。依据：课堂气氛三分法。",
+   "tip": "精神欠佳、被动应答属消极课堂气氛。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-9-1-2"
+   ],
+   "source": "E9 第一节 Q32",
+   "mislabeled": false
+  },
+  {
+   "id": "9-1-33",
+   "sec": "9-1",
+   "no": 33,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "对抗的课堂气氛",
+   "stem": "课堂上的气氛失控，学生过度兴奋，各行其是，随便插嘴，这种气氛称为（)。",
+   "options": [
+    "A. 消极的课堂气氛",
+    "B. 对抗的课堂气氛",
+    "C. 竞争的课堂气氛",
+    "D. 放任的课堂气氛"
+   ],
+   "mine": "D",
+   "answer": "B",
+   "analysis": "课堂气氛分为积极、消极、对抗三类。题干中气氛失控、学生过度兴奋、各行其是、随便插嘴，表现为学生与教师要求相对立、秩序混乱，属于对抗的课堂气氛。A项消极气氛表现为压抑、无精打采、被动；C项“竞争的课堂气氛”非标准分类；D项“放任的课堂气氛”非标准分类。依据：课堂气氛三分法。",
+   "tip": "失控、各行其是、随便插嘴属对抗气氛。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-9-1-2"
+   ],
+   "source": "E9 第一节 Q33",
+   "mislabeled": false
+  },
+  {
+   "id": "9-1-39",
+   "sec": "9-1",
+   "no": 39,
+   "type": "单选",
+   "status": "format",
+   "kp": "班集体建设的基本阶段",
+   "stem": "【2018 河北】班主任接到一个教育基础较差的班级，首先需要做好的工作是（）。",
+   "options": [
+    "A. 建立班集体的正常秩序",
+    "B. 建立班集体的核心队伍",
+    "C. 组织形式多样的集体活动",
+    "D. 确立班集体的发展目标"
+   ],
+   "mine": "?（作答不清）",
+   "answer": "A",
+   "analysis": "依据：班集体建设初期，尤其教育基础较差的班级，首要工作是建立班集体的正常秩序，为教育教学提供稳定基础。A项正确。B项建立核心队伍、C项组织集体活动、D项确立发展目标都是班集体建设的重要工作，但需在正常秩序基础上逐步推进，不是接手差班首先要做好的工作。故选A。",
+   "tip": "差班接手先立秩序，再建核心、定目标。",
+   "special": "作答不清：括号内字迹无法辨认，按0分计。",
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-9-1-2"
+   ],
+   "source": "E9 第一节 Q39",
+   "mislabeled": false
+  },
+  {
+   "id": "9-1-41",
+   "sec": "9-1",
+   "no": 41,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "班集体形成的主要标志",
+   "stem": "【2017 年四川统考上】班集体形成的主要标志是（）。",
+   "options": [
+    "A. 建立了班委会",
+    "B. 开展了班级工作",
+    "C. 制定了班级工作计划",
+    "D. 形成了正确的班级舆论氛围"
+   ],
+   "mine": "A",
+   "answer": "D",
+   "analysis": "依据：班集体形成的主要标志是形成了正确的集体舆论和良好班风，这是班集体成熟的重要体现。A项建立班委会只是组织建设，B项开展班级工作、C项制定工作计划都是形成过程中的工作，不能标志班集体已形成。D项正确舆论氛围表明集体价值取向一致、成员有集体荣誉感，是班集体形成的主要标志。故选D。",
+   "tip": "正确舆论和班风是班集体形成的主要标志。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-9-1-2"
+   ],
+   "source": "E9 第一节 Q41",
+   "mislabeled": false
+  },
+  {
+   "id": "9-1-44",
+   "sec": "9-1",
+   "no": 44,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "班集体发展阶段",
+   "stem": "【2020 年+2022 年上四川统考】班级发展的阶段中，集体自主活动阶段的特点是（）。",
+   "options": [
+    "A. 缺乏凝聚力和活动能力，对班主任依赖性强",
+    "B. 班级核心初步形成，班组织的功能已较健全",
+    "C. 积极分子队伍壮大，形成了正确舆论与班风",
+    "D. 班级管理由班主任领导，逐步过渡给班干部"
+   ],
+   "mine": "D",
+   "answer": "C",
+   "analysis": "依据：班集体发展阶段理论。A项描述的是组建阶段（松散群体）特征，缺乏凝聚力、依赖班主任；B项是核心初步形成阶段特征，班干部队伍初步建立、组织功能较健全；D项是核心形成向自主活动过渡的表现，班主任逐步放权给班干部。C项“积极分子队伍壮大，形成正确舆论与班风”正是集体自主活动阶段（成熟阶段）的典型标志，此时班集体已能自我管理、自我教育。故C正确。",
+   "tip": "抓住“正确舆论与班风”这一成熟阶段标志。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-9-1-2"
+   ],
+   "source": "E9 第一节 Q44",
+   "mislabeled": false
+  },
+  {
+   "id": "9-1-45",
+   "sec": "9-1",
+   "no": 45,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "班集体发展阶段",
+   "stem": "班主任开始从直接领导、指挥班级活动，逐步过渡到向学生提出建议，由班干部来组织、开展班集体的工作与活动时，说明班集体的发展正处于（)。",
+   "options": [
+    "A. 集体自主活动阶段",
+    "B. 核心初步形成阶段",
+    "C. 组建阶段",
+    "D. 自我服务阶段"
+   ],
+   "mine": "A",
+   "answer": "B",
+   "analysis": "依据：班集体发展阶段理论。题干“班主任从直接领导逐步过渡到提出建议，由班干部组织活动”是核心初步形成阶段的典型特征：班干部队伍已建立并开始发挥作用，班主任由台前转向幕后指导。A项集体自主活动阶段班主任已基本退居指导地位，学生自主管理成熟；C项组建阶段班主任全面直接领导，班干部尚未形成；D项“自我服务阶段”非班集体发展标准阶段。故B正确。",
+   "tip": "“过渡给班干部”是核心初步形成阶段的关键词。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-9-1-2"
+   ],
+   "source": "E9 第一节 Q45",
+   "mislabeled": false
+  },
+  {
+   "id": "9-2-04",
+   "sec": "9-2",
+   "no": 4,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "家访工作要求",
+   "stem": "【2018 年四川统考上】对班主任开展家访工作理解正确的有（）。",
+   "options": [
+    "A. 可用现代信息工具替代家访，以节省时间",
+    "B. 家访前需做好充分的准备，明确家访的目的",
+    "C. 家访一般是对没有尽到责任的家长提出批评",
+    "D. 家访一般是针对有问题的学生，要求家长好好管教孩子",
+    "E. 家访时应尽量让学生和家长同时在场，有话当面说，要求当面提"
+   ],
+   "mine": "ABE",
+   "answer": "BE",
+   "analysis": "依据：班主任家访工作规范。B项家访前做好准备、明确目的正确；E项让学生和家长同时在场、当面沟通有利于形成教育合力，正确。A项现代信息工具不能完全替代家访，家访有面对面沟通的独特价值；C项家访不是批评家长，应尊重家长；D项家访应面向全体学生，而非只针对问题学生。故BE正确。",
+   "tip": "家访重准备、当面沟通，不替代不批评。",
+   "special": "",
+   "errorType": "多选错选",
+   "importance": 3,
+   "topicIds": [
+    "t-9-2-2"
+   ],
+   "source": "E9 第二节 Q4",
+   "mislabeled": false
+  },
+  {
+   "id": "9-2-06",
+   "sec": "9-2",
+   "no": 6,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "家访工作要求",
+   "stem": "【2022 年四川统考下】为做好家访工作，班主任要做到（）。",
+   "options": [
+    "A. 目的明确",
+    "B. 多表扬、少批评",
+    "C. 态度热情、诚恳",
+    "D. 对家长做教育方法指导",
+    "E. 帮助家长改善学生在家学习和生活的条件"
+   ],
+   "mine": "ABCD",
+   "answer": "ABCDE",
+   "analysis": "依据：班主任家访工作规范。A项目的明确是家访前提；B项多表扬少批评符合家访沟通原则；C项态度热情诚恳是家访基本态度；D项对家长进行教育方法指导是家访重要任务；E项帮助家长改善学生在家学习生活条件体现家校合作。五项均为做好家访工作的要求，故ABCDE全选。",
+   "tip": "家访五要求：目的、表扬、态度、指导、改善条件。",
+   "special": "",
+   "errorType": "多选漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-9-2-2"
+   ],
+   "source": "E9 第二节 Q6",
+   "mislabeled": false
+  },
+  {
+   "id": "9-2-10",
+   "sec": "9-2",
+   "no": 10,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "班主任了解学生的方法辨析",
+   "stem": "【2024 江西】关于班主任了解和研究学生，下列表述错误的观点是（）。",
+   "options": [
+    "A. 观察法是直接了解学生的基本方法",
+    "B. 谈话法是深入了解学生的基本方法",
+    "C. 讨论法是全面了解学生的基本方法",
+    "D. 调查法是间接了解学生的基本方法"
+   ],
+   "mine": "A",
+   "answer": "C",
+   "analysis": "A观察法是直接了解学生的基本方法，表述正确；B谈话法可深入了解学生内心，是深入了解的基本方法，正确；C讨论法主要用于教学或集体活动，并非全面了解学生的基本方法，表述错误，故选C；D调查法通过问卷、访问等间接获取信息，是间接了解的基本方法，正确。依据：班主任了解学生方法中观察直接、谈话深入、调查间接，讨论法不属了解学生的基本方法。",
+   "tip": "讨论法非了解学生基本方法，属教学法。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-9-2-2"
+   ],
+   "source": "E9 第二节 Q10",
+   "mislabeled": false
+  },
+  {
+   "id": "9-2-11",
+   "sec": "9-2",
+   "no": 11,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "班主任了解和研究学生的常用方法",
+   "stem": "【2026 河南】班主任要想管理好班级，把班级建设成优秀的班集体，首先必须要了解和研究学生。班主任了解和研究学生的常用方法有（）。",
+   "options": [
+    "A. 观察",
+    "B. 谈话",
+    "C. 行动研究",
+    "D. 分析书面材料"
+   ],
+   "mine": "B",
+   "answer": "ABD",
+   "analysis": "A观察法是班主任了解学生最基本、最常用的方法，正确；B谈话法通过个别交谈深入了解学生，正确；C行动研究是教师为解决实践问题开展的研究方式，属教育研究方法，不是班主任了解学生的常用方法，排除；D分析书面材料（作业、档案、日记等）是了解学生的重要途径，正确。依据：班主任了解学生常用方法包括观察、谈话、分析书面材料、调查访问等。",
+   "tip": "观察谈话析材料是常用法，行动研究非。",
+   "special": "",
+   "errorType": "多选漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-9-2-2"
+   ],
+   "source": "E9 第二节 Q11",
+   "mislabeled": false
+  },
+  {
+   "id": "9-2-13",
+   "sec": "9-2",
+   "no": 13,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "班主任核心工作——班集体建设",
+   "stem": "【2018 年四川统考上】组建班级干部队伍是班主任的核心工作。（）",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "题干核心是判断组建班干部队伍是否为班主任核心工作。班主任的核心工作是组织和培养班集体，组建班干部队伍只是班集体建设的具体措施之一，不能等同于核心工作。易错限定词“核心工作”指向班集体建设而非干部组建。依据：班主任工作中心环节是组织和培养班集体，班干部队伍建设从属之。",
+   "tip": "核心是建班集体，选干部只是措施。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-9-2-1"
+   ],
+   "source": "E9 第二节 Q13",
+   "mislabeled": false
+  },
+  {
+   "id": "9-2-14",
+   "sec": "9-2",
+   "no": 14,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "班主任工作重点——品德教育",
+   "stem": "【2022 河北】班主任的工作重点和经常性的工作是（）。",
+   "options": [
+    "A. 全面了解和研究学生",
+    "B. 协调各方教育影响",
+    "C. 对学生进行品德教育",
+    "D. 教育学生努力学习"
+   ],
+   "mine": "A",
+   "answer": "C",
+   "analysis": "A了解研究学生是班主任工作前提，非重点和经常性工作；B协调各方教育影响是班主任重要职责，但非重点；C对学生进行品德教育是班主任工作的重点和经常性工作，贯穿日常，故正确；D教育学生努力学习属学习指导，是重要内容但非重点。依据：班主任工作重点和经常性工作是对学生进行思想品德教育。",
+   "tip": "重点和经常性工作是品德教育。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-9-2-1"
+   ],
+   "source": "E9 第二节 Q14",
+   "mislabeled": false
+  },
+  {
+   "id": "9-2-15",
+   "sec": "9-2",
+   "no": 15,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "班主任工作的首要任务",
+   "stem": "班主任工作的首要任务是（）。",
+   "options": [
+    "A. 了解和研究学生的方方面面",
+    "B. 组织建立良好的班集体",
+    "C. 促进班集体全体成员的全面发展",
+    "D. 对学生进行思想品德教育"
+   ],
+   "mine": "A",
+   "answer": "B",
+   "analysis": "依据：班主任工作职责。A了解和研究学生是班主任工作的前提和基础，不是首要任务；B组织建立良好的班集体是班主任工作的首要任务，因为班集体是开展教育工作的基本单位；C促进全体成员全面发展是班主任工作的中心任务和最终目的；D思想品德教育是班主任工作的重要内容，但不是首要任务。故B正确。",
+   "tip": "首要任务建班集体，前提基础了解学生。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-9-2-1"
+   ],
+   "source": "E9 第二节 Q15",
+   "mislabeled": false
+  },
+  {
+   "id": "9-2-25",
+   "sec": "9-2",
+   "no": 25,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "课外校外教育中教师的地位",
+   "stem": "在课外、校外教育中，教师处于（）。",
+   "options": [
+    "A. 领导地位",
+    "B. 启发指导地位",
+    "C. 主体地位",
+    "D. 主导地位"
+   ],
+   "mine": "D",
+   "answer": "B",
+   "analysis": "B正确：在课外、校外教育中，学生是活动的主体，教师处于启发指导地位，负责启发引导、提供条件、保障安全，而非包办代替。A错误：教师不是领导地位，领导易导致包办。C错误：主体地位是学生，不是教师。D错误：主导地位更多用于课堂教学中教师的作用表述，课外活动中教师更强调启发指导而非主导。依据：课外活动强调学生自愿、自主，教师应启发指导，充分发挥学生主动性、创造性。",
+   "tip": "课外活动中学生是主体，教师是启发指导者。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-9-2-2"
+   ],
+   "source": "E9 第二节 Q25",
+   "mislabeled": false
+  },
+  {
+   "id": "9-2-27",
+   "sec": "9-2",
+   "no": 27,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "班集体的地位与作用",
+   "stem": "【2026 年安徽】班集体是学生的第一课堂，是育人和促进学生全面发展的重要阵地。（）",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "题干错误。班集体是学生成长的重要阵地，是育人和促进学生全面发展的重要载体，但“第一课堂”通常指课堂教学，班集体不能称为学生的第一课堂。依据：课堂教学是学校教学的基本组织形式，是学生系统学习科学文化知识的主要渠道；班集体是班级管理的核心，是学生社会化、品德养成的重要环境。题干混淆了“班集体”与“第一课堂”的概念，夸大了班集体的地位表述。",
+   "tip": "班集体是重要育人阵地，但“第一课堂”指课堂教学。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-9-2-1"
+   ],
+   "source": "E9 第二节 Q27",
+   "mislabeled": false
+  },
+  {
+   "id": "9-2-28",
+   "sec": "9-2",
+   "no": 28,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "操行评定的目的",
+   "stem": "【2020 天津】班主任工作中的操行评定的目的包括（）。",
+   "options": [
+    "A. 教育学生奋发向上，肯定优点，找出缺点，指出努力的方向，鼓励学生上进",
+    "B. 帮助家长全面了解子女的在学校情况，以便与教师密切配合，共同教育学生",
+    "C. 帮助班主任总结工作经验，找出问题并改进工作",
+    "D. 配合教育部门规定，完成阶段性师德师风教育评定的各项要求",
+    "E. 让科任教师全面了解学生，从而在自己的任教课程中采取正确的指导方法"
+   ],
+   "mine": "ABCD",
+   "answer": "ABCE",
+   "analysis": "A正确：操行评定旨在教育学生奋发向上，肯定优点、找出缺点、指出努力方向。B正确：帮助家长全面了解子女在校情况，以便配合教师共同教育。C正确：帮助班主任总结工作经验、找出问题、改进工作。E正确：让科任教师全面了解学生，便于在教学中采取正确指导方法。D错误：操行评定是班主任对学生品德行为表现的评定，不是配合教育部门完成师德师风教育评定的要求，混淆了学生操行评定与教师师德评定。依据：操行评定是对学生思想品德、行为表现的综合评价，目的在于教育学生、沟通家校、改进工作。",
+   "tip": "操行评定面向学生品德表现，不是师德师风评定。",
+   "special": "",
+   "errorType": "多选错选",
+   "importance": 3,
+   "topicIds": [
+    "t-9-2-1"
+   ],
+   "source": "E9 第二节 Q28",
+   "mislabeled": false
+  },
+  {
+   "id": "9-2-33",
+   "sec": "9-2",
+   "no": 33,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "后进生的特点",
+   "stem": "一个班集体中既有优等生和中等生，也有后进生。其中，后进生的主要特点是信心不足和表现欲不强。()",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "题干说后进生主要特点是“信心不足和表现欲不强”，表述不准确。依据：后进生通常表现为学习动机不强、自信心不足，但往往表现欲较强甚至以违纪行为引起关注，且常伴随自卑与自尊交织、意志薄弱等特点。将“表现欲不强”作为后进生主要特点与教育实际不符，故错误。",
+   "tip": "后进生常自卑又渴望关注，表现欲未必弱。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-9-2-2"
+   ],
+   "source": "E9 第二节 Q33",
+   "mislabeled": false
+  },
+  {
+   "id": "9-2-34",
+   "sec": "9-2",
+   "no": 34,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "个别教育工作与集体教育的关系",
+   "stem": "班主任个别教育工作的重心不是面向集体，而是直接面向个人。（）",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "题干称个别教育“重心不是面向集体，而是直接面向个人”，割裂了集体教育与个别教育的关系。依据：班主任工作坚持集体教育与个别教育相结合原则，个别教育以集体为背景、通过集体影响个人，二者相互促进。个别教育虽直接面向个人，但不能否定其面向集体的重心与依托，故错误。",
+   "tip": "个别教育与集体教育相结合，不可割裂。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-9-2-1"
+   ],
+   "source": "E9 第二节 Q34",
+   "mislabeled": false
+  },
+  {
+   "id": "9-2-38",
+   "sec": "9-2",
+   "no": 38,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "异性交往教育与班级偶发事件处理",
+   "stem": "【2021 年四川统考上】【多选】初二女生欣欣与男同学林可很要好，经常在一起组织活动，平常交流较多，学习上互帮互助，一天早上，欣欣和林可一起走进教室，同学们有的吹起口哨，有的阴阳怪气的大叫，不知道是谁在黑板上写下“欣欣love 林可”的字样，这件事后，关于欣欣和林可的各种谣言越来越多，最后传到了班主任王老师那里……假如你是班主任王老师，恰当的做法是（）。",
+   "options": [
+    "A. 正面引导，让学生分辨友情和爱情",
+    "B. 对写黑板和传小道消息的同学进行批评教育",
+    "C. 把学生家长请到学校，要家长管好自己的孩子",
+    "D. 开展异性交往的主题班会，让学生学习人际交往的技巧",
+    "E. 把欣欣和林可叫到办公室，强调学习的重要性，要求他们减少交往以免影响学习"
+   ],
+   "mine": "ABDE",
+   "answer": "ABD",
+   "analysis": "依据：班主任应正面引导，帮助学生分辨友情与爱情，A正确；对写黑板、传谣者进行批评教育，制止不良行为，B正确；开展异性交往主题班会，教授人际交往技巧，D正确。C请家长“管好孩子”推卸教育责任且易激化矛盾；E要求减少交往、强调学习，属简单压制，违背正常异性交往引导原则。故ABD恰当。",
+   "tip": "正面引导加主题班会，批评造谣者，不压制正常交往。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-9-2-2"
+   ],
+   "source": "E9 第二节 Q38",
+   "mislabeled": false
+  },
+  {
+   "id": "10-1-07",
+   "sec": "10-1",
+   "no": 7,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "教师职业道德的调节功能",
+   "stem": "以“应当怎样”和“不应当怎样”的表述来规范教师的言行，保证教育行为的正常进行，体现了教师职业道德的（）。",
+   "options": [
+    "A. 动力功能",
+    "B. 调节功能",
+    "C. 评价功能",
+    "D. 教育功能"
+   ],
+   "mine": "C",
+   "answer": "B",
+   "analysis": "A动力功能指激发教师工作积极性；B调节功能指以“应当怎样”“不应当怎样”规范言行、调节教育行为，符合题干；C评价功能指对教师行为作善恶判断；D教育功能指对学生示范指导。依据：教师职业道德的调节功能。易错点在于把规范表述误认为评价功能。",
+   "tip": "“应当/不应当”规范言行，体现调节功能。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-10-1-1"
+   ],
+   "source": "PART2 第一节 Q7",
+   "mislabeled": false
+  },
+  {
+   "id": "10-1-08",
+   "sec": "10-1",
+   "no": 8,
+   "type": "单选",
+   "status": "format",
+   "kp": "教师职业道德的调节功能",
+   "stem": "教师职业道德具有纠正人的行为和指导实际活动的作用，不仅指向教育过程，而且指向教师本身。这说明教师职业道德具有（）。",
+   "options": [
+    "A. 教育功能",
+    "B. 社会功能",
+    "C. 调节功能",
+    "D. 认识功能"
+   ],
+   "mine": "?（作答不清）",
+   "answer": "C",
+   "analysis": "A教育功能指对学生示范指导；B社会功能指促进社会文明和职业形象；C调节功能指纠正和指导人的行为与实际活动，既指向教育过程又指向教师自身，符合题干；D认识功能指帮助教师认识职业规范与自身行为。依据：教师职业道德的调节功能。易错点在于把“纠正行为、指导活动”误判为教育功能。",
+   "tip": "纠正行为并指导活动，且指向教师自身，属调节功能。",
+   "special": "作答不清：括号内字迹无法辨认，按0分计。",
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-10-1-1"
+   ],
+   "source": "PART2 第一节 Q8",
+   "mislabeled": false
+  },
+  {
+   "id": "10-2-11",
+   "sec": "10-2",
+   "no": 11,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "教师个体基本道德品质",
+   "stem": "【2015 年四川统考下】教师个体基本道德品质主要包括（）。",
+   "options": [
+    "A. 谦虚、朴实、仁爱、自制",
+    "B. 谦虚、仁爱、乐观、自制",
+    "C. 朴实、仁爱、乐观、自制",
+    "D. 谦虚、朴实、仁爱、乐观"
+   ],
+   "mine": "C",
+   "answer": "D",
+   "analysis": "题干考查教师个体基本道德品质的构成。依据：教师个体基本道德品质主要包括谦虚、朴实、仁爱、乐观。A项含“自制”而缺“乐观”；B项含“自制”而缺“朴实”；C项含“自制”而缺“谦虚”；D项四项齐全，符合教材表述。易错点是把“自制”混入基本品质，或漏掉“乐观”。本题为2015年四川统考下真题，应按教材原表述选择。",
+   "tip": "基本品质记准：谦虚、朴实、仁爱、乐观。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-10-2-1"
+   ],
+   "source": "PART2 第二节 Q11",
+   "mislabeled": false
+  },
+  {
+   "id": "10-2-13",
+   "sec": "10-2",
+   "no": 13,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "教师良心的特征",
+   "stem": "教师良心是教师在教育过程中发自肺腑的一种精神力量，也是一定道德原则和道德规范在教师身上的体现。这体现了教师良心的(）特征。",
+   "options": [
+    "A. 公正性",
+    "B. 综合性",
+    "C. 内隐性",
+    "D. 稳定性"
+   ],
+   "mine": "A",
+   "answer": "C",
+   "analysis": "题干强调教师良心是“发自肺腑的精神力量”，是道德原则规范在教师身上的体现，突出其内在体验与内化特征。依据：教师良心具有内隐性，表现为良心深藏于教师内心，外人不易直接观察，但教师能自我体验并据此指导行为。A公正性侧重公平对待学生；B综合性侧重多种心理成分综合；D稳定性侧重良心形成后较持久。C项与“发自肺腑”“身上体现”最吻合。",
+   "tip": "发自肺腑、内在体验，体现教师良心的内隐性。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-10-2-1"
+   ],
+   "source": "PART2 第二节 Q13",
+   "mislabeled": false
+  },
+  {
+   "id": "10-2-15",
+   "sec": "10-2",
+   "no": 15,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "教师良心的特点",
+   "stem": "与其他职业良心相比，教师良心具有的主要特点是（)。",
+   "options": [
+    "A. 层次性高",
+    "B. 教育性强",
+    "C. 理论性高",
+    "D. 创新性强"
+   ],
+   "mine": "B",
+   "answer": "AB",
+   "analysis": "题干问与其他职业良心相比教师良心的主要特点。依据：教师良心具有层次性高和教育性强。层次性高指教师良心建立在较高道德要求上，体现教书育人使命；教育性强指教师良心直接服务于学生品德培养和人格塑造。C理论性高、D创新性强不是教师良心区别于其他职业良心的主要特点。易错点是把一般职业良心特征或教师劳动特点混入。故选AB。",
+   "tip": "教师良心两大特点：层次性高、教育性强。",
+   "special": "",
+   "errorType": "多选漏选",
+   "importance": 3,
+   "topicIds": [
+    "t-10-2-1"
+   ],
+   "source": "PART2 第二节 Q15",
+   "mislabeled": false
+  },
+  {
+   "id": "10-2-16",
+   "sec": "10-2",
+   "no": 16,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "教师仁慈",
+   "stem": "【2022 年6 月19 日】孔子的“己所不欲，勿施于人” 主要体现了教师职业道德基本范畴中教师的（）。",
+   "options": [
+    "A. 公正",
+    "B. 幸福",
+    "C. 良心",
+    "D. 仁慈"
+   ],
+   "mine": "C",
+   "answer": "D",
+   "analysis": "“己所不欲，勿施于人”强调推己及人、体谅他人、不把不愿承受的施加于人，体现教师对学生的理解、宽容与关爱。依据：教师仁慈是教师职业道德范畴之一，指教师以仁爱之心对待学生，尊重、理解、宽容学生。A公正侧重公平对待；B幸福侧重职业幸福感；C良心侧重内在道德自觉与评价。题干强调换位体谅与仁爱，D项最符合。",
+   "tip": "推己及人、体谅学生，体现教师仁慈。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-10-2-1"
+   ],
+   "source": "PART2 第二节 Q16",
+   "mislabeled": false
+  },
+  {
+   "id": "10-2-18",
+   "sec": "10-2",
+   "no": 18,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "教师仁慈与教学公正",
+   "stem": "【2021 年12 月25 日】小学二年级的学生小汪，数学学得很不好，刘老师发现他的问题在于没有记住乘法口诀表，就对他进行了单独辅导。刘老师将9×9 乘法表根据其长度和难度依次分为5 个部分，带着他重新学习，要求小汪依次背诵、默写。辅导后，小汪能够准确解答多道计算题，上学的热情也获得极大提升。下列对刘老师教学行为的评价正确的有（) 。",
+   "options": [
+    "A. 体现了教师仁慈C.遵循了教学公正"
+   ],
+   "mine": "AB",
+   "answer": "AC",
+   "analysis": "刘老师针对小汪未记住乘法口诀的问题单独辅导，把9×9表按长度难度分5部分，带其依次背诵默写，体现因材施教、耐心帮助，属教师仁慈（A对）；依据学生实际困难分层施教、让每个学生获得发展，体现教学公正（C对）。B“教师良心”侧重内在道德责任感，题干行为评价更直接指向仁慈与公正；D“教师义务”虽相关但非最佳；E“教师荣誉”是外部评价与自我意识，题干未涉及。故AC。",
+   "tip": "抓住“单独辅导、分层背诵”对应仁慈与公正。",
+   "special": "",
+   "errorType": "多选错选",
+   "importance": 3,
+   "topicIds": [
+    "t-10-2-1"
+   ],
+   "source": "PART2 第二节 Q18",
+   "mislabeled": false
+  },
+  {
+   "id": "10-2-22",
+   "sec": "10-2",
+   "no": 22,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "教师威信构成",
+   "stem": "【2018 辽宁】教师的威信主要包括（)。",
+   "options": [
+    "A. 人格威信",
+    "B. 学识威信",
+    "C. 情感威信",
+    "D. 教师威严"
+   ],
+   "mine": "ABCD",
+   "answer": "ABC",
+   "analysis": "教师威信是教师在学生心目中的威望与信誉，主要包括人格威信（A）、学识威信（B）、情感威信（C）。人格威信源于教师品德与人格魅力，学识威信源于专业素养，情感威信源于对学生的关爱与情感投入。D“教师威严”强调严厉威慑，属管理风格而非威信构成，且与威信内涵不同。依据教师威信构成理论，故选ABC。",
+   "tip": "威信三构成：人格、学识、情感；威严不是威信。",
+   "special": "",
+   "errorType": "多选错选",
+   "importance": 3,
+   "topicIds": [
+    "t-10-2-1"
+   ],
+   "source": "PART2 第二节 Q22",
+   "mislabeled": false
+  },
+  {
+   "id": "10-3-28",
+   "sec": "10-3",
+   "no": 28,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "教师职业道德规范——爱岗敬业的内涵",
+   "stem": "【2020 年四川统考下】【多选】下列表述能体现教师爱岗敬业的有（）。",
+   "options": [
+    "A. 能做好教师职业生涯规划",
+    "B. 能对教育事业保持忠诚、执着",
+    "C. 能不断取得多方认可的工作绩效",
+    "D. 能以积极的态度对待教师日常工作",
+    "E. 能以科学的教育理念为指导履行教师基本职责"
+   ],
+   "mine": "ABCDE",
+   "answer": "ABDE",
+   "analysis": "A项正确：做好职业生涯规划体现对职业的长远投入与认真态度，符合爱岗敬业。B项正确：对教育事业忠诚、执着直接对应“忠诚于人民教育事业、志存高远”。C项错误：取得多方认可的工作绩效是工作结果或评价，不能直接等同于爱岗敬业的态度与行为，爱岗敬业强调勤恳敬业、乐于奉献的过程性表现。D项正确：以积极态度对待日常工作体现勤恳敬业、对工作高度负责。E项正确：以科学教育理念为指导履行基本职责，体现认真备课上课、认真辅导学生等敬业行为。依据：《中小学教师职业道德规范》“爱岗敬业”要求忠诚教育事业、勤恳敬业、对工作高度负责。",
+   "tip": "绩效是结果，不能直接等同于爱岗敬业态度。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-10-3-2"
+   ],
+   "source": "PART2 第三节 Q28",
+   "mislabeled": false
+  },
+  {
+   "id": "10-3-29",
+   "sec": "10-3",
+   "no": 29,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "教师职业道德规范——核心与灵魂",
+   "stem": "【2020 年四川统考上】教师职业道德的一切内容都围绕教书育人而展开。（）",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "题干说“一切内容都围绕教书育人而展开”，表述绝对化。依据：《中小学教师职业道德规范》包含爱国守法、爱岗敬业、关爱学生、教书育人、为人师表、终身学习六项，其中“关爱学生”是师德的灵魂，“教书育人”是教师的天职，“为人师表”是内在要求，“终身学习”是不竭动力。教师职业道德内容围绕“育人”这一根本任务展开，但“育人”不等同于“教书育人”这一单项规范，且师德的核心是关爱学生、教书育人等多方面统一。题干将“一切内容”都归于“教书育人”，忽略了关爱学生、为人师表等规范的独立地位，故错误。",
+   "tip": "“一切内容都围绕教书育人”表述绝对化，错误。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-10-3-1"
+   ],
+   "source": "PART2 第三节 Q29",
+   "mislabeled": false
+  },
+  {
+   "id": "10-3-31",
+   "sec": "10-3",
+   "no": 31,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "教师职业道德规范——教书育人要求",
+   "stem": "【2018 年四川统考下】下列属于中小学教师职业道德规范中“教书育人”要求的有（）。",
+   "options": [
+    "A. 遵循教育规律，实施素质教育",
+    "B. 循循善诱，诲人不倦，因材施教",
+    "C. 不以分数作为评价学生的唯一标准",
+    "D. 崇尚科学精神，树立终身学习理念",
+    "E. 培养学生良好品行，激发学生创新精神，促进学生全面发展"
+   ],
+   "mine": "ABCDE",
+   "answer": "ABCE",
+   "analysis": "A项正确：遵循教育规律、实施素质教育是“教书育人”的明确要求。B项正确：循循善诱、诲人不倦、因材施教属于教书育人内容。C项正确：不以分数作为评价学生的唯一标准是教书育人要求。D项错误：崇尚科学精神、树立终身学习理念属于“终身学习”规范，不属于教书育人。E项正确：培养学生良好品行、激发创新精神、促进全面发展是教书育人的核心要求。依据：《中小学教师职业道德规范》（2008年修订）“教书育人”条款。注意D项是“终身学习”的内容，易混淆。",
+   "tip": "终身学习属“终身学习”规范，非教书育人。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-10-3-1"
+   ],
+   "source": "PART2 第三节 Q31",
+   "mislabeled": false
+  },
+  {
+   "id": "10-3-33",
+   "sec": "10-3",
+   "no": 33,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "教师职业道德规范——为人师表",
+   "stem": "【2019 年四川统考下】某班数学老师要求班委使用班费给全班同学购买某出版社出版的数学练习册，该行为违反了教师职业道德规范。（）",
+   "options": [],
+   "mine": "错（×）",
+   "answer": "√（正确）",
+   "analysis": "题干核心是教师要求班委用班费为全班购买练习册。依据：《中小学教师职业道德规范（2008年修订）》“为人师表”要求坚守高尚情操，自觉抵制有偿家教，不利用职务之便谋取私利。班费属学生集体财产，教师无权指令用于购买指定练习册，且可能涉及与出版社的利益关联，属于利用职务之便谋取私利、侵犯学生财产权益，违反师德规范。易错点：有人误以为“为全班购买学习资料”属正常教学需要，但关键在于动用班费、指定出版社，程序与目的均不正当。",
+   "tip": "班费非教师可支配，指定购买即涉谋私。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-10-3-2"
+   ],
+   "source": "PART2 第三节 Q33",
+   "mislabeled": false
+  },
+  {
+   "id": "10-3-35",
+   "sec": "10-3",
+   "no": 35,
+   "type": "单选",
+   "status": "format",
+   "kp": "教师职业道德规范——为人师表（廉洁从教）",
+   "stem": "【2023 年四川统考上】童老师在教学之余开展了自己的“第二职业”，利用学生家长从众及不愿自己的孩子落后的攀比心态，在学生放学后又巧立名目地开办补习班，大大加重了家长的负担。这种做法违背的教师职业道德规范是（）。",
+   "options": [
+    "A. 平等友善",
+    "B. 清正廉洁",
+    "C. 爱岗敬业",
+    "D. 表里如一"
+   ],
+   "mine": "?（作答不清）",
+   "answer": "B",
+   "analysis": "依据：《中小学教师职业道德规范（2008年修订）》“为人师表”要求自觉抵制有偿家教，不利用职务之便谋取私利。童老师利用家长攀比心态巧立名目办补习班、加重家长负担，属利用职务之便谋私，违背清正廉洁，选B。A“平等友善”非该规范条目表述；C爱岗敬业指勤恳敬业、对工作高度负责，题干核心是谋私而非懈怠；D“表里如一”属为人师表内涵之一，但题干指向的是有偿补课谋利，最贴切为清正廉洁。",
+   "tip": "巧立名目办班收费=利用职务谋私，违背廉洁。",
+   "special": "作答不清：括号内字迹无法辨认，按0分计。",
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-10-3-2"
+   ],
+   "source": "PART2 第三节 Q35",
+   "mislabeled": false
+  },
+  {
+   "id": "10-3-45",
+   "sec": "10-3",
+   "no": 45,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "2008年《中小学教师职业道德规范》新增内容",
+   "stem": "【2016 年四川统考上】2008 年教育部新修订的《中小学教师职业道德规范》中首次增加以下哪一条？（）",
+   "options": [
+    "A. 维护学生合法权益",
+    "B. 公正对待学生",
+    "C. 保护学生安全",
+    "D. 平等对待学生"
+   ],
+   "mine": "A",
+   "answer": "C",
+   "analysis": "2008年教育部修订的《中小学教师职业道德规范》共六条：爱国守法、爱岗敬业、关爱学生、教书育人、为人师表、终身学习。其中“保护学生安全”是首次增加的内容，写入关爱学生条目，故C正确。A项维护学生合法权益、B项公正对待学生、D项平等对待学生，均属于关爱学生条目中尊重学生人格、平等公正对待学生的原有精神，并非2008年首次增加的新表述。依据：2008年《中小学教师职业道德规范》关爱学生条目“保护学生安全”。",
+   "tip": "2008年规范首次增加“保护学生安全”。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-10-3-1"
+   ],
+   "source": "PART2 第三节 Q45",
+   "mislabeled": false
+  },
+  {
+   "id": "10-3-46",
+   "sec": "10-3",
+   "no": 46,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "《中小学教师职业道德规范》解读",
+   "stem": "【2023 年四川统考上】【多选】下列对《中小学教师职业道德规范》解读错误的有（）。",
+   "options": [
+    "A. 关爱学生要求教师不能够对学生实施教育惩戒",
+    "B. 教育规律是教师履行教书育人职责所应遵循的依据",
+    "C. 该规范体现了教育以育人为本，以学生为主体的思想",
+    "D. 终身学习是因为教师要通过终身学习以适应日新月异的社会变化",
+    "E. 为人师表要求教师不论在公共场合还是私人领域都要做真实的自己"
+   ],
+   "mine": "AC",
+   "answer": "AE",
+   "analysis": "A项错误：关爱学生要求不体罚或变相体罚，但教师依法享有教育惩戒权，关爱学生不等于不能实施教育惩戒，故A解读错误。B项正确：教书育人要求遵循教育规律，实施素质教育，教育规律是履行教书育人职责的依据。C项正确：规范体现育人为本、以学生为主体的思想。D项正确：终身学习要求教师适应社会发展，不断更新知识。E项错误：为人师表要求教师坚守高尚情操、知荣明耻、严于律己、以身作则，在公共场合和职业活动中做表率，并非要求私人领域“做真实的自己”，故E解读错误。依据：2008年《中小学教师职业道德规范》。",
+   "tip": "关爱学生不排斥依法惩戒；为人师表非私人领域做真实自己。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-10-3-1"
+   ],
+   "source": "PART2 第三节 Q46",
+   "mislabeled": false
+  },
+  {
+   "id": "10-3-49",
+   "sec": "10-3",
+   "no": 49,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "教师职业道德规范——爱国守法",
+   "stem": "【2024 年四川统考上】中小学教师职业道德规范中，关于教师“爱国”的基本要求有（）。",
+   "options": [
+    "A. 自觉的学法、懂法和守法",
+    "B. 在教育教学中积极实现爱国主义教育",
+    "C. 把中国建设成富强、民主、文明的社会主义国家",
+    "D. 在教育教学活动中，严格遵循宪法和教育法律法规，做到依法执教",
+    "E. 树立中华民族和国家利益至上的意识，自觉维护祖国的独立、统一、尊严和利益"
+   ],
+   "mine": "BC",
+   "answer": "ABE",
+   "analysis": "依据：《中小学教师职业道德规范》（2008年修订）“爱国守法”要求：热爱祖国，热爱人民，拥护中国共产党领导，拥护社会主义；全面贯彻国家教育方针，自觉遵守教育法律法规，依法履行教师职责权利；不得有违背党和国家方针政策的言行。A“自觉学法、懂法、守法”属于爱国守法中的守法要求，正确；B“在教育教学中积极实现爱国主义教育”体现热爱祖国并落实到教育实践，正确；E“树立中华民族和国家利益至上意识，自觉维护祖国独立、统一、尊严和利益”是爱国的核心要求，正确。C“把中国建设成富强、民主、文明的社会主义国家”是共同理想和奋斗目标，不属于规范中“爱国”条目的具体表述，排除；D“严格遵循宪法和教育法律法规，做到依法执教”属于“守法”而非“爱国”的独立要求，且题干问“爱国”的基本要求，排除。故答案为ABE。",
+   "tip": "爱国守法含爱国与守法两层，注意区分“爱国”与“守法”的具体表述。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-10-3-1"
+   ],
+   "source": "PART2 第三节 Q49",
+   "mislabeled": false
+  },
+  {
+   "id": "10-3-54",
+   "sec": "10-3",
+   "no": 54,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "教师职业道德的特点",
+   "stem": "【2023 年四川统考下】言传身教，身体力行，是教师职业道德区别于其他职业道德的重要标志。（）",
+   "options": [],
+   "mine": "对（√）",
+   "answer": "×（错误）",
+   "analysis": "依据：教师职业道德的特点。教师职业道德区别于其他职业道德的显著标志是“为人师表”，即教师以身作则、言传身教、身体力行，以自身人格和行为示范影响学生。题干“言传身教，身体力行”本身是为人师表的表现，但说它是“教师职业道德区别于其他职业道德的重要标志”表述不准确：区分教师职业道德与其他职业道德的标志性表述应为“为人师表”，而非“言传身教、身体力行”这一具体行为方式。题干将具体行为等同于区别标志，概念偷换，故判断为错。",
+   "tip": "教师职业道德区别于其他职业道德的标志是“为人师表”，勿与具体行为混淆。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-10-3-2"
+   ],
+   "source": "PART2 第三节 Q54",
+   "mislabeled": false
+  },
+  {
+   "id": "10-3-58",
+   "sec": "10-3",
+   "no": 58,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "新时代中小学教师职业行为十项准则",
+   "stem": "【2025 年四川统考下】周老师因家庭矛盾问题情绪低落，但仍提前调整状态，以饱满的热情完成当日教学。课后她向学生坦诚：“今天老师遇到了麻烦，但选择用微笑面对，因为你们值得我展现最好的一面。”周老师的行为主要体现了《新时代中小学教师职业行为十项准则》中的（）。",
+   "options": [
+    "A. 坚定政治方向",
+    "B. 传播优秀文化",
+    "C. 潜心教书育人",
+    "D. 坚持言行雅正",
+    "E. 秉持公平诚信"
+   ],
+   "mine": "CDE",
+   "answer": "CD",
+   "analysis": "依据：《新时代中小学教师职业行为十项准则》。周老师调整情绪、饱满热情完成教学，体现“潜心教书育人”（C）；向学生坦诚并以微笑面对，体现“坚持言行雅正”（D）。A坚定政治方向指拥护党的领导，题干未涉及；B传播优秀文化指弘扬真善美，题干未涉及；E秉持公平诚信指公正对待学生、诚实守信，题干未涉及。",
+   "tip": "情绪管理+言传身教，对应教书育人与言行雅正。",
+   "special": "",
+   "errorType": "多选错选",
+   "importance": 3,
+   "topicIds": [
+    "t-10-3-2"
+   ],
+   "source": "PART2 第三节 Q58",
+   "mislabeled": false
+  },
+  {
+   "id": "10-3-59",
+   "sec": "10-3",
+   "no": 59,
+   "type": "多选",
+   "status": "wrong",
+   "kp": "传播优秀文化",
+   "stem": "【2025 年四川统考上】下列教师行为属于传播优秀文化的有（）。",
+   "options": [
+    "A. 通过网络发布信息",
+    "B. 通过课堂弘扬真善美",
+    "C. 践行社会主义核心价值观",
+    "D. 通过讲座宣传拾金不昧行为",
+    "E. 通过与学生辩论，教学相长"
+   ],
+   "mine": "BCDE",
+   "answer": "BCD",
+   "analysis": "依据：《新时代中小学教师职业行为十项准则》中“传播优秀文化”。B课堂弘扬真善美、C践行社会主义核心价值观、D讲座宣传拾金不昧，均属传播优秀文化。A通过网络发布信息未限定内容性质，不一定属于传播优秀文化；E与学生辩论、教学相长属于教学相长或潜心教书育人范畴，非传播优秀文化的典型表现。",
+   "tip": "传播优秀文化看内容是否弘扬真善美、核心价值观。",
+   "special": "",
+   "errorType": "多选错选",
+   "importance": 3,
+   "topicIds": [
+    "t-10-3-2"
+   ],
+   "source": "PART2 第三节 Q59",
+   "mislabeled": false
+  },
+  {
+   "id": "10-3-60",
+   "sec": "10-3",
+   "no": 60,
+   "type": "单选",
+   "status": "format",
+   "kp": "潜心教书育人",
+   "stem": "【2024 年四川统考下】在十多年的教育生涯中，李老师认真备课、上课，努力学习专业知识、提升专业技能，并虚心向其他优秀教师学习，促使自己不断成长。这主要体现了李老师（）。",
+   "options": [
+    "A. 关心爱护学生",
+    "B. 秉持公平诚信",
+    "C. 潜心教书育人",
+    "D. 规范从教行为"
+   ],
+   "mine": "?（作答不清）",
+   "answer": "C",
+   "analysis": "依据：《新时代中小学教师职业行为十项准则》“潜心教书育人”。李老师认真备课上课、提升专业能力、虚心学习，体现潜心教书育人。A关心爱护学生侧重关爱学生；B秉持公平诚信侧重公正诚信；D规范从教行为侧重不违规补课等。题干强调教学投入与专业成长，故选C。",
+   "tip": "备课上课+专业提升=潜心教书育人。",
+   "special": "作答不清：括号内字迹无法辨认，按0分计。",
+   "errorType": "作答不清",
+   "importance": 3,
+   "topicIds": [
+    "t-10-3-2"
+   ],
+   "source": "PART2 第三节 Q60",
+   "mislabeled": false
+  },
+  {
+   "id": "10-4-64",
+   "sec": "10-4",
+   "no": 64,
+   "type": "单选",
+   "status": "wrong",
+   "kp": "教师职业道德自我养成的作用",
+   "stem": "【2016 年12 月3 日】关于“教师职业道德自我养成”的作用，以下说法不正确的是（）。",
+   "options": [
+    "A. 它能促进教师的专业发展",
+    "B. 它是教师主体性的体现",
+    "C. 它是学生成长的需要",
+    "D. 它能直接促进学生的成绩提高"
+   ],
+   "mine": "A",
+   "answer": "D",
+   "analysis": "依据：教师职业道德自我养成的功能。A促进专业发展正确；B体现教师主体性正确；C是学生成长的需要正确。D“直接促进学生的成绩提高”错误：师德自我养成主要通过提升教师素养间接影响学生，不能直接等同于提高成绩，表述绝对化。",
+   "tip": "师德养成是间接影响，不能“直接”提成绩。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-10-4-1"
+   ],
+   "source": "PART2 第四节 Q64",
+   "mislabeled": false
+  },
+  {
+   "id": "10-4-69",
+   "sec": "10-4",
+   "no": 69,
+   "type": "判断",
+   "status": "wrong",
+   "kp": "师德修养的社会要求属性",
+   "stem": "【2018年4 月15日】教师职业道德修养是社会对教师职业道德的要求。（）",
+   "options": [],
+   "mine": "错（×）",
+   "answer": "√（正确）",
+   "analysis": "题干核心是教师职业道德修养是否为社会对教师职业道德的要求。师德修养虽表现为教师个人的自我教育、自我锻炼，但其内容和标准来源于社会对教师职业的道德要求，是教师将社会规范内化为个人品质的过程。因此该说法正确。易错点在于把师德修养理解为纯粹个人私事；依据：师德修养是社会道德要求与个人自觉修养的统一。",
+   "tip": "师德修养体现社会要求，是规范内化的过程。",
+   "special": "",
+   "errorType": "概念混淆",
+   "importance": 3,
+   "topicIds": [
+    "t-10-4-1"
+   ],
+   "source": "PART2 第四节 Q69",
    "mislabeled": false
   }
  ],
@@ -24640,6 +43520,21 @@ window.JYX_DATA = {
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-26",
+   "title": "新增P6-P9、E7-E9与第二部分（师德）章节",
+   "text": "新增8章/953题全量题库与211道错题；逐项解析、专题卡片和章节诊断同步上线。"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "旧题345道解析全面升级",
+   "text": "逐项分析正确/错误选项，补充教材概念、人物理论与法条依据，并保留原答案。"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "新增2024年四川教招真题87题",
+   "text": "2024真题按判断/单选/多选/不定项录入，17道错题+1道作答不清；新增“真题”模块与4个错题专题。"
+  },
   {
    "date": "2026-12-18",
    "title": "修复心理学 2-5 章乱码并补齐全题库",

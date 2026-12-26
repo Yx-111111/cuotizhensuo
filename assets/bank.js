@@ -46,11 +46,11 @@
   function chaptersFor(mod) {
     return (DATA.chapters || []).filter(function (c) { return mod === "all" || c.module === mod; });
   }
-  function modName(m) { return m === "psy" ? "教育心理学" : m === "edu" ? "教育学" : "全部"; }
+  function modName(m) { return m === "psy" ? "教育心理学" : m === "edu" ? "教育学" : m === "real" ? "真题" : "全部"; }
 
   function renderList() {
     view = { mode: "list" };
-    var mods = [{ id: "all", name: "全部" }, { id: "edu", name: "教育学" }, { id: "psy", name: "教育心理学" }];
+    var mods = [{ id: "all", name: "全部" }, { id: "edu", name: "教育学" }, { id: "psy", name: "教育心理学" }, { id: "real", name: "真题" }];
     var chips = mods.map(function (m) {
       return '<button class="chip' + (store.mod === m.id ? " on" : "") + '" data-act="mod" data-mod="' + m.id + '">' + m.name + "</button>";
     }).join("");
